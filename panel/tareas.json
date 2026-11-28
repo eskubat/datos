@@ -1072,7 +1072,7 @@
   "quien": "Explorador",
   "prioridad": 3,
   "estado": "pendiente",
-  "nota": "Revisado (28/11): SEPE no se puede leer de forma automática (su robots.txt bloquea sepe.es); los subsidios por desempleo habrá que tomarlos de otra página oficial (BOE o administracion.gob.es). Queda el resto de la lista."
+  "nota": "Revisado (28/11): SEPE no se puede leer de forma automática (su robots.txt bloquea sepe.es); los subsidios por desempleo habrá que tomarlos de otra página oficial (BOE o administracion.gob.es). Queda el resto de la lista. Revisado (28/11, 2ª pasada): añadidas a cache/prestaciones.json la prestación por cuidado de menores con cáncer u otra enfermedad grave (https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/1941/1942) y el Cuerpo Europeo de Solidaridad (https://youth.europa.eu/solidarity/young-people/about_es). Bono Cultural Joven 2026: cerrado el 31/10/2026 (BDNS 912379; ya llega por la BDNS cada año). Fundación ONCE: becas «Oportunidad al Talento» 2026-27 cerradas (28/09/2026); propuesta como fuente nueva (tarea fuente-fundacion-once). Queda: becas del Ministerio de Educación (en Euskadi las generales las gestiona el Gobierno Vasco), IDAE, Red.es, otras líneas ICO, Carolina, Botín, Mapfre y Erasmus+."
  },
  {
   "id": "explorar-universidades",
@@ -1260,6 +1260,16 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 59,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-once",
+  "titulo": "Fuente nueva: Fundación ONCE",
+  "detalle": "Convoca cada año becas para estudiantes con discapacidad (≥33 %) de toda España: «Oportunidad al Talento» de FP, grado, máster, doctorado y estudio y deporte, y las de investigación «Fundación ONCE Investiga». Ahora no hay ninguna abierta: la de FP 2026-27 (1.000 €) cerró el 28/09/2026, así que se esperan unas 4-6 convocatorias al año, sobre todo en verano. Catálogo oficial: https://becas.fundaciononce.es (solo páginas, sin datos abiertos). Encontrada al revisar fundaciones estatales (encargo explorar-estado-y-fundaciones); las fechas las vi en becas.com y faltan confirmar en la web oficial.",
+  "fuente": "Fundación ONCE",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 60,
   "estado": "pendiente"
  }
 ]

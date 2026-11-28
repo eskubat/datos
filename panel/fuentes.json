@@ -270,6 +270,13 @@
    "hacer": "Leer solo las becas propias para estudiantes, no la página de investigación (decisión del 28/11/2026).",
    "quien": "Claude",
    "tarea": "upv-ehu-becas"
+  },
+  {
+   "nombre": "Fundación ONCE: becas para estudiantes con discapacidad",
+   "por": "Becas anuales «Oportunidad al Talento» (FP, universidad, posgrado) y «ONCE Investiga» abiertas a estudiantes con discapacidad de toda España, también de Euskadi.",
+   "hacer": "Revisar becas.fundaciononce.es junto con las demás fundaciones y dar de alta las convocatorias abiertas con bases publicadas.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-once"
   }
  ]
 }

@@ -366,5 +366,37 @@
   "para": [
    "empresa"
   ]
+ },
+ {
+  "id": "prest-ss-cuidado-menores-cancer",
+  "titulo": "Prestación por cuidado de menores con cáncer u otra enfermedad grave (CUME)",
+  "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/1941/1942",
+  "fuente": "seg-social.es",
+  "organismo": "Gobierno de España",
+  "ministerio": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+  "ambito": {
+   "nivel": "estado"
+  },
+  "resumen": "Subsidio diario de la Seguridad Social para el padre o la madre que reduce su jornada al menos un 50 % para cuidar a un hijo o menor acogido con cáncer u otra enfermedad grave que exige hospitalización larga o tratamiento en casa. Cobra el 100 % de la base reguladora de incapacidad temporal en proporción a la reducción de jornada (el 50 % cada uno si lo disfrutan los dos a la vez) y está exento de IRPF. Se concede por un mes y se prorroga de dos en dos meses mientras dure la necesidad; se pide en el INSS o en la mutua.",
+  "dirigido": "Personas trabajadoras afiliadas y de alta en la Seguridad Social, con el periodo mínimo de cotización según su edad, con un hijo o menor acogido de menos de 18 años (hasta 23 o 26 años en algunos casos) con cáncer u otra enfermedad grave del Real Decreto 1148/2011; no vale para funcionarios",
+  "para": [
+   "particular",
+   "autonomo"
+  ]
+ },
+ {
+  "id": "prest-ue-cuerpo-europeo-solidaridad",
+  "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
+  "url": "https://youth.europa.eu/solidarity/young-people/about_es",
+  "fuente": "youth.europa.eu",
+  "organismo": "Unión Europea",
+  "ambito": {
+   "nivel": "ue"
+  },
+  "resumen": "Programa de la UE para hacer voluntariado (individual, de 2 semanas a 12 meses, normalmente en otro país, o en equipo) con el viaje, el alojamiento, la manutención, el seguro y dinero de bolsillo pagados. Los grupos de al menos 5 jóvenes pueden pedir 630 € al mes para un proyecto solidario local de 2 a 12 meses (a la agencia nacional, en las fechas de su convocatoria). La inscripción en el portal está abierta siempre; después se solicitan las plazas que se ofrecen.",
+  "dirigido": "Jóvenes de 18 a 30 años (35 en ayuda humanitaria) que residen en la UE; pueden registrarse desde los 17",
+  "para": [
+   "particular"
+  ]
  }
 ]
