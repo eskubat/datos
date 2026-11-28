@@ -1195,5 +1195,45 @@
   "quien": "Explorador",
   "prioridad": 11,
   "estado": "pendiente"
+ },
+ {
+  "id": "explorar-rehabilitacion-vivienda",
+  "titulo": "Revisar rehabilitación de viviendas y comunidades de vecinos",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, programas o bonos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Opengela, programa Renove del Gobierno Vasco, ayudas municipales y forales a la rehabilitación, accesibilidad (ascensores) y eficiencia energética de edificios y comunidades de vecinos.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 12,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-energia-movilidad",
+  "titulo": "Revisar placas solares y coche eléctrico",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, programas o bonos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: EVE (autoconsumo, renovables, puntos de recarga), MOVES y otras ayudas al vehículo eléctrico, bonificaciones municipales del IBI y del impuesto de circulación por placas solares o coche eléctrico.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 13,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-emprendimiento-local",
+  "titulo": "Revisar agencias de emprendimiento locales",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, programas o bonos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: BEAZ, Bizkaia Talent, Gipuzkoa (Etorkizuna Eraikiz, Adinberri), Araba Emprende, agencias de desarrollo comarcal (Behargintza, Debegesa, Oarsoaldea, Urola Garaiko…) y BIC Bizkaia, Gipuzkoa y Araba.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 14,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-bonos-comercio",
+  "titulo": "Revisar bonos de comercio de los ayuntamientos",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, programas o bonos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Bonos de comercio, hostelería y consumo local de los ayuntamientos vascos y de Bizkaia/Gipuzkoa/Álava (Bono Denda, Bilbao Bonos, bonos Donostia…), con sus fechas y cómo se consiguen.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 15,
+  "estado": "pendiente"
  }
 ]
