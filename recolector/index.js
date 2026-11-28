@@ -7,6 +7,7 @@ import * as bdns from './bdns.js';
 import * as forales from './forales.js';
 import * as boletines from './boletines.js';
 import * as prestaciones from './prestaciones.js';
+import * as cdti from './cdti.js';
 import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
@@ -28,6 +29,7 @@ const FUENTES = [
   { clave: 'bdns', nombre: 'Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)', mod: bdns },
   { clave: 'boletines', nombre: 'Boletines oficiales (BOPV, BOB, BOG, BOTHA)', mod: boletines },
   { clave: 'prestaciones', nombre: 'Prestaciones permanentes (lista de páginas oficiales)', mod: prestaciones },
+  { clave: 'cdti', nombre: 'CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)', mod: cdti },
 ];
 
 // Completa con la ficha de euskadi.eus las ayudas que enlazan a ella (las fichas sí son accesibles)
@@ -418,6 +420,10 @@ async function main() {
     const nuevas = (resultados.prestaciones || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.8));
     ayudas.push(...nuevas);
     log(`Prestaciones permanentes: ${nuevas.length} nuevas`);
+    // CDTI (tarea cdti-reembolsables): mismos criterios, para no repetir un instrumento que ya llegue por otra fuente
+    const nuevasCdti = (resultados.cdti || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.8));
+    ayudas.push(...nuevasCdti);
+    log(`CDTI: ${nuevasCdti.length} nuevas`);
   }
   // Ayudas añadidas por la tarea a partir de noticias, y marca de posibles noticias (se cotejan antes de publicar)
   try { ayudas.push(...extras(log)); } catch (e) { log(`Extras: ${e.message}`); }

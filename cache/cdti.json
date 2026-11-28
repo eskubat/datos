@@ -1,0 +1,20 @@
+[
+ {
+  "id": "cdti-proyectos-id",
+  "titulo": "Proyectos de I+D del CDTI",
+  "url": "https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf",
+  "fuente": "cdti.es",
+  "resumen": "Ayuda parcialmente reembolsable del CDTI, con un tramo reembolsable y un tramo no reembolsable (sujeto a disponibilidad de fondos), para proyectos empresariales de investigación industrial o desarrollo experimental en España, individuales o en cooperación. Cubre hasta el 85 % del presupuesto aprobado, con un presupuesto mínimo de 175.000 euros por empresa y una duración de 12 a 36 meses.",
+  "dirigido": "Empresas válidamente constituidas, con personalidad jurídica propia, que desarrollen un proyecto de I+D en España (también agrupaciones de 2 a 6 empresas en cooperación nacional)",
+  "para": ["empresa"]
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "url": "https://www.cdti.es/sites/default/files/2026-02/3.lic_2026_02.pdf",
+  "fuente": "cdti.es",
+  "resumen": "Ayuda parcialmente reembolsable del CDTI para proyectos de innovación tecnológica de empresas, con un tramo no reembolsable. Presupuesto elegible de 175.000 euros a 6 millones de euros, en régimen de minimis, y duración de 9 a 24 meses.",
+  "dirigido": "Empresas con actividad económica y domicilio fiscal en España",
+  "para": ["empresa"]
+ }
+]

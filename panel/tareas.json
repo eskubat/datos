@@ -1122,9 +1122,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 3,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-28",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Nuevo lector recolector/cdti.js con la lista cache/cdti.json de los instrumentos del CDTI abiertos todo el año y parcialmente reembolsables: Proyectos de I+D (ficha de 2026-07) y Línea Directa de Innovación (ficha de 2026-02); se publican como ayudas permanentes para empresas, de ámbito estatal, y su texto lo descarga la documentación. El filtro de préstamos no está en el código sino en la regla de docs/CATEGORIZACION.md (ya añadida), así que no hubo que tocarlo. Se esperan 2 ayudas nuevas en la cola de fichas tras el recolector de las 05:41 (la red de esta sesión no llega a cdti.es: será su primera prueba real)."
  },
  {
   "id": "upv-ehu-becas",
@@ -1250,6 +1250,16 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 58,
+  "estado": "pendiente"
+ },
+ {
+  "id": "organismo-cdti",
+  "titulo": "Añadir el CDTI como organismo propio",
+  "detalle": "Las fichas del CDTI (recolector/cdti.js) salen hoy con el organismo genérico «Gobierno de España». Añadir en recolector/organismos.js una entrada {id: \"estado-cdti\", nombre: \"Centro para el Desarrollo Tecnológico y la Innovación (CDTI)\", alias: [\"CDTI\", \"CDTI Innovación\", \"Centro para el Desarrollo Tecnológico Industrial\"]} y usarla en recolector/cdti.js, para que también las convocatorias del CDTI de la BDNS (Neotec, Misiones…) queden bajo el mismo organismo. Mirar también si hay más instrumentos permanentes del CDTI con tramo no reembolsable (p. ej. LIC-A, LIEE) para añadirlos a cache/cdti.json.",
+  "fuente": "CDTI",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 59,
   "estado": "pendiente"
  }
 ]

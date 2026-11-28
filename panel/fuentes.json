@@ -146,6 +146,20 @@
    ]
   },
   {
+   "clave": "cdti",
+   "que": "Ayudas parcialmente reembolsables del CDTI (préstamos con parte a fondo perdido) abiertas todo el año para empresas: Proyectos de I+D y Línea Directa de Innovación. Sus convocatorias anuales de subvención (Neotec, Misiones, Cervera) llegan por la BDNS.",
+   "como": "Lista de fichas oficiales (PDF de cdti.es) en cache/cdti.json; el recolector comprueba cada una y la documentación descarga su texto.",
+   "pendiente": "Cuando el CDTI publique una ficha revisada (cambia el nombre del PDF), actualizar la URL en cache/cdti.json.",
+   "quien": "Claude (código)",
+   "grupo": "CDTI",
+   "filas": [
+    {
+     "nombre": "Fichas de instrumentos del CDTI",
+     "fuente": []
+    }
+   ]
+  },
+  {
    "clave": "europa",
    "que": "Convocatorias europeas abiertas y próximas.",
    "como": "Búsqueda pública (API SEDIA). El recolector publica solo las que puede pedir directamente una persona, una pyme, una asociación o un ayuntamiento vasco sin formar un consorcio: becas ERC y MSCA postdoctorales, premios, EIC Accelerator y las líneas de MEDIA para una sola productora. El resto sirve para cotejar las noticias.",
@@ -249,13 +263,6 @@
    "hacer": "Medir qué falta comparando con la BDNS.",
    "quien": "Claude",
    "tarea": "comarcales"
-  },
-  {
-   "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D",
-   "por": "Instrumentos abiertos todo el año para empresas (Proyectos de I+D…) que no llegan por la BDNS; préstamos con un tramo no reembolsable del 10 % al 33 %.",
-   "hacer": "Añadir un lector de sus instrumentos permanentes y dejar pasar los préstamos con parte a fondo perdido (decisión del 28/11/2026).",
-   "quien": "Claude",
-   "tarea": "cdti-reembolsables"
   },
   {
    "nombre": "UPV/EHU: becas propias para estudiantes",

@@ -63,6 +63,13 @@
       "ok": true,
       "registros": 30,
       "erroresFicha": 0
+    },
+    "cdti": {
+      "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
+      "ok": true,
+      "registros": 0,
+      "segundos": 0,
+      "erroresFicha": 0
     }
   },
   "enlaces": {
