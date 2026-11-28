@@ -5837,17 +5837,6 @@
   "revisar": false
  },
  {
-  "id": "ue-horizon-widera-2027-03-widening-01",
-  "h": "9d2604bb6a1cc3af",
-  "titulo": "Becas ERA Fellowships para investigar en países europeos que refuerzan su ciencia",
-  "para": [
-   "particular"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/ue-horizon-widera-2027-03-widening-01-a38cdad2.txt",
-  "revisar": false
- },
- {
   "id": "eus-ayuda-subvencion-2026-morrokotudak-c-weblan00-content-es",
   "h": "b33af484be5a3c5c",
   "titulo": "Ayudas Morrokotudak para contratar en profesiones masculinizadas o feminizadas",
@@ -8425,16 +8414,17 @@
   "revisar": false
  },
  {
-  "id": "prest-gipuzkoa-pevs",
-  "h": "bf4fc91473226bf3",
-  "titulo": "Prestación para pagar una residencia o centro de día privado a personas dependientes",
+  "id": "prest-gipuzkoa-pnc",
+  "h": "394f716775f49e9c",
+  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
   "para": [
    "particular"
   ],
   "temas": [
-   "familia"
+   "familia",
+   "social"
   ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
   "revisar": false
  },
  {
@@ -8467,17 +8457,16 @@
   "revisar": false
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "394f716775f49e9c",
-  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "id": "prest-gipuzkoa-pevs",
+  "h": "bf4fc91473226bf3",
+  "titulo": "Prestación para pagar una residencia o centro de día privado a personas dependientes",
   "para": [
    "particular"
   ],
   "temas": [
-   "familia",
-   "social"
+   "familia"
   ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
   "revisar": false
  },
  {
