@@ -925,15 +925,6 @@
   "revisar": false
  },
  {
-  "id": "ue-horizon-eit-2026-prize-wip-leadership",
-  "h": "70c6cd7ab26f0336",
-  "titulo": "Women Leadership Category",
-  "para": [],
-  "temas": [],
-  "archivo": "cache/fuentes/ue-horizon-eit-2026-prize-wip-leadership-00ee7b4c.txt",
-  "revisar": false
- },
- {
   "id": "ue-crea-media-2027-devslate",
   "h": "5fa66ed7edb4a9d9",
   "titulo": "Ayudas para desarrollar paquetes de obras audiovisuales europeas",
@@ -951,6 +942,15 @@
   "para": [],
   "temas": [],
   "archivo": "cache/fuentes/ue-horizon-eic-2026-prize-wip-fe1aec45.txt",
+  "revisar": false
+ },
+ {
+  "id": "ue-horizon-eit-2026-prize-wip-leadership",
+  "h": "70c6cd7ab26f0336",
+  "titulo": "Women Leadership Category",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-horizon-eit-2026-prize-wip-leadership-00ee7b4c.txt",
   "revisar": false
  },
  {
@@ -1800,33 +1800,6 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/bob-bob-2026a216-ii-5801--16ebb267.txt",
-  "revisar": false
- },
- {
-  "id": "bdns-942076",
-  "h": "a834586ec9dce7e0",
-  "titulo": "Convocatoria Subv 1er semestre para Asoc y Fund",
-  "para": [
-   "asociacion"
-  ],
-  "temas": [
-   "familia",
-   "social"
-  ],
-  "archivo": "cache/fuentes/bdns-942076-31c3e4bd.txt",
-  "revisar": false
- },
- {
-  "id": "bdns-941981",
-  "h": "2a06e2320210ed64",
-  "titulo": "Ayudas para planes de producción y comercialización de organizaciones pesqueras",
-  "para": [
-   "asociacion"
-  ],
-  "temas": [
-   "rural"
-  ],
-  "archivo": "cache/fuentes/bdns-941981-fc1516aa.txt",
   "revisar": false
  },
  {
@@ -5608,21 +5581,21 @@
   "revisar": false
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "0d0c32aeb9159b3c",
-  "titulo": "TV and online content Animation projects",
-  "para": [],
-  "temas": [],
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "revisar": false
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "198fba2311b3979f",
   "titulo": "TV and online content Documentary projects",
   "para": [],
   "temas": [],
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "revisar": false
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "0d0c32aeb9159b3c",
+  "titulo": "TV and online content Animation projects",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "revisar": false
  },
  {
@@ -8894,6 +8867,19 @@
   "revisar": false
  },
  {
+  "id": "prest-bizkaia-pnc-incapacidad",
+  "h": "57e5db0e31cada37",
+  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-bono-social-electrico",
   "h": "34653bbc6c6f3f99",
   "titulo": "Bono social para pagar menos en la factura de la luz",
@@ -8906,19 +8892,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
-  "revisar": false
- },
- {
-  "id": "prest-bizkaia-pnc-incapacidad",
-  "h": "57e5db0e31cada37",
-  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
   "revisar": false
  },
  {
@@ -9044,6 +9017,20 @@
   "revisar": false
  },
  {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "394f716775f49e9c",
+  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-araba-pnc",
   "h": "fefa0d59a50fb9bd",
   "titulo": "Pensión no contributiva de jubilación o invalidez para personas sin recursos",
@@ -9059,17 +9046,17 @@
   "revisar": false
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "394f716775f49e9c",
-  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "id": "prest-araba-pecef",
+  "h": "cbbb7a2d13011ff6",
+  "titulo": "Ayuda para cuidar en familia a una persona en situación de dependencia",
   "para": [
    "particular"
   ],
   "temas": [
-   "familia",
-   "social"
+   "vivienda",
+   "familia"
   ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
   "revisar": false
  },
  {
@@ -9167,22 +9154,6 @@
    "familia"
   ],
   "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
-  "revisar": false
- },
- {
-  "id": "prest-estado-enisa-prestamo-participativo",
-  "h": "cba7f7565c0ebc40",
-  "titulo": "Préstamos participativos de enisa para startups y pymes innovadoras",
-  "para": [
-   "empresa"
-  ],
-  "temas": [
-   "cultura",
-   "digitalizacion",
-   "emprendimiento",
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-estado-enisa-prestamo-participativo-c08afaf6.txt",
   "revisar": false
  },
  {
