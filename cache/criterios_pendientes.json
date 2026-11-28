@@ -1,5 +1,556 @@
 [
  {
+  "id": "bdns-895774",
+  "h": "f7574ac0664a1651",
+  "titulo": "Subvenciones para organizar actividades culturales, deportivas, de igualdad e inclusión",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "familia",
+   "deporte",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-895774-884e0630.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-896479",
+  "h": "920b0cbdfb8ae594",
+  "titulo": "Subvenciones para pagar la matrícula de cursos de euskera y barnetegis",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-896479-d1ca32e6.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
+  "h": "ebf9e9a21f7ae9a2",
+  "titulo": "Ayudas a las agrupaciones de personas productoras agrarias y forestales incluidas en el pepac",
+  "para": [
+   "autonomo",
+   "asociacion"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias--db315c56.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-2026-patrimonio-natural-ayudas-a-entidades-locales",
+  "h": "9cc3d811415b5439",
+  "titulo": "Subvenciones a entidades locales para conservar la biodiversidad y la geodiversidad",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "cultura",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-2026-patrimonio-natural-ayudas-a-e-8edb1451.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-2026-cambio-climatico-ayudas-a-entidades-locales",
+  "h": "5e2d17aaab93a362",
+  "titulo": "Subvenciones a entidades locales para adaptarse al cambio climático y absorber CO2",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-2026-cambio-climatico-ayudas-a-ent-46ac8268.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-2026-asteklima-ayudas-a-entidades-locales",
+  "h": "a7c49c8cea34ac4d",
+  "titulo": "Subvenciones Asteklima para actividades ciudadanas contra el cambio climático",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-2026-asteklima-ayudas-a-entidades--912214d4.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-cefmugazgaindikoberriztag",
+  "h": "61e5a595aec7fc5f",
+  "titulo": "CEF Energía: mecanismo Conectar Europa",
+  "para": [],
+  "temas": [
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cefmugazgaindikoberriztag-ec52daf6.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-hezkuntza-inklusiboa-pree",
+  "h": "54f2cf6836b498fd",
+  "titulo": "Ayudas para concertar unidades de refuerzo educativo en la ESO",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezkuntza-inklusiboa-pree-261849ff.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ikermugikortasuna-2027",
+  "h": "588993aa5221e716",
+  "titulo": "Ayudas Ikermugikortasuna para estancias de investigadores doctores fuera de Euskadi",
+  "para": [
+   "empresa",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ikermugikortasuna-2027-5f01f0d7.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-partz-weblan00-content-es",
+  "h": "cf1b5e11fb42d876",
+  "titulo": "Subvenciones destinadas a incentivar la conversión de contratos indefinidos a tiempo parcial en contratos indefinidos a tiempo completo",
+  "para": [
+   "empresa",
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-partz-weblan00-content-es-90157b89.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayudas-emantzipa-de-emancipacion-juvenil-2026",
+  "h": "2a8ef06ba837dad4",
+  "titulo": "Ayudas Emantzipa para la emancipación de jóvenes",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-emantzipa-de-emancipacion-j-dc855245.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-avales-compra-vivienda-2026",
+  "h": "066975d31cbec0d7",
+  "titulo": "Ayudas de aval hipotecario para que jóvenes compren su primera vivienda",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-avales-compra-vivienda-2026-98a01473.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-ayudas-a-proyectos-contra-la-soledad-no-deseada-2026",
+  "h": "5119f5aac1d3c25c",
+  "titulo": "Ayudas a proyectos municipales contra la soledad no deseada",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "familia",
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-a-proyectos-contra-la-soledad-no-deseada-2026-cb45cf4a.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-ayudas-dirigidas-a-asociaciones-o-fundaciones-para-contribui",
+  "h": "c8f6e3f23a0f0c49",
+  "titulo": "Subvenciones a asociaciones para programas y actividades de servicios sociales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "digitalizacion",
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-dirigidas-a-asociaciones-o-fundaciones-para-contr-bc264301.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-ayudas-economicas-para-gastos-extraordinarios-en-acogimiento",
+  "h": "1b45b38ee477bf73",
+  "titulo": "Ayudas para gastos extraordinarios del acogimiento familiar",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-economicas-para-gastos-extraordinarios-en-acogimi-cb998e96.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-940076",
+  "h": "a2ca92c694496c5d",
+  "titulo": "Ayudas para la participación en congresos y estancias breves de investigación de los estudiantes de doctorado de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-940076-f11e9dba.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-940055",
+  "h": "73f974e69d6f9837",
+  "titulo": "Prácticas becadas en el Instituto Interuniversitario de Lenguas Modernas Aplicadas, iulma, de la Universidad de Alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-940055-f5672ee3.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-939817",
+  "h": "7a6b3ede04810539",
+  "titulo": "Ayudas para pagar el alquiler de jóvenes que se emancipan",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-939817-27d8aaa2.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-939691",
+  "h": "8e6e9c64cf557fe1",
+  "titulo": "Ayudas de emergencia social para gastos de vivienda y necesidades básicas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-939691-57da213c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-939320",
+  "h": "d71dc1883eaad013",
+  "titulo": "Ayudas económicas al deporte federado y escolar - temporada",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-939320-17730876.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-939280",
+  "h": "b83de8ac4f81e9d3",
+  "titulo": "Concurso infantil de postales navideñas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-939280-ebab8e00.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-938595",
+  "h": "cb311b75790b0746",
+  "titulo": "Ayudas para participar en las ferias de moda Who's Next y SIL de París",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-938595-7e4665bd.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-938528",
+  "h": "eb339d7099276e0b",
+  "titulo": "Ayudas para exponer en la feria de moda Who's Next de París",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-938528-6776982f.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-938472",
+  "h": "f770bdab22df047b",
+  "titulo": "Concurso Gazte Proiektuak para proyectos de jóvenes que den valor al municipio",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-938472-3e1f35d5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-937599",
+  "h": "8b2ed38fe0c2cf43",
+  "titulo": "Subvenciones a juntas administrativas para obras y honorarios técnicos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-937599-cc8cd012.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-937192",
+  "h": "949852ff057aef6f",
+  "titulo": "Subvenciones por inserción de euskera en rotulación de comercio, hostelería y empresas de servicio",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-937192-d18db168.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-933350",
+  "h": "528c3ce90a4e5ed6",
+  "titulo": "Concurso belenes jm marítimo",
+  "para": [
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-933350-c832dabc.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-931954",
+  "h": "21c38d9ea884beb4",
+  "titulo": "Subvenciones para contratar a jóvenes desempleados",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-931954-b1f54f15.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-931689",
+  "h": "abc7555068bb01c6",
+  "titulo": "Ayudas para exponer en la feria de hostelería Sirha Lyon",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-931689-4cecf567.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-931664",
+  "h": "23b7445d7072ea7a",
+  "titulo": "Ayudas para exponer en la feria de hostelería Nafem Show de Orlando",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-931664-2f575adb.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-929124",
+  "h": "5b43fb3232fc039d",
+  "titulo": "Ayudas de emergencia social y ayudas municipales para gastos básicos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-929124-38220a6c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-927115",
+  "h": "0076deb75dc8b72b",
+  "titulo": "Subvenciones a juntas administrativas para gastos generales y fiestas locales",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-927115-35503636.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-925972",
+  "h": "808db3986bac88f2",
+  "titulo": "Subvención para financiar los gastos de repatriación mexico-asturias de asturiana residente en el exterior",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-925972-b2f98609.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-924864",
+  "h": "e9e26c6ae6ddb647",
+  "titulo": "Ayudas para ceder viviendas vacías al programa de alquiler Bizigune",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-924864-89f6fd82.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-918655",
+  "h": "8a0cf7add95de366",
+  "titulo": "Bonos de descuento para comprar en el comercio local",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-918655-c5a1a785.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-911631",
+  "h": "8cf1ecbfef94aa2b",
+  "titulo": "Subvenciones para cooperación al desarrollo y jóvenes cooperantes",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-911631-0f2d9ddc.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-901445",
+  "h": "d7c34c9c16481c0b",
+  "titulo": "Ayudas para que jóvenes paguen el alquiler de su vivienda",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-901445-562859e6.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-901439",
+  "h": "057b348d6a0610ed",
+  "titulo": "Subvenciones para grabar discos y videoclips de grupos y solistas locales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-901439-e65022be.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-899864",
+  "h": "722a62887090c3d8",
+  "titulo": "Ayudas para poner rótulos, vinilos y carteles en euskera en comercios",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-899864-ca28bdef.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-895731",
+  "h": "679b75c22c42c621",
+  "titulo": "Ayudas a productores y artesanos por vender en el mercado del sábado",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-895731-5cb5f82d.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-893215",
   "h": "7377fd9723a9f401",
   "titulo": "Ayudas Auzotaxi para ir en taxi desde Santimami, Santsoena y Peruri",
@@ -1198,6 +1749,19 @@
   "revisar": false
  },
  {
+  "id": "bdns-938526",
+  "h": "68fc6ae19c03a234",
+  "titulo": "Concurso ambientemos la navidad en el distrito de patraix",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-938526-32fe8d8b.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-932435",
   "h": "ca23b80c5ab6446e",
   "titulo": "Subvenciones para pagar la matrícula de cursos de euskera",
@@ -1239,16 +1803,30 @@
   "revisar": false
  },
  {
-  "id": "bdns-938526",
-  "h": "68fc6ae19c03a234",
-  "titulo": "Concurso ambientemos la navidad en el distrito de patraix",
+  "id": "bdns-942076",
+  "h": "a834586ec9dce7e0",
+  "titulo": "Convocatoria Subv 1er semestre para Asoc y Fund",
   "para": [
-   "asociacion",
-   "autonomo",
-   "empresa"
+   "asociacion"
   ],
-  "temas": [],
-  "archivo": "cache/fuentes/bdns-938526-32fe8d8b.txt",
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-942076-31c3e4bd.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-941981",
+  "h": "2a06e2320210ed64",
+  "titulo": "Ayudas para planes de producción y comercialización de organizaciones pesqueras",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-941981-fc1516aa.txt",
   "revisar": false
  },
  {
@@ -6476,6 +7054,20 @@
   "revisar": false
  },
  {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "3cd0fb65d7ccd454",
+  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "revisar": false
+ },
+ {
   "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
   "h": "7985f3ecdb1b8e01",
   "titulo": "Ayudas para inquilinos que buscan vivienda de alquiler en zonas rurales",
@@ -8481,6 +9073,20 @@
   "revisar": false
  },
  {
+  "id": "prest-araba-pecef",
+  "h": "cbbb7a2d13011ff6",
+  "titulo": "Ayuda para cuidar en familia a una persona en situación de dependencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-araba-peap",
   "h": "f6292178a6aa00c3",
   "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
@@ -8492,20 +9098,6 @@
    "educacion"
   ],
   "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
-  "revisar": false
- },
- {
-  "id": "prest-araba-pecef",
-  "h": "cbbb7a2d13011ff6",
-  "titulo": "Ayuda para cuidar en familia a una persona en situación de dependencia",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "vivienda",
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
   "revisar": false
  },
  {
@@ -8575,6 +9167,51 @@
    "familia"
   ],
   "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-estado-enisa-prestamo-participativo",
+  "h": "cba7f7565c0ebc40",
+  "titulo": "Préstamos participativos de enisa para startups y pymes innovadoras",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "digitalizacion",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-estado-enisa-prestamo-participativo-c08afaf6.txt",
+  "revisar": false
+ },
+ {
+  "id": "cdti-proyectos-id",
+  "h": "8080197440998ca5",
+  "titulo": "Proyectos de I+D del CDTI",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "revisar": false
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "11fe4909455a87fe",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
   "revisar": false
  },
  {

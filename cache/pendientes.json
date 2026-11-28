@@ -1654,5 +1654,23 @@
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/prest-estado-enisa-prestamo-participativo-c08afaf6.txt",
   "caracteres": 296303
+ },
+ {
+  "id": "cdti-proyectos-id",
+  "h": "783cf89c930e0aef",
+  "titulo": "Proyectos de I+D del CDTI",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "caracteres": 121048
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "12480f8fa4bb09a1",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "caracteres": 61623
  }
 ]
