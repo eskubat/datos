@@ -216,6 +216,15 @@
   "caracteres": 300000
  },
  {
+  "id": "extra-euskadi-antiaranceles-2026",
+  "h": "0afc9a85950ad19e",
+  "titulo": "Préstamos avalados por los aranceles de EE. UU. y el conflicto de Oriente Medio",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/extra-euskadi-antiaranceles-2026-5d0dd244.txt",
+  "caracteres": 63702
+ },
+ {
   "id": "ue-crea-media-2027-tvonline-3",
   "h": "edb329094bf69b46",
   "titulo": "TV and online content Fiction projects",
@@ -370,12 +379,12 @@
  },
  {
   "id": "ara-01122002",
-  "h": "fe2121c02515a4c4",
+  "h": "3ef37cae7b7df2ea",
   "titulo": "Ayudas forestales",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01122002-f280766c.txt",
-  "caracteres": 11938
+  "caracteres": 17120
  },
  {
   "id": "ara-alava-innova-digitaliza-empresas-2026",
@@ -1636,5 +1645,14 @@
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/prest-estado-aval-ico-vivienda-e600d5fd.txt",
   "caracteres": 7073
+ },
+ {
+  "id": "prest-estado-enisa-prestamo-participativo",
+  "h": "098f3f17c620f3d8",
+  "titulo": "Préstamos participativos de enisa para startups y pymes innovadoras",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-estado-enisa-prestamo-participativo-c08afaf6.txt",
+  "caracteres": 296303
  }
 ]
