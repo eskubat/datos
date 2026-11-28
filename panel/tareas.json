@@ -1149,9 +1149,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 5,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-28",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "recolector/resumen.js da error cuando una ficha foral o municipal tiene «empadronamiento» y en alguna versión todas las menciones al empadronamiento o la residencia son de otra persona (contratar a…, que N personas…, alumnado, beneficiarias…; en «Quién puede pedirla» solo cuenta «contratar») y pide usar «actividad» o «domicilio»; además «edificios residenciales» ya no cuenta como residencia. Con las 11 fichas antiguas del 19/11 avisa en 9 (las de contratación, la DFA y las de accesibilidad de Eibar y Berriz); no detecta Irun (Día del Consumidor) ni Ordizia (empadronamiento alternativo), y sin falsos avisos en las 810 fichas actuales salvo 2 que eran ciertos y se han corregido (Sopela tercer sector → actividad; DFA cursos sociosanitarios → domicilio). No cambia el número de ayudas."
  },
  {
   "id": "auzotaxi-2027-publicar",
@@ -1296,5 +1296,17 @@
   "quien": "Claude",
   "prioridad": 60,
   "estado": "pendiente"
+ },
+ {
+  "id": "vinculo-alternativo-comprobacion",
+  "titulo": "Avisar cuando el empadronamiento es solo una de varias opciones",
+  "detalle": "La comprobación de empadronamiento ajeno (vinculo-otra-persona-comprobacion) no detecta fichas como la de formación deportiva de Ordizia («entrenan en un club de Ordizia, o empadronadas en Ordizia»), donde el empadronamiento es una alternativa y vale el colectivo abierto («actividad»). Estudiar si una regla sobre «o empadronad…» en «Quién puede pedirla» da avisos útiles sin falsos positivos en las fichas actuales.",
+  "fuente": "Tarea vinculo-otra-persona-comprobacion",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 63,
+  "estado": "pendiente",
+  "fecha": "2026-11-28",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

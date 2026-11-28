@@ -165,11 +165,30 @@ export const VINCULOS_EXIGEN = ['empadronamiento', 'domicilio'];
 export const esForalOMunicipal = (id) => /^(?:df[abg]$|ayto-|bilbao-|donostia-|fomento-|behargintza|inguralde)/.test(String(id || ''));
 // La inscripción obligatoria en un registro municipal de entidades o asociaciones también prueba «domicilio»
 // (criterio del responsable, 22/11/2026, docs/CATEGORIZACION.md); no cuentan los registros autonómicos o estatales.
-const RE_VINCULO = /empadronad|empadronamiento|\bresid(?:ir|an|en|encia|ente)|vecin[oa]|domicilio|domiciliad|\bsede\b|\bregistro\s+municipal\b|\bregistro\s+(?:general\s+)?(?:local\s+)?de\s+(?:entidades|asociaciones)\b(?![^.\n]{0,60}(?:pa[ií]s\s+vasco|euskadi|gobierno\s+vasco|comunidad\s+aut[oó]noma|ministerio|nacional|del\s+estado))/i;
+const RE_VINCULO = /empadronad|empadronamiento|\bresid(?:ir|an|en|encia|ente)s?\b|vecin[oa]|domicilio|domiciliad|\bsede\b|\bregistro\s+municipal\b|\bregistro\s+(?:general\s+)?(?:local\s+)?de\s+(?:entidades|asociaciones)\b(?![^.\n]{0,60}(?:pa[ií]s\s+vasco|euskadi|gobierno\s+vasco|comunidad\s+aut[oó]noma|ministerio|nacional|del\s+estado))/i;
 const textoVersiones = (vs) => Object.values(vs && typeof vs === 'object' ? vs : {}).flatMap((v) => [
   ...(Array.isArray(v && v.quien_puede_pedirla) ? v.quien_puede_pedirla.map((q) => (q && q.texto) || '') : []),
   ...(Array.isArray(v && v.requisitos) ? v.requisitos.flatMap((g) => (Array.isArray(g && g.requisitos) ? g.requisitos : [])) : []),
 ]).join('\n');
+// El vínculo se mide en quien solicita (criterio del responsable, 28/11/2026): con «empadronamiento», si en una versión
+// todas las frases que citan el empadronamiento o la residencia hablan de otra persona (la contratada, el alumnado,
+// el público, quienes participan), esa versión no lo exige a quien pide la ayuda.
+const RE_EMPADRONA = /\bempadronad[oa]s?\b|\bempadronamiento\b|\bresid(?:ir|an|en|encia|ente|entes)\b|\bvecin[oa]s?\b/gi;
+const RE_OTRA = /\bcontrat\w*|\ba\s+(?:una|un|las|los|la|el)?\s*(?:personas?|j[oó]venes|mujeres|hombres)\b|\bque\s+(?:al\s+menos\s+|como\s+m[ií]nimo\s+)?(?:\d+|una?|dos|tres|cuatro|cinco|seis|diez)\s+personas\b|\balumn\w*|\bestudiantes\b|\bparticipantes\b|\bp[uú]blico\b|\btrabajador\w*|\bplantilla\b|\busuari\w*|\basistentes\b|\bdestinatari\w*|\bbeneficiari\w*|\basociad[oa]s\b/i;
+// En «Quién puede pedirla» la frase describe a quien solicita («Estudiantes empadronados en…»): solo cuenta como
+// otra persona si se habla de contratar. En los requisitos vale cualquiera de las señales de RE_OTRA.
+const frasesVersion = (v) => [
+  ...(Array.isArray(v && v.quien_puede_pedirla) ? v.quien_puede_pedirla.map((q) => ({ f: String((q && q.texto) || ''), q: true })) : []),
+  ...(Array.isArray(v && v.requisitos) ? v.requisitos.flatMap((g) => (Array.isArray(g && g.requisitos) ? g.requisitos.map((f) => ({ f: String(f), q: false })) : [])) : []),
+];
+// Una mención es de otra persona si delante, en la misma frase, aparece a quién se refiere (contratar a…, que 5 personas…)
+const mencionDeOtra = ({ f, q }, i) => { const antes = f.slice(0, i).split(/[.;:]/).pop(); return q ? /\bcontrat\w*/i.test(antes) : RE_OTRA.test(antes); };
+export function versionesEmpadronamientoAjeno(vs) {
+  return Object.entries(vs && typeof vs === 'object' ? vs : {}).filter(([, v]) => {
+    const menciones = frasesVersion(v).flatMap((x) => [...x.f.matchAll(RE_EMPADRONA)].map((m) => mencionDeOtra(x, m.index)));
+    return menciones.length && menciones.every(Boolean);
+  }).map(([k]) => k);
+}
 
 export function comprobar(r, fuente = '') {
   const e = [];
@@ -181,6 +200,10 @@ export function comprobar(r, fuente = '') {
     if (!VINCULOS.includes(vt)) e.push(`falta «vinculo_territorial» (ayuda foral o municipal): ${VINCULOS.join(', ')}`);
     else if (!VINCULOS_EXIGEN.includes(vt) && /\b(?:estar|figurar|seguir|llevar)\s+empadronad/i.test(Object.values(r.versiones || {}).flatMap((v) => (Array.isArray(v && v.requisitos) ? v.requisitos.flatMap((g) => (g && g.requisitos) || []) : [])).join('\n'))) e.push(`«vinculo_territorial» es «${vt}» pero los requisitos piden empadronamiento: usa «empadronamiento» (o, si algún colectivo puede pedirla sin él, quita el empadronamiento de los requisitos comunes)`);
     else if (VINCULOS_EXIGEN.includes(vt) && !RE_VINCULO.test(textoVersiones(r.versiones))) e.push(`«vinculo_territorial» es «${vt}» pero ni «Quién puede pedirla» ni los requisitos lo dicen: añade el requisito o corrige el campo`);
+    else if (vt === 'empadronamiento') {
+      const ajenas = versionesEmpadronamientoAjeno(r.versiones);
+      if (ajenas.length) e.push(`«vinculo_territorial» es «empadronamiento» pero en ${ajenas.join(', ')} el empadronamiento solo se pide a otra persona (la contratada, el alumnado, el público o quienes participan), no a quien solicita: usa «actividad» (o «domicilio» si a quien solicita se le pide domicilio o sede allí), o reescribe el requisito si también se le pide a quien solicita`);
+    }
   }
   const vs = r.versiones && typeof r.versiones === 'object' ? r.versiones : {};
   const ks = Object.keys(vs);
