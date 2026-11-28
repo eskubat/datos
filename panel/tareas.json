@@ -1033,5 +1033,15 @@
   "estado": "hecha",
   "fecha": "2026-11-23",
   "nota": "La BDNS publica el mismo PDF con dos idDocumento (bdns-901439: 1442304/1442305; bdns-918655: 1492486/1492487) y, si el copiado en textos_claude era el otro, cambiaban las huellas estable y sin orden. Nueva huella de contenido «hc» en recolector/resumen.js (contenidos distintos de las secciones, sin cabeceras ni los ya copiados), que aceptan fichaVigente, incorporar.js y el recolector; puesta a las 420 fichas vigentes. No cambia el número de ayudas; se espera que estas fichas dejen de volver a la cola."
+ },
+ {
+  "id": "espana-abiertas-euskadi",
+  "titulo": "Añadir todas las ayudas de España que se pueden pedir desde Euskadi",
+  "detalle": "Decisión del responsable (28/11): incluir todas las ayudas de España útiles desde Euskadi (regla en docs/CATEGORIZACION.md, «Alcance»). Hoy recolector/bdns.js solo guarda las del Estado con región «ES - España» o País Vasco y descarta todo lo de otras comunidades (clasifica() devuelve null). Cambios: (1) en la BDNS, quedarse también con las convocatorias de otras comunidades, entidades locales y «otros» cuyo campo regiones sea toda España o incluya el País Vasco; mejor si la búsqueda de la API admite filtrar por regiones (comprobar /regiones y el parámetro de /convocatorias/busqueda) para no pedir la ficha de miles de convocatorias; si no, pedir solo la ficha de las candidatas y recordar en caché las ya vistas. (2) Guardarlas con ambito {nivel: \"estado\", nombre: \"España\", convocante: <comunidad u organismo>} para que la app las muestre en el filtro «Euskadi, España y Europa» sin cambiarla. (3) Repasar el filtro de las estatales (estatalOk) por si se escapan convocatorias con varias regiones. (4) Ordenar cache/pendientes.json para que las de Euskadi vayan primero. (5) Medir y anotar cuántas convocatorias nuevas entran y cómo afecta a la cola del Revisor de datos; si son más de 500, avisar con una cuestión en «Para ti».",
+  "fuente": "BDNS",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 1,
+  "estado": "pendiente"
  }
 ]

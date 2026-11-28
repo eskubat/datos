@@ -84,3 +84,14 @@ Ejemplos: «Ingresos inferiores a 30.000 €» → Quién · «Inversión mínim
 ## Proceso (dos pasos) y salida
 1. **Extraer**: trocear la documentación en datos atómicos y etiquetarlos CONVOCA, CONSISTE, CUANTIA, PERFIL, REQUISITO o DESCARTAR, con el tipo de solicitante si solo afecta a uno.
 2. **Redactar** cada campo solo con los datos de su etiqueta.
+
+## Alcance: qué ayudas de fuera de Euskadi entran (decisión del responsable, 28/11/2026)
+
+Eskubat incluye **todas las ayudas de España que pueda pedir alguien de Euskadi**, no solo las del Gobierno Vasco, las diputaciones y los ayuntamientos vascos:
+
+- **Estado** (ministerios, organismos y fundaciones estatales): todas las convocatorias cuyo ámbito geográfico sea toda España o incluya el País Vasco.
+- **Otras comunidades autónomas, sus ayuntamientos, universidades, fundaciones públicas y otros convocantes**: solo las abiertas a solicitantes de toda España o del País Vasco (por ejemplo, premios, becas o concursos nacionales). Las que exigen residir, estar empadronado o tener la sede en otra comunidad no entran.
+- La señal principal es el ámbito o «regiones» de la convocatoria en la BDNS (toda España o País Vasco). Si la BDNS no lo dice y el texto exige residir en otra comunidad, se descarta.
+- Siguen valiendo todas las demás reglas: nada sin página oficial ni con el plazo cerrado, fuera las nominativas y las de concesión directa, y regla de ayudas muy parecidas.
+- **Todas se publican con ficha revisada por Claude**, igual que las de Euskadi (decisión del responsable: «todas revisadas»), aunque la cola tarde más en vaciarse. En la cola van primero las de Euskadi y luego las estatales y las de otras comunidades.
+
