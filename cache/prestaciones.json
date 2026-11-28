@@ -318,5 +318,37 @@
   "para": [
    "particular"
   ]
+ },
+ {
+  "id": "prest-euskadi-gazteaval",
+  "titulo": "Gazteaval: aval del Gobierno Vasco para comprar la primera vivienda (menores de 40 años)",
+  "url": "https://www.euskadi.eus/bopv2/datos/2025/08/2503402a.pdf",
+  "fuente": "BOPV (Decreto 144/2025)",
+  "organismo": "Gobierno Vasco",
+  "ministerio": "Departamento de Bienestar, Juventud y Reto Demográfico · Instituto Vasco de Finanzas",
+  "ambito": {
+   "nivel": "euskadi"
+  },
+  "resumen": "Programa de avales del Gobierno Vasco, a través del Instituto Vasco de Finanzas, para personas de 18 a 39 años que compran su primera vivienda habitual en Euskadi y no tienen el ahorro previo: el aval cubre la parte de la hipoteca que pasa del 80 % hasta el 100 % del valor, en viviendas de hasta 340.000 €. Se solicita en las entidades financieras adheridas; el programa está abierto hasta octubre de 2029 o hasta agotar los 144 millones de euros.",
+  "dirigido": "Personas mayores de edad y menores de 40 años que compran su primera vivienda, nueva o usada, en un municipio de Euskadi, para residencia habitual",
+  "para": [
+   "particular"
+  ]
+ },
+ {
+  "id": "prest-estado-aval-ico-vivienda",
+  "titulo": "Aval ICO para comprar la primera vivienda (jóvenes hasta 35 años y familias con menores)",
+  "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2024/solicitar-avales-gobierno-ico-vivienda.aspx",
+  "fuente": "lamoncloa.gob.es",
+  "organismo": "Gobierno de España",
+  "ministerio": "Ministerio de Vivienda y Agenda Urbana · Instituto de Crédito Oficial (ICO)",
+  "ambito": {
+   "nivel": "estado"
+  },
+  "resumen": "Línea de avales del Estado, gestionada por el ICO, que cubre parte de la hipoteca de la primera vivienda habitual para que el préstamo pueda llegar al 100 % del valor. Se solicita en las entidades de crédito adheridas; la línea está prorrogada hasta el 31 de diciembre de 2027 (BOE de 2 de julio de 2026).",
+  "dirigido": "Jóvenes de hasta 35 años y familias con menores a cargo que compran su primera vivienda habitual en España, con límites de ingresos y patrimonio",
+  "para": [
+   "particular"
+  ]
  }
 ]

@@ -1043,5 +1043,15 @@
   "quien": "Claude",
   "prioridad": 1,
   "estado": "pendiente"
+ },
+ {
+  "id": "explorar-programas-sin-convocatoria",
+  "titulo": "Buscar programas que no salen como convocatoria (avales, préstamos, desgravaciones)",
+  "detalle": "Caso que lo motiva (28/11): faltaban el aval Gazteaval del Gobierno Vasco y el aval ICO de primera vivienda, porque no se publican como convocatoria en la BDNS ni en el catálogo de euskadi.eus. Buscar otros programas permanentes o de solicitud continua útiles desde Euskadi (Instituto Vasco de Finanzas, Luzaro, Elkargi, ICO, ENISA, CDTI, deducciones forales que se piden aparte, bonos…) y añadir los que tengan página oficial a cache/prestaciones.json (mismo formato que las entradas existentes).",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 2,
+  "estado": "pendiente"
  }
 ]
