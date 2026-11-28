@@ -9,15 +9,6 @@
   "caracteres": 187110
  },
  {
-  "id": "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
-  "h": "91adb78e4800f435",
-  "titulo": "Ayudas a las agrupaciones de personas productoras agrarias y forestales incluidas en el pepac",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias--db315c56.txt",
-  "caracteres": 277634
- },
- {
   "id": "eus-ayuda-subvencion-2026-partz-weblan00-content-es",
   "h": "26e279a1f12f5c42",
   "titulo": "Subvenciones destinadas a incentivar la conversión de contratos indefinidos a tiempo parcial en contratos indefinidos a tiempo completo",
@@ -25,15 +16,6 @@
   "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-partz-weblan00-content-es-90157b89.txt",
   "caracteres": 300000
- },
- {
-  "id": "bdns-890165",
-  "h": "6b3ec94d4760f1b8",
-  "titulo": "Bases reguladoras y convocatoria de las subvenciones para la contratación de personas desempleadas",
-  "organismoSugerido": "ayto-onati",
-  "organismoFuente": "Ayuntamiento de oñati",
-  "archivo": "cache/fuentes/bdns-890165-eb8748cc.txt",
-  "caracteres": 257834
  },
  {
   "id": "bob-bob-2026a215-ii-5802-",
@@ -288,42 +270,6 @@
   "caracteres": 4876
  },
  {
-  "id": "bdns-944251",
-  "h": "8d83d1062436d1b3",
-  "titulo": "Bases reguladoras de la convocatoria de subvenciones Auzotaxi",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-944251-7669a78e.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-942548",
-  "h": "c0338974134d4fef",
-  "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
-  "organismoSugerido": "ayto-amorebieta-etxano",
-  "organismoFuente": "Ayuntamiento de amorebieta-etxano",
-  "archivo": "cache/fuentes/bdns-942548-835312a3.txt",
-  "caracteres": 47711
- },
- {
-  "id": "bdns-944973",
-  "h": "c0fa2e5e28a9b53f",
-  "titulo": "Bases prestación vinculada alojamiento personas mayores",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-944973-647589b2.txt",
-  "caracteres": 73938
- },
- {
-  "id": "bdns-944630",
-  "h": "196e16d533e275cd",
-  "titulo": "Convocatoria para la concesion de subvenciones para el uso del servicio auzotaxi",
-  "organismoSugerido": "ayto-mungia",
-  "organismoFuente": "Ayuntamiento de mungia",
-  "archivo": "cache/fuentes/bdns-944630-83c48dd7.txt",
-  "caracteres": 44036
- },
- {
   "id": "bdns-941154",
   "h": "16e70d48709baee2",
   "titulo": "España crece-ICO AGRI crecimiento y expansión (MRR) (exenciones por categorías agrícola)",
@@ -430,24 +376,6 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
   "caracteres": 34820
- },
- {
-  "id": "ara-ayudas-turismo-actividad-cuadrillas-2026",
-  "h": "158594d0328a3b2d",
-  "titulo": "Ayudas gastos de actividad turística en cuadrillas",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-cuadrillas-2026-49eef6db.txt",
-  "caracteres": 35347
- },
- {
-  "id": "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
-  "h": "d49302d0d439e4ef",
-  "titulo": "Ayudas para hacer frente a inversiones turísticas en cuadrillas",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-inversiones-turisticas-en-cuadrillas-2026-ca8487c9.txt",
-  "caracteres": 31968
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
