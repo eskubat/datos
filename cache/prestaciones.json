@@ -350,5 +350,21 @@
   "para": [
    "particular"
   ]
+ },
+ {
+  "id": "prest-estado-enisa-prestamo-participativo",
+  "titulo": "Préstamos participativos de ENISA para startups y pymes innovadoras",
+  "url": "https://www.enisa.es/servicios/financiacion/startups-y-pymes/",
+  "fuente": "enisa.es",
+  "organismo": "Gobierno de España",
+  "ministerio": "Ministerio de Industria y Turismo · Empresa Nacional de Innovación (ENISA)",
+  "ambito": {
+   "nivel": "estado"
+  },
+  "resumen": "ENISA presta entre 25.000 y 1.500.000 € en préstamos participativos, sin garantías ni aval, para financiar proyectos de pymes y startups con un modelo de negocio innovador. Plazo de hasta 7 años con hasta 2 de carencia; interés en dos tramos (euríbor más diferencial y otro ligado a la rentabilidad de la empresa) y comisión de apertura del 0,5 %. Se pide en el portal de ENISA, sin convocatoria con plazo; tiene líneas específicas para empresas impulsadas por mujeres (Emprendedoras Digitales), agroalimentarias (AgroInnpulso), audiovisual e industrias creativas y soluciones climáticas.",
+  "dirigido": "Pymes constituidas en España con domicilio fiscal en territorio nacional, con fondos propios al menos iguales al préstamo y cuentas depositadas en el Registro Mercantil; cualquier sector salvo el inmobiliario y el financiero",
+  "para": [
+   "empresa"
+  ]
  }
 ]

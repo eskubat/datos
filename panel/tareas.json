@@ -256,7 +256,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 2,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-28",
+  "nota": "Sin convocatorias: el Basque Culinary Center solo publica una beca anual propia (50 % de la matrícula del grado, solo para su alumnado; la de 2026/2027 cerró el 18/05/2026) en https://bculinary.com/es/grado-gastronomia/becas-ayudas, y el resto son retos con empresas, Erasmus+ y becas oficiales que ya tenemos. Con una sola beca al año no merece lector; conviene mirar en primavera si sale la de 2027/2028."
  },
  {
   "id": "fichas-proximas",
@@ -1058,7 +1060,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 2,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (28/11): ENISA, añadido a cache/prestaciones.json (préstamos participativos de solicitud continua, https://www.enisa.es/servicios/financiacion/startups-y-pymes/). Línea Indartuz del Gobierno Vasco (préstamos avalados por Elkargi para pymes y autónomos): solo está publicado el Decreto 168/2026 (BOPV 06/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604692a.pdf); la convocatoria saldrá por orden de Hacienda y Finanzas y entonces habrá que añadirla. Programa de apoyo financiero antiaranceles 2026 (IVF, Luzaro, Elkargi): no pude leer la página de euskadi.eus. Queda: Indartuz cuando salga la orden, antiaranceles 2026, IVF para autónomos y deducciones forales que se piden aparte (CDTI ya está en potenciales)."
  },
  {
   "id": "explorar-estado-y-fundaciones",
