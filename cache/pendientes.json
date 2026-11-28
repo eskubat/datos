@@ -54,15 +54,6 @@
   "caracteres": 71718
  },
  {
-  "id": "ue-horizon-eic-2026-prize-wip",
-  "h": "ed2bdc6e55313d53",
-  "titulo": "The European Prize for Women Innovators",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-horizon-eic-2026-prize-wip-fe1aec45.txt",
-  "caracteres": 12244
- },
- {
   "id": "ue-horizon-eit-2026-prize-wip-leadership",
   "h": "15aa8d5b5b10edef",
   "titulo": "Women Leadership Category",
@@ -70,6 +61,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-horizon-eit-2026-prize-wip-leadership-00ee7b4c.txt",
   "caracteres": 12241
+ },
+ {
+  "id": "ue-horizon-eic-2026-prize-wip",
+  "h": "ed2bdc6e55313d53",
+  "titulo": "The European Prize for Women Innovators",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-horizon-eic-2026-prize-wip-fe1aec45.txt",
+  "caracteres": 12244
  },
  {
   "id": "ue-horizon-eic-2026-prize-wip-risinginnovators",
@@ -225,15 +225,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-2",
-  "h": "2bb80164abe11ee5",
-  "titulo": "TV and online content Documentary projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteres": 6324
- },
- {
   "id": "ue-crea-media-2027-tvonline-1",
   "h": "594ec78e4c088425",
   "titulo": "TV and online content Animation projects",
@@ -241,6 +232,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "caracteres": 6321
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-2",
+  "h": "2bb80164abe11ee5",
+  "titulo": "TV and online content Documentary projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteres": 6324
  },
  {
   "id": "ara-01362004",
@@ -288,49 +288,40 @@
   "caracteres": 4876
  },
  {
-  "id": "bdns-941154",
-  "h": "16e70d48709baee2",
-  "titulo": "España crece-ICO AGRI crecimiento y expansión (MRR) (exenciones por categorías agrícola)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-941154-8d8a8138.txt",
-  "caracteres": 145627
+  "id": "bdns-944251",
+  "h": "8d83d1062436d1b3",
+  "titulo": "Bases reguladoras de la convocatoria de subvenciones Auzotaxi",
+  "organismoSugerido": "ayto-leioa",
+  "organismoFuente": "Ayuntamiento de leioa",
+  "archivo": "cache/fuentes/bdns-944251-7669a78e.txt",
+  "caracteres": 300000
  },
  {
-  "id": "bdns-941145",
-  "h": "91ead15a5cc54f49",
-  "titulo": "España crece-ICO crecimiento y expansión (MRR) (exenciones por categorías)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-941145-a9528ead.txt",
-  "caracteres": 145627
+  "id": "bdns-942548",
+  "h": "c0338974134d4fef",
+  "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
+  "organismoSugerido": "ayto-amorebieta-etxano",
+  "organismoFuente": "Ayuntamiento de amorebieta-etxano",
+  "archivo": "cache/fuentes/bdns-942548-835312a3.txt",
+  "caracteres": 47711
  },
  {
-  "id": "bdns-938087",
-  "h": "ca9338aeb407a46e",
-  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis pesca)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-938087-f6c4793c.txt",
-  "caracteres": 145627
+  "id": "bdns-944973",
+  "h": "c0fa2e5e28a9b53f",
+  "titulo": "Bases prestación vinculada alojamiento personas mayores",
+  "organismoSugerido": "ayto-leioa",
+  "organismoFuente": "Ayuntamiento de leioa",
+  "archivo": "cache/fuentes/bdns-944973-647589b2.txt",
+  "caracteres": 73938
  },
  {
-  "id": "bdns-938086",
-  "h": "63b0943701a8c4cb",
-  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis agrícola)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-938086-6b1d9ac7.txt",
-  "caracteres": 145627
- },
- {
-  "id": "bdns-938077",
-  "h": "dd0a5add3bef3592",
-  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis general)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-938077-0bc4e52e.txt",
-  "caracteres": 145627
+  "id": "bdns-944630",
+  "h": "196e16d533e275cd",
+  "titulo": "Convocatoria para la concesion de subvenciones para el uso del servicio auzotaxi",
+  "organismoSugerido": "ayto-mungia",
+  "organismoFuente": "Ayuntamiento de mungia",
+  "archivo": "cache/fuentes/bdns-944630-83c48dd7.txt",
+  "caracteres": 44036
  },
  {
   "id": "eus-servicios-0048214",
@@ -504,15 +495,6 @@
   "caracteres": 29159
  },
  {
-  "id": "prest-estado-aval-ico-vivienda",
-  "h": "2c5ca31b6c1a3afd",
-  "titulo": "Aval ICO para comprar la primera vivienda (jóvenes hasta 35 años y familias con menores)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-estado-aval-ico-vivienda-e600d5fd.txt",
-  "caracteres": 7073
- },
- {
   "id": "prest-euskadi-gazteaval",
   "h": "969a269889630737",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
@@ -520,5 +502,1139 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
   "caracteres": 93549
+ },
+ {
+  "id": "bdns-940076",
+  "h": "aa45596a0a561126",
+  "titulo": "Ayudas para la participación en congresos y estancias breves de investigación de los estudiantes de doctorado de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-940076-f11e9dba.txt",
+  "caracteres": 41335
+ },
+ {
+  "id": "bdns-940055",
+  "h": "072003f06899ed7a",
+  "titulo": "Prácticas becadas en el Instituto Interuniversitario de Lenguas Modernas Aplicadas, iulma, de la Universidad de Alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-940055-f5672ee3.txt",
+  "caracteres": 49010
+ },
+ {
+  "id": "bdns-939320",
+  "h": "679f5f6665e1bb34",
+  "titulo": "Ayudas económicas al deporte federado y escolar - temporada",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Zaragoza deporte, s.a.",
+  "archivo": "cache/fuentes/bdns-939320-17730876.txt",
+  "caracteres": 39322
+ },
+ {
+  "id": "bdns-933350",
+  "h": "885888a02eea0e16",
+  "titulo": "Concurso belenes jm marítimo",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de valencia",
+  "archivo": "cache/fuentes/bdns-933350-c832dabc.txt",
+  "caracteres": 31162
+ },
+ {
+  "id": "bdns-925972",
+  "h": "891ec68e5eecc303",
+  "titulo": "Subvención para financiar los gastos de repatriación mexico-asturias de asturiana residente en el exterior",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería de presidencia, reto demográfico, igualdad y turismo",
+  "archivo": "cache/fuentes/bdns-925972-b2f98609.txt",
+  "caracteres": 1123
+ },
+ {
+  "id": "bdns-939239",
+  "h": "9ba9002cae99250a",
+  "titulo": "Bases del ii concurso de diseño del cartel de las jornadas gastronómicas de la verdura",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de calahorra",
+  "archivo": "cache/fuentes/bdns-939239-85b70ade.txt",
+  "caracteres": 15943
+ },
+ {
+  "id": "bdns-938734",
+  "h": "674a2ee7a80d6dec",
+  "titulo": "Subvenciones a asociaciones sin ánimo de lucro de jimena de la frontera",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de jimena de la frontera",
+  "archivo": "cache/fuentes/bdns-938734-72d4429f.txt",
+  "caracteres": 162418
+ },
+ {
+  "id": "bdns-942203",
+  "h": "1ccad9889bcded82",
+  "titulo": "Concurso de belenes de la junta municipal de abastos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de valencia",
+  "archivo": "cache/fuentes/bdns-942203-d744ad15.txt",
+  "caracteres": 30178
+ },
+ {
+  "id": "bdns-932745",
+  "h": "a54de9dad87f78d7",
+  "titulo": "Lxxix Certamen Nacional de Bandas de Música \"Ciudad de Cullera\"",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cullera",
+  "archivo": "cache/fuentes/bdns-932745-612c0750.txt",
+  "caracteres": 49096
+ },
+ {
+  "id": "bdns-927181",
+  "h": "1d1bf6b21fc9e0eb",
+  "titulo": "202610602022 Subvención para gastos e intereses línea icref-avalan-AYTO financia 100",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-927181-f45bb041.txt",
+  "caracteres": 157489
+ },
+ {
+  "id": "bdns-944738",
+  "h": "74c2d38383590d56",
+  "titulo": "Convocatoria para la concesión del v premi verdaguer de recerca",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de folgueroles",
+  "archivo": "cache/fuentes/bdns-944738-e064a516.txt",
+  "caracteres": 21254
+ },
+ {
+  "id": "bdns-943800",
+  "h": "5aa1f3eecb4c4d70",
+  "titulo": "Subvenciones para el incremento y renovación de la flota de taxis adaptados",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de zaragoza",
+  "archivo": "cache/fuentes/bdns-943800-024422c6.txt",
+  "caracteres": 46261
+ },
+ {
+  "id": "bdns-943799",
+  "h": "70c8836c4f5ad651",
+  "titulo": "Subvenciones para la renovación del taxi: eléctrico, híbrido y gas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de zaragoza",
+  "archivo": "cache/fuentes/bdns-943799-77d825bb.txt",
+  "caracteres": 41729
+ },
+ {
+  "id": "bdns-938071",
+  "h": "60396753c1c2b7b6",
+  "titulo": "Decreto de alcaldía de 26 de octubre de del Ayuntamiento de Foios,",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de foios",
+  "archivo": "cache/fuentes/bdns-938071-063acf68.txt",
+  "caracteres": 27758
+ },
+ {
+  "id": "bdns-942286",
+  "h": "f537a5618199c5ed",
+  "titulo": "Movilidad Erasmus+ Estudios Dimensión No Europea de la Universidad de Alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-942286-149933f3.txt",
+  "caracteres": 108636
+ },
+ {
+  "id": "bdns-941950",
+  "h": "41e08f82895d611a",
+  "titulo": "Ayuda Especial por situación sobrevenida -fondo solidariusal",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de salamanca",
+  "archivo": "cache/fuentes/bdns-941950-45e9c714.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-939392",
+  "h": "c966e5fe59123c36",
+  "titulo": "Concurso optotrivial santa otilia de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-939392-f3879869.txt",
+  "caracteres": 28579
+ },
+ {
+  "id": "bdns-938526",
+  "h": "23b4434e78baf7a2",
+  "titulo": "Concurso ambientemos la navidad en el distrito de patraix",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de valencia",
+  "archivo": "cache/fuentes/bdns-938526-32fe8d8b.txt",
+  "caracteres": 33218
+ },
+ {
+  "id": "bdns-942076",
+  "h": "f8410a00c27220e3",
+  "titulo": "Convocatoria Subv 1er semestre para Asoc y Fund",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Diputación provincial de toledo",
+  "archivo": "cache/fuentes/bdns-942076-31c3e4bd.txt",
+  "caracteres": 29733
+ },
+ {
+  "id": "bdns-944730",
+  "h": "fa07b2cd342fbfe6",
+  "titulo": "Bases concurso de creación del logo del programa de prevención de conductas adictivas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de moraleja",
+  "archivo": "cache/fuentes/bdns-944730-534fdfb4.txt",
+  "caracteres": 7902
+ },
+ {
+  "id": "bdns-944086",
+  "h": "81c79a90dab73b79",
+  "titulo": "Premio Layouth Dance Project",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de zaragoza",
+  "archivo": "cache/fuentes/bdns-944086-e3c3369e.txt",
+  "caracteres": 44143
+ },
+ {
+  "id": "bdns-935647",
+  "h": "8531ba3127f64ced",
+  "titulo": "Bases del concurso para la elección del cartel del carnaval",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de navalmoral de la mata",
+  "archivo": "cache/fuentes/bdns-935647-129182b2.txt",
+  "caracteres": 18966
+ },
+ {
+  "id": "bdns-932894",
+  "h": "4222f6e9838ca659",
+  "titulo": "Vigésimo tercer concurso de música festera \"Francesc Cerdà\". Modalidad Marcha Mora",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de olleria, l'",
+  "archivo": "cache/fuentes/bdns-932894-4f4a4226.txt",
+  "caracteres": 17225
+ },
+ {
+  "id": "bdns-943936",
+  "h": "ccba4fa1ac6b6a9c",
+  "titulo": "Concurso de decoración navideña en fachadas y balcones de calvià “ilumina calvià ”",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de calvià",
+  "archivo": "cache/fuentes/bdns-943936-d116acfd.txt",
+  "caracteres": 135630
+ },
+ {
+  "id": "bdns-943833",
+  "h": "7dc84b2fcbce3108",
+  "titulo": "Bases reguladoras de la convocatoria de subvenciones, en régimen de concurrencia competitiva",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de zaragoza",
+  "archivo": "cache/fuentes/bdns-943833-061fec90.txt",
+  "caracteres": 48385
+ },
+ {
+  "id": "bdns-943663",
+  "h": "7ba5b9ea7cf6b20e",
+  "titulo": "Prácticas becadas en el departamento de tecnología informática y computación (perfil robótica e ia) de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-943663-4337b8aa.txt",
+  "caracteres": 50304
+ },
+ {
+  "id": "bdns-943632",
+  "h": "c0d1b03fdcc92b4e",
+  "titulo": "Prácticas becadas en el departamento de tecnología informática y computación (perfil teleco e ia) de la universidad de alicante, en concurrencia",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-943632-7b5891ae.txt",
+  "caracteres": 53553
+ },
+ {
+  "id": "bdns-945280",
+  "h": "5f631ee72a4faaa1",
+  "titulo": "Programa propio -: ayudas para estudios de máster oficial e iniciación a la investigación",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-945280-22ebc303.txt",
+  "caracteres": 88713
+ },
+ {
+  "id": "bdns-944442",
+  "h": "5cd6e48dd805ab37",
+  "titulo": "Convocatoria extraordinaria de subvenciones de resiliencia energética enfrente de las consecuencias económicas de la guerra en el Oriente Medio",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consell insular de mallorca",
+  "archivo": "cache/fuentes/bdns-944442-a56777d1.txt",
+  "caracteres": 162755
+ },
+ {
+  "id": "bdns-932807",
+  "h": "9b1ff63e1b2e773c",
+  "titulo": "II Edición Convocatoria IAtecUV del programa de incubación de proyectos empresariales de carácter innovador vinculados al sector",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat de valència (estudi general)",
+  "archivo": "cache/fuentes/bdns-932807-9d75d351.txt",
+  "caracteres": 263528
+ },
+ {
+  "id": "bdns-944937",
+  "h": "a69b76287dbb3f4d",
+  "titulo": "Prácticas becadas en el servicio de cultura de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-944937-f5bd0716.txt",
+  "caracteres": 50536
+ },
+ {
+  "id": "bdns-941291",
+  "h": "c0a6b76fc04179b6",
+  "titulo": "Xxv certamen de teatro aficionado ana mª vidal. brunete",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de brunete",
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "caracteres": 22616
+ },
+ {
+  "id": "bdns-939684",
+  "h": "554d1dc1ae0b823f",
+  "titulo": "Concurso de carteles para el carnaval",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cabra",
+  "archivo": "cache/fuentes/bdns-939684-2ec5511e.txt",
+  "caracteres": 33391
+ },
+ {
+  "id": "bdns-940683",
+  "h": "b3470e4f2229b6d8",
+  "titulo": "Concurso de agrupaciones carnavalescas c. a. c. - cabra",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cabra",
+  "archivo": "cache/fuentes/bdns-940683-84324f04.txt",
+  "caracteres": 64549
+ },
+ {
+  "id": "bdns-928655",
+  "h": "5455cf0a558a1b25",
+  "titulo": "Bases del concurso de carteles de la “lxvii fiesta de la lamprea”: categoría libre",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de arbo",
+  "archivo": "cache/fuentes/bdns-928655-dae49dd5.txt",
+  "caracteres": 33071
+ },
+ {
+  "id": "bdns-940059",
+  "h": "2e42fae3506f52aa",
+  "titulo": "Gymkhana Juvenil: La ruta de los Reyes Magos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de olvera",
+  "archivo": "cache/fuentes/bdns-940059-83c8d4bc.txt",
+  "caracteres": 196910
+ },
+ {
+  "id": "bdns-939538",
+  "h": "7031031aa71dfb8b",
+  "titulo": "Concurso para la concesión de subvenciones del programa TERnadal",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Diputación provincial de ourense",
+  "archivo": "cache/fuentes/bdns-939538-db652b37.txt",
+  "caracteres": 85628
+ },
+ {
+  "id": "bdns-944754",
+  "h": "52aee401fb10e91a",
+  "titulo": "Proyectos fomento cultura: rompepuertas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de zaragoza",
+  "archivo": "cache/fuentes/bdns-944754-88692d2b.txt",
+  "caracteres": 52542
+ },
+ {
+  "id": "bdns-944412",
+  "h": "318d44088363aa70",
+  "titulo": "202603601001 Dir__22.2 a_Subvención Universidad Politécnica de Cartagena 2026_100167",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-944412-4f126c46.txt",
+  "caracteres": 131266
+ },
+ {
+  "id": "bdns-944330",
+  "h": "14a9acf04a357d5d",
+  "titulo": "I concurso de escultura artesanal y contemporánea \"fusión rural\"",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de viso, el",
+  "archivo": "cache/fuentes/bdns-944330-ce5ebb2e.txt",
+  "caracteres": 14397
+ },
+ {
+  "id": "bdns-944208",
+  "h": "722618b65e261096",
+  "titulo": "Contribución voluntaria a la Dirección General de la Protección Civil y Operaciones de Ayuda Humanitaria Europeas dgecho para WBPC en Palestina",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-944208-71bc1aaf.txt",
+  "caracteres": 144166
+ },
+ {
+  "id": "bdns-943011",
+  "h": "6296542a30b20ff1",
+  "titulo": "Contribución voluntaria a ONU Hábitat Libano",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-943011-0e91efd5.txt",
+  "caracteres": 182565
+ },
+ {
+  "id": "bdns-941114",
+  "h": "306824bf44b1ac9f",
+  "titulo": "Contribución voluntaria a efimed",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-941114-859f247c.txt",
+  "caracteres": 182565
+ },
+ {
+  "id": "bdns-941086",
+  "h": "94b529df2aae2ccf",
+  "titulo": "Subvención dineraria al ministerio de hidráulica y saneamiento de senegal",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-941086-b46b40ac.txt",
+  "caracteres": 247095
+ },
+ {
+  "id": "bdns-939919",
+  "h": "0e8920e9509eaced",
+  "titulo": "Clad gobernanza colaborativa en america latina",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-939919-1a4fd002.txt",
+  "caracteres": 147356
+ },
+ {
+  "id": "bdns-938596",
+  "h": "81ef1f72b83cc209",
+  "titulo": "Caminos hacia la recuperación",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-938596-a6a44306.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-937442",
+  "h": "3c75bbc2860c49d8",
+  "titulo": "Mantenimiento de los servicios de maternidad en el hospital Al Awda Al Nusirat Gobernación Central de la Franja de Gaza",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-937442-282b9456.txt",
+  "caracteres": 235360
+ },
+ {
+  "id": "bdns-937064",
+  "h": "750b42432c0134c0",
+  "titulo": "Jordania Derechos Humanos Modernización de las capacidades del Centro Nacional de Derechos Humanos en Jordania",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-937064-d2154a02.txt",
+  "caracteres": 116652
+ },
+ {
+  "id": "bdns-935354",
+  "h": "9914fee826b9a988",
+  "titulo": "“bono consumo benijófar”",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de benijófar",
+  "archivo": "cache/fuentes/bdns-935354-5695434f.txt",
+  "caracteres": 24901
+ },
+ {
+  "id": "bdns-935344",
+  "h": "5681ad596b6c10e8",
+  "titulo": "Fondo pahnal Solidario: respuesta humanitaria multisectorial tras los terremotos en Venezuela",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-935344-ebca330d.txt",
+  "caracteres": 52137
+ },
+ {
+  "id": "bdns-935192",
+  "h": "722618b65e261096",
+  "titulo": "Pma - contribución voluntaria - clt 2",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-935192-e404e247.txt",
+  "caracteres": 144166
+ },
+ {
+  "id": "bdns-934302",
+  "h": "be5bd876129276ff",
+  "titulo": "Contribución Voluntaria a AUDA-nepad",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-934302-88299078.txt",
+  "caracteres": 247576
+ },
+ {
+  "id": "bdns-931930",
+  "h": "06cac8af8297d593",
+  "titulo": "Subvención gallarta pelotazale",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de abanto y ciérvana-abanto zierbena",
+  "archivo": "cache/fuentes/bdns-931930-194aa357.txt",
+  "caracteres": 5374
+ },
+ {
+  "id": "bdns-928329",
+  "h": "ed464750abf4efcf",
+  "titulo": "II Edición del premio internacional “Mediterráneo de la Paz” de la Cátedra unesco-UV al mejor TFG o TFM y tesis doctoral relacionada",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat de valència (estudi general)",
+  "archivo": "cache/fuentes/bdns-928329-7af18078.txt",
+  "caracteres": 275348
+ },
+ {
+  "id": "bdns-926154",
+  "h": "13baf19c525c1b99",
+  "titulo": "Apoyo material a los espacios (“hubs”) creativos inclusivos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-926154-39cd8bb5.txt",
+  "caracteres": 116652
+ },
+ {
+  "id": "bdns-924082",
+  "h": "ea62a341cddea51b",
+  "titulo": "Contribución económica a la entidad internacional “Asociación del Carnet Joven Europeo (EYCA",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de la juventud",
+  "archivo": "cache/fuentes/bdns-924082-77174581.txt",
+  "caracteres": 50916
+ },
+ {
+  "id": "bdns-923882",
+  "h": "800864c8bbaca857",
+  "titulo": "Contribución voluntaria a UpM",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-923882-0e5725a3.txt",
+  "caracteres": 259292
+ },
+ {
+  "id": "bdns-923244",
+  "h": "ec041190049f6dcd",
+  "titulo": "Oms - contribución voluntaria - clt 1",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-923244-d0ea80bc.txt",
+  "caracteres": 147611
+ },
+ {
+  "id": "bdns-923147",
+  "h": "fe29694417025366",
+  "titulo": "Contribución al Fondo General de unrwa para mejorar las condiciones de vida de la población palestina refugiada",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-923147-bd3257a6.txt",
+  "caracteres": 299999
+ },
+ {
+  "id": "bdns-943287",
+  "h": "4ead4cffa0bfd68a",
+  "titulo": "Incentivos al alumnado por la cumplimentación de las encuestas sobre la docencia",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-943287-0d3d74ec.txt",
+  "caracteres": 32514
+ },
+ {
+  "id": "bdns-938125",
+  "h": "6b24a7ed6301e24a",
+  "titulo": "Premio \" juan valera \" novela",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cabra",
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "caracteres": 8759
+ },
+ {
+  "id": "bdns-934864",
+  "h": "15fe4ac09959a170",
+  "titulo": "Premios con motivo de la realización de la v bienal de artes visuales pluri-identitats. curso",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-934864-96899c32.txt",
+  "caracteres": 33165
+ },
+ {
+  "id": "bdns-932953",
+  "h": "3b34b7403ba81bc8",
+  "titulo": "Edición del Premio de Investigación del CES de Andalucía",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería de empleo, empresa y trabajo autónomo",
+  "archivo": "cache/fuentes/bdns-932953-b347e514.txt",
+  "caracteres": 58104
+ },
+ {
+  "id": "bdns-928057",
+  "h": "95c5766ac304dc01",
+  "titulo": "Xviii concurso de microrrelatos matemáticos de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-928057-09255938.txt",
+  "caracteres": 34852
+ },
+ {
+  "id": "bdns-944857",
+  "h": "ea1399c02687540d",
+  "titulo": "Subvenciones comunidades asturianas con reconocimiento de asturianía",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería de presidencia, reto demográfico, igualdad y turismo",
+  "archivo": "cache/fuentes/bdns-944857-3b8ce258.txt",
+  "caracteres": 68380
+ },
+ {
+  "id": "bdns-944856",
+  "h": "535378b23f006347",
+  "titulo": "Subvenciones comunidades asturianas del exterior con reconocimiento de asturiania",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería de presidencia, reto demográfico, igualdad y turismo",
+  "archivo": "cache/fuentes/bdns-944856-d215bb1e.txt",
+  "caracteres": 69719
+ },
+ {
+  "id": "bdns-941499",
+  "h": "392db6bc4481a90b",
+  "titulo": "Bases y convocatoria de premio antón losada diéguez-edición xlii",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de carballiño, o",
+  "archivo": "cache/fuentes/bdns-941499-f407d2d3.txt",
+  "caracteres": 20077
+ },
+ {
+  "id": "bdns-945234",
+  "h": "8222b96bf114c80c",
+  "titulo": "Decret 168/, de 20 d'octubre, del Consell, pel qual s'aproven les bases reguladores i el procediment de concessió directa d'ajudes urgents als",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Agencia valenciana de seguridad y respuesta a las emergencias (avsre)",
+  "archivo": "cache/fuentes/bdns-945234-3c85021b.txt",
+  "caracteres": 275583
+ },
+ {
+  "id": "bdns-945133",
+  "h": "dd47fd061eea2504",
+  "titulo": "Concurso del cartel anunciador de las Fiestas Mayores",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cullera",
+  "archivo": "cache/fuentes/bdns-945133-00f96630.txt",
+  "caracteres": 20654
+ },
+ {
+  "id": "bdns-939355",
+  "h": "3c623202246c10e9",
+  "titulo": "Aprobación de bases xxvii festival de cine de sant joan d’alacant. convocatoria anticipada",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de sant joan d'alacant",
+  "archivo": "cache/fuentes/bdns-939355-de8ab964.txt",
+  "caracteres": 29491
+ },
+ {
+  "id": "bdns-941642",
+  "h": "5e623d7447c73186",
+  "titulo": "II Residencia de creación teatral de la Universidad de Alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-941642-0298a7b8.txt",
+  "caracteres": 40139
+ },
+ {
+  "id": "bdns-945346",
+  "h": "abf706d39fb98cf1",
+  "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Icex españa exportación e inversiones, ep e.",
+  "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
+  "caracteres": 176675
+ },
+ {
+  "id": "bdns-942276",
+  "h": "eba21884655bfabe",
+  "titulo": "Movilidad Global de la Universidad de Alicante y Becas Santander de Movilidad Internacional No Erasmus",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-942276-f994c5bf.txt",
+  "caracteres": 103937
+ },
+ {
+  "id": "bdns-941760",
+  "h": "a80a9e85bed99740",
+  "titulo": "Entregas Dinerarias sin contraprestación destinadas a a obras de mejora de ornato de fachadas en edificios residenciales de Zaragoza",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Sociedad municipal zaragoza vivienda",
+  "archivo": "cache/fuentes/bdns-941760-d0f94a65.txt",
+  "caracteres": 61608
+ },
+ {
+  "id": "bdns-934392",
+  "h": "a89e26ac93d3e3da",
+  "titulo": "Resolución de la Rectora por la que se pública la convocatoria de Ayudas para el alumnado participante en el Programa Capacita2 de promoción",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de sevilla",
+  "archivo": "cache/fuentes/bdns-934392-459978ad.txt",
+  "caracteres": 22424
+ },
+ {
+  "id": "bdns-934121",
+  "h": "9a5b3b455c7b67f4",
+  "titulo": "Resolución de la Sra: rectora de la Universidad de Sevilla",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de sevilla",
+  "archivo": "cache/fuentes/bdns-934121-1bdd2682.txt",
+  "caracteres": 36778
+ },
+ {
+  "id": "bdns-939918",
+  "h": "e336a42dd76907d6",
+  "titulo": "Resolución de la Dirección General de Casa África por la que se convoca, mediante tramitación anticipada",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Consorcio casa áfrica",
+  "archivo": "cache/fuentes/bdns-939918-a3c71837.txt",
+  "caracteres": 82708
+ },
+ {
+  "id": "bdns-931220",
+  "h": "f5c3c91cf04e6c67",
+  "titulo": "Resolución del director general de Casa África por la que se convoca, mediante tramitación anticipada",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Consorcio casa áfrica",
+  "archivo": "cache/fuentes/bdns-931220-3e3f9476.txt",
+  "caracteres": 51217
+ },
+ {
+  "id": "bdns-938140",
+  "h": "bf7e6c58b7446496",
+  "titulo": "Resolución de la Dirección General de Casa África por la que se convoca, mediante tramitación anticipada",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Consorcio casa áfrica",
+  "archivo": "cache/fuentes/bdns-938140-61c8d363.txt",
+  "caracteres": 62097
+ },
+ {
+  "id": "bdns-945271",
+  "h": "5d0bec9006d939e1",
+  "titulo": "Programa propio -: ayuda adicional para la matrícula de máster oficial",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-945271-2052de64.txt",
+  "caracteres": 88713
+ },
+ {
+  "id": "bdns-930633",
+  "h": "242846fd48424fd3",
+  "titulo": "Ayudas económicas de emergencia de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-930633-6663b1cd.txt",
+  "caracteres": 46574
+ },
+ {
+  "id": "bdns-942225",
+  "h": "7b4e53232ed2ec35",
+  "titulo": "Subvenciones para la organización de actividades de fomento de la participación estudiantil de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-942225-e7266c63.txt",
+  "caracteres": 52765
+ },
+ {
+  "id": "bdns-927618",
+  "h": "4c6c36c8e033efbd",
+  "titulo": "Contribución al Fondo Internacional de Desarrollo Agrícola (FIDA)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-927618-a9609988.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-935199",
+  "h": "01dd509ca1f01eac",
+  "titulo": "FICR. Resiliencia climática en América Latina y el Caribe: gestión del Riesgo y Acción Anticipatoria",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-935199-a07a9583.txt",
+  "caracteres": 55043
+ },
+ {
+  "id": "bdns-941154",
+  "h": "16e70d48709baee2",
+  "titulo": "España crece-ICO AGRI crecimiento y expansión (MRR) (exenciones por categorías agrícola)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-941154-8d8a8138.txt",
+  "caracteres": 145627
+ },
+ {
+  "id": "bdns-941145",
+  "h": "91ead15a5cc54f49",
+  "titulo": "España crece-ICO crecimiento y expansión (MRR) (exenciones por categorías)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-941145-a9528ead.txt",
+  "caracteres": 145627
+ },
+ {
+  "id": "bdns-938087",
+  "h": "ca9338aeb407a46e",
+  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis pesca)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-938087-f6c4793c.txt",
+  "caracteres": 145627
+ },
+ {
+  "id": "bdns-938086",
+  "h": "63b0943701a8c4cb",
+  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis agrícola)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-938086-6b1d9ac7.txt",
+  "caracteres": 145627
+ },
+ {
+  "id": "bdns-938077",
+  "h": "dd0a5add3bef3592",
+  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis general)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-938077-0bc4e52e.txt",
+  "caracteres": 145627
+ },
+ {
+  "id": "bdns-923425",
+  "h": "30ecedf208f34b56",
+  "titulo": "Establecimiento del Centro Regional de Derecho Internacional Humanitario para las Américas",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-923425-f1b988d1.txt",
+  "caracteres": 53905
+ },
+ {
+  "id": "bdns-937684",
+  "h": "33281ee5480db4f6",
+  "titulo": "Subvención dineraria RRSA II",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-937684-9e7c5189.txt",
+  "caracteres": 247095
+ },
+ {
+  "id": "bdns-936788",
+  "h": "931647c8e20db915",
+  "titulo": "Contribucion voluntaria unicef",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-936788-898a32bb.txt",
+  "caracteres": 66431
+ },
+ {
+  "id": "bdns-944950",
+  "h": "727debcba8d2dafe",
+  "titulo": "Ayudas de emergencia social a estudiantes empadronados en el municipio de Tías",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de tías",
+  "archivo": "cache/fuentes/bdns-944950-2adbacf4.txt",
+  "caracteres": 40871
+ },
+ {
+  "id": "bdns-944945",
+  "h": "d0dd2c86c72a6a17",
+  "titulo": "III edición de la convocatoria de ayudas de la Cátedra de Materiales Avanzados para la Industria de Semiconductores y Circuitos Integrados",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat de valència (estudi general)",
+  "archivo": "cache/fuentes/bdns-944945-626be739.txt",
+  "caracteres": 273810
+ },
+ {
+  "id": "bdns-944435",
+  "h": "60d449c40c8716fe",
+  "titulo": "Programa de ayudas “cheque-BEBE”",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de benijófar",
+  "archivo": "cache/fuentes/bdns-944435-ca10d575.txt",
+  "caracteres": 26049
+ },
+ {
+  "id": "bdns-944077",
+  "h": "10554f14c781e802",
+  "titulo": "Contribución voluntaria a la OCDE para la financiación de la Secretaría del Acuerdo Multilateral entre Autoridades competentes sobre intercambio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría de estado de hacienda",
+  "archivo": "cache/fuentes/bdns-944077-709320ed.txt",
+  "caracteres": 59901
+ },
+ {
+  "id": "bdns-944074",
+  "h": "0f6751d7825ec5da",
+  "titulo": "Contribución voluntaria a la OCDE para la financiación de la Secretaría del Acuerdo Multilateral entre Autoridades competentes sobre intercambio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría de estado de hacienda",
+  "archivo": "cache/fuentes/bdns-944074-8166714b.txt",
+  "caracteres": 52158
+ },
+ {
+  "id": "bdns-944072",
+  "h": "5029a43b85a077c7",
+  "titulo": "Contribución voluntaria a la OCDE para la financiación de la Secretaría del Acuerdo Multilateral entre Autoridades competentes sobre intercambio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría de estado de hacienda",
+  "archivo": "cache/fuentes/bdns-944072-0efa3fbd.txt",
+  "caracteres": 66137
+ },
+ {
+  "id": "bdns-944069",
+  "h": "a0372a2de172baba",
+  "titulo": "Contribución voluntaria a la OCDE para la financiación de la Secretaría del AMAC sobre intercambio automático de información relativa",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría de estado de hacienda",
+  "archivo": "cache/fuentes/bdns-944069-2b4197b5.txt",
+  "caracteres": 50017
+ },
+ {
+  "id": "bdns-944063",
+  "h": "7efcaeb15b33f7e1",
+  "titulo": "Contribución voluntaria a la OCDE en para la financiación de la Secretaría del Acuerdo Multilateral entre Autoridades competentes",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría de estado de hacienda",
+  "archivo": "cache/fuentes/bdns-944063-228e7781.txt",
+  "caracteres": 63518
+ },
+ {
+  "id": "bdns-943276",
+  "h": "eb7181d41206bc1c",
+  "titulo": "Subvención asociaciones",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de fregenal de la sierra",
+  "archivo": "cache/fuentes/bdns-943276-0f1932ce.txt",
+  "caracteres": 70892
+ },
+ {
+  "id": "bdns-936483",
+  "h": "51feeb7c58331ed8",
+  "titulo": "Subvenciones a asociaciones registradas en el molar para la realización de actividades de interés publico y social",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de molar, el",
+  "archivo": "cache/fuentes/bdns-936483-3fd10123.txt",
+  "caracteres": 5483
+ },
+ {
+  "id": "bdns-936117",
+  "h": "9bb39e26c6de7797",
+  "titulo": "Subvenciones a Deportistas Locales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de soto del real",
+  "archivo": "cache/fuentes/bdns-936117-7cfe7a1d.txt",
+  "caracteres": 222370
+ },
+ {
+  "id": "bdns-936093",
+  "h": "1818605845adc7e2",
+  "titulo": "Subvenciones a ayudas económicas a las familias de soto del real con hijos o hijas escolarizados",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de soto del real",
+  "archivo": "cache/fuentes/bdns-936093-202a4a4a.txt",
+  "caracteres": 110244
+ },
+ {
+  "id": "bdns-936087",
+  "h": "e99d8d51cc8885de",
+  "titulo": "Ayudas de Apoyo Escolar con clases extraescolares de lengua y matemáticas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de soto del real",
+  "archivo": "cache/fuentes/bdns-936087-4042cbff.txt",
+  "caracteres": 103083
+ },
+ {
+  "id": "bdns-936074",
+  "h": "4fe327423c3a337b",
+  "titulo": "Subvenciones a Familias Numerosas de Soto del Real",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de soto del real",
+  "archivo": "cache/fuentes/bdns-936074-a87abe38.txt",
+  "caracteres": 106179
+ },
+ {
+  "id": "bdns-935469",
+  "h": "83b255687ba2d02f",
+  "titulo": "Bases concurso de postales navideñas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de moraleja",
+  "archivo": "cache/fuentes/bdns-935469-97e5a89d.txt",
+  "caracteres": 8638
+ },
+ {
+  "id": "bdns-935453",
+  "h": "456765ad7f40b956",
+  "titulo": "Bases concurso fotográfico de naturaleza moraleja vuela",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de moraleja",
+  "archivo": "cache/fuentes/bdns-935453-76951ffa.txt",
+  "caracteres": 9956
+ },
+ {
+  "id": "bdns-935259",
+  "h": "7a4cd6cbce001c84",
+  "titulo": "Ayudas para la anualidad para la integración de las personas con discapacidad intelectual",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat de valència (estudi general)",
+  "archivo": "cache/fuentes/bdns-935259-ed9c76cc.txt",
+  "caracteres": 17958
+ },
+ {
+  "id": "bdns-934088",
+  "h": "cfaba406d471a5c5",
+  "titulo": "Premio Valores Humanos del Ayuntamiento de Villanubla, Edición",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de villanubla",
+  "archivo": "cache/fuentes/bdns-934088-a89513d8.txt",
+  "caracteres": 11402
+ },
+ {
+  "id": "bdns-934052",
+  "h": "e4fac89df36cd065",
+  "titulo": "Aprobación de la convocatoria de prestaciones económicas individualizadas en materia de servicios sociales: Ayudas para nacimiento, acogimiento",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de mislata",
+  "archivo": "cache/fuentes/bdns-934052-23a3a60b.txt",
+  "caracteres": 43099
+ },
+ {
+  "id": "bdns-934048",
+  "h": "91372b538a0fc5c5",
+  "titulo": "Campaña de fomento del consumo: Bono Consumo Biar 26",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de biar",
+  "archivo": "cache/fuentes/bdns-934048-755b6551.txt",
+  "caracteres": 3131
+ },
+ {
+  "id": "bdns-933937",
+  "h": "6db748e1ea0616e5",
+  "titulo": "Subvenciones asociaciones deportivas para el fomento del deporte",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de biar",
+  "archivo": "cache/fuentes/bdns-933937-1e093c74.txt",
+  "caracteres": 3143
+ },
+ {
+  "id": "bdns-933386",
+  "h": "ddf470cdbdee9dfb",
+  "titulo": "Convocatoria y bases específicas para la concesión de subv. para las actividades de cooperación internacional",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de vilassar de dalt",
+  "archivo": "cache/fuentes/bdns-933386-4857927b.txt",
+  "caracteres": 85505
+ },
+ {
+  "id": "bdns-933314",
+  "h": "7649d68e1ff0f8ed",
+  "titulo": "II Edición \"premios A la excelencia en el estudio\"",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de viso del alcor, el",
+  "archivo": "cache/fuentes/bdns-933314-850f0844.txt",
+  "caracteres": 29373
+ },
+ {
+  "id": "bdns-932874",
+  "h": "0191c65c6c46f18e",
+  "titulo": "Anuncio convocatoria concesión de ayudas económicas, de carácter individual",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de alcanar",
+  "archivo": "cache/fuentes/bdns-932874-a7897630.txt",
+  "caracteres": 299999
+ },
+ {
+  "id": "bdns-932646",
+  "h": "27f3cb8ddc31f75b",
+  "titulo": "Subvenciones Asociaciones de Vecinos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de tortosa",
+  "archivo": "cache/fuentes/bdns-932646-53907dc5.txt",
+  "caracteres": 10514
+ },
+ {
+  "id": "bdns-932555",
+  "h": "ebd2d53402f5358a",
+  "titulo": "Subvenciones a deportistas destacados en villanueva del rosario",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de villanueva del rosario",
+  "archivo": "cache/fuentes/bdns-932555-2fda17f5.txt",
+  "caracteres": 2741
+ },
+ {
+  "id": "bdns-932422",
+  "h": "e4c381314bcf41bc",
+  "titulo": "Subvenciones a entidades deportivas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de tortosa",
+  "archivo": "cache/fuentes/bdns-932422-5f662b35.txt",
+  "caracteres": 32071
+ },
+ {
+  "id": "bdns-932151",
+  "h": "2db0b68547c7e9c8",
+  "titulo": "Iv ruta gastronómica - el viso del alcor",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de viso del alcor, el",
+  "archivo": "cache/fuentes/bdns-932151-28de64e3.txt",
+  "caracteres": 1196
+ },
+ {
+  "id": "bdns-930748",
+  "h": "a835186473aed545",
+  "titulo": "Bases para la concesión de subvenciones a aquellas actividades",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de villabona",
+  "archivo": "cache/fuentes/bdns-930748-b8da1af5.txt",
+  "caracteres": 53420
+ },
+ {
+  "id": "bdns-930566",
+  "h": "cf48f65bec0fe476",
+  "titulo": "Decreto de la Sra: vpdta 1ª y Diputada de Economía, Comunicación y Ciclo Hídrico nº -4158 de fecha 17 de septiembre",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Diputación provincial de alacant/alicante",
+  "archivo": "cache/fuentes/bdns-930566-9779c59a.txt",
+  "caracteres": 46874
+ },
+ {
+  "id": "bdns-930402",
+  "h": "6e0a7ecff5b5cbf6",
+  "titulo": "Decreto de la Sra: vpdta 1ª y Diputada de Economía, Comunicación y Ciclo Hídrico nº -4159 de fecha 17-09-",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Diputación provincial de alacant/alicante",
+  "archivo": "cache/fuentes/bdns-930402-a57917b6.txt",
+  "caracteres": 46194
+ },
+ {
+  "id": "bdns-929151",
+  "h": "7c40a5c837630dae",
+  "titulo": "XXV Premi de Poesia Vicent Andrés Estellés",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de burjassot",
+  "archivo": "cache/fuentes/bdns-929151-60980f88.txt",
+  "caracteres": 36898
+ },
+ {
+  "id": "bdns-928089",
+  "h": "36dcdd92176fec98",
+  "titulo": "Bases reguladoras de la convocatoria de subvenciones destinadas a asociaciones municipales y entidades sin animo de lucro",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de aldeatejada",
+  "archivo": "cache/fuentes/bdns-928089-7da599bc.txt",
+  "caracteres": 43035
+ },
+ {
+  "id": "prest-estado-aval-ico-vivienda",
+  "h": "2c5ca31b6c1a3afd",
+  "titulo": "Aval ICO para comprar la primera vivienda (jóvenes hasta 35 años y familias con menores)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-estado-aval-ico-vivienda-e600d5fd.txt",
+  "caracteres": 7073
  }
 ]

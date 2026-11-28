@@ -1,7 +1,7 @@
 [
  {
   "id": "bdns-895774",
-  "h": "a64097bbf2f8fc61",
+  "h": "372e8951beebce9b",
   "titulo": "Subvenciones para organizar actividades culturales, deportivas, de igualdad e inclusión",
   "para": [
    "particular",
@@ -18,7 +18,7 @@
  },
  {
   "id": "bdns-896479",
-  "h": "76850a8fcbf51c20",
+  "h": "3187940cdf29d4b1",
   "titulo": "Subvenciones para pagar la matrícula de cursos de euskera y barnetegis",
   "para": [
    "particular"
@@ -32,7 +32,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
-  "h": "53016bd94c777a61",
+  "h": "0497e3013af8ec46",
   "titulo": "Ayudas a las agrupaciones de personas productoras agrarias y forestales incluidas en el pepac",
   "para": [
    "autonomo",
@@ -46,7 +46,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ikermugikortasuna-2027",
-  "h": "491f70d0931203a3",
+  "h": "a2624c1bf8a572d9",
   "titulo": "Ayudas Ikermugikortasuna para estancias de investigadores doctores fuera de Euskadi",
   "para": [
    "empresa",
@@ -61,7 +61,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-partz-weblan00-content-es",
-  "h": "34d1d9e0b5555e7b",
+  "h": "d5c9cd6f41d11a86",
   "titulo": "Subvenciones destinadas a incentivar la conversión de contratos indefinidos a tiempo parcial en contratos indefinidos a tiempo completo",
   "para": [
    "empresa",
@@ -76,7 +76,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayudas-emantzipa-de-emancipacion-juvenil-2026",
-  "h": "633e65db88558c27",
+  "h": "69c4b1ba7f5c80fc",
   "titulo": "Ayudas Emantzipa para la emancipación de jóvenes",
   "para": [
    "particular"
@@ -90,7 +90,7 @@
  },
  {
   "id": "ara-avales-compra-vivienda-2026",
-  "h": "1419e33d2d0a935d",
+  "h": "18aa4f17836761d6",
   "titulo": "Ayudas de aval hipotecario para que jóvenes compren su primera vivienda",
   "para": [
    "particular"
@@ -103,7 +103,7 @@
  },
  {
   "id": "ara-ayudas-economicas-para-gastos-extraordinarios-en-acogimiento",
-  "h": "5b2ccf9e70ece0e6",
+  "h": "b33c1601ce453a0d",
   "titulo": "Ayudas para gastos extraordinarios del acogimiento familiar",
   "para": [
    "particular"
@@ -116,8 +116,35 @@
   "revisar": false
  },
  {
+  "id": "bdns-940076",
+  "h": "b5d73b14d5e2402a",
+  "titulo": "Ayudas para la participación en congresos y estancias breves de investigación de los estudiantes de doctorado de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-940076-f11e9dba.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-940055",
+  "h": "05700cc4381da90b",
+  "titulo": "Prácticas becadas en el Instituto Interuniversitario de Lenguas Modernas Aplicadas, iulma, de la Universidad de Alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-940055-f5672ee3.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-939817",
-  "h": "c7bcbd6b690996bb",
+  "h": "bf8a90affaa58870",
   "titulo": "Ayudas para pagar el alquiler de jóvenes que se emancipan",
   "para": [
    "particular"
@@ -131,7 +158,7 @@
  },
  {
   "id": "bdns-939691",
-  "h": "fe25bce083bb5e23",
+  "h": "6c19b92b62359ab9",
   "titulo": "Ayudas de emergencia social para gastos de vivienda y necesidades básicas",
   "para": [
    "particular"
@@ -144,7 +171,7 @@
  },
  {
   "id": "bdns-939280",
-  "h": "ef555f8a8fe8eaae",
+  "h": "02068133adf3f2c6",
   "titulo": "Concurso infantil de postales navideñas",
   "para": [
    "particular"
@@ -157,7 +184,7 @@
  },
  {
   "id": "bdns-938595",
-  "h": "c339345fa3a59b84",
+  "h": "026d876acbb97a2d",
   "titulo": "Ayudas para participar en las ferias de moda Who's Next y SIL de París",
   "para": [
    "empresa"
@@ -171,7 +198,7 @@
  },
  {
   "id": "bdns-938528",
-  "h": "543a56d6222b9bc6",
+  "h": "fce29329fcb6a01f",
   "titulo": "Ayudas para exponer en la feria de moda Who's Next de París",
   "para": [
    "empresa"
@@ -185,7 +212,7 @@
  },
  {
   "id": "bdns-938472",
-  "h": "2d56fcf60cba8bb3",
+  "h": "74be6754f08e596c",
   "titulo": "Concurso Gazte Proiektuak para proyectos de jóvenes que den valor al municipio",
   "para": [
    "particular"
@@ -198,7 +225,7 @@
  },
  {
   "id": "bdns-937192",
-  "h": "40df2db2fa3d6f53",
+  "h": "f1ff367b413a5da3",
   "titulo": "Subvenciones por inserción de euskera en rotulación de comercio, hostelería y empresas de servicio",
   "para": [
    "autonomo",
@@ -213,7 +240,7 @@
  },
  {
   "id": "bdns-931954",
-  "h": "2774f28371ab4f09",
+  "h": "63f417e7001d1c28",
   "titulo": "Subvenciones para contratar a jóvenes desempleados",
   "para": [
    "autonomo",
@@ -229,7 +256,7 @@
  },
  {
   "id": "bdns-931689",
-  "h": "533767fec1bfb38e",
+  "h": "e2cac4983fe206a2",
   "titulo": "Ayudas para exponer en la feria de hostelería Sirha Lyon",
   "para": [
    "empresa"
@@ -243,7 +270,7 @@
  },
  {
   "id": "bdns-931664",
-  "h": "716bbdb4c801abcf",
+  "h": "65e9f2a8859d6561",
   "titulo": "Ayudas para exponer en la feria de hostelería Nafem Show de Orlando",
   "para": [
    "empresa"
@@ -257,7 +284,7 @@
  },
  {
   "id": "bdns-929124",
-  "h": "29040d67990a2b51",
+  "h": "35e8d944aab69f64",
   "titulo": "Ayudas de emergencia social y ayudas municipales para gastos básicos",
   "para": [
    "particular"
@@ -269,8 +296,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-925972",
+  "h": "61466df2db57da9e",
+  "titulo": "Subvención para financiar los gastos de repatriación mexico-asturias de asturiana residente en el exterior",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-925972-b2f98609.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-924864",
-  "h": "a129a55fcd7805ca",
+  "h": "6447fcdda9599055",
   "titulo": "Ayudas para ceder viviendas vacías al programa de alquiler Bizigune",
   "para": [
    "particular"
@@ -283,7 +323,7 @@
  },
  {
   "id": "bdns-918655",
-  "h": "32f20c1cc64b412b",
+  "h": "ddce4c9ec8a5f39e",
   "titulo": "Bonos de descuento para comprar en el comercio local",
   "para": [
    "particular",
@@ -299,7 +339,7 @@
  },
  {
   "id": "bdns-911631",
-  "h": "2489458452a4a782",
+  "h": "3251f8ee91565a2d",
   "titulo": "Subvenciones para cooperación al desarrollo y jóvenes cooperantes",
   "para": [
    "asociacion",
@@ -314,7 +354,7 @@
  },
  {
   "id": "bdns-901445",
-  "h": "4de4bbf4e926d6ce",
+  "h": "0b4de9d61b217986",
   "titulo": "Ayudas para que jóvenes paguen el alquiler de su vivienda",
   "para": [
    "particular"
@@ -328,7 +368,7 @@
  },
  {
   "id": "bdns-901439",
-  "h": "6697ddd919434354",
+  "h": "415e733f3cc8f5ca",
   "titulo": "Subvenciones para grabar discos y videoclips de grupos y solistas locales",
   "para": [
    "particular",
@@ -342,7 +382,7 @@
  },
  {
   "id": "bdns-899864",
-  "h": "3fcc0fc3bcd70098",
+  "h": "8b04d55c76719f39",
   "titulo": "Ayudas para poner rótulos, vinilos y carteles en euskera en comercios",
   "para": [
    "autonomo",
@@ -357,7 +397,7 @@
  },
  {
   "id": "bdns-895731",
-  "h": "3306236d94ca6585",
+  "h": "f1f3cfaf04c42761",
   "titulo": "Ayudas a productores y artesanos por vender en el mercado del sábado",
   "para": [
    "autonomo",
@@ -372,7 +412,7 @@
  },
  {
   "id": "bdns-893215",
-  "h": "7a12d0c114dd592d",
+  "h": "c77d136c166fbe14",
   "titulo": "Ayudas Auzotaxi para ir en taxi desde Santimami, Santsoena y Peruri",
   "para": [
    "particular"
@@ -383,7 +423,7 @@
  },
  {
   "id": "bdns-891842",
-  "h": "a0bf1b7b0581e596",
+  "h": "8c3e1d5e59d5f0ed",
   "titulo": "Ayudas para el transporte a tratamientos de adicciones",
   "para": [
    "particular"
@@ -396,7 +436,7 @@
  },
  {
   "id": "bdns-891839",
-  "h": "0f516b93172d8696",
+  "h": "b92e77ae3ec73282",
   "titulo": "Ayudas para instalar detectores de incendios en viviendas",
   "para": [
    "particular"
@@ -409,7 +449,7 @@
  },
  {
   "id": "bdns-891394",
-  "h": "b805796433065884",
+  "h": "e47875010ad0fa27",
   "titulo": "Subvenciones auzo-taxi para desplazarse en taxi desde barrios rurales",
   "para": [
    "particular"
@@ -420,7 +460,7 @@
  },
  {
   "id": "bdns-890639",
-  "h": "f0ea8b641a9da6b8",
+  "h": "6a4a6c911ceb6535",
   "titulo": "Ayudas para renovables, calderas y ventanas en edificios y viviendas",
   "para": [
    "particular",
@@ -435,7 +475,7 @@
  },
  {
   "id": "bdns-890633",
-  "h": "2c917cf1df073ddc",
+  "h": "3f63ea6619ec6a53",
   "titulo": "Subvenciones para poner en euskera rótulos, imagen corporativa y webs de comercios",
   "para": [
    "autonomo",
@@ -449,7 +489,7 @@
  },
  {
   "id": "bdns-890629",
-  "h": "458c93712a52a69e",
+  "h": "29d7735ad030fdb8",
   "titulo": "Ayudas para alquilar o comprar un local comercial",
   "para": [
    "autonomo",
@@ -464,7 +504,7 @@
  },
  {
   "id": "bdns-890216",
-  "h": "ce9229fd3ca10db1",
+  "h": "8f0706411ea91145",
   "titulo": "Subvenciones para contratar a personas que vienen de empresas de inserción",
   "para": [
    "autonomo",
@@ -478,7 +518,7 @@
  },
  {
   "id": "bdns-890165",
-  "h": "8934703aced93e98",
+  "h": "cf020d50576b0a3f",
   "titulo": "Bases reguladoras y convocatoria de las subvenciones para la contratación de personas desempleadas",
   "para": [
    "autonomo",
@@ -492,7 +532,7 @@
  },
  {
   "id": "bdns-890111",
-  "h": "87c75fb1e113ae9b",
+  "h": "ce5d7742d6e99f89",
   "titulo": "Ayudas para crear o traspasar un negocio y alquilar el local",
   "para": [
    "autonomo",
@@ -507,7 +547,7 @@
  },
  {
   "id": "bdns-885466",
-  "h": "c13861ee8315d1c7",
+  "h": "def133f428ac7446",
   "titulo": "Ayudas para personas y familias en extrema necesidad o exclusión social",
   "para": [
    "particular"
@@ -521,7 +561,7 @@
  },
  {
   "id": "bob-bob-2026a215-ii-5802-",
-  "h": "e567961c42d4c3fa",
+  "h": "f02a55bf5775a0ba",
   "titulo": "Convocatoria de subvenciones destinadas a facilitar la emancipación de las personas jóvenes",
   "para": [
    "particular"
@@ -535,7 +575,7 @@
  },
  {
   "id": "extra-fund-kutxa-katapulta-tour-gipuzkoa-2027",
-  "h": "1b4821df5227e583",
+  "h": "d23d9e37f1ed62c5",
   "titulo": "Programa Katapulta Tour para artistas emergentes de música y artes escénicas",
   "para": [
    "autonomo"
@@ -549,7 +589,7 @@
  },
  {
   "id": "extra-arraia-maeztu-euskera-2026",
-  "h": "d1e54532e33a0f98",
+  "h": "6cbf96f58d3c38f7",
   "titulo": "Becas para estudiar euskera",
   "para": [
    "particular"
@@ -562,7 +602,7 @@
  },
  {
   "id": "ue-cs-renew-booster-eurocluster-call-n-2-for-financial-support-to-third-parties",
-  "h": "fefac8cbf3027904",
+  "h": "1611c5756918df2f",
   "titulo": "Ayudas para pymes que innoven en energía solar, eólica marina y redes",
   "para": [
    "empresa"
@@ -573,7 +613,7 @@
  },
  {
   "id": "bdns-938573",
-  "h": "b1f97f0d1368dcbd",
+  "h": "6a304e2e90542302",
   "titulo": "Ayudas para participar en la feria de deportes de invierno de Grenoble",
   "para": [
    "empresa"
@@ -587,7 +627,7 @@
  },
  {
   "id": "bdns-938096",
-  "h": "706f9467414e35b6",
+  "h": "b158099d5edce2fc",
   "titulo": "Subvenciones para proyectos del sector primario",
   "para": [
    "autonomo"
@@ -600,7 +640,7 @@
  },
  {
   "id": "bdns-934418",
-  "h": "688f77037d81e878",
+  "h": "3f30fd4dbf6a6871",
   "titulo": "Subvenciones para programas socioculturales, festivos y de tiempo libre",
   "para": [
    "particular",
@@ -614,7 +654,7 @@
  },
  {
   "id": "bdns-923685",
-  "h": "e97ee051585f7bf3",
+  "h": "9558ee3a106df5d0",
   "titulo": "Subvenciones para la retirada de amianto",
   "para": [
    "particular",
@@ -626,7 +666,7 @@
  },
  {
   "id": "bdns-910362",
-  "h": "27005c4b03d2da17",
+  "h": "a66e4705ba5e577f",
   "titulo": "Ayudas económicas para personas y familias en exclusión social o extrema necesidad",
   "para": [
    "particular"
@@ -639,7 +679,7 @@
  },
  {
   "id": "bdns-910085",
-  "h": "23087b8f90ed88ca",
+  "h": "11b8d01e11d1c144",
   "titulo": "Ayudas sociales puntuales para gastos extraordinarios",
   "para": [
    "particular"
@@ -652,7 +692,7 @@
  },
  {
   "id": "bdns-895708",
-  "h": "ce4cc1c39ac2c053",
+  "h": "cb16d5833b18117f",
   "titulo": "Subvenciones para alquilar locales comerciales vacíos",
   "para": [
    "autonomo",
@@ -668,7 +708,7 @@
  },
  {
   "id": "bdns-885396",
-  "h": "a7a95e1fd69882f6",
+  "h": "9a04d03f6c306e72",
   "titulo": "Ayudas municipales de carácter social no periódicas",
   "para": [
    "particular"
@@ -681,7 +721,7 @@
  },
  {
   "id": "bdns-883715",
-  "h": "047aa918d8ed01a8",
+  "h": "8a459a81ff17a422",
   "titulo": "Ayudas para gastos puntuales de personas en riesgo de exclusión social",
   "para": [
    "particular"
@@ -694,7 +734,7 @@
  },
  {
   "id": "ue-crea-media-2027-devslate",
-  "h": "da91f155e783383e",
+  "h": "c0683da5154b5d78",
   "titulo": "Ayudas para desarrollar paquetes de obras audiovisuales europeas",
   "para": [
    "empresa"
@@ -705,7 +745,7 @@
  },
  {
   "id": "ue-cs-european-partnership-on-innovative-smes-innowwide-call-5",
-  "h": "e95d5e26b23f362b",
+  "h": "2d766de17889d3e4",
   "titulo": "Ayudas Innowwide para estudiar la viabilidad de vender innovaciones fuera de Europa",
   "para": [
    "empresa"
@@ -716,7 +756,7 @@
  },
  {
   "id": "bdns-944578",
-  "h": "2ec1bc18018eed3d",
+  "h": "784b0e63abdb9d17",
   "titulo": "Ayudas para exponer en la feria de defensa IDEX de Abu Dabi",
   "para": [
    "empresa"
@@ -730,7 +770,7 @@
  },
  {
   "id": "bdns-942229",
-  "h": "19d24a6dc87f135e",
+  "h": "dc33802ee7665dc0",
   "titulo": "Ayudas eTwinning para que el profesorado asista a encuentros de formación",
   "para": [
    "particular"
@@ -743,7 +783,7 @@
  },
  {
   "id": "bdns-938475",
-  "h": "4127927bddc65a6e",
+  "h": "38b79973af2eb72e",
   "titulo": "Subvenciones para alquilar viviendas vacías a precio asequible",
   "para": [
    "particular"
@@ -756,7 +796,7 @@
  },
  {
   "id": "bdns-935443",
-  "h": "b0834b0cb27079b7",
+  "h": "2f3f26d3a05a0e0d",
   "titulo": "Concurso de carteles para los carnavales",
   "para": [
    "particular",
@@ -770,7 +810,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-bek-2026-webema01-contentemakunde-es",
-  "h": "74e195d1c570d843",
+  "h": "348ef74845820a35",
   "titulo": "Becas para investigar sobre igualdad de mujeres y hombres",
   "para": [
    "particular"
@@ -784,7 +824,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-faros",
-  "h": "56d549d9792037ca",
+  "h": "b497de7fe03230a7",
   "titulo": "Subvenciones Faros de Innovación para proyectos y plataformas de I+D+i",
   "para": [
    "empresa",
@@ -797,8 +837,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-939239",
+  "h": "b5ddac98c01181c0",
+  "titulo": "Bases del ii concurso de diseño del cartel de las jornadas gastronómicas de la verdura",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-939239-85b70ade.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-939101",
-  "h": "3c72e39ff6e6b9dc",
+  "h": "8d80476f21f5449e",
   "titulo": "Premios Alimentos de España a los mejores aceites de oliva virgen extra",
   "para": [
    "empresa",
@@ -812,7 +865,7 @@
  },
  {
   "id": "bdns-944616",
-  "h": "bb1a5ae9db162dc2",
+  "h": "ce960bb25ea233b1",
   "titulo": "Ayudas para exponer en la feria de moda sostenible Innatex de Alemania",
   "para": [
    "empresa"
@@ -826,7 +879,7 @@
  },
  {
   "id": "bdns-938474",
-  "h": "44525cfc9f1c19bb",
+  "h": "edf4edb76c3cbbde",
   "titulo": "Ayudas para exponer en la feria Milano Fashion & Jewels de Milán",
   "para": [
    "empresa"
@@ -840,7 +893,7 @@
  },
  {
   "id": "bdns-938418",
-  "h": "f5eb5fcdb5392158",
+  "h": "8b6b6a666f69f458",
   "titulo": "Subvenciones para obtener en euskera el título de monitor o director de tiempo libre",
   "para": [
    "particular"
@@ -851,7 +904,7 @@
  },
  {
   "id": "bdns-938070",
-  "h": "0a2738bddfcfb760",
+  "h": "aa8a97f411ea520b",
   "titulo": "Subvenciones para usar las huertas ecológicas municipales",
   "para": [
    "particular"
@@ -862,7 +915,7 @@
  },
  {
   "id": "bdns-931749",
-  "h": "a1d40555006bc0f0",
+  "h": "68c49452f69692f2",
   "titulo": "Ayudas para exponer en la feria de calzado Expo Riva Schuh de Italia",
   "para": [
    "empresa"
@@ -876,7 +929,7 @@
  },
  {
   "id": "bdns-920799",
-  "h": "bfc33ba83445fb6f",
+  "h": "ae86880c8c8ac2ad",
   "titulo": "Ayudas para ingresar en una residencia o vivienda comunitaria",
   "para": [
    "particular"
@@ -890,7 +943,7 @@
  },
  {
   "id": "bdns-900270",
-  "h": "c5e4918800329e26",
+  "h": "eda34d76a8e1d7d6",
   "titulo": "Ayudas sociales para personas en riesgo de exclusión",
   "para": [
    "particular"
@@ -903,7 +956,7 @@
  },
  {
   "id": "bog-c2607128-htm",
-  "h": "f9f37a66e090272c",
+  "h": "3aae3a34582cecb1",
   "titulo": "Beca Hondarribia para la investigación feminista",
   "para": [
    "particular"
@@ -916,7 +969,7 @@
  },
  {
   "id": "bob-bob-2026a219-ii-6013-",
-  "h": "3e63dab4b6fa2998",
+  "h": "d1c8080769bac8f3",
   "titulo": "Convocatoria de subvenciones destinadas a facilitar la emancipación de las personas jóvenes",
   "para": [
    "particular"
@@ -929,8 +982,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-927181",
+  "h": "d7e313dd0683cde3",
+  "titulo": "202610602022 Subvención para gastos e intereses línea icref-avalan-AYTO financia 100",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-927181-f45bb041.txt",
+  "revisar": false
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-subvenciones-para-proyectos-editoriales-y-audiovisuales-en-el-ambito-de-la-diaspora-vasca-2026",
-  "h": "42d7f9b3cc1a98ec",
+  "h": "d5e108714d06b6e2",
   "titulo": "Subvenciones para proyectos editoriales y audiovisuales sobre la diáspora vasca",
   "para": [
    "particular",
@@ -946,7 +1013,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-programa-ikertalent",
-  "h": "fe5779ce4c6b41d4",
+  "h": "c9941a318d3c04dd",
   "titulo": "Becas Ikertalent para formar investigadores y tecnólogos en agroalimentación y pesca",
   "para": [
    "particular"
@@ -961,8 +1028,45 @@
   "revisar": false
  },
  {
+  "id": "bdns-944738",
+  "h": "8f6a0b0034f83407",
+  "titulo": "Convocatoria para la concesión del v premi verdaguer de recerca",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-944738-e064a516.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-943800",
+  "h": "a40ece0b04402f91",
+  "titulo": "Subvenciones para el incremento y renovación de la flota de taxis adaptados",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-943800-024422c6.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-943799",
+  "h": "409e3ea5a0544e0a",
+  "titulo": "Subvenciones para la renovación del taxi: eléctrico, híbrido y gas",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-943799-77d825bb.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-940056",
-  "h": "955f77d7de83678e",
+  "h": "6ec1b917ed67d999",
   "titulo": "Ayudas para la exploración minera de materias primas fundamentales",
   "para": [
    "empresa"
@@ -976,7 +1080,7 @@
  },
  {
   "id": "bdns-938141",
-  "h": "06ecdc54adc4a630",
+  "h": "1e49139bee44acfd",
   "titulo": "Ayudas para pagar la matrícula de cursos de euskera",
   "para": [
    "particular"
@@ -990,7 +1094,7 @@
  },
  {
   "id": "bob-bob-2026a190-ii-5068-",
-  "h": "ec8c2d3c451515ea",
+  "h": "b25f2641e1d409a4",
   "titulo": "Ayudas complementarias a las ayudas de emergencia social",
   "para": [
    "particular"
@@ -1000,8 +1104,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-938071",
+  "h": "9c4960c4ca83ec5f",
+  "titulo": "Decreto de alcaldía de 26 de octubre de del Ayuntamiento de Foios,",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-938071-063acf68.txt",
+  "revisar": false
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-programa-onekin",
-  "h": "feaa90bc55af1157",
+  "h": "f56a5b124100d7a1",
   "titulo": "Ayudas Onekin para consultoría en la cadena alimentaria y de la madera",
   "para": [
    "autonomo",
@@ -1016,7 +1133,7 @@
  },
  {
   "id": "bdns-944124",
-  "h": "7e244e06cd29be18",
+  "h": "3bc854339d2ae9a8",
   "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 717/",
   "para": [
    "autonomo",
@@ -1031,7 +1148,7 @@
  },
  {
   "id": "bdns-944123",
-  "h": "9a5ff0abc80f8ccd",
+  "h": "5887326b2a117900",
   "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 1408/",
   "para": [
    "autonomo",
@@ -1046,7 +1163,7 @@
  },
  {
   "id": "bdns-944122",
-  "h": "abe32a99d8405dde",
+  "h": "199fefe72a7e061a",
   "titulo": "Programa de Ayudas ONEKIN Reg. (UE) /2831",
   "para": [
    "autonomo",
@@ -1061,7 +1178,7 @@
  },
  {
   "id": "bdns-940263",
-  "h": "37fbe10d60e6dd2a",
+  "h": "503cf07900bcb418",
   "titulo": "Concurso de carteles de Navidad para escolares de primaria",
   "para": [
    "particular"
@@ -1074,7 +1191,7 @@
  },
  {
   "id": "bdns-910721",
-  "h": "e7fff3c027b83423",
+  "h": "ddf1ef690897403a",
   "titulo": "Ayudas para instalar un negocio en el Casco Histórico",
   "para": [
    "autonomo",
@@ -1089,7 +1206,7 @@
  },
  {
   "id": "bdns-886687",
-  "h": "977f06227c38f201",
+  "h": "b6c2c3fe1e9e9355",
   "titulo": "Ayudas para contratar a personas desempleadas y emprender un negocio",
   "para": [
    "empresa",
@@ -1104,7 +1221,7 @@
  },
  {
   "id": "bdns-882340",
-  "h": "89aea4ab9acea873",
+  "h": "7d8d9271846c60a1",
   "titulo": "Ayudas por nacimiento o adopción de hijos e hijas",
   "para": [
    "particular"
@@ -1117,7 +1234,7 @@
  },
  {
   "id": "bog-c2607233-htm",
-  "h": "65e941ee5a016f51",
+  "h": "2ca7db505f676dd4",
   "titulo": "Ayudas para comprar material escolar en comercios de Legazpi",
   "para": [
    "particular"
@@ -1128,7 +1245,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-fp-alternancia",
-  "h": "b0d9f7cc47cb3554",
+  "h": "2356364fd61fb80c",
   "titulo": "Subvenciones para la formación profesional dual intensiva en centros concertados",
   "para": [
    "empresa",
@@ -1143,7 +1260,7 @@
  },
  {
   "id": "eus-servicios-0336325",
-  "h": "f4b83ce730c30f38",
+  "h": "05a15cc6a2797e64",
   "titulo": "Ayudas para medicamentos pagados fuera de Euskadi o por pensionistas de mutualidades",
   "para": [
    "particular"
@@ -1154,7 +1271,7 @@
  },
  {
   "id": "eus-servicios-0336326",
-  "h": "1282f11931e9efe7",
+  "h": "4d8046106771f608",
   "titulo": "Ayudas para recuperar lo pagado por medicamentos recetados (vía simplificada)",
   "para": [
    "particular"
@@ -1165,7 +1282,7 @@
  },
  {
   "id": "bdns-942971",
-  "h": "53fcec4462b87678",
+  "h": "3031b6f391d152ac",
   "titulo": "Bonos Sestao para comprar en el comercio y los servicios locales",
   "para": [
    "autonomo",
@@ -1179,8 +1296,36 @@
   "revisar": false
  },
  {
+  "id": "bdns-942286",
+  "h": "f7c94d78b566b10c",
+  "titulo": "Movilidad Erasmus+ Estudios Dimensión No Europea de la Universidad de Alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-942286-149933f3.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-941950",
+  "h": "b75a5c4683653ce8",
+  "titulo": "Ayuda Especial por situación sobrevenida -fondo solidariusal",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-941950-45e9c714.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-941574",
-  "h": "13f59f66bb80a983",
+  "h": "9527ecc388f4d7d3",
   "titulo": "Ayudas Balidatu para que startups prueben su tecnología en un entorno real",
   "para": [
    "autonomo",
@@ -1195,8 +1340,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-939392",
+  "h": "ba26b5a3c3bb8033",
+  "titulo": "Concurso optotrivial santa otilia de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-939392-f3879869.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-932435",
-  "h": "77610f3b82cc2d4d",
+  "h": "61cd2d8256e0b9d5",
   "titulo": "Subvenciones para pagar la matrícula de cursos de euskera",
   "para": [
    "particular"
@@ -1210,7 +1368,7 @@
  },
  {
   "id": "bdns-905395",
-  "h": "84854ad8d1c0de01",
+  "h": "cd71e08c5397e245",
   "titulo": "Subvenciones para usar el euskera en comercios, empresas y asociaciones",
   "para": [
    "autonomo",
@@ -1225,8 +1383,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-938526",
+  "h": "a93a8ebf25c39c2c",
+  "titulo": "Concurso ambientemos la navidad en el distrito de patraix",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-938526-32fe8d8b.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-939545",
-  "h": "d7934d60dd111dd9",
+  "h": "8dfa3edb1aaba75a",
   "titulo": "Subvenciones para promover la actividad física y el deporte",
   "para": [
    "autonomo",
@@ -1242,7 +1413,7 @@
  },
  {
   "id": "bdns-929565",
-  "h": "26bea3c1ed791acb",
+  "h": "d4e1cea8ad1e2450",
   "titulo": "Ayudas para usar piscinas municipales de otros municipios",
   "para": [
    "particular"
@@ -1255,7 +1426,7 @@
  },
  {
   "id": "bdns-906893",
-  "h": "89f452e7db947429",
+  "h": "995b95aa50b51686",
   "titulo": "Ayudas de emergencia social para gastos básicos y de la vivienda",
   "para": [
    "particular"
@@ -1268,7 +1439,7 @@
  },
  {
   "id": "bdns-905086",
-  "h": "f3e94f557559ad82",
+  "h": "c7fe561a347bb42a",
   "titulo": "Ayudas municipales de garantía de ingresos e inclusión social",
   "para": [
    "particular"
@@ -1281,7 +1452,7 @@
  },
  {
   "id": "bdns-905058",
-  "h": "1d5320bec33eb3f7",
+  "h": "6960c81a99f80979",
   "titulo": "Ayudas de emergencia social para gastos básicos y de vivienda",
   "para": [
    "particular"
@@ -1294,7 +1465,7 @@
  },
  {
   "id": "bdns-904761",
-  "h": "f9532875e308a286",
+  "h": "aafc8a3f4a00853e",
   "titulo": "Subvenciones para poner en euskera rótulos y webs de comercios",
   "para": [
    "autonomo",
@@ -1309,7 +1480,7 @@
  },
  {
   "id": "bdns-904617",
-  "h": "70fe8a5a2746c092",
+  "h": "fb36f91bc389f606",
   "titulo": "Becas para estudiar euskera en euskaltegis e internados",
   "para": [
    "particular"
@@ -1323,7 +1494,7 @@
  },
  {
   "id": "bdns-895805",
-  "h": "2ed3736e3f5afd59",
+  "h": "e1a0954a3db7e66f",
   "titulo": "Subvenciones a familias para el ocio infantil municipal en vacaciones",
   "para": [
    "particular"
@@ -1337,7 +1508,7 @@
  },
  {
   "id": "bdns-893896",
-  "h": "7dbd4187797957b0",
+  "h": "c2d7f63f8c928c9b",
   "titulo": "Ayudas Ekintzaile para madurar y poner en marcha proyectos emprendedores",
   "para": [
    "particular",
@@ -1350,7 +1521,7 @@
  },
  {
   "id": "bdns-893245",
-  "h": "ab9a5ee39bfb983c",
+  "h": "c139a1275081434b",
   "titulo": "Subvenciones para actividades culturales, deportivas y de naturaleza",
   "para": [
    "autonomo",
@@ -1365,7 +1536,7 @@
  },
  {
   "id": "bdns-942270",
-  "h": "9ca283f208b3aa8c",
+  "h": "1c842ad5f3d284f2",
   "titulo": "Ayudas para limpiar pozos sépticos",
   "para": [
    "particular"
@@ -1376,7 +1547,7 @@
  },
  {
   "id": "bdns-911292",
-  "h": "05c4265d5c410416",
+  "h": "5891bd865788362c",
   "titulo": "Ayudas para actividades de tiempo libre en euskera para niños y niñas",
   "para": [
    "particular"
@@ -1388,8 +1559,34 @@
   "revisar": false
  },
  {
+  "id": "bdns-944730",
+  "h": "59f4af0611718f68",
+  "titulo": "Bases concurso de creación del logo del programa de prevención de conductas adictivas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-944730-534fdfb4.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944086",
+  "h": "d31049e1c40d43d0",
+  "titulo": "Premio Layouth Dance Project",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-944086-e3c3369e.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-938065",
-  "h": "ef6f388a1f653360",
+  "h": "cc11845924eb2c57",
   "titulo": "Subvenciones para cursos de natación",
   "para": [
    "particular"
@@ -1402,7 +1599,7 @@
  },
  {
   "id": "bdns-936956",
-  "h": "5428a1fd5178060c",
+  "h": "6c27fb1545fcdb91",
   "titulo": "Beca literaria Miren Odriozola sobre la memoria de mujeres y diversidad sexual",
   "para": [
    "particular"
@@ -1415,8 +1612,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-932894",
+  "h": "0cc0f9608d95b4e9",
+  "titulo": "Vigésimo tercer concurso de música festera \"Francesc Cerdà\". Modalidad Marcha Mora",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-932894-4f4a4226.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-932594",
-  "h": "38139937078f29bd",
+  "h": "19df377b07eeab8b",
   "titulo": "Beca Tolosa Sormen Herria para proyectos de creación artística",
   "para": [
    "particular"
@@ -1430,7 +1640,7 @@
  },
  {
   "id": "bdns-881434",
-  "h": "e986b581fd19f281",
+  "h": "58cf79170e04d607",
   "titulo": "Ayudas sociales individuales para personas con pocos recursos",
   "para": [
    "particular"
@@ -1443,7 +1653,7 @@
  },
  {
   "id": "ue-cs-valleys-open-call-1",
-  "h": "9abed7023ca3b166",
+  "h": "c0a960cd223e896b",
   "titulo": "Ayudas Valleys para proyectos piloto de valorización del conocimiento",
   "para": [
    "empresa",
@@ -1456,7 +1666,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayuda-bioef-better-care",
-  "h": "4d3bf28067668974",
+  "h": "90e65d0d3a9cfb38",
   "titulo": "Ayudas para grupos vascos en proyectos europeos de atención primaria y comunitaria",
   "para": [
    "empresa",
@@ -1471,7 +1681,7 @@
  },
  {
   "id": "bdns-944663",
-  "h": "9d8ade01665c71bc",
+  "h": "d3b8fad5fa515e77",
   "titulo": "Ayudas para exponer en la feria de baño y cocina KBIS de Las Vegas",
   "para": [
    "empresa"
@@ -1485,7 +1695,7 @@
  },
  {
   "id": "bdns-942328",
-  "h": "7c2a4fdbb001a619",
+  "h": "abfe4b4fc3a0d976",
   "titulo": "Concurso de escaparates de Navidad para comercios",
   "para": [
    "particular",
@@ -1501,7 +1711,7 @@
  },
  {
   "id": "bdns-939400",
-  "h": "170052f260a488bb",
+  "h": "1f2c76640c551953",
   "titulo": "Ayudas al alquiler de vivienda para jóvenes",
   "para": [
    "particular"
@@ -1515,7 +1725,7 @@
  },
  {
   "id": "bdns-937839",
-  "h": "288c821842f81d2c",
+  "h": "648f566e5494c89b",
   "titulo": "Subvenciones para programas educativos y de conciliación en centros escolares",
   "para": [
    "ayuntamiento",
@@ -1530,7 +1740,7 @@
  },
  {
   "id": "bdns-918474",
-  "h": "ea76bad63aaf09f6",
+  "h": "472b15d1973a4d84",
   "titulo": "Subvenciones para poner rótulos en euskera en comercios",
   "para": [
    "autonomo",
@@ -1545,7 +1755,7 @@
  },
  {
   "id": "bdns-918305",
-  "h": "8c14945e9299f6e8",
+  "h": "6b2b945532e90223",
   "titulo": "Ayudas para mejorar la accesibilidad y la eficiencia energética de viviendas",
   "para": [
    "particular",
@@ -1560,7 +1770,7 @@
  },
  {
   "id": "bdns-890627",
-  "h": "a9bae2372fa7c722",
+  "h": "d749c1137982ffaf",
   "titulo": "Subvenciones por aprobar en euskera el examen teórico de conducir",
   "para": [
    "particular"
@@ -1573,7 +1783,7 @@
  },
  {
   "id": "bdns-890271",
-  "h": "56a4141b892b5d93",
+  "h": "8c00e99c5f755728",
   "titulo": "Ayudas para logopedia, fisioterapia, refuerzo escolar y otros tratamientos de menores",
   "para": [
    "particular"
@@ -1588,7 +1798,7 @@
  },
  {
   "id": "bdns-887711",
-  "h": "74d81d9077eefe4f",
+  "h": "64f45cb2c36c639e",
   "titulo": "Ayudas de emergencia social para gastos de vivienda y necesidades básicas",
   "para": [
    "particular"
@@ -1601,7 +1811,7 @@
  },
  {
   "id": "extra-fund-bbk-ekin-2027",
-  "h": "62bf62b34d41261d",
+  "h": "6895d71b8d80a4ee",
   "titulo": "Programa Ekin para incubar startups de impacto social",
   "para": [
    "autonomo",
@@ -1615,7 +1825,7 @@
  },
  {
   "id": "ue-cs-woodstock-grants-to-support-climate-smart-wood-construction-solutions",
-  "h": "217917e913bf6d88",
+  "h": "06742237b07b81dd",
   "titulo": "Ayudas WoodStock para construir con madera poco aprovechada",
   "para": [
    "empresa",
@@ -1627,7 +1837,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-haurpri",
-  "h": "324db10c3cc24ea0",
+  "h": "5116dc23c6f7787c",
   "titulo": "Ayudas para escuelas infantiles privadas de primer ciclo",
   "para": [
    "autonomo",
@@ -1642,8 +1852,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-943936",
+  "h": "37a214e74f7762db",
+  "titulo": "Concurso de decoración navideña en fachadas y balcones de calvià “ilumina calvià ”",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-943936-d116acfd.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-941621",
-  "h": "07f8c2a2bc0c0a87",
+  "h": "101b05a79516e8a9",
   "titulo": "Subvenciones para abonos, matrículas y cursos deportivos",
   "para": [
    "particular"
@@ -1657,7 +1880,7 @@
  },
  {
   "id": "bdns-928634",
-  "h": "c1e3fc8f09d9a508",
+  "h": "aebc0fd689fc8c12",
   "titulo": "Subvenciones para particulares que hacen deporte en el polideportivo",
   "para": [
    "particular"
@@ -1671,7 +1894,7 @@
  },
  {
   "id": "gip-ektx02",
-  "h": "635b4921f838e147",
+  "h": "a82db0ed25bfdffa",
   "titulo": "Ayudas Txekinberri para preparar el plan de viabilidad antes de crear una empresa",
   "para": [
    "particular"
@@ -1684,7 +1907,7 @@
  },
  {
   "id": "gip-ektx03",
-  "h": "cb9cd9d403f47327",
+  "h": "5c8c806b2fe72503",
   "titulo": "Ayudas Txekinberri de acompañamiento tras el plan de viabilidad",
   "para": [
    "particular",
@@ -1697,8 +1920,34 @@
   "revisar": false
  },
  {
+  "id": "bdns-943663",
+  "h": "21a7a01ec5abcf26",
+  "titulo": "Prácticas becadas en el departamento de tecnología informática y computación (perfil robótica e ia) de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-943663-4337b8aa.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-943632",
+  "h": "ace603e5c7a65ac3",
+  "titulo": "Prácticas becadas en el departamento de tecnología informática y computación (perfil teleco e ia) de la universidad de alicante, en concurrencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-943632-7b5891ae.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-942560",
-  "h": "ab21a1fc0c436275",
+  "h": "f3fb3c892ef2e70e",
   "titulo": "Subvenciones para impartir formación estatal a personas trabajadoras ocupadas",
   "para": [
    "empresa",
@@ -1713,7 +1962,7 @@
  },
  {
   "id": "bdns-942269",
-  "h": "82bf779daf639d5b",
+  "h": "bb74833ba5880232",
   "titulo": "Becas Luisa de Medrano para estudiar en otra universidad española",
   "para": [
    "particular"
@@ -1727,7 +1976,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-hizkuntza-atzerri",
-  "h": "86ed148ac2ed7465",
+  "h": "cd3c84817f6d8032",
   "titulo": "Ayudas para cursos de idiomas en el extranjero para estudiantes de secundaria",
   "para": [
    "particular"
@@ -1741,7 +1990,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan00-content-es",
-  "h": "21f9c43ebdf4d652",
+  "h": "ed0437a1fac9781b",
   "titulo": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo",
   "para": [
    "autonomo"
@@ -1754,8 +2003,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-945280",
+  "h": "a55df028c9545da2",
+  "titulo": "Programa propio -: ayudas para estudios de máster oficial e iniciación a la investigación",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945280-22ebc303.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-944571",
-  "h": "13adc65fcb8570c6",
+  "h": "111339b18b77e597",
   "titulo": "Ayudas para exponer en la feria marítima Europort de Róterdam",
   "para": [
    "empresa"
@@ -1768,8 +2031,40 @@
   "revisar": false
  },
  {
+  "id": "bdns-944442",
+  "h": "7bcd1735a0b7a5ca",
+  "titulo": "Convocatoria extraordinaria de subvenciones de resiliencia energética enfrente de las consecuencias económicas de la guerra en el Oriente Medio",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-944442-a56777d1.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-932807",
+  "h": "8f8a42515fcbb3b5",
+  "titulo": "II Edición Convocatoria IAtecUV del programa de incubación de proyectos empresariales de carácter innovador vinculados al sector",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-932807-9d75d351.txt",
+  "revisar": false
+ },
+ {
   "id": "bob-bob-2026a213-ii-5652-",
-  "h": "654ad97739832baa",
+  "h": "f289d2e821eabc69",
   "titulo": "Ayudas Etxekonpon para pequeñas reparaciones en el hogar",
   "para": [
    "particular"
@@ -1780,7 +2075,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2025-procedimiento-para-el-reconocimiento-de-las-ayudas-correspondientes-al-programa-fse-2021-2027-de-asistencia-material-basica-correspondiente-a-2026",
-  "h": "59c25ade4798af00",
+  "h": "179d0ebc918866f1",
   "titulo": "Ayudas para comprar alimentos y productos de higiene a familias con menores",
   "para": [
    "particular"
@@ -1791,7 +2086,7 @@
  },
  {
   "id": "bdns-937800",
-  "h": "dbd703c50749247e",
+  "h": "dc1fd8d53cf185ac",
   "titulo": "Concurso de pintura navideña para niñas y niños",
   "para": [
    "particular"
@@ -1803,8 +2098,35 @@
   "revisar": false
  },
  {
+  "id": "bdns-944937",
+  "h": "d9d10c1afe3be5ab",
+  "titulo": "Prácticas becadas en el servicio de cultura de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-944937-f5bd0716.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-939684",
+  "h": "ae24f3fcd6a9184b",
+  "titulo": "Concurso de carteles para el carnaval",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-939684-2ec5511e.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-934476",
-  "h": "4ece64450260bde2",
+  "h": "9f5a8189f954c27e",
   "titulo": "Ayudas para tratar las termitas en edificios urbanos",
   "para": [
    "particular",
@@ -1818,7 +2140,7 @@
  },
  {
   "id": "bob-bob-2026a201-ii-5375-",
-  "h": "8bd4d57f4841cb6f",
+  "h": "f56f73f65f08814e",
   "titulo": "Subvenciones para eliminar pintadas y grafitis en fachadas",
   "para": [
    "particular",
@@ -1833,7 +2155,7 @@
  },
  {
   "id": "bdns-944743",
-  "h": "eff16e1450981625",
+  "h": "981904b02be8f8a4",
   "titulo": "Ayudas a galerías de arte para ferias y exposiciones de arte contemporáneo",
   "para": [
    "autonomo",
@@ -1847,7 +2169,7 @@
  },
  {
   "id": "bdns-944611",
-  "h": "3b3023bc836e887e",
+  "h": "0f75c7098162d554",
   "titulo": "Ayudas para exponer en la feria de moda infantil INDX Kids de Birmingham",
   "para": [
    "empresa"
@@ -1861,7 +2183,7 @@
  },
  {
   "id": "bdns-942055",
-  "h": "c53eac4906fcec7e",
+  "h": "573daefd7b50e08a",
   "titulo": "Concurso literario de cuento, poesía y microrrelato",
   "para": [
    "particular"
@@ -1873,8 +2195,34 @@
   "revisar": false
  },
  {
+  "id": "bdns-940683",
+  "h": "44df6d58500f328a",
+  "titulo": "Concurso de agrupaciones carnavalescas c. a. c. - cabra",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-940683-84324f04.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-940059",
+  "h": "86ee323224ea5112",
+  "titulo": "Gymkhana Juvenil: La ruta de los Reyes Magos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-940059-83c8d4bc.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-934005",
-  "h": "60e4f03b290c7d2e",
+  "h": "87d6aa09312c4e20",
   "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
   "para": [
    "particular",
@@ -1888,7 +2236,7 @@
  },
  {
   "id": "bdns-940983",
-  "h": "c37d974b1fa7d8f2",
+  "h": "af0d60cfb6bfe8e6",
   "titulo": "Ayudas para pagar los recibos de agua, basura y saneamiento",
   "para": [
    "particular"
@@ -1901,7 +2249,7 @@
  },
  {
   "id": "bdns-940878",
-  "h": "5250047290862338",
+  "h": "5cf78637ca58fb3c",
   "titulo": "Ayudas para alquilar un local vacío al emprender un negocio",
   "para": [
    "autonomo",
@@ -1916,8 +2264,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-939538",
+  "h": "5142249d65a363d8",
+  "titulo": "Concurso para la concesión de subvenciones del programa TERnadal",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-939538-db652b37.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-898968",
-  "h": "6f63e4098672bc96",
+  "h": "b1521653690430bb",
   "titulo": "Ayudas para pagar tasas y precios públicos municipales",
   "para": [
    "particular"
@@ -1930,7 +2291,7 @@
  },
  {
   "id": "bdns-892885",
-  "h": "adc9c6c62d90b08b",
+  "h": "ac08bff435b9afa6",
   "titulo": "Ayudas para mejorar fachadas y escaparates de comercios",
   "para": [
    "particular",
@@ -1946,7 +2307,7 @@
  },
  {
   "id": "bdns-889154",
-  "h": "dc77806d25eb7064",
+  "h": "a1cc69fa0c388197",
   "titulo": "Ayudas para pagar una residencia a mayores con dependencia de grado I",
   "para": [
    "particular"
@@ -1960,7 +2321,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayuda-a-victimas-del-terrorismo-2026",
-  "h": "1debf7f5a2e95834",
+  "h": "c84aa29ee1565041",
   "titulo": "Ayudas para víctimas del terrorismo y sus familias",
   "para": [
    "particular",
@@ -1974,7 +2335,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2023-fomento-al-alquiler-actuaciones-protegidas-actuaciones-que-se-hayan-acogido-en-un-momento-dado-a-las-ayudas-de-fomento-al-alquiler-mediante-promocion-o-adquisicion-para-su-puesta-en-arrendamiento-protegido",
-  "h": "db1f655df604f53e",
+  "h": "505e376b45a07698",
   "titulo": "Ayudas para seguir destinando viviendas al alquiler protegido",
   "para": [
    "particular",
@@ -1991,7 +2352,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2021-ayudas-a-la-promocion-de-alojamientos-dotacionales",
-  "h": "6a17d7786cae8d13",
+  "h": "a79f7f2e77ce2782",
   "titulo": "Préstamos y subvenciones para construir alojamientos dotacionales",
   "para": [
    "empresa",
@@ -2006,7 +2367,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-rehabilitacion-y-puesta-en-arrendamiento-de-viviendas-de-protecion-publica-en-medios-rurales",
-  "h": "f811daf7279f50d4",
+  "h": "61ab465893bb3252",
   "titulo": "Ayudas para rehabilitar y alquilar viviendas protegidas en zonas rurales",
   "para": [
    "particular",
@@ -2024,7 +2385,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-para-adquisicion-de-vivienda-para-su-puesta-en-arrendamiento-protegido",
-  "h": "895f4a2613563e72",
+  "h": "c3fe0a1032195349",
   "titulo": "Ayudas para comprar viviendas y destinarlas al alquiler protegido",
   "para": [
    "particular",
@@ -2041,7 +2402,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-sexual",
-  "h": "8a84d85c5b3d594b",
+  "h": "fa2cc1ec7e7c64fd",
   "titulo": "Ayudas económicas para víctimas de violencia sexual",
   "para": [
    "particular"
@@ -2054,7 +2415,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-concm-2026-weblan00-content-es",
-  "h": "804bd75f7bffd311",
+  "h": "e819221ee259074f",
   "titulo": "Ayudas a la contratación para la conciliación",
   "para": [
    "particular",
@@ -2069,7 +2430,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-bono-social-termico-2025",
-  "h": "9c2051473ff35641",
+  "h": "88fc526fd1bb3a08",
   "titulo": "Bono Social Térmico",
   "para": [
    "particular",
@@ -2084,7 +2445,7 @@
  },
  {
   "id": "eus-servicios-1071707",
-  "h": "a78f95fbbada0c8d",
+  "h": "18b747c5d436a22d",
   "titulo": "Ayudas para promover viviendas colaborativas en cesión de uso",
   "para": [
    "asociacion",
@@ -2098,7 +2459,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-discp-2026-weblan00-content-es",
-  "h": "0802f1e3419951f8",
+  "h": "77008abcde0e24a6",
   "titulo": "Subvenciones para contratar a personas con discapacidad y adaptar su puesto",
   "para": [
    "empresa",
@@ -2114,7 +2475,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-eiaaffuntsaarrantzagarape",
-  "h": "df29902193a12b0f",
+  "h": "6ce2ad06397fc47e",
   "titulo": "Pesca: el FEMPA, Fondo Europeo Marítimo, de Pesca y de Acuicultura",
   "para": [
    "empresa"
@@ -2129,7 +2490,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ercstartingrants0926",
-  "h": "aabbe6b14bd3e3a8",
+  "h": "402b0a6f71c227de",
   "titulo": "Ciencia: el Consejo Europeo de Investigación (ERC) ha anunciado 421 becas de inicio o starting grants",
   "para": [
    "particular"
@@ -2143,7 +2504,7 @@
  },
  {
   "id": "eus-servicios-1231402",
-  "h": "df0e3378d76c8bcf",
+  "h": "a2ec2b7027326794",
   "titulo": "Ayudas para auditorías energéticas en pymes industriales y de servicios",
   "para": [
    "empresa",
@@ -2159,7 +2520,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-handitu-egurra-2026",
-  "h": "e72a3ae51631a8fd",
+  "h": "2b0cd9b972bc9915",
   "titulo": "Ayudas Handitu Egurra para grandes inversiones en transformación de madera",
   "para": [
    "autonomo",
@@ -2174,7 +2535,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan00-content-es",
-  "h": "c657165134806cc5",
+  "h": "2eecd09da44fe554",
   "titulo": "HEZIBI-Centros de formación. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
   "para": [
    "autonomo"
@@ -2188,7 +2549,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan00-content-es",
-  "h": "87902c5485fc0cfd",
+  "h": "2e500630ad61ba26",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
   "para": [
    "autonomo",
@@ -2204,7 +2565,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-horizoneicstepscaleup26",
-  "h": "590aa57fdf7f0b5c",
+  "h": "3dd7acaced664cb4",
   "titulo": "Horizon Europe: eIC, Consejo Europeo de Innovación, crea herramientas como el Fondo EIC STEP Scaleup",
   "para": [
    "particular",
@@ -2220,7 +2581,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ikerketagauaunibertsitate",
-  "h": "25ae170a63a56d31",
+  "h": "554af919d6b41424",
   "titulo": "La Noche Europea de los Investigadores y la iniciativa Investigadores en las escuelas son proyectos financiados por las Acciones Marie",
   "para": [
    "particular"
@@ -2235,7 +2596,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-isv-inversion-2027-comunicacion-previa",
-  "h": "cfa7c3b79b54c34f",
+  "h": "21b88d9dbc3f19bb",
   "titulo": "Ayudas para inversiones urgentes en bodegas e instalaciones vitivinícolas",
   "para": [
    "autonomo",
@@ -2250,7 +2611,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-isv-promocion",
-  "h": "12de5f2a2418b79d",
+  "h": "28df9266532fac54",
   "titulo": "Ayudas para promocionar el vino en países de fuera de la UE",
   "para": [
    "empresa",
@@ -2263,7 +2624,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-msca2026deialdiberria",
-  "h": "90fd4cdbdd6e1311",
+  "h": "d7e36440ecad75eb",
   "titulo": "Ciencia e I+D+I. La Comisión refuerza con más de 210 millones de euros las Acciones Marie Sklodowska-Curie para apoyar a más de 700",
   "para": [
    "particular"
@@ -2277,7 +2638,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-mscadoktoretzaostekobeka2",
-  "h": "c8eed2e15aaa9e28",
+  "h": "64d91a242316bce5",
   "titulo": "MSCA. becas Posdoctorales de las Acciones Marie Sk?odowska-Curie",
   "para": [
    "particular"
@@ -2291,7 +2652,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2023-fomento-al-alquiler-ayudas-para-la-promocion-y-o-rehabilitacion-de-viviendas-para-su-cesion-en-arrendamiento-protegido",
-  "h": "e6472529283d49b6",
+  "h": "7e187d5fd864ab95",
   "titulo": "Ayudas para construir o rehabilitar viviendas para alquiler protegido",
   "para": [
    "particular",
@@ -2308,7 +2669,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
-  "h": "c1d16c00bc02263a",
+  "h": "786f3540726af97b",
   "titulo": "Ayudas económicas para mujeres víctimas de violencia de género",
   "para": [
    "particular"
@@ -2321,7 +2682,7 @@
  },
  {
   "id": "gip-laga02",
-  "h": "239723e51d6d8154",
+  "h": "76874c71ce368a30",
   "titulo": "Ayudas para contratar seguros agrarios",
   "para": [
    "autonomo",
@@ -2336,7 +2697,7 @@
  },
  {
   "id": "gip-laga11",
-  "h": "fdb70421966d9f49",
+  "h": "c2018497ae12e1dc",
   "titulo": "Ayudas para combinar el trabajo en el caserío con un empleo a media jornada",
   "para": [
    "particular",
@@ -2351,7 +2712,7 @@
  },
  {
   "id": "gip-inbez1",
-  "h": "38cb208990d44e6b",
+  "h": "337f5cfb4e8fc461",
   "titulo": "Deducciones fiscales por proyectos de innovación tecnológica",
   "para": [
    "autonomo",
@@ -2366,7 +2727,7 @@
  },
  {
   "id": "gip-inbez3",
-  "h": "24c42a8622c4cac9",
+  "h": "18913696b2735b8f",
   "titulo": "Deducciones fiscales por invertir en empresas innovadoras (certificación previa)",
   "para": [
    "empresa"
@@ -2378,8 +2739,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-944754",
+  "h": "18f9c6cab0b33ae9",
+  "titulo": "Proyectos fomento cultura: rompepuertas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-944754-88692d2b.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-944673",
-  "h": "afab49c2bd662c6f",
+  "h": "cfdb8d9795a39439",
   "titulo": "Ayudas para exponer en la feria agrícola Growtech West Africa de Lagos",
   "para": [
    "empresa"
@@ -2392,8 +2766,23 @@
   "revisar": false
  },
  {
+  "id": "bdns-944330",
+  "h": "6c7f25fa944099d4",
+  "titulo": "I concurso de escultura artesanal y contemporánea \"fusión rural\"",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-944330-ce5ebb2e.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-942072",
-  "h": "ab25f7d1740f2f93",
+  "h": "06083d752854e798",
   "titulo": "Ayuda de máxima necesidad para una persona",
   "para": [
    "particular"
@@ -2405,8 +2794,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-939919",
+  "h": "67bb79983330a524",
+  "titulo": "Clad gobernanza colaborativa en america latina",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-939919-1a4fd002.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-936259",
-  "h": "7632dab95050fddc",
+  "h": "1ceda4f86b0323ae",
   "titulo": "Subvenciones para emprender o dar continuidad a una empresa",
   "para": [
    "autonomo",
@@ -2420,7 +2822,7 @@
  },
  {
   "id": "bdns-936227",
-  "h": "256e50728ea7f593",
+  "h": "51b8a9a5485dd581",
   "titulo": "Subvenciones para el alquiler de vivienda de jóvenes de 18 a 35 años",
   "para": [
    "particular"
@@ -2433,8 +2835,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-935354",
+  "h": "9810f1feb920dcca",
+  "titulo": "“bono consumo benijófar”",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-935354-5695434f.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-933788",
-  "h": "82c7dcb2c2da44f0",
+  "h": "6d06298c0f1bb7f3",
   "titulo": "Subvenciones para poner rótulos en euskera en comercios",
   "para": [
    "autonomo",
@@ -2448,7 +2864,7 @@
  },
  {
   "id": "bdns-931088",
-  "h": "874c7f4d06e82ec1",
+  "h": "04532300091d2109",
   "titulo": "Ayudas Auto+ para que empresas y autónomos compren vehículos eléctricos",
   "para": [
    "autonomo",
@@ -2463,7 +2879,7 @@
  },
  {
   "id": "bdns-930710",
-  "h": "5c4edb0f494c648a",
+  "h": "0af696c0e0661ccd",
   "titulo": "Ayudas para pagar la matrícula de euskera en el euskaltegi",
   "para": [
    "particular"
@@ -2476,7 +2892,7 @@
  },
  {
   "id": "bdns-930698",
-  "h": "ade2796ffd1692bd",
+  "h": "ac951114335b6951",
   "titulo": "Ayudas a jóvenes para pagar consultas de atención psicológica",
   "para": [
    "particular"
@@ -2488,8 +2904,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-928329",
+  "h": "b2ce650e53cb5a2a",
+  "titulo": "II Edición del premio internacional “Mediterráneo de la Paz” de la Cátedra unesco-UV al mejor TFG o TFM y tesis doctoral relacionada",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-928329-7af18078.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-927981",
-  "h": "7025aab9fc68a193",
+  "h": "3eff0892f2f1667b",
   "titulo": "Subvenciones para contratar a personas desempleadas y establecerse como autónomo",
   "para": [
    "autonomo",
@@ -2504,7 +2934,7 @@
  },
  {
   "id": "bdns-927909",
-  "h": "e85dadd4bc6c00cf",
+  "h": "18b2c46b2def650a",
   "titulo": "Subvenciones para fomentar la natalidad",
   "para": [
    "particular"
@@ -2518,7 +2948,7 @@
  },
  {
   "id": "bdns-924980",
-  "h": "13d99c1704590e22",
+  "h": "0877e2db80cd8c90",
   "titulo": "Subvenciones para actividades extraescolares de menores",
   "para": [
    "particular"
@@ -2531,7 +2961,7 @@
  },
  {
   "id": "bdns-923213",
-  "h": "04f502ac00dd54fc",
+  "h": "d4a09c2f5e62e6a1",
   "titulo": "Subvenciones para usar el servicio Auzotaxi",
   "para": [
    "particular"
@@ -2542,7 +2972,7 @@
  },
  {
   "id": "bdns-922776",
-  "h": "7424b1a28c99e758",
+  "h": "00f42c137e2f5d3a",
   "titulo": "Subvenciones para usar el taxi desde barrios rurales sin transporte público",
   "para": [
    "particular"
@@ -2553,7 +2983,7 @@
  },
  {
   "id": "bdns-919936",
-  "h": "327187013a6b6c12",
+  "h": "211f5b02d267bd26",
   "titulo": "Subvenciones para actividades culturales y festivas",
   "para": [
    "asociacion",
@@ -2567,7 +2997,7 @@
  },
  {
   "id": "bdns-919621",
-  "h": "6af38e439d92c2ad",
+  "h": "a806c1c5a5675510",
   "titulo": "Ayudas para el transporte a tratamientos de adicciones",
   "para": [
    "particular"
@@ -2580,7 +3010,7 @@
  },
  {
   "id": "bdns-918616",
-  "h": "c204f20eef8b7962",
+  "h": "a2b7d3005fde2e68",
   "titulo": "Subvenciones para instalar ascensores en edificios de viviendas",
   "para": [
    "particular",
@@ -2594,7 +3024,7 @@
  },
  {
   "id": "bdns-918273",
-  "h": "d14cbd9d6daa8acb",
+  "h": "b270a9cd27106518",
   "titulo": "Subvenciones para luz, agua y fosas sépticas en barrios rurales",
   "para": [
    "particular",
@@ -2611,7 +3041,7 @@
  },
  {
   "id": "bdns-916616",
-  "h": "ce3b7e7838378fbf",
+  "h": "572b37ce7bd7cd9f",
   "titulo": "Ayudas para que jóvenes vayan a consultas de atención psicológica",
   "para": [
    "particular"
@@ -2624,7 +3054,7 @@
  },
  {
   "id": "bdns-910742",
-  "h": "8bd5f3147ca11d2f",
+  "h": "38b260ec0fba5a18",
   "titulo": "Ayudas de emergencia social para gastos de vivienda y necesidades básicas",
   "para": [
    "particular"
@@ -2637,7 +3067,7 @@
  },
  {
   "id": "bdns-904935",
-  "h": "5bec095235a30c49",
+  "h": "66ab2b9250995651",
   "titulo": "Subvenciones para obtener en euskera el título de monitor o director de tiempo libre",
   "para": [
    "particular"
@@ -2652,7 +3082,7 @@
  },
  {
   "id": "bdns-902403",
-  "h": "d7ea332ff5cfa20c",
+  "h": "2a65976f7c4c15f2",
   "titulo": "Ayudas para personas en tratamiento de adicciones",
   "para": [
    "particular"
@@ -2665,7 +3095,7 @@
  },
  {
   "id": "bdns-901477",
-  "h": "c455dd5f691eb63e",
+  "h": "5d895009808c278e",
   "titulo": "Subvenciones para organizar actividades de promoción del comercio local",
   "para": [
    "autonomo",
@@ -2681,7 +3111,7 @@
  },
  {
   "id": "bdns-901470",
-  "h": "cea36affad3c036d",
+  "h": "3b625c4196ff76db",
   "titulo": "Subvenciones para el relevo de negocios de comercio, hostelería y servicios",
   "para": [
    "autonomo",
@@ -2696,7 +3126,7 @@
  },
  {
   "id": "bdns-901463",
-  "h": "1149e4cab7712354",
+  "h": "ab8fd80463d3ae98",
   "titulo": "Subvenciones para actividades de medio ambiente de grupos y asociaciones",
   "para": [
    "asociacion",
@@ -2711,7 +3141,7 @@
  },
  {
   "id": "bdns-901431",
-  "h": "bff6d20e6ccf10b1",
+  "h": "4081d2fc6d805dc1",
   "titulo": "Subvenciones para poner en euskera el sistema de facturación TicketBAI",
   "para": [
    "autonomo",
@@ -2727,7 +3157,7 @@
  },
  {
   "id": "bdns-901395",
-  "h": "df3c7ed3b1e6b4c6",
+  "h": "fe9a845185fe82c0",
   "titulo": "Becas para cursos de la Universidad Vasca de Verano",
   "para": [
    "particular"
@@ -2741,7 +3171,7 @@
  },
  {
   "id": "bdns-901390",
-  "h": "81b4d23181950e6f",
+  "h": "6e05bbeff96af2a3",
   "titulo": "Subvenciones a asociaciones para fomentar el uso del euskera",
   "para": [
    "asociacion",
@@ -2755,7 +3185,7 @@
  },
  {
   "id": "bdns-901387",
-  "h": "170ea535f0073310",
+  "h": "00c91c2f1584107a",
   "titulo": "Subvenciones para euskaltegis que enseñan euskera a personas adultas",
   "para": [
    "empresa",
@@ -2770,7 +3200,7 @@
  },
  {
   "id": "bdns-901385",
-  "h": "13a312032369df2e",
+  "h": "e5c0939ea122e3ad",
   "titulo": "Subvenciones para poner en euskera rótulos, imagen corporativa y web",
   "para": [
    "autonomo",
@@ -2786,7 +3216,7 @@
  },
  {
   "id": "bdns-901381",
-  "h": "51c09a75c00c6a94",
+  "h": "4a0477e5540f56c9",
   "titulo": "Becas para aprender euskera en euskaltegis",
   "para": [
    "particular"
@@ -2799,7 +3229,7 @@
  },
  {
   "id": "bdns-899684",
-  "h": "4a6374794b5e9f39",
+  "h": "4cde2c3b57eedfa9",
   "titulo": "Subvenciones para explotaciones agrarias, caseríos y pistas forestales",
   "para": [
    "particular",
@@ -2816,7 +3246,7 @@
  },
  {
   "id": "bdns-898929",
-  "h": "2ba8dcac55a61c53",
+  "h": "5922a707ec8a5317",
   "titulo": "Ayudas para personas y familias en exclusión social o extrema necesidad",
   "para": [
    "particular"
@@ -2829,7 +3259,7 @@
  },
  {
   "id": "bdns-897355",
-  "h": "3dfdb4831037fcc1",
+  "h": "0b93a2c21f4955d0",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
   "para": [
    "autonomo",
@@ -2845,7 +3275,7 @@
  },
  {
   "id": "bdns-895653",
-  "h": "ef47fed7e738ea5b",
+  "h": "3bd01e3055e6636c",
   "titulo": "Subvenciones para actividades sociales, culturales, deportivas y de euskera",
   "para": [
    "particular",
@@ -2861,7 +3291,7 @@
  },
  {
   "id": "bdns-894356",
-  "h": "21cb49fc064bb5e3",
+  "h": "ef4d768617e6652f",
   "titulo": "Subvenciones para obras en explotaciones agrícolas y ganaderas",
   "para": [
    "autonomo",
@@ -2875,7 +3305,7 @@
  },
  {
   "id": "bdns-893428",
-  "h": "3a0735521c9658c5",
+  "h": "1eeebc5eb3932497",
   "titulo": "Subvenciones para rehabilitar viviendas y arreglar fachadas",
   "para": [
    "particular"
@@ -2888,7 +3318,7 @@
  },
  {
   "id": "bdns-893232",
-  "h": "9634db419cf530d4",
+  "h": "8ba6a17741219f8c",
   "titulo": "Subvenciones auzo-taxi para desplazarse en taxi desde barrios rurales",
   "para": [
    "particular"
@@ -2899,7 +3329,7 @@
  },
  {
   "id": "bdns-891115",
-  "h": "c636e2c3fa681302",
+  "h": "ca152a4dbee67852",
   "titulo": "Ayudas económicas para prevenir situaciones de exclusión social",
   "para": [
    "particular"
@@ -2912,7 +3342,7 @@
  },
  {
   "id": "bdns-890382",
-  "h": "74662d3020f83dda",
+  "h": "e357718e307fb35e",
   "titulo": "Subvenciones para poner en euskera los rótulos de comercios y negocios",
   "para": [
    "autonomo",
@@ -2927,7 +3357,7 @@
  },
  {
   "id": "bdns-890370",
-  "h": "3c15f32c567ee6df",
+  "h": "a23c96bb1f45e5f0",
   "titulo": "Subvenciones para jornadas y actos puntuales que promuevan el euskera",
   "para": [
    "particular",
@@ -2943,7 +3373,7 @@
  },
  {
   "id": "bdns-890270",
-  "h": "69dd66f24519761f",
+  "h": "3da014f62348e32b",
   "titulo": "Ayudas extraordinarias para cubrir necesidades básicas",
   "para": [
    "particular"
@@ -2956,7 +3386,7 @@
  },
  {
   "id": "bdns-890221",
-  "h": "5af20181f6a51cf7",
+  "h": "f414d3627f0b03e4",
   "titulo": "Subvenciones para traducir páginas web al euskera",
   "para": [
    "empresa",
@@ -2970,7 +3400,7 @@
  },
  {
   "id": "bdns-890177",
-  "h": "ffef81a5d031506c",
+  "h": "4cdaca3012b7c264",
   "titulo": "Subvenciones para contratar un dominio.eus para la página web",
   "para": [
    "autonomo",
@@ -2986,7 +3416,7 @@
  },
  {
   "id": "bdns-889972",
-  "h": "d76e75e98fe18e34",
+  "h": "b4962e8a05acab15",
   "titulo": "Ayudas para poner rótulos en euskera en comercios y locales",
   "para": [
    "autonomo",
@@ -3002,7 +3432,7 @@
  },
  {
   "id": "bdns-889920",
-  "h": "6a1793e7ca81eba8",
+  "h": "8889f9a1ad57a099",
   "titulo": "Ayudas para cursos de monitor y director de tiempo libre en euskera",
   "para": [
    "particular"
@@ -3015,7 +3445,7 @@
  },
  {
   "id": "bdns-889856",
-  "h": "4d11af67380a4089",
+  "h": "5361b427f6a3ab22",
   "titulo": "Ayudas para cursos de verano universitarios en euskera",
   "para": [
    "particular"
@@ -3029,7 +3459,7 @@
  },
  {
   "id": "bdns-889615",
-  "h": "d14d72ef88a9c456",
+  "h": "a5091cb98c1b0e18",
   "titulo": "Subvenciones para proyectos culturales, eventos y festivales",
   "para": [
    "autonomo",
@@ -3044,7 +3474,7 @@
  },
  {
   "id": "bdns-884762",
-  "h": "26f91fd3c5fde244",
+  "h": "788296372a258709",
   "titulo": "Ayudas de sostenimiento para personas y familias sin acceso a la RGI",
   "para": [
    "particular"
@@ -3057,7 +3487,7 @@
  },
  {
   "id": "bdns-883989",
-  "h": "e56d1ea2e50acd1a",
+  "h": "43bf1bc8ac33a8e6",
   "titulo": "Subvenciones para jóvenes que alquilan vivienda o se autoemplean",
   "para": [
    "particular",
@@ -3072,7 +3502,7 @@
  },
  {
   "id": "bdns-883490",
-  "h": "02b502bea0ad2413",
+  "h": "ac55cd3b6206dc0c",
   "titulo": "Ayudas económicas para mujeres víctimas de violencia machista",
   "para": [
    "particular"
@@ -3085,7 +3515,7 @@
  },
  {
   "id": "bdns-882139",
-  "h": "6d06db39775bc79e",
+  "h": "eb27d68ee346f102",
   "titulo": "Subvenciones para tratamientos psicopedagógicos de menores",
   "para": [
    "particular"
@@ -3096,7 +3526,7 @@
  },
  {
   "id": "bdns-881454",
-  "h": "2c83e7830c4bbce2",
+  "h": "2a1681d3dc1170e7",
   "titulo": "Ayudas auzo-taxi para desplazarse en taxi desde barrios rurales",
   "para": [
    "particular"
@@ -3107,7 +3537,7 @@
  },
  {
   "id": "bdns-881342",
-  "h": "b6a1699a95e93ad8",
+  "h": "b1e55c609ca66bad",
   "titulo": "Ayudas para necesidades básicas dentro de un plan de trabajo social",
   "para": [
    "particular"
@@ -3120,7 +3550,7 @@
  },
  {
   "id": "bdns-881317",
-  "h": "2150c602844a4db1",
+  "h": "cab835c0bdd3ec24",
   "titulo": "Becas por asistir a talleres de inserción social y laboral",
   "para": [
    "particular"
@@ -3134,7 +3564,7 @@
  },
  {
   "id": "bdns-880996",
-  "h": "652155cb7d3f9370",
+  "h": "90ccc88c356137b3",
   "titulo": "Subvenciones para fomentar el uso del euskera",
   "para": [
    "particular",
@@ -3150,7 +3580,7 @@
  },
  {
   "id": "bdns-879133",
-  "h": "5949f8fed804a472",
+  "h": "95c46afa4b24522d",
   "titulo": "Subvenciones para contratar apoyo en el hogar",
   "para": [
    "particular"
@@ -3163,7 +3593,7 @@
  },
  {
   "id": "bdns-879132",
-  "h": "5a24828282b8bada",
+  "h": "d8e01df994fb6ee1",
   "titulo": "Ayudas para pagar una plaza privada de alojamiento para personas mayores",
   "para": [
    "particular"
@@ -3177,7 +3607,7 @@
  },
  {
   "id": "bdns-879086",
-  "h": "a52b0d2e2366b430",
+  "h": "b60d5be5a076b10b",
   "titulo": "Ayudas para que personas sin hogar coman en bares y restaurantes",
   "para": [
    "particular"
@@ -3190,7 +3620,7 @@
  },
  {
   "id": "bdns-875709",
-  "h": "fa4efd8c268e3e09",
+  "h": "f03b2b64dee35ed5",
   "titulo": "Ayudas para desplazarse en Auzotaxi desde los barrios rurales",
   "para": [
    "particular"
@@ -3201,7 +3631,7 @@
  },
  {
   "id": "bdns-872884",
-  "h": "07ab32900af10191",
+  "h": "a9a00692f2c499a8",
   "titulo": "Ayudas por los peajes de la AP-68 para particulares",
   "para": [
    "particular"
@@ -3212,7 +3642,7 @@
  },
  {
   "id": "bdns-872882",
-  "h": "517a3fe8ac24aeb6",
+  "h": "599b3256aa1fbad4",
   "titulo": "Ayudas por los peajes de las autopistas forales para particulares",
   "para": [
    "particular"
@@ -3223,7 +3653,7 @@
  },
  {
   "id": "extra-gv-gaztelagun-2026",
-  "h": "641a729cac3c7842",
+  "h": "25d263b07d8fe53a",
   "titulo": "Ayudas Gaztelagun para el alquiler de vivienda de jóvenes",
   "para": [
    "particular"
@@ -3237,7 +3667,7 @@
  },
  {
   "id": "ue-cs-restack-open-call-2027-01r",
-  "h": "e14aecf5b4f66ddb",
+  "h": "8bceece887477524",
   "titulo": "Ayudas Restack para desarrollar software libre para una internet abierta",
   "para": [
    "particular",
@@ -3252,7 +3682,7 @@
  },
  {
   "id": "bdns-944562",
-  "h": "43e3a0dc705c0d8e",
+  "h": "eab552eeff4cf754",
   "titulo": "Ayudas para exponer en la feria audiovisual ISE de Barcelona",
   "para": [
    "empresa"
@@ -3265,8 +3695,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-943287",
+  "h": "8b7afee860f3d571",
+  "titulo": "Incentivos al alumnado por la cumplimentación de las encuestas sobre la docencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-943287-0d3d74ec.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-944626",
-  "h": "1c5df927f15eb517",
+  "h": "d278a1f66a3e1f6d",
   "titulo": "Ayudas para exponer en la feria de curtidos Lineapelle de Milán",
   "para": [
    "empresa"
@@ -3279,8 +3722,36 @@
   "revisar": false
  },
  {
+  "id": "bdns-938125",
+  "h": "cb557cfbffb7f051",
+  "titulo": "Premio \" juan valera \" novela",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-934864",
+  "h": "91f8f2f63631c6fe",
+  "titulo": "Premios con motivo de la realización de la v bienal de artes visuales pluri-identitats. curso",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-934864-96899c32.txt",
+  "revisar": false
+ },
+ {
   "id": "ue-cs-d-storm-fstp-call-1-loitering-munitions-ucas-use-cases-scenarios-and-conops",
-  "h": "daff438e1cc5a35b",
+  "h": "3b8e7baeaf80f728",
   "titulo": "Ayudas para pymes expertas en municiones merodeadoras y drones de combate",
   "para": [
    "empresa"
@@ -3291,7 +3762,7 @@
  },
  {
   "id": "extra-fund-lacaixa-inphinit-incoming-2027",
-  "h": "629aba3083cb9d8d",
+  "h": "47cee4feb773376d",
   "titulo": "Becas INPhINIT Incoming para doctorados científicos en España o Portugal",
   "para": [
    "particular"
@@ -3304,7 +3775,7 @@
  },
  {
   "id": "ue-erc-2027-cog",
-  "h": "12f3e3253cdb93ab",
+  "h": "ab23224866d82ee1",
   "titulo": "Becas ERC Consolidator para consolidar un equipo de investigación",
   "para": [
    "particular"
@@ -3315,7 +3786,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-enp-2027-webema01-contentemakunde-es",
-  "h": "a3cbeb17ba7b746a",
+  "h": "39556563f08ef561",
   "titulo": "Subvenciones para crear y aplicar planes de igualdad en empresas y entidades",
   "para": [
    "empresa",
@@ -3330,7 +3801,7 @@
  },
  {
   "id": "ue-cs-women-techeu-open-call",
-  "h": "1e3dc00aceae704c",
+  "h": "215ea32297f043e9",
   "titulo": "Ayudas Women TechEU para empresas emergentes tecnológicas lideradas por mujeres",
   "para": [
    "empresa"
@@ -3341,7 +3812,7 @@
  },
  {
   "id": "bdns-944683",
-  "h": "d857098d47a5fe8e",
+  "h": "5b7c35eeef78de69",
   "titulo": "Ayudas para exponer en la feria de tecnología alimentaria Anuga FoodTec",
   "para": [
    "empresa"
@@ -3355,7 +3826,7 @@
  },
  {
   "id": "bdns-944624",
-  "h": "719a68eee721eff3",
+  "h": "f530312db19130ce",
   "titulo": "Ayudas para exponer en la feria de moda Scoop de Londres",
   "para": [
    "empresa"
@@ -3369,7 +3840,7 @@
  },
  {
   "id": "bdns-944613",
-  "h": "b19ba3dc3874eee6",
+  "h": "b1d39b91ec34823a",
   "titulo": "Ayudas para exponer en la feria de moda Harrogate Fashion Week",
   "para": [
    "empresa"
@@ -3383,7 +3854,7 @@
  },
  {
   "id": "bdns-938592",
-  "h": "ec0e362734293962",
+  "h": "74d8bae216dedca4",
   "titulo": "Ayudas para participar en las ferias de moda Coterie, Magic y Brand Assembly de Nueva York",
   "para": [
    "empresa"
@@ -3397,7 +3868,7 @@
  },
  {
   "id": "bdns-938566",
-  "h": "5187a9db2d7985b5",
+  "h": "eb477653f9c6822d",
   "titulo": "Ayudas para participar en la feria de calzado The Atlanta Shoe Market",
   "para": [
    "empresa"
@@ -3411,7 +3882,7 @@
  },
  {
   "id": "bdns-938504",
-  "h": "eacff6f47843c57f",
+  "h": "c3bca8a076bc143c",
   "titulo": "Ayudas para exponer en la feria de calzado Micam de Milán",
   "para": [
    "empresa"
@@ -3425,7 +3896,7 @@
  },
  {
   "id": "bdns-938482",
-  "h": "1dbdbb9e2e5fe8dc",
+  "h": "e075057ca2cef5b1",
   "titulo": "Ayudas para participar en la Semana de la Moda de París",
   "para": [
    "empresa"
@@ -3439,7 +3910,7 @@
  },
  {
   "id": "bdns-925434",
-  "h": "bddd4837b82ccf4e",
+  "h": "3f668b206d8a884c",
   "titulo": "Subvenciones a empresas para contratar a personas desempleadas",
   "para": [
    "autonomo",
@@ -3453,8 +3924,24 @@
   "revisar": false
  },
  {
+  "id": "bdns-932953",
+  "h": "3c40b3e94d365efd",
+  "titulo": "Edición del Premio de Investigación del CES de Andalucía",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-932953-b347e514.txt",
+  "revisar": false
+ },
+ {
   "id": "bog-c2606772-htm",
-  "h": "f5f62ee151b81cc9",
+  "h": "b6c4915a05ffe051",
   "titulo": "Premios Gipuzkoako Zaindari al turismo",
   "para": [
    "autonomo",
@@ -3467,7 +3954,7 @@
  },
  {
   "id": "extra-fund-lacaixa-posgrado-extranjero-2027",
-  "h": "26edef4f47d0336a",
+  "h": "957cf5c14829ef4b",
   "titulo": "Becas para estudiar un máster o un doctorado en el extranjero",
   "para": [
    "particular"
@@ -3481,7 +3968,7 @@
  },
  {
   "id": "bdns-940942",
-  "h": "833aa2e0b9b100f9",
+  "h": "75d71adaa77523a9",
   "titulo": "Premios de la campaña del Día de los Derechos del Consumidor",
   "para": [
    "particular",
@@ -3494,7 +3981,7 @@
  },
  {
   "id": "bdns-944636",
-  "h": "6c87b4ba4143cf23",
+  "h": "f01ef4c10df2269b",
   "titulo": "Ayudas para exponer en la feria de energía KEY de Rímini",
   "para": [
    "empresa"
@@ -3508,7 +3995,7 @@
  },
  {
   "id": "extra-amaltea-2nd-open-call",
-  "h": "20bcf972aeb9059a",
+  "h": "83f7ec44d8c6df4b",
   "titulo": "Ayudas Amaltea para soluciones innovadoras en fachadas sostenibles",
   "para": [
    "empresa"
@@ -3522,7 +4009,7 @@
  },
  {
   "id": "bdns-940373",
-  "h": "bcb5c1c5ea1e76bb",
+  "h": "a77e945d772692d9",
   "titulo": "Ayudas a productores del mercado municipal por la venta con bonos de consumo",
   "para": [
    "autonomo",
@@ -3537,7 +4024,7 @@
  },
  {
   "id": "bdns-944854",
-  "h": "85be31bf37bfdd97",
+  "h": "4cff7a29e08157bb",
   "titulo": "Ayudas para difundir, fomentar e investigar la arquitectura",
   "para": [
    "particular",
@@ -3555,7 +4042,7 @@
  },
  {
   "id": "bdns-944644",
-  "h": "0a8f3137f6aa1b23",
+  "h": "548d2fed12f52ef5",
   "titulo": "Ayudas para exponer en la feria de climatización ISH de Fráncfort",
   "para": [
    "empresa"
@@ -3568,8 +4055,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-928057",
+  "h": "044a74e7fad1968a",
+  "titulo": "Xviii concurso de microrrelatos matemáticos de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-928057-09255938.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-878248",
-  "h": "3fcb78a0d5f5259b",
+  "h": "11731b0918078b8b",
   "titulo": "Subvenciones para la inversión digital de los comercios de Irun.market",
   "para": [
    "autonomo",
@@ -3585,7 +4085,7 @@
  },
  {
   "id": "ue-cs-secure-call-2-secure-second-open-call-for-proposals",
-  "h": "d8b63405672a81e7",
+  "h": "40f30ee89b942494",
   "titulo": "Ayudas Secure para que las pymes cumplan la ley europea de ciberresiliencia",
   "para": [
    "autonomo",
@@ -3597,7 +4097,7 @@
  },
  {
   "id": "ara-subvenciones-participacion-actividades-deporte-escolar-2026",
-  "h": "a70ecff89a353efc",
+  "h": "352ee388a366a7a7",
   "titulo": "Subvenciones a entidades por participar en el deporte escolar",
   "para": [
    "asociacion",
@@ -3612,7 +4112,7 @@
  },
  {
   "id": "bdns-945358",
-  "h": "5ace453fbe2daf0c",
+  "h": "f4e9007267268676",
   "titulo": "Subvenciones para organizar actividades culturales",
   "para": [
    "asociacion",
@@ -3626,7 +4126,7 @@
  },
  {
   "id": "bdns-944669",
-  "h": "538b4c611c3b3791",
+  "h": "24621fc1facf0270",
   "titulo": "Ayudas para exponer en la feria de fitness FIBO de Colonia",
   "para": [
    "empresa"
@@ -3640,7 +4140,7 @@
  },
  {
   "id": "bdns-941572",
-  "h": "2f5369306568118c",
+  "h": "a8cd39a9bad1123c",
   "titulo": "Ayudas para contratar de forma indefinida a personas desempleadas",
   "para": [
    "autonomo",
@@ -3653,8 +4153,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-941499",
+  "h": "e5a6b21537193d3b",
+  "titulo": "Bases y convocatoria de premio antón losada diéguez-edición xlii",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941499-f407d2d3.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-926253",
-  "h": "45900193cd83bbe0",
+  "h": "2932687bbeaf54da",
   "titulo": "Bonos Leioa Indartu para comprar en el comercio local",
   "para": [
    "particular",
@@ -3670,7 +4184,7 @@
  },
  {
   "id": "bdns-924812",
-  "h": "7ae48e5622f6dcb5",
+  "h": "696dd0dd92dc1da9",
   "titulo": "Subvenciones para obras de accesibilidad en zonas comunes de edificios de viviendas",
   "para": [
    "particular",
@@ -3685,8 +4199,19 @@
   "revisar": false
  },
  {
+  "id": "bdns-945234",
+  "h": "1156ad760ecba271",
+  "titulo": "Decret 168/, de 20 d'octubre, del Consell, pel qual s'aproven les bases reguladores i el procediment de concessió directa d'ajudes urgents als",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-945234-3c85021b.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-940194",
-  "h": "1a66c644df7b4a8d",
+  "h": "89ee0f7bec139e8f",
   "titulo": "Becas Ribera de investigación en tándem sobre memoria y frontera",
   "para": [
    "particular"
@@ -3700,7 +4225,7 @@
  },
  {
   "id": "ue-crea-media-2027-devvgim",
-  "h": "f54b604aade3006d",
+  "h": "59c37d2ebd9ec372",
   "titulo": "Ayudas para desarrollar videojuegos y contenido inmersivo",
   "para": [
    "empresa"
@@ -3711,7 +4236,7 @@
  },
  {
   "id": "ue-cs-codesupply-open-call-2027-01y",
-  "h": "9fb0eead7cae9b41",
+  "h": "7f5702262367cd6b",
   "titulo": "Ayudas CodeSupply para software libre sobre seguridad de paquetes de software",
   "para": [
    "particular",
@@ -3726,7 +4251,7 @@
  },
  {
   "id": "bdns-944551",
-  "h": "fd7576f8d30f8582",
+  "h": "e4751c7b9c743564",
   "titulo": "Ayudas para exponer en la feria de tecnología sanitaria WHX Miami",
   "para": [
    "empresa"
@@ -3739,8 +4264,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-945133",
+  "h": "4d60205bc9445357",
+  "titulo": "Concurso del cartel anunciador de las Fiestas Mayores",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-945133-00f96630.txt",
+  "revisar": false
+ },
+ {
   "id": "ue-cs-grail-open-call-genesis-1st-open-call",
-  "h": "44b779359662d577",
+  "h": "c61d8adba0867e0c",
   "titulo": "Ayudas Grail para crear datos para la inteligencia artificial de robots industriales",
   "para": [
    "empresa",
@@ -3752,7 +4290,7 @@
  },
  {
   "id": "bdns-938420",
-  "h": "5b6bffe773f5ca82",
+  "h": "fdbe9169d287b8b1",
   "titulo": "Ayudas para participar en la feria Global Industrie de Lyon",
   "para": [
    "empresa"
@@ -3765,8 +4303,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-939355",
+  "h": "d8aade6c86383761",
+  "titulo": "Aprobación de bases xxvii festival de cine de sant joan d’alacant. convocatoria anticipada",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-939355-de8ab964.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-941791",
-  "h": "76f59d8b2a046047",
+  "h": "6694ff79dbfad35f",
   "titulo": "Premio Nacional de Estadística a la trayectoria científica",
   "para": [
    "ayuntamiento",
@@ -3782,7 +4334,7 @@
  },
  {
   "id": "bdns-939915",
-  "h": "c18b9bf2d41cb1ff",
+  "h": "5c21e5c58ea55724",
   "titulo": "Subvenciones para rehabilitar edificios de viviendas",
   "para": [
    "particular"
@@ -3795,7 +4347,7 @@
  },
  {
   "id": "bdns-938404",
-  "h": "cbd13c3af796a1f4",
+  "h": "4e4b17688118f247",
   "titulo": "Ayudas para participar en la feria Fastener Fair de Stuttgart",
   "para": [
    "empresa"
@@ -3809,7 +4361,7 @@
  },
  {
   "id": "bdns-924199",
-  "h": "20cb1782c2d87f31",
+  "h": "b5a0a1e198becd2d",
   "titulo": "Ayudas para contratar a personas desempleadas",
   "para": [
    "autonomo",
@@ -3824,7 +4376,7 @@
  },
  {
   "id": "bdns-945119",
-  "h": "6ca2869be8f943b9",
+  "h": "dd6c40932ca859e7",
   "titulo": "Becas para la matrícula de la formación de técnicos deportivos",
   "para": [
    "particular"
@@ -3839,7 +4391,7 @@
  },
  {
   "id": "bdns-938391",
-  "h": "6fbecf53388e8aef",
+  "h": "32157934dec27747",
   "titulo": "Ayudas para participar en la feria CIMT de Pekín",
   "para": [
    "empresa"
@@ -3853,7 +4405,7 @@
  },
  {
   "id": "bdns-936041",
-  "h": "163f61d1fb793556",
+  "h": "7dd4eb3a0aa02b9c",
   "titulo": "Concurso de relatos Txiki Baskardo para estudiantes de primero de ESO",
   "para": [
    "particular"
@@ -3866,7 +4418,7 @@
  },
  {
   "id": "bdns-936011",
-  "h": "4234462b7363de16",
+  "h": "2f045b027ac7c3e8",
   "titulo": "Concurso de novela corta Ramiro Pinilla",
   "para": [
    "particular"
@@ -3878,8 +4430,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-941642",
+  "h": "7ad2ac31d77e7740",
+  "titulo": "II Residencia de creación teatral de la Universidad de Alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-941642-0298a7b8.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-925030",
-  "h": "1a0782ffc40e1df6",
+  "h": "5dfd1c5899ed804a",
   "titulo": "Premios del concurso escolar Consumópolis",
   "para": [
    "particular"
@@ -3894,7 +4459,7 @@
  },
  {
   "id": "ue-cs-digiwind-ntnu-open-call-2-spring-autumn-2027",
-  "h": "bf06a2a8710aead0",
+  "h": "1460d4fc72cc9f9c",
   "titulo": "Becas DigiWind para estudiar un semestre de máster en Noruega",
   "para": [
    "particular"
@@ -3905,7 +4470,7 @@
  },
  {
   "id": "extra-fund-lacaixa-inphinit-retaining-2027",
-  "h": "85515348bce80b71",
+  "h": "cdc006d740564482",
   "titulo": "Becas INPhINIT Retaining para hacer el doctorado en España o Portugal",
   "para": [
    "particular"
@@ -3918,7 +4483,7 @@
  },
  {
   "id": "ue-erc-2027-poc",
-  "h": "cc3b2e545e5ea2f6",
+  "h": "782d3545ce8b887f",
   "titulo": "Ayudas ERC Proof of Concept para llevar la investigación al mercado",
   "para": [
    "particular"
@@ -3928,8 +4493,37 @@
   "revisar": false
  },
  {
+  "id": "bdns-945346",
+  "h": "ef902a6a703f51fe",
+  "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-942276",
+  "h": "bdf569547e643175",
+  "titulo": "Movilidad Global de la Universidad de Alicante y Becas Santander de Movilidad Internacional No Erasmus",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-942276-f994c5bf.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-945164",
-  "h": "31dd4d188ac5d169",
+  "h": "3d6e28824b10a6bb",
   "titulo": "Ayudas para distribuir en cines películas europeas e iberoamericanas",
   "para": [
    "empresa"
@@ -3942,7 +4536,7 @@
  },
  {
   "id": "bdns-944671",
-  "h": "1f9efc7d9d8b89a3",
+  "h": "ebd6513431e08ec2",
   "titulo": "Ayudas para producir largometrajes de especial valor cultural",
   "para": [
    "empresa"
@@ -3955,7 +4549,7 @@
  },
  {
   "id": "bdns-938586",
-  "h": "eb0d4d444a3365c0",
+  "h": "e5d90651ad10aebe",
   "titulo": "Ayudas para participar en la feria del juguete Toys Milano",
   "para": [
    "empresa"
@@ -3969,7 +4563,7 @@
  },
  {
   "id": "ara-ayudas-seguros-ganaderos-2026",
-  "h": "0a0bd325501ebc27",
+  "h": "73bd95bb28fe370e",
   "titulo": "Ayudas para contratar seguros ganaderos",
   "para": [
    "autonomo",
@@ -3982,8 +4576,36 @@
   "revisar": false
  },
  {
+  "id": "bdns-934392",
+  "h": "eaed15fdf20b07e1",
+  "titulo": "Resolución de la Rectora por la que se pública la convocatoria de Ayudas para el alumnado participante en el Programa Capacita2 de promoción",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-934392-459978ad.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-934121",
+  "h": "92657e3702385ef5",
+  "titulo": "Resolución de la Sra: rectora de la Universidad de Sevilla",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-934121-1bdd2682.txt",
+  "revisar": false
+ },
+ {
   "id": "botha-2026-116-02824-c-pdf",
-  "h": "e7d42d3880d7001d",
+  "h": "f5d2b273c3ce0b99",
   "titulo": "Ayudas para pagar la matrícula de cursos de euskera",
   "para": [
    "particular"
@@ -3996,7 +4618,7 @@
  },
  {
   "id": "botha-2026-118-02861-c-pdf",
-  "h": "b7ad60a3691cd4db",
+  "h": "ebbfb735487849d9",
   "titulo": "Ayudas para pagar la matrícula de cursos de euskera",
   "para": [
    "particular"
@@ -4009,7 +4631,7 @@
  },
  {
   "id": "bdns-941955",
-  "h": "9b5ad47f391afe88",
+  "h": "3f3fbb5f65f0c705",
   "titulo": "Ayudas para la producción de cortometrajes ya terminados",
   "para": [
    "empresa"
@@ -4021,8 +4643,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-939918",
+  "h": "92d228359c55c560",
+  "titulo": "Resolución de la Dirección General de Casa África por la que se convoca, mediante tramitación anticipada",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-939918-a3c71837.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-938422",
-  "h": "1962000813f7365f",
+  "h": "bbe5170fa565c6a0",
   "titulo": "Ayudas para participar en la feria Tecma de Ciudad de México",
   "para": [
    "empresa"
@@ -4036,7 +4671,7 @@
  },
  {
   "id": "bdns-944631",
-  "h": "af089a5b76a7f812",
+  "h": "9c2ea6082f8f229c",
   "titulo": "Ayudas para exponer en las ferias de energía Intersolar y Power2Drive",
   "para": [
    "empresa"
@@ -4049,8 +4684,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-931220",
+  "h": "362792e429781f2a",
+  "titulo": "Resolución del director general de Casa África por la que se convoca, mediante tramitación anticipada",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-931220-3e3f9476.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-923844",
-  "h": "050139e13eafae1a",
+  "h": "3ef5df13ea79d8b3",
   "titulo": "Ayudas para contratar a personas formadas en sectores emergentes",
   "para": [
    "empresa",
@@ -4063,8 +4711,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-945271",
+  "h": "ec0acb6014e10966",
+  "titulo": "Programa propio -: ayuda adicional para la matrícula de máster oficial",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945271-2052de64.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-934857",
-  "h": "2e0b9354402b6ea6",
+  "h": "1a53b5cd3fdae43f",
   "titulo": "Ayudas para asegurar explotaciones de acuicultura continental",
   "para": [
    "autonomo",
@@ -4078,7 +4740,7 @@
  },
  {
   "id": "bdns-934800",
-  "h": "393741688f9883dd",
+  "h": "25330f6b032116fd",
   "titulo": "Ayudas para asegurar explotaciones de acuicultura marina",
   "para": [
    "autonomo",
@@ -4091,8 +4753,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-930633",
+  "h": "5676934e96a3bf09",
+  "titulo": "Ayudas económicas de emergencia de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-930633-6663b1cd.txt",
+  "revisar": false
+ },
+ {
   "id": "extra-msca-citizens-2027",
-  "h": "19c9f776c2a52040",
+  "h": "754cc893e62cf38c",
   "titulo": "Ayudas para organizar la Noche Europea de los Investigadores",
   "para": [
    "empresa",
@@ -4108,7 +4783,7 @@
  },
  {
   "id": "bdns-945330",
-  "h": "475fd1dfb438585e",
+  "h": "fdf2c4312fa7b589",
   "titulo": "Subvenciones para estudiar euskera en euskaltegis",
   "para": [
    "particular"
@@ -4122,7 +4797,7 @@
  },
  {
   "id": "bdns-911829",
-  "h": "7044e6846f123941",
+  "h": "bb71dcb8515cd564",
   "titulo": "Ayudas para el transporte escolar a programas educativos municipales",
   "para": [
    "ayuntamiento",
@@ -4139,7 +4814,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetica-en-la-industria",
-  "h": "cfa59e4382931670",
+  "h": "3b018e3359150ae8",
   "titulo": "Ayudas para mejorar la eficiencia energética en la industria",
   "para": [
    "empresa"
@@ -4153,7 +4828,7 @@
  },
  {
   "id": "bdns-938587",
-  "h": "bdd7a1c78b9680ab",
+  "h": "a25c6eebdd62ecdd",
   "titulo": "Ayudas para exponer en la feria Kind + Jugend de puericultura",
   "para": [
    "empresa"
@@ -4167,7 +4842,7 @@
  },
  {
   "id": "bdns-942978",
-  "h": "377989b5736f69f3",
+  "h": "58420abba1f9169d",
   "titulo": "Subvenciones para organizar actividades en las fiestas del pueblo",
   "para": [
    "particular",
@@ -4181,7 +4856,7 @@
  },
  {
   "id": "bdns-938401",
-  "h": "6c45603141b60d9f",
+  "h": "d962376339962465",
   "titulo": "Ayudas para exponer en la feria Fabtech de fabricación metálica",
   "para": [
    "empresa"
@@ -4195,7 +4870,7 @@
  },
  {
   "id": "bdns-938394",
-  "h": "2fe770167274ca99",
+  "h": "872353603d852dcd",
   "titulo": "Ayudas para exponer en la feria EMO de tecnología de producción",
   "para": [
    "empresa"
@@ -4209,7 +4884,7 @@
  },
  {
   "id": "bdns-938414",
-  "h": "00386ebfe26b3a6a",
+  "h": "e9c4dd26cdcda23d",
   "titulo": "Ayudas para exponer en la feria Formnext de impresión 3D",
   "para": [
    "empresa"
@@ -4223,7 +4898,7 @@
  },
  {
   "id": "extra-msca-pf-2027",
-  "h": "e52585d2f8151936",
+  "h": "55063774fc987216",
   "titulo": "Becas Marie Skłodowska-Curie para investigadores posdoctorales",
   "para": [
    "particular"
@@ -4236,19 +4911,8 @@
   "revisar": false
  },
  {
-  "id": "ue-horizon-widera-2027-03-widening-01",
-  "h": "a655c1a0ff8ea9f5",
-  "titulo": "Becas ERA Fellowships para investigar en países europeos que refuerzan su ciencia",
-  "para": [
-   "particular"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/ue-horizon-widera-2027-03-widening-01-a38cdad2.txt",
-  "revisar": false
- },
- {
   "id": "eus-ayuda-subvencion-2026-morrokotudak-c-weblan00-content-es",
-  "h": "82d8398e59146e2e",
+  "h": "4f0d55fe28c3547b",
   "titulo": "Ayudas Morrokotudak para contratar en profesiones masculinizadas o feminizadas",
   "para": [
    "empresa",
@@ -4264,7 +4928,7 @@
  },
  {
   "id": "bdns-940347",
-  "h": "426bad1e5d75cd15",
+  "h": "afaa9ca64faf4a23",
   "titulo": "Ayudas para actividades de ocio, cultura y deporte de menores",
   "para": [
    "particular"
@@ -4280,7 +4944,7 @@
  },
  {
   "id": "bdns-921473",
-  "h": "bc716ebe3efb98b2",
+  "h": "a220fb47bfe48d5d",
   "titulo": "Concurso de fotografía para el calendario municipal",
   "para": [
    "particular"
@@ -4293,7 +4957,7 @@
  },
  {
   "id": "bdns-938389",
-  "h": "08c68a249407b03b",
+  "h": "f6ae69487594f08e",
   "titulo": "Ayudas para exponer en la feria Blech Expo de chapa metálica",
   "para": [
    "empresa"
@@ -4307,7 +4971,7 @@
  },
  {
   "id": "bdns-929319",
-  "h": "9a9831346dad9a33",
+  "h": "e7d1caeb89296e23",
   "titulo": "Becas para trabajos de fin de grado, máster o FP sobre Tolosaldea",
   "para": [
    "particular"
@@ -4321,7 +4985,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan00-content-es",
-  "h": "1d5b5b86b37c7040",
+  "h": "c428411d0e3091f0",
   "titulo": "Subvenciones para contratar a participantes de proyectos integrales de empleo",
   "para": [
    "autonomo",
@@ -4335,7 +4999,7 @@
  },
  {
   "id": "bdns-940330",
-  "h": "f17ae6ad72d27d85",
+  "h": "3c239137f6333472",
   "titulo": "Ayudas para aprender euskera en euskaltegis",
   "para": [
    "particular"
@@ -4349,7 +5013,7 @@
  },
  {
   "id": "bdns-927317",
-  "h": "2eb489b3b546c65f",
+  "h": "73ebf6728f6bea3d",
   "titulo": "Subvenciones para cursos en euskera de las universidades de verano",
   "para": [
    "particular"
@@ -4363,7 +5027,7 @@
  },
  {
   "id": "extra-eic-accelerator-2027",
-  "h": "0af3af8d1a7753f7",
+  "h": "1536da8c1eca4adb",
   "titulo": "Ayudas EIC Accelerator para startups y pymes innovadoras",
   "para": [
    "empresa",
@@ -4378,7 +5042,7 @@
  },
  {
   "id": "bob-bob-2026a219-ii-5936-",
-  "h": "445e89eaf9e09869",
+  "h": "65c019e246c0cbac",
   "titulo": "Ayudas para jóvenes en paro que usan el gimnasio del polideportivo",
   "para": [
    "particular"
@@ -4389,7 +5053,7 @@
  },
  {
   "id": "bdns-944251",
-  "h": "70764599785a26e8",
+  "h": "a331918ea770a8fb",
   "titulo": "Bases reguladoras de la convocatoria de subvenciones Auzotaxi",
   "para": [
    "particular"
@@ -4400,7 +5064,7 @@
  },
  {
   "id": "bdns-926671",
-  "h": "e6caa8eaad0703f6",
+  "h": "a4dfb18b82837a30",
   "titulo": "Ayudas a deportistas para competir en pruebas oficiales estatales e internacionales",
   "para": [
    "particular"
@@ -4414,7 +5078,7 @@
  },
  {
   "id": "bdns-942548",
-  "h": "bb16d5e4e3fc1392",
+  "h": "d1e70ce055833156",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
   "para": [
    "particular"
@@ -4425,7 +5089,7 @@
  },
  {
   "id": "bdns-944973",
-  "h": "7c6d8927dbf1e25f",
+  "h": "cd9986a2944e8dfd",
   "titulo": "Bases prestación vinculada alojamiento personas mayores",
   "para": [
    "particular"
@@ -4439,7 +5103,7 @@
  },
  {
   "id": "bdns-944630",
-  "h": "4d2b6323588d1027",
+  "h": "73a38e7de08896f2",
   "titulo": "Convocatoria para la concesion de subvenciones para el uso del servicio auzotaxi",
   "para": [
    "particular"
@@ -4450,7 +5114,7 @@
  },
  {
   "id": "bdns-910375",
-  "h": "47bf00a235d13bc2",
+  "h": "be1611d66bb5c1e7",
   "titulo": "Ayudas para rehabilitar viviendas y edificios del Casco Medieval",
   "para": [
    "particular"
@@ -4463,7 +5127,7 @@
  },
  {
   "id": "bdns-910373",
-  "h": "21c320b87994da81",
+  "h": "fa103aabb79a9de4",
   "titulo": "Ayudas para rehabilitar viviendas y edificios fuera del Casco Medieval",
   "para": [
    "particular"
@@ -4476,7 +5140,7 @@
  },
  {
   "id": "bdns-899204",
-  "h": "46a429e3e4512938",
+  "h": "a2520396bd582f92",
   "titulo": "Ayudas para alquilar lonjas vacías y abrir un negocio",
   "para": [
    "autonomo",
@@ -4491,7 +5155,7 @@
  },
  {
   "id": "bdns-878679",
-  "h": "898e3ce3ff03611c",
+  "h": "111eef520e34c3d4",
   "titulo": "Ayudas para comprar productos de apoyo para personas con dependencia o discapacidad",
   "para": [
    "particular"
@@ -4505,7 +5169,7 @@
  },
  {
   "id": "ue-cs-emergency-response-microgrants-for-ecosystem-development",
-  "h": "f6f38139c5f4a6b0",
+  "h": "6ce3de6c25533781",
   "titulo": "Ayudas para que verificadores de datos analicen crisis de desinformación",
   "para": [
    "empresa",
@@ -4517,7 +5181,7 @@
  },
  {
   "id": "ue-cs-efcsn-permanent-call-for-protection-grants",
-  "h": "83c2f1515f216e3e",
+  "h": "ee2e0caf8756d5af",
   "titulo": "Ayudas para proteger a verificadores de datos frente a acoso y amenazas",
   "para": [
    "empresa",
@@ -4529,7 +5193,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-eguzki-hotz-programa-de-ayudas-a-la-generacion-electrica-para-autoconsumo-y-la-electrificacion-de-los-consumos-termicos-mediante-energias-renovables",
-  "h": "edd26e590e6e94d4",
+  "h": "01e9301b2b95671d",
   "titulo": "Ayudas Eguzki Hotz para autoconsumo y electrificar consumos térmicos con renovables",
   "para": [
    "particular",
@@ -4547,7 +5211,7 @@
  },
  {
   "id": "bdns-941154",
-  "h": "96eaf8c4535a7561",
+  "h": "ad8ef222a8a53ec4",
   "titulo": "España crece-ICO AGRI crecimiento y expansión (MRR) (exenciones por categorías agrícola)",
   "para": [
    "autonomo",
@@ -4561,7 +5225,7 @@
  },
  {
   "id": "bdns-941145",
-  "h": "921ec2e0789c106a",
+  "h": "cf10c3f38e3339c3",
   "titulo": "España crece-ICO crecimiento y expansión (MRR) (exenciones por categorías)",
   "para": [
    "autonomo",
@@ -4573,7 +5237,7 @@
  },
  {
   "id": "bdns-938087",
-  "h": "dbe5f64d9a6f58cc",
+  "h": "af5e7c862096dc83",
   "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis pesca)",
   "para": [
    "autonomo",
@@ -4587,7 +5251,7 @@
  },
  {
   "id": "bdns-938086",
-  "h": "035bf54e0ca19818",
+  "h": "0caeb8e7db8c6d7b",
   "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis agrícola)",
   "para": [
    "autonomo",
@@ -4601,7 +5265,7 @@
  },
  {
   "id": "bdns-938077",
-  "h": "54d5c3b9f8a80411",
+  "h": "fed1af49660197cb",
   "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis general)",
   "para": [
    "autonomo",
@@ -4612,8 +5276,21 @@
   "revisar": false
  },
  {
+  "id": "bdns-937684",
+  "h": "3c98844b2331c3e8",
+  "titulo": "Subvención dineraria RRSA II",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-937684-9e7c5189.txt",
+  "revisar": false
+ },
+ {
   "id": "eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjetivo-de-acceso-a-la-ocupacion-de-una-vivienda-o-alojamiento-dotacional",
-  "h": "b6a91782302a4628",
+  "h": "210ff0f4de0d56ba",
   "titulo": "Derecho a una vivienda de alquiler o a la prestación económica de vivienda",
   "para": [
    "particular"
@@ -4627,7 +5304,7 @@
  },
  {
   "id": "eus-servicios-0048214",
-  "h": "cdb717a081df3b0a",
+  "h": "cdb098cb01a3c7d4",
   "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
   "para": [
    "particular"
@@ -4641,7 +5318,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "h": "1ab2a01bdca32354",
+  "h": "e278243e1e1417a5",
   "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
   "para": [
    "particular",
@@ -4656,7 +5333,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2022-sintel-2022-weblan00-content-es",
-  "h": "977f3043b3df1d15",
+  "h": "d99400e857cc35ed",
   "titulo": "Ayudas especiales para extrabajadores desempleados de Sintel",
   "para": [
    "particular"
@@ -4670,7 +5347,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2022-ingreso-minimo-vital-imv-weblan00-content-es",
-  "h": "d1c12a470a3a65c4",
+  "h": "608c9e65f0eeb6b8",
   "titulo": "Prestación del ingreso mínimo vital",
   "para": [
    "particular"
@@ -4683,7 +5360,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es",
-  "h": "0a375b9fdacca374",
+  "h": "a2051247267e5cf3",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
   "para": [
    "autonomo",
@@ -4700,7 +5377,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es",
-  "h": "add1fe2dc7923cda",
+  "h": "212002a8252c2fcc",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
   "para": [
    "autonomo",
@@ -4717,7 +5394,7 @@
  },
  {
   "id": "eus-rehabilitacion-comunidad",
-  "h": "a1153dd413fb724a",
+  "h": "7ef91c732a2a1d52",
   "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
   "para": [
    "particular"
@@ -4733,7 +5410,7 @@
  },
  {
   "id": "eus-rehabilitacion-particular",
-  "h": "39f095b911a91902",
+  "h": "71d268e6ad7d6f70",
   "titulo": "Ayudas y préstamos para obras de rehabilitación en la propia vivienda",
   "para": [
    "particular"
@@ -4747,7 +5424,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2016-renta-de-garantia-de-ingresos-rgi-weblan00-content-es",
-  "h": "383103f0fc2bc9d5",
+  "h": "59b49b8a366e7519",
   "titulo": "Prestación de la renta de garantía de ingresos",
   "para": [
    "particular"
@@ -4760,7 +5437,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-las-victimas-reconocidas-de-vulneraciones-de-derechos-humanos-decreto-107-2012-y-ley-12-2016",
-  "h": "6acd16b6a06000df",
+  "h": "f30656a38b775ecf",
   "titulo": "Ayuda psicológica y sanitaria para víctimas de vulneraciones de derechos humanos",
   "para": [
    "particular"
@@ -4773,7 +5450,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-cuots-2026-weblan00-content-es",
-  "h": "ad1316826a80335c",
+  "h": "cda83130142ddc22",
   "titulo": "Subvenciones para pagar cuotas a la Seguridad Social al capitalizar el paro",
   "para": [
    "autonomo",
@@ -4784,22 +5461,8 @@
   "revisar": false
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "3d62581063f60454",
-  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
-  "para": [
-   "particular",
-   "asociacion"
-  ],
-  "temas": [
-   "vivienda"
-  ],
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "revisar": false
- },
- {
   "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
-  "h": "0c39a7ff487e93bd",
+  "h": "a79c4fd70a93010f",
   "titulo": "Ayudas para inquilinos que buscan vivienda de alquiler en zonas rurales",
   "para": [
    "particular"
@@ -4812,7 +5475,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus",
-  "h": "0dc0993c990ffed7",
+  "h": "581b1bb453c97e1d",
   "titulo": "Ayudas Alokaplus para propietarios que alquilan en zonas tensionadas",
   "para": [
    "particular"
@@ -4825,7 +5488,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-260417i3floatpartzuergoa",
-  "h": "6cc5bef52a7dc362",
+  "h": "1c606364f28e3747",
   "titulo": "Ayudas I3FLOAT para pymes que innovan en eólica marina flotante",
   "para": [
    "empresa"
@@ -4840,7 +5503,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
-  "h": "57b49e82723363c4",
+  "h": "0fd01a539d6e8f64",
   "titulo": "Ayudas Lehiatu Inversión para la industria alimentaria y forestal",
   "para": [
    "empresa"
@@ -4855,7 +5518,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
-  "h": "ea6de95649620519",
+  "h": "c422c0506fd08407",
   "titulo": "Ayudas Hazitek para proyectos empresariales de I+D+i",
   "para": [
    "empresa"
@@ -4868,7 +5531,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
-  "h": "553797762e0fbb3f",
+  "h": "7fb8e9b06a7cd780",
   "titulo": "Ayudas mensuales para familias con hijas o hijos",
   "para": [
    "particular"
@@ -4881,7 +5544,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-conciliacion-familiar-laboral-contratacion-personas-trabajadoras-cuidado-hijos-2026",
-  "h": "92ac4ea20159580a",
+  "h": "aa0b98d7eecaa2f7",
   "titulo": "Ayudas para contratar a personas que cuiden de hijos menores de 14 años",
   "para": [
    "particular"
@@ -4895,7 +5558,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-familiares-dependencia-gravedad-sanitaria-2026",
-  "h": "d99daa620856f916",
+  "h": "472b9905461abf17",
   "titulo": "Ayudas por excedencia o reducción de jornada para cuidar a un familiar",
   "para": [
    "particular"
@@ -4908,7 +5571,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-conciliacion-familiar",
-  "h": "55346cca39ff5c78",
+  "h": "5a2fc0eb93a67898",
   "titulo": "Ayudas por excedencia o reducción de jornada para cuidar a hijas o hijos",
   "para": [
    "particular"
@@ -4921,7 +5584,7 @@
  },
  {
   "id": "ara-ayudas-pac-del-sigc-pagos-directos-y-desarrollo-rural",
-  "h": "955817a10de61d4b",
+  "h": "de1bbc9375876de6",
   "titulo": "Ayudas de la PAC de pagos directos para agricultores y ganaderos",
   "para": [
    "autonomo",
@@ -4935,7 +5598,7 @@
  },
  {
   "id": "ara-ayudas-zonas-limitaciones-naturales-o-especificas",
-  "h": "d2ec903ccdcd8739",
+  "h": "bb07ebd45823987e",
   "titulo": "Ayudas a explotaciones agrarias en zonas de montaña o con limitaciones naturales",
   "para": [
    "autonomo",
@@ -4949,7 +5612,7 @@
  },
  {
   "id": "ara-ayudas-adopcion-compromisos-medioambientales",
-  "h": "54d262e7e2b8ec17",
+  "h": "619df2380a09f411",
   "titulo": "Ayudas por compromisos medioambientales en la agricultura",
   "para": [
    "autonomo",
@@ -4963,7 +5626,7 @@
  },
  {
   "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
-  "h": "198ae78c84449794",
+  "h": "6e57c3a56fd2c777",
   "titulo": "Ayudas para pagar la matrícula de euskera en euskaltegis",
   "para": [
    "particular"
@@ -4977,7 +5640,7 @@
  },
  {
   "id": "ara-alava-innova-digitaliza-empresas-2026",
-  "h": "83be93931b4118aa",
+  "h": "8dad7ead20d855de",
   "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
   "para": [
    "autonomo",
@@ -4992,7 +5655,7 @@
  },
  {
   "id": "ara-ayudas-inversiones-explotaciones-agrarias-2026",
-  "h": "fa33624875651724",
+  "h": "0540d2fd360233aa",
   "titulo": "Ayudas para invertir en explotaciones agrarias",
   "para": [
    "autonomo",
@@ -5006,7 +5669,7 @@
  },
  {
   "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
-  "h": "6982ce3d1eba0fac",
+  "h": "c6c1b6d661f05e18",
   "titulo": "Becas Fuentes Documentales para investigar en el archivo foral",
   "para": [
    "particular"
@@ -5021,7 +5684,7 @@
  },
  {
   "id": "ara-ayuda-cosecha-en-verde-2026",
-  "h": "a194af682a3c9a55",
+  "h": "13f0c28d35722816",
   "titulo": "Ayudas para la cosecha en verde en viñedos",
   "para": [
    "autonomo",
@@ -5035,7 +5698,7 @@
  },
  {
   "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
-  "h": "c2dcb7b03c73535b",
+  "h": "7abf706d98ac2242",
   "titulo": "Ayudas para combatir la polilla del racimo en el viñedo con confusión sexual",
   "para": [
    "autonomo",
@@ -5049,7 +5712,7 @@
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-para-pymes-y-autonomo",
-  "h": "f5781ecc01dbb6e2",
+  "h": "f1a987941dbf920e",
   "titulo": "Ayudas para inversiones turísticas de pymes y autónomos",
   "para": [
    "autonomo",
@@ -5063,7 +5726,7 @@
  },
  {
   "id": "ara-ayudas-turismo-actividad-pymes-2026",
-  "h": "effa2db57f073037",
+  "h": "816eb1006ded3cf6",
   "titulo": "Ayudas para la promoción turística de pymes y autónomos",
   "para": [
    "autonomo",
@@ -5077,7 +5740,7 @@
  },
  {
   "id": "ara-subvenciones-estudiantes-de-bachillerato-ciclos-formativos-d",
-  "h": "6ebe06aeb5df4b2f",
+  "h": "0d0ee9dae0402db8",
   "titulo": "Subvenciones para el transporte de estudiantes de bachillerato y formación profesional",
   "para": [
    "particular"
@@ -5091,7 +5754,7 @@
  },
  {
   "id": "ara-subvenciones-espacios-culturales-independientes-que-apoyen-c",
-  "h": "20c9a93b10b833f1",
+  "h": "de7ec6af073e40fd",
   "titulo": "Subvenciones a espacios culturales independientes de creación artística",
   "para": [
    "autonomo",
@@ -5107,7 +5770,7 @@
  },
  {
   "id": "ara-ap-1-peaje-social",
-  "h": "585538d61d706874",
+  "h": "84e15f88cf9e3d5d",
   "titulo": "Ayudas para pagar el peaje de la AP-1 a residentes en Álava",
   "para": [
    "particular"
@@ -5118,7 +5781,7 @@
  },
  {
   "id": "ara-apoyo-a-jovenes-informadores-en-centros-educativos-alaveses-f62501",
-  "h": "a600ecd007f65b25",
+  "h": "6efd5b9d2707acc0",
   "titulo": "Ayudas para la red de jóvenes informadores en institutos",
   "para": [
    "ayuntamiento",
@@ -5135,7 +5798,7 @@
  },
  {
   "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
-  "h": "5216936e0780b6ed",
+  "h": "45d43a46b6207181",
   "titulo": "Ayudas para pagar el gasóleo de las explotaciones agrarias",
   "para": [
    "autonomo",
@@ -5149,7 +5812,7 @@
  },
  {
   "id": "ara-01112003",
-  "h": "37aef28557f8b11e",
+  "h": "a52617d2b901a8da",
   "titulo": "Ayudas para contratar seguros agrarios de viñedo",
   "para": [
    "autonomo",
@@ -5165,7 +5828,7 @@
  },
  {
   "id": "bdns-945340",
-  "h": "a112c66b06dc2b8f",
+  "h": "be1c5d28042c4c4f",
   "titulo": "Subvenciones para promover la lectura y las letras españolas",
   "para": [
    "asociacion",
@@ -5181,7 +5844,7 @@
  },
  {
   "id": "bdns-945337",
-  "h": "45792587aa89ee85",
+  "h": "8a0dd144f1f12e86",
   "titulo": "Decreto 1044-26, de 9 de noviembre y Decreto 1087-26, de 19 de noviembre",
   "para": [
    "particular"
@@ -5194,7 +5857,7 @@
  },
  {
   "id": "bdns-945307",
-  "h": "f550c7850ec2c436",
+  "h": "ca2819783445945d",
   "titulo": "Decreto 1043-26, de 9 de noviembre, y decreto 1086-26, de 19 de noviembre",
   "para": [
    "particular"
@@ -5207,7 +5870,7 @@
  },
  {
   "id": "bdns-945088",
-  "h": "192e85d236da1cdb",
+  "h": "d93b2c24dccfde2f",
   "titulo": "Decreto Alcaldía 1045-26, de 9 de nov y 1090-26 de 19 nov convocatoria subvenciones para la rehabilitación de fachadas",
   "para": [
    "particular"
@@ -5220,7 +5883,7 @@
  },
  {
   "id": "bdns-945007",
-  "h": "ed0581b80d04231b",
+  "h": "d9f3c57fa6f10b2d",
   "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
   "para": [
    "autonomo",
@@ -5234,8 +5897,38 @@
   "revisar": false
  },
  {
+  "id": "bdns-944950",
+  "h": "5fbc4f7cff12147b",
+  "titulo": "Ayudas de emergencia social a estudiantes empadronados en el municipio de Tías",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-944950-2adbacf4.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944945",
+  "h": "00a74828aec2feca",
+  "titulo": "III edición de la convocatoria de ayudas de la Cátedra de Materiales Avanzados para la Industria de Semiconductores y Circuitos Integrados",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios",
+   "emprendimiento",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-944945-626be739.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-944928",
-  "h": "36a8b55560337176",
+  "h": "74881828a8f0fe92",
   "titulo": "Subvenciones a deportistas de alto nivel en disciplinas individuales",
   "para": [
    "particular"
@@ -5248,7 +5941,7 @@
  },
  {
   "id": "bdns-944809",
-  "h": "217eb8fe40181aab",
+  "h": "5e98bb5f3e88e784",
   "titulo": "Ayudas para llevar películas españolas a festivales internacionales",
   "para": [
    "empresa"
@@ -5260,8 +5953,19 @@
   "revisar": false
  },
  {
+  "id": "bdns-944435",
+  "h": "c507155816dabe0d",
+  "titulo": "Programa de ayudas “cheque-BEBE”",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-944435-ca10d575.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-943626",
-  "h": "d255ff5e644ed5a3",
+  "h": "aaaafd27dcad17ab",
   "titulo": "Subvenciones para pagar la matrícula de cursos de euskera",
   "para": [
    "particular"
@@ -5273,8 +5977,20 @@
   "revisar": false
  },
  {
+  "id": "bdns-943276",
+  "h": "6e203022eec654cf",
+  "titulo": "Subvención asociaciones",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-943276-0f1932ce.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-942787",
-  "h": "c701eb3cd43103f9",
+  "h": "934edde4b14bf9b6",
   "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
   "para": [
    "particular",
@@ -5288,7 +6004,7 @@
  },
  {
   "id": "bdns-942070",
-  "h": "915cc3d8dc9a7b8d",
+  "h": "cbce83423b4d0835",
   "titulo": "Ayudas económicas para familias numerosas",
   "para": [
    "particular"
@@ -5302,7 +6018,7 @@
  },
  {
   "id": "bdns-942048",
-  "h": "2069e78935f21189",
+  "h": "0ed05ac90f31daaf",
   "titulo": "Ayudas para pagar el agua y el seguro de la vivienda",
   "para": [
    "particular"
@@ -5315,7 +6031,7 @@
  },
  {
   "id": "bdns-941367",
-  "h": "0bb69e1dbe4df108",
+  "h": "7d4ed3f657cd3310",
   "titulo": "Concurso de escaparates navideños para comercios y hostelería",
   "para": [
    "autonomo",
@@ -5330,7 +6046,7 @@
  },
  {
   "id": "bdns-941144",
-  "h": "476dbdfbf8316f7e",
+  "h": "6479574896f1a9fd",
   "titulo": "Ayudas para pagar las tasas de agua y basuras a inquilinos",
   "para": [
    "particular"
@@ -5344,7 +6060,7 @@
  },
  {
   "id": "bdns-940546",
-  "h": "f16d4cdc21a4a2bf",
+  "h": "cac2a8a663722e66",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
   "para": [
    "autonomo",
@@ -5358,7 +6074,7 @@
  },
  {
   "id": "bdns-940355",
-  "h": "a15baba1c77a4b32",
+  "h": "9616a7e56cf16124",
   "titulo": "Subvenciones para documentales sobre la memoria histórica y el patrimonio",
   "para": [
    "autonomo",
@@ -5373,7 +6089,7 @@
  },
  {
   "id": "bdns-940185",
-  "h": "874e7544659d2413",
+  "h": "6165d560ed3f3056",
   "titulo": "Ayudas a deportistas para viajes y dietas en competiciones fuera de Euskadi",
   "para": [
    "particular"
@@ -5385,8 +6101,146 @@
   "revisar": false
  },
  {
+  "id": "bdns-936117",
+  "h": "ff1e600399d9be43",
+  "titulo": "Subvenciones a Deportistas Locales",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-936117-7cfe7a1d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-936093",
+  "h": "b88e4c897ea31527",
+  "titulo": "Subvenciones a ayudas económicas a las familias de soto del real con hijos o hijas escolarizados",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "familia",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-936093-202a4a4a.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-936087",
+  "h": "39759e4cefb42efa",
+  "titulo": "Ayudas de Apoyo Escolar con clases extraescolares de lengua y matemáticas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-936087-4042cbff.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-936074",
+  "h": "a84b6f9996a255ed",
+  "titulo": "Subvenciones a Familias Numerosas de Soto del Real",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-936074-a87abe38.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-935469",
+  "h": "71903ddf01ba2b4b",
+  "titulo": "Bases concurso de postales navideñas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-935469-97e5a89d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-935453",
+  "h": "d4b86a9bfc33d144",
+  "titulo": "Bases concurso fotográfico de naturaleza moraleja vuela",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-935453-76951ffa.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-935259",
+  "h": "b9a3efa10adce04a",
+  "titulo": "Ayudas para la anualidad para la integración de las personas con discapacidad intelectual",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-935259-ed9c76cc.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-934088",
+  "h": "ea0bd0e8090cafff",
+  "titulo": "Premio Valores Humanos del Ayuntamiento de Villanubla, Edición",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-934088-a89513d8.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-934052",
+  "h": "01529b6c86a5e770",
+  "titulo": "Aprobación de la convocatoria de prestaciones económicas individualizadas en materia de servicios sociales: Ayudas para nacimiento, acogimiento",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-934052-23a3a60b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-934048",
+  "h": "ba4727be3f4c1158",
+  "titulo": "Campaña de fomento del consumo: Bono Consumo Biar 26",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-934048-755b6551.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-933705",
-  "h": "e65816caba46ea01",
+  "h": "252ddfb7504e2b86",
   "titulo": "Ayudas para aprender euskera, cursos universitarios y carné de conducir en euskera",
   "para": [
    "particular"
@@ -5399,8 +6253,36 @@
   "revisar": false
  },
  {
+  "id": "bdns-933314",
+  "h": "0a9a49374ff187a8",
+  "titulo": "II Edición \"premios A la excelencia en el estudio\"",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-933314-850f0844.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-932874",
+  "h": "b3cb10c5c4888137",
+  "titulo": "Anuncio convocatoria concesión de ayudas económicas, de carácter individual",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "familia",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-932874-a7897630.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-932843",
-  "h": "77929c6235d2f541",
+  "h": "dbbced5babc61550",
   "titulo": "Ayudas para estudiar euskera en el curso 2025-2026",
   "para": [
    "particular"
@@ -5413,8 +6295,77 @@
   "revisar": false
  },
  {
+  "id": "bdns-932555",
+  "h": "ec1794a4375f0323",
+  "titulo": "Subvenciones a deportistas destacados en villanueva del rosario",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-932555-2fda17f5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-932151",
+  "h": "7f20f2396b068dc6",
+  "titulo": "Iv ruta gastronómica - el viso del alcor",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-932151-28de64e3.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-930748",
+  "h": "0ff35c2687c80242",
+  "titulo": "Bases para la concesión de subvenciones a aquellas actividades",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-930748-b8da1af5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-930566",
+  "h": "4d7eb0a2cefdba0f",
+  "titulo": "Decreto de la Sra: vpdta 1ª y Diputada de Economía, Comunicación y Ciclo Hídrico nº -4158 de fecha 17 de septiembre",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/bdns-930566-9779c59a.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-930402",
+  "h": "61e8b90b43d941b7",
+  "titulo": "Decreto de la Sra: vpdta 1ª y Diputada de Economía, Comunicación y Ciclo Hídrico nº -4159 de fecha 17-09-",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/bdns-930402-a57917b6.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-930194",
-  "h": "de03083aebde13eb",
+  "h": "dc243475415d7e96",
   "titulo": "Subvenciones para aprender euskera",
   "para": [
    "particular"
@@ -5426,8 +6377,19 @@
   "revisar": false
  },
  {
+  "id": "bdns-929151",
+  "h": "b3c294ecebff0d26",
+  "titulo": "XXV Premi de Poesia Vicent Andrés Estellés",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-929151-60980f88.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-929034",
-  "h": "c53fbb44960125de",
+  "h": "adcdaf4e58955817",
   "titulo": "Ayudas individuales para la inclusión social de personas con discapacidad",
   "para": [
    "particular"
@@ -5440,7 +6402,7 @@
  },
  {
   "id": "bdns-920446",
-  "h": "f57ee21d388dea47",
+  "h": "d20d7b78f479758c",
   "titulo": "Concurso de cocina Sukalki",
   "para": [
    "particular",
@@ -5454,7 +6416,7 @@
  },
  {
   "id": "bdns-920445",
-  "h": "5b54531ff2313db0",
+  "h": "1efbf506c1d2f9c8",
   "titulo": "Concurso de pintura al aire libre",
   "para": [
    "particular"
@@ -5467,7 +6429,7 @@
  },
  {
   "id": "bdns-920423",
-  "h": "ee4294afb9e8e20f",
+  "h": "6d93bd0a938e8cd7",
   "titulo": "Ayudas para cursos de euskera y rótulos y webs en euskera",
   "para": [
    "particular",
@@ -5481,7 +6443,7 @@
  },
  {
   "id": "bdns-913719",
-  "h": "48e22e4614980654",
+  "h": "772a6ecf53caaf0f",
   "titulo": "Ayudas de emergencia social para gastos de vivienda y necesidades básicas",
   "para": [
    "particular"
@@ -5494,7 +6456,7 @@
  },
  {
   "id": "bdns-897779",
-  "h": "fa84ed45acec3564",
+  "h": "679bc0d1e88ca667",
   "titulo": "Bonos de descuento para comprar en el comercio y la hostelería locales",
   "para": [
    "particular",
@@ -5510,7 +6472,7 @@
  },
  {
   "id": "bdns-895045",
-  "h": "62cee0ea31385dbd",
+  "h": "f4b71d0b9f1d7d3e",
   "titulo": "Ayudas municipales para personas y familias en situación de necesidad",
   "para": [
    "particular"
@@ -5523,7 +6485,7 @@
  },
  {
   "id": "bdns-880363",
-  "h": "9466d2bb7edeff9c",
+  "h": "aed8baa6e5837c4d",
   "titulo": "Subvenciones para rehabilitar edificios y viviendas en barrios de Bilbao",
   "para": [
    "particular",
@@ -5538,7 +6500,7 @@
  },
  {
   "id": "bdns-878070",
-  "h": "34be2b8a744e6825",
+  "h": "eb5fdbe67d3f940d",
   "titulo": "Subvenciones para usar el taxi Auzunea entre los barrios y el centro",
   "para": [
    "particular"
@@ -5549,7 +6511,7 @@
  },
  {
   "id": "bdns-875077",
-  "h": "c296341f2a44e997",
+  "h": "13d9349a272654ac",
   "titulo": "Ayudas para usar el servicio de taxi Lagun",
   "para": [
    "particular"
@@ -5562,7 +6524,7 @@
  },
  {
   "id": "bog-c2607316-htm",
-  "h": "5377f180fa7fe747",
+  "h": "44f2e9990156463d",
   "titulo": "Ayudas para el transporte a tratamientos de adicciones",
   "para": [
    "particular"
@@ -5573,7 +6535,7 @@
  },
  {
   "id": "bog-c2607317-htm",
-  "h": "580c2d24b1bc54df",
+  "h": "ebcaafb24dc5b0a8",
   "titulo": "Ayudas para el transporte de personas con discapacidad o dependencia",
   "para": [
    "particular"
@@ -5587,7 +6549,7 @@
  },
  {
   "id": "bog-c2606714-htm",
-  "h": "b5e4660e8b3d34a2",
+  "h": "88bd4373aabeaea5",
   "titulo": "Ayudas para cursos de euskera",
   "para": [
    "particular"
@@ -5598,7 +6560,7 @@
  },
  {
   "id": "bog-c2606598-htm",
-  "h": "6c8f24d9bff186a0",
+  "h": "1300ded67c2e9826",
   "titulo": "Subvenciones para estudiar euskera",
   "para": [
    "particular"
@@ -5609,7 +6571,7 @@
  },
  {
   "id": "bog-c2606930-htm",
-  "h": "0dece8c9181cb48d",
+  "h": "87b660ccf6dc775f",
   "titulo": "Ayudas extraordinarias a explotaciones agrarias afectadas por la sequía",
   "para": [
    "autonomo",
@@ -5624,7 +6586,7 @@
  },
  {
   "id": "botha-2026-130-03200-c-pdf",
-  "h": "de9bfa994488a848",
+  "h": "797d454a41f0d375",
   "titulo": "Concurso de carteles para los carnavales de Vitoria-Gasteiz",
   "para": [
    "particular"
@@ -5635,7 +6597,7 @@
  },
  {
   "id": "botha-2026-116-02827-c-pdf",
-  "h": "b6e0821d2aaa5a07",
+  "h": "8772759035ccab28",
   "titulo": "Becas para estudiar euskera",
   "para": [
    "particular"
@@ -5648,7 +6610,7 @@
  },
  {
   "id": "botha-2026-113-02755-c-pdf",
-  "h": "bdba7e25bcffcc10",
+  "h": "60cd8f5a40a6f224",
   "titulo": "Ayudas para aprender euskera en el curso 2025-2026",
   "para": [
    "particular"
@@ -5661,7 +6623,7 @@
  },
  {
   "id": "bob-bob-2026a213-ii-5650-",
-  "h": "a99040d8e739cbe0",
+  "h": "e33465a8e0a85220",
   "titulo": "Ayudas municipales de urgencia social",
   "para": [
    "particular"
@@ -5672,7 +6634,7 @@
  },
  {
   "id": "bob-bob-2026a210-i-1190-",
-  "h": "8e6b6e1517ca2f71",
+  "h": "c856fdf88eceae4e",
   "titulo": "Premio literario BizkaIdatz Txikia para escolares",
   "para": [
    "particular"
@@ -5686,7 +6648,7 @@
  },
  {
   "id": "bob-bob-2026a203-ii-5394-",
-  "h": "ab0392403bef8c5b",
+  "h": "63dad69c49042b44",
   "titulo": "Subvenciones para actividades de interés público, culturales y deportivas",
   "para": [
    "particular",
@@ -5704,7 +6666,7 @@
  },
  {
   "id": "bob-bob-2026a200-i-1174-",
-  "h": "2744ba585b2ca13c",
+  "h": "f989041a2023e343",
   "titulo": "Subvenciones para crear empresas, adquirir negocios y asesorar a emprendedores",
   "para": [
    "autonomo",
@@ -5720,7 +6682,7 @@
  },
  {
   "id": "bob-bob-2026a200-ii-5331-",
-  "h": "92b08e2f07a77810",
+  "h": "c8fea1a6b7242aa0",
   "titulo": "Subvenciones para aprender euskera",
   "para": [
    "particular"
@@ -5731,7 +6693,7 @@
  },
  {
   "id": "bob-bob-2026a193-ii-5261-",
-  "h": "4d6188416740cb79",
+  "h": "4eb41b5462a11fbf",
   "titulo": "Concurso de dibujo y pintura al aire libre del centenario del funicular de Larreineta",
   "para": [
    "particular"
@@ -5742,7 +6704,7 @@
  },
  {
   "id": "botha-2026-133-03270-c-pdf",
-  "h": "b0a60f461721e0da",
+  "h": "80ee1342fa48afd3",
   "titulo": "Ayudas para deportistas federados no profesionales",
   "para": [
    "particular"
@@ -5755,7 +6717,7 @@
  },
  {
   "id": "botha-2026-135-03333-c-pdf",
-  "h": "2a1644a4e056afc3",
+  "h": "72598d768326ce51",
   "titulo": "Concurso de postales y relatos de Navidad",
   "para": [
    "particular"
@@ -5766,7 +6728,7 @@
  },
  {
   "id": "prest-bizkaia-pnc-jubilacion",
-  "h": "9bef8f7b6d9cb591",
+  "h": "fabb099b3a604d81",
   "titulo": "Pensión no contributiva de jubilación para personas sin recursos",
   "para": [
    "particular"
@@ -5778,21 +6740,8 @@
   "revisar": false
  },
  {
-  "id": "prest-bizkaia-pnc-incapacidad",
-  "h": "ba1a61d381ec383f",
-  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
-  "revisar": false
- },
- {
   "id": "prest-bono-social-electrico",
-  "h": "17d0c1c6d10433f4",
+  "h": "bade290d0bdb6a0d",
   "titulo": "Bono social para pagar menos en la factura de la luz",
   "para": [
    "particular"
@@ -5806,8 +6755,21 @@
   "revisar": false
  },
  {
+  "id": "prest-bizkaia-pnc-incapacidad",
+  "h": "ef8c1bd6410fcf6a",
+  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-bizkaia-pecef",
-  "h": "2a19c32bff57dc74",
+  "h": "ba715267d7b698e9",
   "titulo": "Ayuda para cuidar en familia a una persona dependiente",
   "para": [
    "particular"
@@ -5820,7 +6782,7 @@
  },
  {
   "id": "prest-bizkaia-pvs",
-  "h": "4d58005652b95108",
+  "h": "41351c8351bd0b8b",
   "titulo": "Ayuda para pagar una residencia privada a personas dependientes",
   "para": [
    "particular"
@@ -5834,7 +6796,7 @@
  },
  {
   "id": "prest-bizkaia-peap",
-  "h": "e296e4ad732ef086",
+  "h": "fc13ec439c7b8e70",
   "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
   "para": [
    "particular"
@@ -5848,7 +6810,7 @@
  },
  {
   "id": "prest-ss-nacimiento-cuidado-menor",
-  "h": "be2cfbea22a8595c",
+  "h": "8e04b15784e00642",
   "titulo": "Prestación por nacimiento y cuidado de un hijo o hija",
   "para": [
    "particular",
@@ -5862,7 +6824,7 @@
  },
  {
   "id": "prest-ss-hijo-cargo-discapacidad",
-  "h": "68e536e9e631a55d",
+  "h": "d48245aad370062c",
   "titulo": "Prestación por hijo o menor a cargo con discapacidad",
   "para": [
    "particular"
@@ -5875,61 +6837,8 @@
   "revisar": false
  },
  {
-  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
-  "h": "aa241f0db858f98f",
-  "titulo": "Ayudas para pagar el alquiler a pensionistas no contributivos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "vivienda"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "revisar": false
- },
- {
-  "id": "prest-gipuzkoa-pece",
-  "h": "8c8ebab370c29e63",
-  "titulo": "Prestación para cuidar en casa a una persona dependiente",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
-  "revisar": false
- },
- {
-  "id": "prest-gipuzkoa-pevs",
-  "h": "dece049115be9491",
-  "titulo": "Prestación para pagar una residencia o centro de día privado a personas dependientes",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "revisar": false
- },
- {
-  "id": "prest-gipuzkoa-peap",
-  "h": "d3a77d3658b32296",
-  "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "empleo",
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
-  "revisar": false
- },
- {
   "id": "prest-gipuzkoa-pnc",
-  "h": "bc3fff81ddb4a496",
+  "h": "05ab26d855fb91c2",
   "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
   "para": [
    "particular"
@@ -5942,8 +6851,61 @@
   "revisar": false
  },
  {
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "bca778e6b0441b4d",
+  "titulo": "Ayudas para pagar el alquiler a pensionistas no contributivos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-gipuzkoa-pevs",
+  "h": "fb8245f1cfbca04d",
+  "titulo": "Prestación para pagar una residencia o centro de día privado a personas dependientes",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-gipuzkoa-pece",
+  "h": "2d8c04a2251382fa",
+  "titulo": "Prestación para cuidar en casa a una persona dependiente",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-gipuzkoa-peap",
+  "h": "33a6d289b901747c",
+  "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-araba-pnc",
-  "h": "89f930ea395d5a97",
+  "h": "10d62d5fe8f63bcf",
   "titulo": "Pensión no contributiva de jubilación o invalidez para personas sin recursos",
   "para": [
    "particular"
@@ -5958,7 +6920,7 @@
  },
  {
   "id": "prest-araba-pecef",
-  "h": "d1882d94b3e5c137",
+  "h": "0fe33fb5cf0e6e05",
   "titulo": "Ayuda para cuidar en familia a una persona en situación de dependencia",
   "para": [
    "particular"
@@ -5972,7 +6934,7 @@
  },
  {
   "id": "prest-araba-peap",
-  "h": "b7167957c542832d",
+  "h": "91d28794d5150a1b",
   "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
   "para": [
    "particular"
@@ -5985,8 +6947,19 @@
   "revisar": false
  },
  {
+  "id": "prest-araba-pevs",
+  "h": "23b9929843e4b359",
+  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-bizkaia-lismi-movilidad",
-  "h": "f9fcbdd7c3c5db41",
+  "h": "bea8f5f8edf9e32a",
   "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
   "para": [
    "particular"
@@ -5998,19 +6971,8 @@
   "revisar": false
  },
  {
-  "id": "prest-araba-pevs",
-  "h": "47b578c0f318894c",
-  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
-  "para": [
-   "particular"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "revisar": false
- },
- {
   "id": "prest-estado-aval-ico-vivienda",
-  "h": "bd03752ddd1b575b",
+  "h": "3b1e52e5d53ae63e",
   "titulo": "Aval ICO para comprar la primera vivienda (jóvenes hasta 35 años y familias con menores)",
   "para": [
    "particular"
@@ -6025,7 +6987,7 @@
  },
  {
   "id": "prest-euskadi-gazteaval",
-  "h": "ac965e23d5f342ae",
+  "h": "64f1f5f3090dca65",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
   "para": [
    "particular"
@@ -6039,7 +7001,7 @@
  },
  {
   "id": "extra-dfa-indemnizaciones-ataques-lobo-buitre",
-  "h": "ac5bdb5e4bc63256",
+  "h": "0c489b59b08407c9",
   "titulo": "Ayudas por daños al ganado causados por lobos, buitres y otra fauna salvaje",
   "para": [
    "autonomo",
@@ -6054,7 +7016,7 @@
  },
  {
   "id": "extra-dfb-pvs-descanso",
-  "h": "21537ee0a246ba7a",
+  "h": "2d6329ddb1103602",
   "titulo": "Ayudas para pagar estancias de respiro de quien cuida a una persona dependiente",
   "para": [
    "particular"
@@ -6065,7 +7027,7 @@
  },
  {
   "id": "extra-spri-beint",
-  "h": "b13e5efc7e6acca3",
+  "h": "38bf38771ec6dcbf",
   "titulo": "Becas Beint de formación en internacionalización y prácticas en el extranjero",
   "para": [
    "particular"
@@ -6080,7 +7042,7 @@
  },
  {
   "id": "extra-spri-basque-global-industry",
-  "h": "9d8ebb4bf0563fa1",
+  "h": "53fe8d6a48c2e2e9",
   "titulo": "Becas Basque Global Industry para hacer prácticas en el extranjero",
   "para": [
    "particular",
@@ -6096,7 +7058,7 @@
  },
  {
   "id": "ue-cs-techstars-x-eit-urban-mobility-founder-catalyst-programme",
-  "h": "10c891e57bfc7c2b",
+  "h": "f818d581f7e9fbca",
   "titulo": "Programa Techstars x EIT Urban Mobility para empresas emergentes de movilidad urbana",
   "para": [
    "empresa"
