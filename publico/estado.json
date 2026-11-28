@@ -1,61 +1,61 @@
 {
   "version": 1,
-  "generado": "2026-11-28T17:20:06.719Z",
-  "total": 544,
+  "generado": "2026-11-28T17:49:46.801Z",
+  "total": 539,
   "porAmbito": {
-    "municipio": 259,
-    "euskadi": 86,
-    "territorio": 89,
+    "municipio": 254,
+    "euskadi": 83,
+    "territorio": 92,
     "estado": 75,
     "ue": 35
   },
   "porEstado": {
-    "abierta": 442,
-    "proxima": 53,
-    "sinfecha": 49
+    "abierta": 437,
+    "proxima": 57,
+    "sinfecha": 45
   },
-  "previstas": 621,
+  "previstas": 620,
   "fuentes": {
     "euskadi": {
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 49,
+      "segundos": 30,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 17,
+      "segundos": 15,
       "erroresFicha": 0
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 20,
+      "segundos": 18,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 988,
-      "segundos": 184,
+      "segundos": 190,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 5,
+      "segundos": 4,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
-      "registros": 19,
-      "segundos": 16,
+      "registros": 21,
+      "segundos": 20,
       "erroresFicha": 0
     },
     "europa": {
@@ -66,9 +66,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 934,
-    "rotos": 3,
+    "comprobados": 923,
+    "rotos": 1,
     "sustituidos": 0,
-    "quitados": 3
+    "quitados": 1
   }
 }

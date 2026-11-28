@@ -1023,9 +1023,22 @@
   "titulo": "Decreto Foral 40/2026, de 3 de noviembre, de la Diputación Foral de Álava, que aprueba las bases de las ayudas forestales (plan «Ayudas forestales 2027»)",
   "botha": [],
   "urls": [],
-  "estado": "ok",
-  "url": "https://www.araba.eus/botha/Boletines/2026/129/2026_129_03170_C.pdf",
+  "estado": "fallo",
   "fecha": "2026-11-28",
-  "probadas": []
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.araba.eus/botha/Boletines/2026/129/2026_129_03170_C.pdf",
+    "motivo": "red: fetch failed"
+   },
+   {
+    "url": "https://www.araba.eus/botha/Boletines/2026/069/2026_069_01766_C.pdf",
+    "motivo": "red: fetch failed"
+   },
+   {
+    "url": "https://www.araba.eus/botha/Boletines/2026/034/2026_034_00748_C.pdf",
+    "motivo": "red: fetch failed"
+   }
+  ]
  }
 }

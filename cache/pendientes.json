@@ -1,12 +1,12 @@
 [
  {
-  "id": "eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027",
-  "h": "5933ef809feebd3d",
-  "titulo": "Comunicación previa - Digitalización 2027",
+  "id": "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
+  "h": "113d1b44c4bb5f08",
+  "titulo": "Ayudas a las agrupaciones de personas productoras agrarias y forestales incluidas en el pepac",
   "organismoSugerido": "gv-alimentacion",
   "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027-176c6914.txt",
-  "caracteres": 187110
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias--db315c56.txt",
+  "caracteres": 225524
  },
  {
   "id": "eus-ayuda-subvencion-2026-partz-weblan00-content-es",
@@ -16,6 +16,24 @@
   "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-partz-weblan00-content-es-90157b89.txt",
   "caracteres": 300000
+ },
+ {
+  "id": "bdns-937192",
+  "h": "6f43eab7d195ac24",
+  "titulo": "Subvenciones por inserción de euskera en rotulación de comercio, hostelería y empresas de servicio",
+  "organismoSugerido": "ayto-ayala-aiara",
+  "organismoFuente": "Ayuntamiento de ayala/aiara",
+  "archivo": "cache/fuentes/bdns-937192-d18db168.txt",
+  "caracteres": 110675
+ },
+ {
+  "id": "bdns-890165",
+  "h": "dc1319fe00d3cc1e",
+  "titulo": "Bases reguladoras y convocatoria de las subvenciones para la contratación de personas desempleadas",
+  "organismoSugerido": "ayto-onati",
+  "organismoFuente": "Ayuntamiento de oñati",
+  "archivo": "cache/fuentes/bdns-890165-eb8748cc.txt",
+  "caracteres": 257834
  },
  {
   "id": "bob-bob-2026a215-ii-5802-",
@@ -36,15 +54,6 @@
   "caracteres": 71718
  },
  {
-  "id": "ue-horizon-eit-2026-prize-wip-leadership",
-  "h": "15aa8d5b5b10edef",
-  "titulo": "Women Leadership Category",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-horizon-eit-2026-prize-wip-leadership-00ee7b4c.txt",
-  "caracteres": 12241
- },
- {
   "id": "ue-horizon-eic-2026-prize-wip",
   "h": "ed2bdc6e55313d53",
   "titulo": "The European Prize for Women Innovators",
@@ -52,6 +61,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-horizon-eic-2026-prize-wip-fe1aec45.txt",
   "caracteres": 12244
+ },
+ {
+  "id": "ue-horizon-eit-2026-prize-wip-leadership",
+  "h": "15aa8d5b5b10edef",
+  "titulo": "Women Leadership Category",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-horizon-eit-2026-prize-wip-leadership-00ee7b4c.txt",
+  "caracteres": 12241
  },
  {
   "id": "ue-horizon-eic-2026-prize-wip-risinginnovators",
@@ -100,12 +118,12 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-eventos-sociales",
-  "h": "2ddf39c4e53ae6ec",
+  "h": "4bfa7e7d62701afe",
   "titulo": "Ayudas, acogidas al régimen de mínimis, para la realización de eventos sociales",
   "organismoSugerido": "gv-alimentacion",
   "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eventos-sociales-97a480d0.txt",
-  "caracteres": 290361
+  "caracteres": 300000
  },
  {
   "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan00-content-es",
@@ -115,15 +133,6 @@
   "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ceesa-2027-weblan00-content-es-acded901.txt",
   "caracteres": 299999
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260706defentsaproiektutaf",
-  "h": "b0ecc4da6bcbfe27",
-  "titulo": "EDIP, Programa Europeo de la Industria de Defensa",
-  "organismoSugerido": "gv-ciencia",
-  "organismoFuente": "Investigación e Innovación",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260706defentsaproiektutaf-ac784f95.txt",
-  "caracteres": 32004
  },
  {
   "id": "eus-ayuda-subvencion-2026-concm-2026-weblan00-content-es",
@@ -144,13 +153,13 @@
   "caracteres": 295242
  },
  {
-  "id": "eus-ayuda-subvencion-2026-edip26edpciproiektuak",
-  "h": "fb599b1bae713e5c",
-  "titulo": "EDIP, Programa de la Industria Europea de la Defensa",
-  "organismoSugerido": "gv-lehendakaritza",
-  "organismoFuente": "Lehendakaritza",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-edip26edpciproiektuak-7b2fc547.txt",
-  "caracteres": 273242
+  "id": "eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027",
+  "h": "4598303b26ee1a41",
+  "titulo": "Comunicación previa - Digitalización",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027-176c6914.txt",
+  "caracteres": 358199
  },
  {
   "id": "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan00-content-es",
@@ -180,6 +189,15 @@
   "caracteres": 153790
  },
  {
+  "id": "ara-01484",
+  "h": "510d70f9abdc6204",
+  "titulo": "Peaje Social AP-68",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01484-c398074a.txt",
+  "caracteres": 57863
+ },
+ {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -207,15 +225,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "594ec78e4c088425",
-  "titulo": "TV and online content Animation projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 6321
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -223,6 +232,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
   "caracteres": 6324
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "594ec78e4c088425",
+  "titulo": "TV and online content Animation projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteres": 6321
  },
  {
   "id": "ara-01362004",
@@ -244,12 +262,12 @@
  },
  {
   "id": "ara-01362003",
-  "h": "57620d155403cc57",
+  "h": "caa26d107da9b324",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir a traves de la viticultura",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
-  "caracteres": 37231
+  "caracteres": 37451
  },
  {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
@@ -352,12 +370,12 @@
  },
  {
   "id": "eus-rehabilitacion-comunidad",
-  "h": "f090dc82a894ebd4",
+  "h": "055ab6f2151c0d90",
   "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
   "organismoSugerido": "gv-vivienda",
   "organismoFuente": "Delegación Territorial de Vivienda - Bizkaia",
   "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
-  "caracteres": 300000
+  "caracteres": 299999
  },
  {
   "id": "ara-01122002",
@@ -369,6 +387,15 @@
   "caracteres": 11938
  },
  {
+  "id": "ara-alava-innova-digitaliza-empresas-2026",
+  "h": "0876c21458a38a9d",
+  "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
+  "caracteres": 221115
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -378,6 +405,24 @@
   "caracteres": 34820
  },
  {
+  "id": "ara-ayudas-turismo-actividad-cuadrillas-2026",
+  "h": "f85534386cb529a8",
+  "titulo": "Ayudas gastos de actividad turística en cuadrillas",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-cuadrillas-2026-49eef6db.txt",
+  "caracteres": 35602
+ },
+ {
+  "id": "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
+  "h": "0f5c72b4e3a92c8d",
+  "titulo": "Ayudas para hacer frente a inversiones turísticas en cuadrillas",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-inversiones-turisticas-en-cuadrillas-2026-ca8487c9.txt",
+  "caracteres": 32251
+ },
+ {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
   "h": "7a018d9856fd8ac1",
   "titulo": "Ayudas para hacer frente a inversiones turísticas en ayuntamientos",
@@ -385,15 +430,6 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayu-dab63d35.txt",
   "caracteres": 32163
- },
- {
-  "id": "ara-01484",
-  "h": "3815f86d0e390e6b",
-  "titulo": "Peaje Social AP-68",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01484-c398074a.txt",
-  "caracteres": 28687
  },
  {
   "id": "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c",
@@ -441,6 +477,15 @@
   "caracteres": 366
  },
  {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749
+ },
+ {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -450,15 +495,6 @@
   "caracteres": 174897
  },
  {
-  "id": "bdns-913552",
-  "h": "279facb83a7649c9",
-  "titulo": "Desarrollo de un programa de activación ciudadana en el marco de los programas de conservación de rapaces nocturnas",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
-  "archivo": "cache/fuentes/bdns-913552-9ac606f4.txt",
-  "caracteres": 86404
- },
- {
   "id": "botha-2026-131-03265-c-pdf",
   "h": "7725e8c3d882ea39",
   "titulo": "Decreto Foral 42/, de 10 de noviembre, del Consejo de Gobierno Foral",
@@ -466,5 +502,23 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteres": 29159
+ },
+ {
+  "id": "prest-estado-aval-ico-vivienda",
+  "h": "2c5ca31b6c1a3afd",
+  "titulo": "Aval ICO para comprar la primera vivienda (jóvenes hasta 35 años y familias con menores)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-estado-aval-ico-vivienda-e600d5fd.txt",
+  "caracteres": 7073
+ },
+ {
+  "id": "prest-euskadi-gazteaval",
+  "h": "969a269889630737",
+  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
+  "caracteres": 93549
  }
 ]

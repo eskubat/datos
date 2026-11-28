@@ -32,7 +32,7 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
-  "h": "012dcc20a88fa3bc",
+  "h": "53016bd94c777a61",
   "titulo": "Ayudas a las agrupaciones de personas productoras agrarias y forestales incluidas en el pepac",
   "para": [
    "autonomo",
@@ -198,7 +198,7 @@
  },
  {
   "id": "bdns-937192",
-  "h": "e01bf824bc11f82f",
+  "h": "40df2db2fa3d6f53",
   "titulo": "Subvenciones por inserción de euskera en rotulación de comercio, hostelería y empresas de servicio",
   "para": [
    "autonomo",
@@ -373,7 +373,7 @@
  {
   "id": "bdns-893215",
   "h": "7a12d0c114dd592d",
-  "titulo": "Bases reguladoras de la convocatoria de subvenciones Auzotaxi",
+  "titulo": "Ayudas Auzotaxi para ir en taxi desde Santimami, Santsoena y Peruri",
   "para": [
    "particular"
   ],
@@ -478,7 +478,7 @@
  },
  {
   "id": "bdns-890165",
-  "h": "a5a17070e7b6de42",
+  "h": "8934703aced93e98",
   "titulo": "Bases reguladoras y convocatoria de las subvenciones para la contratación de personas desempleadas",
   "para": [
    "autonomo",
@@ -545,19 +545,6 @@
    "familia"
   ],
   "archivo": "cache/fuentes/extra-fund-kutxa-katapulta-tour-gipuzkoa-2027-79f306cd.txt",
-  "revisar": false
- },
- {
-  "id": "extra-onati-contratacion-desempleados-2026",
-  "h": "2b49c2867195cf0e",
-  "titulo": "Subvenciones para la contratación de personas desempleadas",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "empleo"
-  ],
-  "archivo": "cache/fuentes/extra-onati-contratacion-desempleados-2026-e77634d6.txt",
   "revisar": false
  },
  {
@@ -653,7 +640,7 @@
  {
   "id": "bdns-910085",
   "h": "23087b8f90ed88ca",
-  "titulo": "Ayudas municipales de carácter social no periódicas",
+  "titulo": "Ayudas sociales puntuales para gastos extraordinarios",
   "para": [
    "particular"
   ],
@@ -703,6 +690,17 @@
    "social"
   ],
   "archivo": "cache/fuentes/bdns-883715-325e89ed.txt",
+  "revisar": false
+ },
+ {
+  "id": "ue-crea-media-2027-devslate",
+  "h": "da91f155e783383e",
+  "titulo": "Ayudas para desarrollar paquetes de obras audiovisuales europeas",
+  "para": [
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-crea-media-2027-devslate-8553bd3d.txt",
   "revisar": false
  },
  {
@@ -979,10 +977,9 @@
  {
   "id": "bdns-938141",
   "h": "06ecdc54adc4a630",
-  "titulo": "Ayudas económicas a los vecinos para el estudio del euskera",
+  "titulo": "Ayudas para pagar la matrícula de cursos de euskera",
   "para": [
-   "autonomo",
-   "empresa"
+   "particular"
   ],
   "temas": [
    "estudios",
@@ -1005,7 +1002,7 @@
  {
   "id": "eus-ayuda-subvencion-2026-programa-onekin",
   "h": "feaa90bc55af1157",
-  "titulo": "Programa ONEKIN - Ayudas destinadas a apoyar procesos de maduración de ideas y de definición de proyectos de digitalización",
+  "titulo": "Ayudas Onekin para consultoría en la cadena alimentaria y de la madera",
   "para": [
    "autonomo",
    "empresa"
@@ -1200,7 +1197,7 @@
  {
   "id": "bdns-932435",
   "h": "77610f3b82cc2d4d",
-  "titulo": "Subvenciones por la realización de cursos de formación y estudio del euskera durante el periodo lectivo",
+  "titulo": "Subvenciones para pagar la matrícula de cursos de euskera",
   "para": [
    "particular"
   ],
@@ -1225,17 +1222,6 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/bdns-905395-dfa80ba4.txt",
-  "revisar": false
- },
- {
-  "id": "botha-2026-133-03253-c-pdf",
-  "h": "9d2e2d79ea98baf7",
-  "titulo": "Ayudas para aprender euskera",
-  "para": [
-   "particular"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/botha-2026-133-03253-c-pdf-87da08f9.txt",
   "revisar": false
  },
  {
@@ -1431,10 +1417,9 @@
  {
   "id": "bdns-932594",
   "h": "38139937078f29bd",
-  "titulo": "Bases reguladoras y convocatoria de la beca «Tolosa Sormen Herria» para el fomento de la creatividad en el municipio",
+  "titulo": "Beca Tolosa Sormen Herria para proyectos de creación artística",
   "para": [
-   "autonomo",
-   "empresa"
+   "particular"
   ],
   "temas": [
    "cultura",
@@ -1531,11 +1516,11 @@
  {
   "id": "bdns-937839",
   "h": "288c821842f81d2c",
-  "titulo": "Ayudas a programas de educación",
+  "titulo": "Subvenciones para programas educativos y de conciliación en centros escolares",
   "para": [
-   "asociacion",
-   "autonomo",
-   "empresa"
+   "ayuntamiento",
+   "empresa",
+   "asociacion"
   ],
   "temas": [
    "educacion"
@@ -1820,10 +1805,12 @@
  {
   "id": "bdns-934476",
   "h": "4ece64450260bde2",
-  "titulo": "Ayudas económicas para el tratamiento de termitas en los inmuebles urbanos, y anteriores",
+  "titulo": "Ayudas para tratar las termitas en edificios urbanos",
   "para": [
+   "particular",
    "autonomo",
-   "empresa"
+   "empresa",
+   "asociacion"
   ],
   "temas": [],
   "archivo": "cache/fuentes/bdns-934476-c1b3bf37.txt",
@@ -2123,20 +2110,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-discp-2026-weblan00-content-es-3b88d665.txt",
-  "revisar": false
- },
- {
-  "id": "eus-ayuda-subvencion-2026-edip26edpciproiektuak",
-  "h": "c11d8c293a59a58f",
-  "titulo": "EDIP, Programa de la Industria Europea de la Defensa",
-  "para": [
-   "empresa"
-  ],
-  "temas": [
-   "digitalizacion",
-   "emprendimiento"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-edip26edpciproiektuak-7b2fc547.txt",
   "revisar": false
  },
  {
@@ -2559,7 +2532,7 @@
  {
   "id": "bdns-923213",
   "h": "04f502ac00dd54fc",
-  "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi tras la aprobación de una nueva ordenanza municipal reguladora",
+  "titulo": "Subvenciones para usar el servicio Auzotaxi",
   "para": [
    "particular"
   ],
@@ -3191,7 +3164,7 @@
  {
   "id": "bdns-879132",
   "h": "5a24828282b8bada",
-  "titulo": "Bases prestación vinculada alojamiento personas mayores",
+  "titulo": "Ayudas para pagar una plaza privada de alojamiento para personas mayores",
   "para": [
    "particular"
   ],
@@ -3213,6 +3186,17 @@
    "social"
   ],
   "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-875709",
+  "h": "fa4efd8c268e3e09",
+  "titulo": "Ayudas para desplazarse en Auzotaxi desde los barrios rurales",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-875709-2761b705.txt",
   "revisar": false
  },
  {
@@ -4224,17 +4208,6 @@
   "revisar": false
  },
  {
-  "id": "ue-cs-techstars-x-eit-urban-mobility-founder-catalyst-programme",
-  "h": "10c891e57bfc7c2b",
-  "titulo": "Programa Techstars x EIT Urban Mobility para empresas emergentes de movilidad urbana",
-  "para": [
-   "empresa"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/ue-cs-techstars-x-eit-urban-mobility-founder-catalyst-progra-2392c8df.txt",
-  "revisar": false
- },
- {
   "id": "bdns-938414",
   "h": "00386ebfe26b3a6a",
   "titulo": "Ayudas para exponer en la feria Formnext de impresión 3D",
@@ -4744,7 +4717,7 @@
  },
  {
   "id": "eus-rehabilitacion-comunidad",
-  "h": "069d7b0334bc1f4c",
+  "h": "a1153dd413fb724a",
   "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
   "para": [
    "particular"
@@ -4786,20 +4759,6 @@
   "revisar": false
  },
  {
-  "id": "eus-ayuda-subvencion-2026-modificacion-del-programa-gauzatu-industria",
-  "h": "8b5f69afe52ca072",
-  "titulo": "Préstamos Gauzatu Industria para pymes tecnológicas o innovadoras",
-  "para": [
-   "empresa"
-  ],
-  "temas": [
-   "digitalizacion",
-   "emprendimiento"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-modificacion-del-programa-gauzatu--b567e644.txt",
-  "revisar": false
- },
- {
   "id": "eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-las-victimas-reconocidas-de-vulneraciones-de-derechos-humanos-decreto-107-2012-y-ley-12-2016",
   "h": "6acd16b6a06000df",
   "titulo": "Ayuda psicológica y sanitaria para víctimas de vulneraciones de derechos humanos",
@@ -4822,6 +4781,20 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cuots-2026-weblan00-content-es-7d717f9f.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "3d62581063f60454",
+  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
   "revisar": false
  },
  {
@@ -4904,20 +4877,6 @@
    "familia"
   ],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
-  "revisar": false
- },
- {
-  "id": "eus-ayuda-subvencion-2023-boostupf23france-eitmanuf",
-  "h": "04b9a021df7447bd",
-  "titulo": "Programa BoostUp para internacionalizar startups francesas",
-  "para": [
-   "empresa"
-  ],
-  "temas": [
-   "digitalizacion",
-   "emprendimiento"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2023-boostupf23france-eitmanuf-c4146760.txt",
   "revisar": false
  },
  {
@@ -5017,6 +4976,21 @@
   "revisar": false
  },
  {
+  "id": "ara-alava-innova-digitaliza-empresas-2026",
+  "h": "83be93931b4118aa",
+  "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
+  "revisar": false
+ },
+ {
   "id": "ara-ayudas-inversiones-explotaciones-agrarias-2026",
   "h": "fa33624875651724",
   "titulo": "Ayudas para invertir en explotaciones agrarias",
@@ -5113,6 +5087,22 @@
    "social"
   ],
   "archivo": "cache/fuentes/ara-subvenciones-estudiantes-de-bachillerato-ciclos-formativ-980e2805.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-subvenciones-espacios-culturales-independientes-que-apoyen-c",
+  "h": "20c9a93b10b833f1",
+  "titulo": "Subvenciones a espacios culturales independientes de creación artística",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
   "revisar": false
  },
  {
@@ -5257,20 +5247,6 @@
   "revisar": false
  },
  {
-  "id": "bdns-944819",
-  "h": "3c6c76b675d08850",
-  "titulo": "Ayudas a agricultores por la subida del precio de los fertilizantes",
-  "para": [
-   "autonomo",
-   "empresa"
-  ],
-  "temas": [
-   "rural"
-  ],
-  "archivo": "cache/fuentes/bdns-944819-7b92a674.txt",
-  "revisar": false
- },
- {
   "id": "bdns-944809",
   "h": "217eb8fe40181aab",
   "titulo": "Ayudas para llevar películas españolas a festivales internacionales",
@@ -5378,22 +5354,6 @@
    "cultura"
   ],
   "archivo": "cache/fuentes/bdns-940546-b5f83570.txt",
-  "revisar": false
- },
- {
-  "id": "bdns-940536",
-  "h": "7000e8e8c3bec2d3",
-  "titulo": "Subvención para difundir el patrimonio arquitectónico de las escuelas Tomás Camacho",
-  "para": [
-   "autonomo",
-   "empresa"
-  ],
-  "temas": [
-   "vivienda",
-   "cultura",
-   "educacion"
-  ],
-  "archivo": "cache/fuentes/bdns-940536-bd700e20.txt",
   "revisar": false
  },
  {
@@ -5781,24 +5741,6 @@
   "revisar": false
  },
  {
-  "id": "bob-bob-2026a221-ii-5969-",
-  "h": "03f71a29765e1962",
-  "titulo": "Premios y becas de los concursos y certámenes municipales",
-  "para": [
-   "particular",
-   "autonomo",
-   "empresa",
-   "asociacion"
-  ],
-  "temas": [
-   "cultura",
-   "estudios",
-   "educacion"
-  ],
-  "archivo": "cache/fuentes/bob-bob-2026a221-ii-5969--300de18f.txt",
-  "revisar": false
- },
- {
   "id": "botha-2026-133-03270-c-pdf",
   "h": "b0a60f461721e0da",
   "titulo": "Ayudas para deportistas federados no profesionales",
@@ -5836,6 +5778,19 @@
   "revisar": false
  },
  {
+  "id": "prest-bizkaia-pnc-incapacidad",
+  "h": "ba1a61d381ec383f",
+  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-bono-social-electrico",
   "h": "17d0c1c6d10433f4",
   "titulo": "Bono social para pagar menos en la factura de la luz",
@@ -5848,19 +5803,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
-  "revisar": false
- },
- {
-  "id": "prest-bizkaia-pnc-incapacidad",
-  "h": "ba1a61d381ec383f",
-  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
   "revisar": false
  },
  {
@@ -5986,6 +5928,20 @@
   "revisar": false
  },
  {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "bc3fff81ddb4a496",
+  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-araba-pnc",
   "h": "89f930ea395d5a97",
   "titulo": "Pensión no contributiva de jubilación o invalidez para personas sin recursos",
@@ -5998,20 +5954,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-araba-pnc-6fc67e01.txt",
-  "revisar": false
- },
- {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "bc3fff81ddb4a496",
-  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "familia",
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
   "revisar": false
  },
  {
@@ -6043,6 +5985,19 @@
   "revisar": false
  },
  {
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "f9fcbdd7c3c5db41",
+  "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-araba-pevs",
   "h": "47b578c0f318894c",
   "titulo": "Prestación para pagar un servicio de atención a la dependencia",
@@ -6054,16 +6009,32 @@
   "revisar": false
  },
  {
-  "id": "prest-bizkaia-lismi-movilidad",
-  "h": "f9fcbdd7c3c5db41",
-  "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
+  "id": "prest-estado-aval-ico-vivienda",
+  "h": "bd03752ddd1b575b",
+  "titulo": "Aval ICO para comprar la primera vivienda (jóvenes hasta 35 años y familias con menores)",
   "para": [
    "particular"
   ],
   "temas": [
+   "vivienda",
+   "familia",
    "social"
   ],
-  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "archivo": "cache/fuentes/prest-estado-aval-ico-vivienda-e600d5fd.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-euskadi-gazteaval",
+  "h": "ac965e23d5f342ae",
+  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
   "revisar": false
  },
  {
@@ -6121,6 +6092,17 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/extra-spri-basque-global-industry-784b8fac.txt",
+  "revisar": false
+ },
+ {
+  "id": "ue-cs-techstars-x-eit-urban-mobility-founder-catalyst-programme",
+  "h": "10c891e57bfc7c2b",
+  "titulo": "Programa Techstars x EIT Urban Mobility para empresas emergentes de movilidad urbana",
+  "para": [
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-cs-techstars-x-eit-urban-mobility-founder-catalyst-progra-2392c8df.txt",
   "revisar": false
  }
 ]
