@@ -1053,5 +1053,15 @@
   "quien": "Explorador",
   "prioridad": 2,
   "estado": "pendiente"
+ },
+ {
+  "id": "explorar-estado-y-fundaciones",
+  "titulo": "Revisar fuentes estatales y de fundaciones que aún no leemos",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas útiles desde Euskadi publican y si ya las tenemos: SEPE (prestaciones y subsidios por desempleo), Seguridad Social (prestaciones que falten en cache/prestaciones.json), becas del Ministerio de Educación (becaseducacion.gob.es), Bono Cultural Joven, IDAE, CDTI, ENISA, Red.es, líneas ICO, Ministerio de Vivienda (Plan Estatal: en Euskadi lo gestiona el Gobierno Vasco), fundaciones de ámbito estatal (la Caixa, ONCE, Carolina, Botín, Mapfre…) y programas europeos abiertos a personas (Erasmus+, Cuerpo Europeo de Solidaridad). Ojo: las deducciones de la Agencia Tributaria no valen en Euskadi (Haciendas forales). Proponer como fuente nueva o añadir a cache/prestaciones.json / cache/ayudas_extra.json lo que falte, con página oficial.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 3,
+  "estado": "pendiente"
  }
 ]
