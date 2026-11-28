@@ -160,6 +160,20 @@
    ]
   },
   {
+   "clave": "ehu",
+   "que": "Becas y ayudas propias de la UPV/EHU para su alumnado con bases publicadas (becas de emprendimiento juvenil, ayudas reintegrables para la continuidad académica). Contratos, plazas, trámites internos y convocatorias externas quedan fuera (decisión del 28/11/2026).",
+   "como": "Lista de páginas de convocatorias anuales en cache/ehu.json; el recolector lee cada página y publica solo las que tienen el plazo de solicitud abierto.",
+   "pendiente": "Las dos convocatorias de la lista están cerradas (septiembre y junio de 2026): volverán a salir cuando la UPV/EHU publique la de 2027. Añadir a cache/ehu.json otras becas propias que aparezcan.",
+   "quien": "Claude (código)",
+   "grupo": "UPV/EHU",
+   "filas": [
+    {
+     "nombre": "Páginas de becas propias de la UPV/EHU",
+     "fuente": []
+    }
+   ]
+  },
+  {
    "clave": "europa",
    "que": "Convocatorias europeas abiertas y próximas.",
    "como": "Búsqueda pública (API SEDIA). El recolector publica solo las que puede pedir directamente una persona, una pyme, una asociación o un ayuntamiento vasco sin formar un consorcio: becas ERC y MSCA postdoctorales, premios, EIC Accelerator y las líneas de MEDIA para una sola productora. El resto sirve para cotejar las noticias.",
@@ -263,13 +277,6 @@
    "hacer": "Medir qué falta comparando con la BDNS.",
    "quien": "Claude",
    "tarea": "comarcales"
-  },
-  {
-   "nombre": "UPV/EHU: becas propias para estudiantes",
-   "por": "Becas y ayudas propias para su alumnado con bases publicadas; el resto de sus convocatorias son contratos, trámites internos o ya llegan por otra vía.",
-   "hacer": "Leer solo las becas propias para estudiantes, no la página de investigación (decisión del 28/11/2026).",
-   "quien": "Claude",
-   "tarea": "upv-ehu-becas"
   },
   {
    "nombre": "Fundación ONCE: becas para estudiantes con discapacidad",

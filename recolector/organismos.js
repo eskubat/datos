@@ -53,6 +53,7 @@ const PROPIOS = [
   ['donostia-kultura', 'Donostia Kultura', 'Ayuntamiento de Donostia / San Sebastián - Donostia Kultura', 'Donostia Kultura', ['donostia kultura']],
   ['inguralde', 'Inguralde', 'Inguralde - Agencia de Desarrollo Local', 'Inguralde', ['inguralde']],
   ['behargintza', 'Behargintza', 'Behargintza - Agencia de Desarrollo Local', 'Behargintza', ['behargintza']],
+  ['upv-ehu', 'UPV/EHU', 'Universidad del País Vasco / Euskal Herriko Unibertsitatea (UPV/EHU)', 'UPV/EHU', ['universidad del pais vasco', 'euskal herriko unibertsitatea', 'upv/ehu', 'upv-ehu']],
 ];
 // Fundaciones y obras sociales privadas: sus convocatorias no son ayudas públicas (la app las marca con «privada»).
 // Las añade la tarea de resumen a cache/ayudas_extra.json (ver docs/RESUMIR.md, «Fundaciones y obras sociales»).
@@ -105,7 +106,7 @@ const PROPIOS_EU = {
   ivap: 'HAEE - Herri Arduralaritzaren Euskal Erakundea', etxebide: 'Etxebide - Etxebizitzaren Euskal Zerbitzua', ikerbasque: 'Ikerbasque - Zientziaren Euskal Fundazioa',
   osakidetza: 'Osakidetza - Euskal Osasun Zerbitzua', ue: 'Europar Batasuna', 'bilbao-ekintza': 'Bilboko Udala - Bilbao Ekintza', 'bilbao-kirolak': 'Bilboko Udala - Bilbao Kirolak',
   surbisa: 'Bilboko Udala - Surbisa', 'fomento-ss': 'Donostiako Udala - Donostia Sustapena', 'donostia-kultura': 'Donostiako Udala - Donostia Kultura',
-  inguralde: 'Inguralde - Tokiko Garapen Agentzia', behargintza: 'Behargintza - Tokiko Garapen Agentzia',
+  inguralde: 'Inguralde - Tokiko Garapen Agentzia', behargintza: 'Behargintza - Tokiko Garapen Agentzia', 'upv-ehu': 'Euskal Herriko Unibertsitatea (UPV/EHU)',
 };
 
 export const CATALOGO = [

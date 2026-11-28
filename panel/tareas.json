@@ -1134,9 +1134,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 4,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-28",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Las becas propias de la UPV/EHU para estudiantes con bases son anuales: las de emprendimiento juvenil 2026 (3.600 €, plazo hasta el 20/09/2026) y las ayudas reintegrables para la continuidad académica (12/05-09/06/2026); las ayudas para actividades del estudiantado se reparten a los centros, IKD Gazte está sin trámite abierto y las becas de colaboración son del Ministerio y del Gobierno Vasco. Nuevo lector recolector/ehu.js con la lista cache/ehu.json, que lee cada página y publica solo las que tienen el plazo abierto, y organismo «UPV/EHU» en recolector/organismos.js. Hoy se esperan 0 ayudas nuevas (las dos están cerradas); volverán con las convocatorias 2027, y la primera prueba real del lector será el recolector de las 05:41 (esta sesión no llega a ehu.eus)."
  },
  {
   "id": "vinculo-otra-persona-comprobacion",
@@ -1271,5 +1271,17 @@
   "quien": "Claude",
   "prioridad": 60,
   "estado": "pendiente"
+ },
+ {
+  "id": "upv-ehu-2027-comprobar",
+  "titulo": "Comprobar que el lector de la UPV/EHU recoge las convocatorias 2027",
+  "detalle": "El lector recolector/ehu.js solo publica las becas propias de la UPV/EHU con plazo abierto y reconoce el plazo por el texto de la página («hasta el 20 de septiembre de 2026», «del 12 de mayo al 9 de junio»). Cuando la UPV/EHU publique las ayudas reintegrables (mayo) y las becas de emprendimiento juvenil (verano) de 2027, mirar en la salida del recolector si salen con las fechas correctas; si la página cambia de dirección o de redacción, actualizar cache/ehu.json o la expresión del plazo.",
+  "fuente": "UPV/EHU",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 61,
+  "estado": "pendiente",
+  "fecha": "2026-11-28",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

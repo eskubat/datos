@@ -72,6 +72,12 @@
       "segundos": 5,
       "erroresFicha": 0
     },
+    "ehu": {
+      "nombre": "UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)",
+      "ok": true,
+      "registros": 0,
+      "erroresFicha": 0
+    },
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
