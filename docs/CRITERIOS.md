@@ -24,7 +24,8 @@ La app filtra **en suave**: solo oculta una ayuda cuando la persona ha contestad
   "monoparental": "mas",
   "vivienda": ["alquiler"],
   "sectores": [],
-  "ingresos_max": 31000
+  "ingresos_max": 31000,
+  "pasos": [{ "k": "contrato_alquiler" }, { "k": "empadronamiento", "anos": 2 }, { "k": "declaracion_renta" }]
 }
 ```
 
@@ -39,5 +40,17 @@ La app filtra **en suave**: solo oculta una ayuda cuando la persona ha contestad
   Si no es de vivienda, `[]`.
 - **sectores**: solo si la ayuda es **exclusiva** de uno o varios sectores (p. ej. solo comercio y hostelería). Si vale para cualquier actividad, `[]`. Valores: `cultura` (artes, audiovisual, música, editorial, diseño), `tecnologia`, `agrario` (agricultura, ganadería, forestal), `comercio`, `industria`, `educacion`, `salud` (también cuidados y servicios sociales), `construccion`, `transporte`, `hosteleria` (también turismo y alojamiento), `pesca`, `alimentacion` (elaboración y transformación de alimentos), `otros`.
 - **ingresos_max**: límite de ingresos **anuales del hogar en euros** para poder pedirla. Si depende del número de personas, pon el **más alto** (el de la familia más grande). Si se expresa en IPREM, convierte con el IPREM anual del año de la convocatoria (14 pagas si la convocatoria lo dice). Si no hay límite o no es de una persona física, `null`.
+
+- **pasos**: lo que la persona tiene que **tener o hacer antes** de pedir la ayuda, solo si la convocatoria lo pide expresamente. La app los suma por persona en «Tu caso» y explica cómo se hace cada uno. Lista cerrada:
+  - `contrato_alquiler`: contrato de alquiler a su nombre (y, si lo pide, la fianza depositada).
+  - `empadronamiento`: estar empadronado en el municipio o en Euskadi; `anos` = años mínimos de empadronamiento si los pide (6 meses → 1).
+  - `etxebide`: estar inscrito en Etxebide (Servicio Vasco de Vivienda).
+  - `lanbide`: estar inscrito en Lanbide como demandante de empleo.
+  - `titulo_familia_numerosa`: tener el título de familia numerosa.
+  - `certificado_discapacidad`: tener reconocida la discapacidad.
+  - `alta_autonomo`: estar dado de alta como autónomo.
+  - `declaracion_renta`: haber presentado la declaración de la renta (o que se usen sus datos).
+  - `certificado_digital`: la solicitud solo se puede hacer por internet con BakQ, certificado digital o Cl@ve.
+  Cosas que no son un paso (no ser propietario, no superar ingresos, tener cierta edad) van en los otros criterios o en los requisitos de la ficha, no aquí. Si no pide ninguno, `[]`.
 
 Comprobaciones automáticas: valores permitidos, coherencia de `hijos` y un rango razonable para `ingresos_max`.

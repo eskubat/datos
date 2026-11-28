@@ -6,11 +6,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-const VERSION = 'c1';
+const VERSION = 'c2'; // c2: pasos previos (todas se revisan; mientras tanto se mantienen los criterios anteriores)
 export const huellaC = (t) => crypto.createHash('sha1').update(VERSION + ':' + String(t || '')).digest('hex').slice(0, 16);
 export const USOS_VIVIENDA = ['alquiler', 'comprar', 'reformar', 'arrendar', 'invertir'];
 export const SECTORES = ['cultura', 'tecnologia', 'agrario', 'comercio', 'industria', 'educacion', 'salud', 'construccion', 'transporte', 'hosteleria', 'pesca', 'alimentacion', 'otros'];
 const NIVEL = ['exige', 'mas', 'no'];
+// Pasos previos que la persona tiene que dar antes de pedir la ayuda (lista cerrada; la app explica cada uno)
+export const PASOS = ['contrato_alquiler', 'empadronamiento', 'etxebide', 'lanbide', 'titulo_familia_numerosa', 'certificado_discapacidad', 'alta_autonomo', 'declaracion_renta', 'certificado_digital'];
 const PARA = ['particular', 'autonomo', 'empresa'];
 const leer = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const num = (v) => (v === null || v === undefined || v === '' ? null : Number.isFinite(Number(v)) ? Number(v) : NaN);
@@ -24,6 +26,11 @@ export function comprobarCriterios(r) {
   for (const k of ['familia_numerosa', 'monoparental']) if (!NIVEL.includes(r[k])) e.push(`${k}: exige, mas o no`);
   if (!Array.isArray(r.vivienda) || r.vivienda.some((u) => !USOS_VIVIENDA.includes(u))) e.push(`vivienda: lista con ${USOS_VIVIENDA.join(', ')} (vacía si no es de vivienda)`);
   if (!Array.isArray(r.sectores) || r.sectores.some((x) => !SECTORES.includes(x))) e.push(`sectores: lista con ${SECTORES.join(', ')} (vacía si vale para cualquier sector)`);
+  if (!Array.isArray(r.pasos) || r.pasos.some((p) => !p || !PASOS.includes(p.k))) e.push(`pasos: lista de {k} con k en ${PASOS.join(', ')} (vacía si no pide ninguno)`);
+  else {
+    if (new Set(r.pasos.map((p) => p.k)).size !== r.pasos.length) e.push('pasos: cada paso una sola vez');
+    for (const p of r.pasos) if (p.anos !== undefined && p.anos !== null && (p.k !== 'empadronamiento' || !(Number(p.anos) > 0 && Number(p.anos) <= 20))) e.push('pasos: anos solo en empadronamiento, entre 1 y 20');
+  }
   const im = num(r.ingresos_max);
   if (Number.isNaN(im) || (im !== null && (im < 3000 || im > 500000))) e.push('ingresos_max: euros al año (número entre 3.000 y 500.000) o null');
   return e;
@@ -38,6 +45,7 @@ export function validarCriterios(r) {
     vivienda: (r.vivienda || []).filter((u) => USOS_VIVIENDA.includes(u)),
     sectores: (r.sectores || []).filter((x) => SECTORES.includes(x)),
     ingresos_max: Number.isFinite(num(r.ingresos_max)) ? num(r.ingresos_max) : null,
+    pasos: (r.pasos || []).filter((p) => p && PASOS.includes(p.k)).map((p) => (p.k === 'empadronamiento' && Number(p.anos) > 0 ? { k: p.k, anos: Number(p.anos) } : { k: p.k })),
   };
 }
 
