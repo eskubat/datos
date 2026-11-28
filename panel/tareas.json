@@ -1108,7 +1108,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 6,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Sin convocatorias: lo que convocan ya nos llega. HABE solo subvenciona a los euskaltegis (cursos 2026-2027, https://www.euskadi.eus/servicios/1045510 y 1046211, en el catálogo de euskadi.eus) y las ayudas a la matrícula de euskera las dan los ayuntamientos, que ya recogemos por la BDNS; ICAA, INAEM, Injuve (premios y ayudas a la creación, en el BOE) y el Consejo Superior de Deportes son estatales y llegan por la BDNS, y las ayudas al deporte de alto nivel del Gobierno Vasco (https://www.euskadi.eus/servicios/0130017) y de las diputaciones salen en euskadi.eus, BOPV y las sedes forales. No añado fuente nueva; la página de ayudas a deportistas 2027 de Bizkaia (kirolbidepro) no se pudo leer (bloqueo antibots), y ya está en potenciales la sede de la Diputación de Bizkaia."
  },
  {
   "id": "explorar-campo-empleo-formacion",
@@ -1118,7 +1120,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 7,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (29/11): PAC: la Solicitud Única 2026 cerró el 30/04/2026 (https://www.euskadi.eus/noticia/2026/el-gobierno-vasco-abre-plazo-solicitud-ayudas-pac-2026/web01-a2nekaza/es/); la de 2027 abrirá hacia el 1 de febrero y conviene añadirla entonces. Cámaras de comercio: publican convocatorias propias para pymes en https://sede.camara.es/sede/bilbao (p. ej. diagnósticos de innovación comercial MOB 2026, cerrada el 16/11/2026) que no tenemos: propuestas como fuente nueva (tarea fuente-camaras-comercio). Queda: Fundae (no pude leer fundae.es) y sindicatos agrarios."
  },
  {
   "id": "cdti-reembolsables",
@@ -1335,13 +1338,23 @@
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/02/2027."
  },
  {
+  "id": "fuente-camaras-comercio",
+  "titulo": "Fuente nueva: Cámaras de Comercio de Bilbao, Gipuzkoa y Álava",
+  "detalle": "Las cámaras convocan cada año programas con ayudas o servicios gratuitos para pymes, autónomos y comercios (InnoCámaras, Xpande Digital, TICCámaras, diagnósticos de innovación comercial MOB, ciberseguridad…), varias al año por cámara, cofinanciadas con FEDER. Hoy no he visto ninguna abierta: la última de Bilbao (MOB 2026, https://sede.camara.es/sede/bilbao/tramites/TR0000006642/documento/003000057117) cerró el 16/11/2026. Se publican como trámites en la sede electrónica común https://sede.camara.es (sedes /bilbao, y las de Gipuzkoa y Álava por confirmar), solo páginas y PDF, sin datos abiertos; no pude leer el listado de la sede. Encontrada en el encargo explorar-campo-empleo-formacion; hay que comprobar si alguna llega ya por la BDNS o el BOB.",
+  "fuente": "Cámaras de Comercio vascas",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 66,
+  "estado": "pendiente"
+ },
+ {
   "id": "fuente-fundacion-mutua",
   "titulo": "Fuente nueva: Fundación Mutua Madrileña",
   "detalle": "Convoca cada año, abiertas a toda España: ayudas a proyectos de investigación médica en hospitales (unos 2,3 M€; bases 2026 en https://idipaz.es/sites/default/files/2025-12/BasesSalud2026.pdf, publicadas en diciembre), ayudas a proyectos de acción social de entidades sin ánimo de lucro (~1 M€) y Premios al Voluntariado Universitario (XIV edición 2026). Hoy no he visto ninguna abierta; la de investigación médica 2027 debería salir en diciembre. Web oficial: https://www.fundacionmutua.es (bases en PDF, sin datos abiertos). Encontrada en el encargo explorar-fundaciones-empresas.",
   "fuente": "Fundación Mutua Madrileña",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 66,
+  "prioridad": 67,
   "estado": "pendiente"
  },
  {
@@ -1351,7 +1364,7 @@
   "fuente": "Fundación MAPFRE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 67,
+  "prioridad": 68,
   "estado": "pendiente"
  },
  {
@@ -1360,7 +1373,7 @@
   "detalle": "WebFetch ya llega a donostia.eus. Buscar su catálogo de trámites o de subvenciones con plazo abierto, compararlo con publico/ayudas.json (hoy entran 8 de Donostia por la BDNS) y, si compensa, escribir un lector como recolector/vitoria.js.",
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
-  "prioridad": 68,
+  "prioridad": 69,
   "estado": "pendiente",
   "seccion": "fuentes"
  },
@@ -1370,7 +1383,7 @@
   "detalle": "bilbao.eus no deja leer su catálogo de trámites («Ayudas económicas y Subvenciones», cid=1279127419260) ni con WebFetch. Probar otra página (Bilbao Ekintza, bilbaoeuskaraz.bilbao.eus/es/subvenciones) o pedir al responsable que permita el dominio; comparar con las 3 que entran por la BDNS.",
   "fuente": "Ayuntamiento de Bilbao",
   "quien": "Claude",
-  "prioridad": 68,
+  "prioridad": 69,
   "estado": "pendiente",
   "seccion": "fuentes"
  }

@@ -326,6 +326,13 @@
    "hacer": "Comprobar en fundacionmapfre.org cuándo abren y publicar las abiertas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-mapfre"
+  },
+  {
+   "nombre": "Cámaras de Comercio de Bilbao, Gipuzkoa y Álava: programas para pymes y comercios",
+   "por": "Varias convocatorias al año para pymes, autónomos y comercio (InnoCámaras, Xpande Digital, TICCámaras, comercio…) que hoy no recogemos.",
+   "hacer": "Leer los trámites de sede.camara.es (Bilbao, Gipuzkoa, Álava) y publicar las abiertas.",
+   "quien": "Claude",
+   "tarea": "fuente-camaras-comercio"
   }
  ]
 }
