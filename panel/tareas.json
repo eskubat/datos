@@ -1259,7 +1259,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 58,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "El recolector del 28/11 (23:00 UTC) encontró 1976 convocatorias con ámbito toda España o País Vasco y metió 436 de otras comunidades; 90 están publicadas y las 90 siguen en la cola de fichas (191 en total, lejos de 500). La mayoría están mal etiquetadas con «ES - España» y solo las puede pedir gente de allí: 45 de ayuntamientos (concursos de belenes, carnaval, asociaciones locales), 23 de universidades para su alumnado (16 de la Universidad de Alicante), 5 de diputaciones provinciales y 17 de comunidades o capitales (Zaragoza, Valencia, Asturias…). He propuesto un filtro en «Para ti» y he visto que el Ayuntamiento de Abanto-Zierbena entra como «de otra comunidad» (tarea nueva)."
  },
  {
   "id": "organismo-cdti",
@@ -1386,5 +1388,15 @@
   "prioridad": 69,
   "estado": "pendiente",
   "seccion": "fuentes"
+ },
+ {
+  "id": "bdns-municipios-nombre-bdns",
+  "titulo": "Reconocer los municipios vascos con el nombre que usa la BDNS (p. ej. Abanto-Zierbena)",
+  "detalle": "La BDNS da «ABANTO Y CIÉRVANA-ABANTO ZIERBENA» y clasifica() no lo casa con «Abanto-Zierbena» de recolector/municipios.js, así que bdns-931930 (Subvención Gallarta pelotazale) sale como «España» con convocante de otra comunidad. Revisar los nombres de nivel2 de la BDNS de las entidades locales vascas que no casan (nombre doble castellano-euskera, artículos, «/») y añadir alias, sin cambiar la categorización.",
+  "fuente": "BDNS",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 70,
+  "estado": "pendiente"
  }
 ]
