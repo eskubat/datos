@@ -992,6 +992,15 @@
   "botha": [],
   "urls": [
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564734"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-11-28",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564734",
+    "motivo": "es de otra convocatoria"
+   }
   ]
  },
  "bdns-945307": {
@@ -999,6 +1008,15 @@
   "botha": [],
   "urls": [
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564590"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-11-28",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564590",
+    "motivo": "es de otra convocatoria"
+   }
   ]
  }
 }
