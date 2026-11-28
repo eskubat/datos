@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-11-28T21:06:33.972Z",
-  "total": 663,
+  "generado": "2026-11-28T22:07:36.228Z",
+  "total": 666,
   "porAmbito": {
     "municipio": 254,
     "euskadi": 84,
-    "territorio": 91,
+    "territorio": 92,
     "estado": 200,
-    "ue": 34
+    "ue": 36
   },
   "porEstado": {
-    "abierta": 518,
+    "abierta": 521,
     "proxima": 68,
     "sinfecha": 77
   },
@@ -20,42 +20,42 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 30,
+      "segundos": 34,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 15,
+      "segundos": 19,
       "erroresFicha": 0
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 18,
+      "segundos": 19,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1350,
-      "segundos": 221,
+      "segundos": 220,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 4,
+      "segundos": 5,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 25,
-      "segundos": 19,
+      "segundos": 23,
       "erroresFicha": 0
     },
     "cdti": {
@@ -75,12 +75,12 @@
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 29,
+      "registros": 31,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1220,
+    "comprobados": 1223,
     "rotos": 3,
     "sustituidos": 0,
     "quitados": 3
