@@ -1,5 +1,20 @@
 [
  {
+  "id": "bdns-890111",
+  "h": "5ee739effa57189b",
+  "titulo": "Ayudas para crear o traspasar un negocio y alquilar el local",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890111-55bde52b.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-935647",
   "h": "ab497a1b439c340b",
   "titulo": "Bases del concurso para la elección del cartel del carnaval",
@@ -2871,6 +2886,17 @@
   "revisar": false
  },
  {
+  "id": "ue-cs-d-storm-fstp-call-1-loitering-munitions-ucas-use-cases-scenarios-and-conops",
+  "h": "8c9ced95c95c94e2",
+  "titulo": "Ayudas para pymes expertas en municiones merodeadoras y drones de combate",
+  "para": [
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-cs-d-storm-fstp-call-1-loitering-munitions-ucas-use-cases-05631b90.txt",
+  "revisar": false
+ },
+ {
   "id": "extra-fund-lacaixa-inphinit-incoming-2027",
   "h": "a5c0414f71d75901",
   "titulo": "Becas INPhINIT Incoming para doctorados científicos en España o Portugal",
@@ -3462,6 +3488,15 @@
   "revisar": false
  },
  {
+  "id": "ue-crea-media-2027-tvonline-2",
+  "h": "198fba2311b3979f",
+  "titulo": "TV and online content Documentary projects",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "revisar": false
+ },
+ {
   "id": "ue-crea-media-2027-tvonline-1",
   "h": "0d0c32aeb9159b3c",
   "titulo": "TV and online content Animation projects",
@@ -3471,12 +3506,15 @@
   "revisar": false
  },
  {
-  "id": "ue-crea-media-2027-tvonline-2",
-  "h": "198fba2311b3979f",
-  "titulo": "TV and online content Documentary projects",
-  "para": [],
+  "id": "ue-cs-grail-open-call-genesis-1st-open-call",
+  "h": "48957ce3cfce5024",
+  "titulo": "Ayudas Grail para crear datos para la inteligencia artificial de robots industriales",
+  "para": [
+   "empresa",
+   "ayuntamiento"
+  ],
   "temas": [],
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "archivo": "cache/fuentes/ue-cs-grail-open-call-genesis-1st-open-call-ff3a1021.txt",
   "revisar": false
  },
  {
@@ -4905,6 +4943,20 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cuots-2026-weblan00-content-es-7d717f9f.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "3cd0fb65d7ccd454",
+  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
   "revisar": false
  },
  {
@@ -6941,6 +6993,17 @@
   "revisar": false
  },
  {
+  "id": "prest-araba-pevs",
+  "h": "14df01a9b2e7803b",
+  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-bizkaia-lismi-movilidad",
   "h": "a129441e56805990",
   "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
@@ -6951,17 +7014,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "revisar": false
- },
- {
-  "id": "prest-araba-pevs",
-  "h": "14df01a9b2e7803b",
-  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
-  "para": [
-   "particular"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
   "revisar": false
  },
  {
@@ -7022,20 +7074,6 @@
   "revisar": false
  },
  {
-  "id": "prest-euskadi-gazteaval",
-  "h": "29bb997b63064a38",
-  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "vivienda",
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
-  "revisar": false
- },
- {
   "id": "prest-estado-ico-empresas-emprendedores",
   "h": "99326c92258282b8",
   "titulo": "Préstamos ICO Empresas y Emprendedores para autónomos, empresas y comunidades de propietarios",
@@ -7053,17 +7091,17 @@
   "revisar": false
  },
  {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "11fe4909455a87fe",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "id": "prest-euskadi-gazteaval",
+  "h": "29bb997b63064a38",
+  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
   "para": [
-   "empresa"
+   "particular"
   ],
   "temas": [
-   "digitalizacion",
-   "emprendimiento"
+   "vivienda",
+   "familia"
   ],
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
   "revisar": false
  },
  {
@@ -7079,6 +7117,20 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "revisar": false
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "11fe4909455a87fe",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
   "revisar": false
  },
  {

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-11-28T22:53:17.812Z",
-  "total": 665,
+  "generado": "2026-11-28T23:05:52.563Z",
+  "total": 668,
   "porAmbito": {
     "municipio": 256,
     "euskadi": 84,
-    "territorio": 91,
+    "territorio": 92,
     "estado": 200,
-    "ue": 34
+    "ue": 36
   },
   "porEstado": {
-    "abierta": 520,
+    "abierta": 523,
     "proxima": 68,
     "sinfecha": 77
   },
@@ -20,42 +20,42 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 32,
+      "segundos": 30,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 19,
+      "segundos": 16,
       "erroresFicha": 0
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 20,
+      "segundos": 18,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1350,
-      "segundos": 214,
+      "segundos": 217,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 5,
+      "segundos": 4,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 25,
-      "segundos": 22,
+      "segundos": 21,
       "erroresFicha": 0
     },
     "cdti": {
@@ -76,20 +76,20 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 22,
+      "segundos": 20,
       "erroresFicha": 0
     },
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 29,
+      "registros": 31,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1222,
-    "rotos": 3,
+    "comprobados": 1225,
+    "rotos": 4,
     "sustituidos": 0,
-    "quitados": 3
+    "quitados": 5
   }
 }
