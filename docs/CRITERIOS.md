@@ -25,6 +25,17 @@ La app filtra **en suave**: solo oculta una ayuda cuando la persona ha contestad
   "vivienda": ["alquiler"],
   "sectores": [],
   "ingresos_max": 31000,
+  "discapacidad": "no",
+  "edad_min": 18,
+  "edad_max": 35,
+  "situacion": [],
+  "estudios": [],
+  "energia": [],
+  "entidad": [],
+  "antiguedad_max": null,
+  "plantilla_max": null,
+  "habitantes_max": null,
+  "idi": "no",
   "pasos": [{ "k": "contrato_alquiler" }, { "k": "empadronamiento", "anos": 2 }, { "k": "declaracion_renta" }]
 }
 ```
@@ -41,6 +52,16 @@ La app filtra **en suave**: solo oculta una ayuda cuando la persona ha contestad
 - **sectores**: solo si la ayuda es **exclusiva** de uno o varios sectores (p. ej. solo comercio y hostelería). Si vale para cualquier actividad, `[]`. Valores: `cultura` (artes, audiovisual, música, editorial, diseño), `tecnologia`, `agrario` (agricultura, ganadería, forestal), `comercio`, `industria`, `educacion`, `salud` (también cuidados y servicios sociales), `construccion`, `transporte`, `hosteleria` (también turismo y alojamiento), `pesca`, `alimentacion` (elaboración y transformación de alimentos), `otros`.
 - **ingresos_max**: límite de ingresos **anuales del hogar en euros** para poder pedirla. Si depende del número de personas, pon el **más alto** (el de la familia más grande). Si se expresa en IPREM, convierte con el IPREM anual del año de la convocatoria (14 pagas si la convocatoria lo dice). Si no hay límite o no es de una persona física, `null`.
 
+- **discapacidad**: `"exige"` si hace falta que la persona solicitante o alguien de su hogar tenga reconocida discapacidad o dependencia; `"mas"` si solo da más dinero o puntos; `"no"` si no influye.
+- **edad_min** y **edad_max**: edad de la persona solicitante para poder pedirla, en años cumplidos («de 18 a 35 años» → 18 y 35; «menores de 30» → null y 29; «65 o más» → 65 y null). Si no hay límite, `null`. Solo de la persona que la pide, no de sus hijos (eso va en `hijos`).
+- **situacion**: solo si la ayuda es exclusiva de una situación laboral: `trabajo` (trabaja por cuenta ajena), `paro` (desempleada o inscrita como demandante), `estudio` (estudiante), `jubilado` (jubilada o pensionista). Si vale para cualquiera, `[]`.
+- **estudios**: solo en becas y ayudas al estudio, qué estudios cubre: `eso` (ESO o Bachiller), `fp`, `universidad` (grado), `master` (máster o doctorado), `idiomas` (idiomas o euskera), `extranjero` (estudiar fuera de Euskadi). Si no es de estudios o vale para todos, `[]`.
+- **energia**: solo en ayudas de energía, qué actuaciones cubre: `placas` (placas solares), `aerotermia` (aerotermia o bomba de calor), `aislamiento` (aislamiento o ventanas), `coche` (coche o moto eléctricos), `recarga` (punto de recarga). Si no, `[]`.
+- **entidad**: solo en ayudas para asociaciones, si es exclusiva de un tipo de entidad: `asociacion`, `fundacion`, `club` (club o federación deportiva), `comunidad` (comunidad de propietarios), `cooperativa` (cooperativa de viviendas), `sindicato`, `otra`. Si no, `[]`.
+- **antiguedad_max**: para autónomos y empresas, años máximos de actividad («empresas de menos de 3 años» → 3; «nuevas empresas creadas en el último año» → 1). Si no, `null`.
+- **plantilla_max**: número máximo de personas trabajadoras de la empresa (pyme → 249; micropyme → 9). Si no, `null`.
+- **habitantes_max**: para entidades públicas, población máxima del municipio («municipios de menos de 5.000 habitantes» → 4999). Si no, `null`.
+- **idi**: `"exige"` si la ayuda es solo para proyectos de I+D o innovación; si no, `"no"`.
 - **pasos**: lo que la persona tiene que **tener o hacer antes** de pedir la ayuda, solo si la convocatoria lo pide expresamente. La app los suma por persona en «Tu caso» y explica cómo se hace cada uno. Lista cerrada:
   - `contrato_alquiler`: contrato de alquiler a su nombre (y, si lo pide, la fianza depositada).
   - `empadronamiento`: estar empadronado en el municipio o en Euskadi; `anos` = años mínimos de empadronamiento si los pide (6 meses → 1).

@@ -6,12 +6,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-const VERSION = 'c2'; // c2: pasos previos (todas se revisan; mientras tanto se mantienen los criterios anteriores)
+const VERSION = 'c3'; // c2: pasos previos (todas se revisan; mientras tanto se mantienen los criterios anteriores)
 export const huellaC = (t) => crypto.createHash('sha1').update(VERSION + ':' + String(t || '')).digest('hex').slice(0, 16);
 export const USOS_VIVIENDA = ['alquiler', 'comprar', 'reformar', 'arrendar', 'invertir'];
 export const SECTORES = ['cultura', 'tecnologia', 'agrario', 'comercio', 'industria', 'educacion', 'salud', 'construccion', 'transporte', 'hosteleria', 'pesca', 'alimentacion', 'otros'];
 const NIVEL = ['exige', 'mas', 'no'];
 // Pasos previos que la persona tiene que dar antes de pedir la ayuda (lista cerrada; la app explica cada uno)
+export const SITUACION = ['trabajo', 'paro', 'estudio', 'jubilado'];
+export const ESTUDIOS = ['eso', 'fp', 'universidad', 'master', 'idiomas', 'extranjero'];
+export const ENERGIA = ['placas', 'aerotermia', 'aislamiento', 'coche', 'recarga'];
+export const ENTIDADES = ['asociacion', 'fundacion', 'club', 'comunidad', 'cooperativa', 'sindicato', 'otra'];
 export const PASOS = ['contrato_alquiler', 'empadronamiento', 'etxebide', 'lanbide', 'titulo_familia_numerosa', 'certificado_discapacidad', 'alta_autonomo', 'declaracion_renta', 'certificado_digital'];
 const PARA = ['particular', 'autonomo', 'empresa'];
 const leer = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
@@ -31,6 +35,11 @@ export function comprobarCriterios(r) {
     if (new Set(r.pasos.map((p) => p.k)).size !== r.pasos.length) e.push('pasos: cada paso una sola vez');
     for (const p of r.pasos) if (p.anos !== undefined && p.anos !== null && (p.k !== 'empadronamiento' || !(Number(p.anos) > 0 && Number(p.anos) <= 20))) e.push('pasos: anos solo en empadronamiento, entre 1 y 20');
   }
+  if (!NIVEL.includes(r.discapacidad)) e.push('discapacidad: exige, mas o no');
+  for (const k of ['edad_min', 'edad_max']) { const v = num(r[k]); if (Number.isNaN(v) || (v !== null && (v < 0 || v > 120))) e.push(`${k}: edad en años (0 a 120) o null`); }
+  for (const [k, ok] of [['situacion', SITUACION], ['estudios', ESTUDIOS], ['energia', ENERGIA], ['entidad', ENTIDADES]]) if (!Array.isArray(r[k]) || r[k].some((x) => !ok.includes(x))) e.push(`${k}: lista con ${ok.join(', ')} (vacía si no limita)`);
+  for (const k of ['antiguedad_max', 'plantilla_max', 'habitantes_max']) if (Number.isNaN(num(r[k]))) e.push(`${k}: número o null`);
+  if (!['exige', 'no'].includes(r.idi)) e.push('idi: exige o no');
   const im = num(r.ingresos_max);
   if (Number.isNaN(im) || (im !== null && (im < 3000 || im > 500000))) e.push('ingresos_max: euros al año (número entre 3.000 y 500.000) o null');
   return e;
@@ -45,6 +54,17 @@ export function validarCriterios(r) {
     vivienda: (r.vivienda || []).filter((u) => USOS_VIVIENDA.includes(u)),
     sectores: (r.sectores || []).filter((x) => SECTORES.includes(x)),
     ingresos_max: Number.isFinite(num(r.ingresos_max)) ? num(r.ingresos_max) : null,
+    discapacidad: NIVEL.includes(r.discapacidad) ? r.discapacidad : 'no',
+    edad_min: Number.isFinite(num(r.edad_min)) ? num(r.edad_min) : null,
+    edad_max: Number.isFinite(num(r.edad_max)) ? num(r.edad_max) : null,
+    situacion: (r.situacion || []).filter((x) => SITUACION.includes(x)),
+    estudios: (r.estudios || []).filter((x) => ESTUDIOS.includes(x)),
+    energia: (r.energia || []).filter((x) => ENERGIA.includes(x)),
+    entidad: (r.entidad || []).filter((x) => ENTIDADES.includes(x)),
+    antiguedad_max: Number.isFinite(num(r.antiguedad_max)) ? num(r.antiguedad_max) : null,
+    plantilla_max: Number.isFinite(num(r.plantilla_max)) ? num(r.plantilla_max) : null,
+    habitantes_max: Number.isFinite(num(r.habitantes_max)) ? num(r.habitantes_max) : null,
+    idi: r.idi === 'exige' ? 'exige' : 'no',
     pasos: (r.pasos || []).filter((p) => p && PASOS.includes(p.k)).map((p) => (p.k === 'empadronamiento' && Number(p.anos) > 0 ? { k: p.k, anos: Number(p.anos) } : { k: p.k })),
   };
 }
