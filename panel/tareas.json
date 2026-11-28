@@ -1063,5 +1063,45 @@
   "quien": "Explorador",
   "prioridad": 3,
   "estado": "pendiente"
+ },
+ {
+  "id": "explorar-universidades",
+  "titulo": "Revisar universidades y centros de investigación",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, premios o convocatorias útiles desde Euskadi publican y si ya las tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: UPV/EHU, Universidad de Deusto, Mondragon Unibertsitatea, Ikerbasque, Agencia Estatal de Investigación (becas, premios y ayudas a investigadores y estudiantes).",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 4,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-fundaciones-empresas",
+  "titulo": "Revisar fundaciones de empresas",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, premios o convocatorias útiles desde Euskadi publican y si ya las tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Fundación Iberdrola, Fundación BBVA, Laboral Kutxa, Fundación Repsol, Fundación Telefónica y otras fundaciones corporativas con becas, premios o programas sociales abiertos a gente de Euskadi.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 5,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-cultura-euskera-deporte",
+  "titulo": "Revisar cultura, euskera y deporte",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, premios o convocatorias útiles desde Euskadi publican y si ya las tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: HABE (euskera para adultos), ICAA (cine), INAEM, premios del Injuve, Consejo Superior de Deportes y federaciones deportivas vascas y estatales.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 6,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-campo-empleo-formacion",
+  "titulo": "Revisar campo, empleo y formación",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, premios o convocatorias útiles desde Euskadi publican y si ya las tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Ayudas de la PAC (FEGA y su gestión en Euskadi), Fundae (formación para el empleo), programas de las cámaras de comercio y de los sindicatos agrarios.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 7,
+  "estado": "pendiente"
  }
 ]
