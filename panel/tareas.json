@@ -1061,7 +1061,7 @@
   "quien": "Explorador",
   "prioridad": 2,
   "estado": "pendiente",
-  "nota": "Revisado (28/11): ENISA, añadido a cache/prestaciones.json (préstamos participativos de solicitud continua, https://www.enisa.es/servicios/financiacion/startups-y-pymes/). Línea Indartuz del Gobierno Vasco (préstamos avalados por Elkargi para pymes y autónomos): solo está publicado el Decreto 168/2026 (BOPV 06/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604692a.pdf); la convocatoria saldrá por orden de Hacienda y Finanzas y entonces habrá que añadirla. Programa de apoyo financiero antiaranceles 2026 (IVF, Luzaro, Elkargi): no pude leer la página de euskadi.eus. Queda: Indartuz cuando salga la orden, antiaranceles 2026, IVF para autónomos y deducciones forales que se piden aparte (CDTI ya está en potenciales)."
+  "nota": "Revisado (28/11): ENISA, añadido a cache/prestaciones.json (préstamos participativos de solicitud continua, https://www.enisa.es/servicios/financiacion/startups-y-pymes/). Línea Indartuz del Gobierno Vasco (préstamos avalados por Elkargi para pymes y autónomos): solo está publicado el Decreto 168/2026 (BOPV 06/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604692a.pdf); la convocatoria saldrá por orden de Hacienda y Finanzas y entonces habrá que añadirla. Programa de apoyo financiero antiaranceles 2026 (IVF, Luzaro, Elkargi): no pude leer la página de euskadi.eus. Queda: Indartuz cuando salga la orden, antiaranceles 2026, IVF para autónomos y deducciones forales que se piden aparte (CDTI ya está en potenciales). Revisado (28/11, 2ª pasada): Programa antiaranceles y Oriente Medio 2026 añadido a cache/ayudas_extra.json (préstamos avalados por Elkargi, avales hasta el 31/12/2026; convenio en https://www.euskadi.eus/contenidos/noticia/aranceles_2026_autonomos_pymes/es_def/adjuntos/Convenio-Elkargi-SGR-Programa-Apoyo-Financiero-Antiaranceles-y-Conflicto-Oriente-Medio-2026_CAS.pdf). La orden de Indartuz sigue sin publicarse. Queda: Indartuz cuando salga la orden, IVF para autónomos y deducciones forales que se piden aparte."
  },
  {
   "id": "explorar-estado-y-fundaciones",
@@ -1071,7 +1071,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 3,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (28/11): SEPE no se puede leer de forma automática (su robots.txt bloquea sepe.es); los subsidios por desempleo habrá que tomarlos de otra página oficial (BOE o administracion.gob.es). Queda el resto de la lista."
  },
  {
   "id": "explorar-universidades",
