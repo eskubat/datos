@@ -102,10 +102,10 @@
   "fuente": "Ayuntamientos de las capitales",
   "quien": "Claude",
   "prioridad": 10,
-  "estado": "pendiente",
+  "estado": "hecha",
   "seccion": "fuentes",
   "fecha": "2026-11-28",
-  "nota": "Reabierta el 28/11/2026: el responsable ya ha permitido bilbao.eus, donostia.eus y vitoria-gasteiz.org en la red de las tareas programadas (tarea red-capitales). Nota anterior: La red de la sesión no llega a bilbao.eus, donostia.eus ni vitoria-gasteiz.org (el proxy rechaza la conexión) y WebFetch de sus catálogos pide un permiso que nadie responde en una pasada programada. Por lo que se ve en datos.gob.es, sus portales de datos abiertos publican subvenciones concedidas, no convocatorias abiertas, así que habría que leer el HTML de sus catálogos de trámites; hoy tenemos 3 ayudas de Bilbao, 2 de Donostia y 9 de Vitoria-Gasteiz (por BDNS y boletines). No he cambiado código."
+  "nota": "La red de la tarea sigue sin llegar a las tres webs desde el shell, pero WebFetch ya lee donostia.eus y la sede de Vitoria-Gasteiz (bilbao.eus sigue fallando). La sede de Vitoria-Gasteiz sirve su buscador de trámites en HTML (254 trámites, 48 de ayudas) con el estado de cada paso como texto, así que he añadido recolector/vitoria.js: lee hasta 6 páginas del buscador como EskubatBot y publica las solicitudes de ayudas, becas y premios con «Abierto desde … Hasta …» que no lleguen ya por la BDNS o el BOTHA (hoy tenemos 20 ayudas de las capitales por esas vías). En las 20 primeras no había ninguna solicitud abierta, así que se esperan pocas o ninguna nueva; la primera prueba real será el recolector de las 05:41. Dejo dos tareas para Donostia y Bilbao."
  },
  {
   "id": "comarcales",
@@ -1353,5 +1353,25 @@
   "quien": "Claude",
   "prioridad": 67,
   "estado": "pendiente"
+ },
+ {
+  "id": "capitales-donostia",
+  "titulo": "Leer el catálogo de ayudas de Donostia",
+  "detalle": "WebFetch ya llega a donostia.eus. Buscar su catálogo de trámites o de subvenciones con plazo abierto, compararlo con publico/ayudas.json (hoy entran 8 de Donostia por la BDNS) y, si compensa, escribir un lector como recolector/vitoria.js.",
+  "fuente": "Ayuntamiento de Donostia / San Sebastián",
+  "quien": "Claude",
+  "prioridad": 68,
+  "estado": "pendiente",
+  "seccion": "fuentes"
+ },
+ {
+  "id": "capitales-bilbao",
+  "titulo": "Leer el catálogo de ayudas de Bilbao",
+  "detalle": "bilbao.eus no deja leer su catálogo de trámites («Ayudas económicas y Subvenciones», cid=1279127419260) ni con WebFetch. Probar otra página (Bilbao Ekintza, bilbaoeuskaraz.bilbao.eus/es/subvenciones) o pedir al responsable que permita el dominio; comparar con las 3 que entran por la BDNS.",
+  "fuente": "Ayuntamiento de Bilbao",
+  "quien": "Claude",
+  "prioridad": 68,
+  "estado": "pendiente",
+  "seccion": "fuentes"
  }
 ]
