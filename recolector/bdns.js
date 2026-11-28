@@ -1,5 +1,7 @@
 // Fuente: Base de Datos Nacional de Subvenciones (InfoSubvenciones).
-// Recoge convocatorias del Gobierno Vasco, las diputaciones forales y los ayuntamientos de Euskadi.
+// Recoge convocatorias del Gobierno Vasco, las diputaciones forales y los ayuntamientos de Euskadi, las del Estado
+// abiertas a toda España o al País Vasco y (tarea espana-abiertas-euskadi, 28/11) las de otras comunidades, entidades
+// locales y otros convocantes cuyo ámbito («regiones») es toda España o incluye el País Vasco (docs/CATEGORIZACION.md, «Alcance»).
 import fs from 'node:fs';
 import path from 'node:path';
 import { pedir, norm, frase, iso, enParalelo, temasDe, paraDeTexto, TERRS, MUNI_IDX } from './comun.js';
@@ -18,6 +20,11 @@ const CACHE_AÑO = path.join('cache', 'bdns_anio.json');
 const CACHE_ANTIGUAS = path.join('cache', 'bdns_antiguas.json');
 const MAX_ANTIGUAS = 250;
 const DIAS_REPASO = 30;
+// Ids de /regiones de la BDNS (comprobado el 28/11/2026): 1 = «ES - ESPAÑA», 13 = «ES21 - PAIS VASCO», 14-16 = Araba,
+// Gipuzkoa y Bizkaia. El filtro «regiones» de /convocatorias/busqueda busca el id exacto (13 no incluye 14-16), así que
+// se piden todos. Con esto se sabe qué convocatorias de fuera de Euskadi son candidatas sin pedir la ficha de miles.
+const REGIONES_ABIERTAS = [1, 13, 14, 15, 16];
+const MAX_PAGINAS_REGION = 25;
 
 export async function api(path) {
   let last;
@@ -196,6 +203,23 @@ function paraBDNS(benef) {
   return [...out];
 }
 
+// Convocatorias (número) registradas desde «desde» cuyo ámbito es toda España o el País Vasco. Si una búsqueda falla,
+// se sigue con las demás: en el peor caso solo se pierden las de otras comunidades ese día.
+async function numerosAbiertosEuskadi(desde, log) {
+  const nums = new Set();
+  for (const reg of REGIONES_ABIERTAS) {
+    try {
+      for (let p = 0; p < MAX_PAGINAS_REGION; p++) {
+        const r = await api(`/convocatorias/busqueda?vpd=GE&page=${p}&pageSize=${PAGE_SIZE}&fechaDesde=${encodeURIComponent(ddmmyyyy(desde))}&regiones=${reg}&order=fechaRecepcion&direccion=desc`);
+        const content = r.content || [];
+        for (const it of content) if (it.numeroConvocatoria) nums.add(String(it.numeroConvocatoria));
+        if (!content.length || r.last === true || content.length < PAGE_SIZE) break;
+      }
+    } catch (e) { log(`BDNS: no se ha podido buscar por la región ${reg} (${e.message || e})`); }
+  }
+  return nums;
+}
+
 const primeraFicha = (d) => { if (Array.isArray(d)) d = d[0] || {}; if (d && d.content && Array.isArray(d.content)) d = d.content[0] || {}; return d || {}; };
 
 async function antiguasAbiertas(yaEnIndice, desde, log) {
@@ -242,12 +266,17 @@ export async function recoger(log) {
   const diag = {};
   let descartadas = 0;
   let vistos = 0;
+  let deFuera = 0;
+  const abiertosEuskadi = await numerosAbiertosEuskadi(desde, log);
   for (let p = 0; p < MAX_PAGINAS; p++) {
     const r = await api(`/convocatorias/busqueda?vpd=GE&page=${p}&pageSize=${PAGE_SIZE}&fechaDesde=${encodeURIComponent(ddmmyyyy(desde))}&order=fechaRecepcion&direccion=desc`);
     const content = r.content || [];
     vistos += content.length;
     for (const it of content) {
-      const amb = clasifica(it.nivel1, it.nivel2, it.nivel3);
+      let amb = clasifica(it.nivel1, it.nivel2, it.nivel3);
+      // Otras comunidades, entidades locales y otros convocantes con ámbito toda España o País Vasco: van con las de
+      // España (filtro «Euskadi, España y Europa» de la app) y con el convocante aparte
+      if (!amb && abiertosEuskadi.has(String(it.numeroConvocatoria))) { amb = { nivel: 'estado', nombre: 'España', convocante: frase(it.nivel2 || it.nivel3 || '') }; deFuera++; }
       if (amb && !RUIDO.test(it.descripcion || '') && !tituloDeEntidad(limpiaTitulo(it.descripcion || ''))) indice.push({ it, amb });
       else if (amb) descartadas++;
       const txt2 = norm(`${it.nivel2} ${it.nivel3}`);
@@ -258,7 +287,7 @@ export async function recoger(log) {
     }
     if (!content.length || r.last === true || content.length < PAGE_SIZE) break;
   }
-  log(`BDNS: ${vistos} convocatorias revisadas, ${indice.length} de Euskadi (${descartadas} descartadas por no ser solicitables)`);
+  log(`BDNS: ${vistos} convocatorias revisadas, ${indice.length} de Euskadi o abiertas desde Euskadi (${descartadas} descartadas por no ser solicitables; ${abiertosEuskadi.size} con ámbito toda España o País Vasco, ${deFuera} de ellas de otras comunidades, entidades locales u otros)`);
   for (const [k, n] of Object.entries(diag).sort((a, b) => b[1] - a[1]).slice(0, 40)) log(`  diag ${n} · ${k}`);
 
   const det = await enParalelo(indice, 3, ({ it }) => api(`/convocatorias?vpd=GE&numConv=${it.numeroConvocatoria}`));
@@ -267,7 +296,9 @@ export async function recoger(log) {
   try { antiguas = await antiguasAbiertas(new Set(indice.map(({ it }) => String(it.numeroConvocatoria))), desde, log); }
   catch (e) { log(`BDNS antiguas abiertas: no se han podido revisar (${e.message || e})`); }
   for (const a of antiguas) { indice.push({ it: a.it, amb: a.amb }); det.push(a.d); }
-  const estatalOk = (d) => (d.regiones || []).some((r) => /^ES\s*-|^ES2(1\d?)?\s*-/.test(String(r.descripcion || '').trim()));
+  // Ámbito que incluye el País Vasco: toda España («ES - ESPAÑA»), el Noreste («ES2»), el País Vasco o uno de sus
+  // territorios, o «XXXX - TODO EL MUNDO». Basta con que una de las regiones lo sea (convocatorias con varias regiones).
+  const estatalOk = (d) => (d.regiones || []).some((r) => /^ES\s*-|^ES2(1\d?)?\s*-|^XXXX\s*-/i.test(String(r.descripcion || r || '').trim()));
   let fueraEstado = 0;
   return indice.map(({ it, amb }, k) => {
     let d = det[k] || {};
@@ -301,7 +332,7 @@ export async function recoger(log) {
       titulo,
       tituloEu: it.descripcionLeng ? frase(it.descripcionLeng) : '',
       organismo,
-      ministerio: amb.nivel === 'estado' ? (it.nivel2 || '') : undefined,
+      ministerio: amb.nivel === 'estado' && !amb.convocante ? (it.nivel2 || '') : undefined,
       ambito: amb,
       inicio: iso(d.fechaInicioSolicitud) || inicioCalc,
       fin: iso(d.fechaFinSolicitud) || finCalc,

@@ -1046,7 +1046,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 1,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-28",
+  "nota": "La búsqueda de la BDNS filtra por región exacta (ids 1 = toda España, 13 = País Vasco, 14-16 = sus territorios; desde agosto hay 745 con «toda España» y 73 con «País Vasco»), así que bdns.js pide esos números antes de recorrer el índice y se queda también con las de otras comunidades, entidades locales y otros que estén en esa lista, sin pedir fichas de más; se guardan con ámbito {nivel: estado, nombre: España, convocante} y el organismo es el propio convocante, no el Gobierno de España. estatalOk acepta además «TODO EL MUNDO» y cualquier región de varias que incluya el País Vasco, y la cola de pendientes pone primero las de Euskadi. Se esperan unos cientos de convocatorias nuevas en el índice de 120 días (menos en la cola, que solo lleva las abiertas); la primera medida real será el recolector de las 05:41 (la red de la sesión no llega a la BDNS)."
  },
  {
   "id": "explorar-programas-sin-convocatoria",
@@ -1234,6 +1236,16 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 15,
+  "estado": "pendiente"
+ },
+ {
+  "id": "medir-espana-fuera-euskadi",
+  "titulo": "Medir cuántas convocatorias de otras comunidades entran por la BDNS",
+  "detalle": "Tras el primer recolector con espana-abiertas-euskadi: leer en la salida de la BDNS la línea «N con ámbito toda España o País Vasco, M de ellas de otras comunidades…» y contar en cache/pendientes.json las de ambito.nivel estado con convocante. Si la cola sube más de 500, crear una cuestión en «Para ti». Mirar también si entran ayudas locales de otras comunidades mal etiquetadas con «ES - España» (p. ej. pueblos) y, si son muchas, proponer un filtro.",
+  "fuente": "BDNS",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 58,
   "estado": "pendiente"
  }
 ]

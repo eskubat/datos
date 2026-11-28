@@ -469,7 +469,7 @@ async function main() {
     [/sin personalidad jur[ií]dica/i, 'Comunidades de propietarios y otras agrupaciones sin personalidad jurídica'],
     [/entidades locales|administraci/i, 'Ayuntamientos y otras administraciones'],
   ];
-  const ORG_POR_AMBITO = (a) => a.ambito.nivel === 'municipio' ? `Ayuntamiento de ${a.ambito.nombre.split(' / ')[0]}` : a.ambito.nivel === 'territorio' ? `Diputación Foral de ${a.ambito.nombre === 'Araba/Álava' ? 'Álava' : a.ambito.nombre}` : a.ambito.nivel === 'estado' ? 'Gobierno de España' : a.ambito.nivel === 'ue' ? 'Unión Europea' : 'Gobierno Vasco';
+  const ORG_POR_AMBITO = (a) => a.ambito.nivel === 'municipio' ? `Ayuntamiento de ${a.ambito.nombre.split(' / ')[0]}` : a.ambito.nivel === 'territorio' ? `Diputación Foral de ${a.ambito.nombre === 'Araba/Álava' ? 'Álava' : a.ambito.nombre}` : a.ambito.nivel === 'estado' ? (a.ambito.convocante || 'Gobierno de España') : a.ambito.nivel === 'ue' ? 'Unión Europea' : 'Gobierno Vasco';
   // Tipo de solicitante a partir de "a quién va dirigido" (o del título si la fuente no lo dice)
   const TIPO = {
     particular: /personas f[ií]sicas que no desarrollan|^personas f[ií]sicas$|^personas$|particular|unidad(es)? de convivencia|familias|j[oó]venes|estudiantes|alumnado|personas (desemplead|mayores|con discapacidad|trabajadoras|residentes|empadronad|propietari|inquilin|arrendatari|v[ií]ctimas)|pensionistas|ciudadan[ií]a|comunidades de (personas )?propietari|deportistas|personal investigador|investigador(es|as)|menor(es)? a (su )?cargo|mujeres/i,
@@ -532,6 +532,15 @@ async function main() {
   const normalizaOrganismo = (a) => {
     const fuente = organismoCorto(String(a.organismo || '').trim());
     // Administración del Estado: «Gobierno de España - Ministerio de …» (el ministerio sale del nivel 2 de la BDNS)
+    // Otras comunidades, entidades locales y otros convocantes abiertos a toda España o al País Vasco (bdns.js,
+    // ámbito con «convocante»): el organismo es el propio convocante, no el Gobierno de España
+    if (a.ambito && a.ambito.nivel === 'estado' && a.ambito.convocante) {
+      const nom = fuente || a.ambito.convocante;
+      const completo = a.ambito.convocante && norm(a.ambito.convocante) !== norm(nom) && !norm(nom).includes(norm(a.ambito.convocante)) ? `${a.ambito.convocante} - ${nom}` : nom;
+      Object.assign(a, { organismoFuente: fuente, organismoId: 'fuera-euskadi', organismo: nom, organismoCompleto: completo, organismoEu: nom, organismoCompletoEu: completo });
+      delete a.revisarOrganismo; delete a.organismoDetalle; delete a.ministerio; delete a.privada;
+      return;
+    }
     if (a.ambito && a.ambito.nivel === 'estado') {
       const min = String(a.ministerio || '').toLowerCase().replace(/(^|\s)(\S)/g, (m, e, c) => e + c.toUpperCase()).replace(/\b(De|Del|La|Las|Los|Y|E|Para|El|En|Con|A|Al)\b/g, (w) => w.toLowerCase());
       Object.assign(a, { organismoFuente: fuente, organismoId: 'estado', organismo: 'Gobierno de España', organismoCompleto: min ? `Gobierno de España - ${min}` : 'Gobierno de España', organismoEu: 'Espainiako Gobernua', organismoCompletoEu: min ? `Espainiako Gobernua - ${min}` : 'Espainiako Gobernua' });
@@ -833,7 +842,8 @@ async function main() {
     }
   }
   const pendientes = ayudas.filter((a) => !a.posibleNoticia && fuentes[a.id] && (reabiertas[a.id] || !fichaVigente(cacheRes[a.id], a.id, fuentes[a.id], a._hastaFicha && a._hastaFicha.huellaFicha)))
-    .sort((x, y) => (x.fin || '9999').localeCompare(y.fin || '9999'))
+    // Primero las de Euskadi y luego las del Estado y las de otras comunidades (docs/CATEGORIZACION.md, «Alcance»)
+    .sort((x, y) => (Number(x.ambito?.nivel === 'estado') - Number(y.ambito?.nivel === 'estado')) || (x.fin || '9999').localeCompare(y.fin || '9999'))
     .map((a) => ({ id: a.id, h: huella(fuentes[a.id]), titulo: a.titulo, organismoSugerido: a.organismoId, organismoFuente: a.organismoFuente || '', archivo: path.join(DIR_F, nombreF(a.id)), caracteres: fuentes[a.id].length }));
   // Tabla maestra de organismos para la tarea de categorización
   fs.writeFileSync(path.join('cache', 'organismos.json'), JSON.stringify(CATALOGO.map(({ id, completo, alias }) => ({ id, nombre: completo, alias })), null, 1));
