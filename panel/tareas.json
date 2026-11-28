@@ -54,10 +54,10 @@
   "fuente": "SPRI",
   "quien": "Claude",
   "prioridad": 6,
-  "estado": "pendiente",
+  "estado": "hecha",
   "seccion": "fuentes",
   "fecha": "2026-11-28",
-  "nota": "Reabierta el 28/11/2026: el responsable ya ha permitido spri.eus e infosubvenciones.es en la red de las tareas programadas (tarea red-spri). Nota anterior: No he podido leer el catálogo de spri.eus: la red de la sesión no llega a spri.eus ni a la BDNS y WebFetch pide un permiso que nadie responde, así que la medición es parcial. Por búsquedas y noticias oficiales (Irekia) solo teníamos 2 ayudas SPRI abiertas (Gauzatu Internacional); faltaba Ciberseguridad Industrial 2026 (abierta hasta el 23/11), que he añadido a cache/ayudas_extra.json (1 ayuda nueva esperada). Causa probable de los huecos: el lector de la BDNS solo mira 120 días atrás y las convocatorias SPRI de primavera con plazo largo se quedan fuera; lo dejo como tarea nueva."
+  "nota": "Medido el 28/11/2026 leyendo las fichas de spri.eus con WebFetch (el catálogo /es/ayudas/ carga las tarjetas por JavaScript y no se puede leer). De 13 programas SPRI revisados solo Ekintzaile 2026 sigue abierto (hasta el 11/12/2026) y ya lo teníamos por la BDNS; Inteligencia Artificial 2026 cerró el 2/11 y Ciberseguridad Industrial el 23/11, y el resto (Hazitek, Azpitek, Elkartek, Dibertsifika, Zabaldu+, Renove, Fast Track Innobideak, BEINT, Gauzatu Internacional, Diagnóstico del Dato) tienen el plazo 2026 cerrado. No falta ninguna ayuda abierta, así que no he añadido nada (0 ayudas nuevas esperadas); como son programas anuales, dejo tarea para volver a medir cuando abran los de 2027."
  },
  {
   "id": "eve",
@@ -1320,5 +1320,17 @@
   "estado": "pendiente",
   "fecha": "2026-11-28",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "spri-2027-medir",
+  "titulo": "Volver a medir la cobertura de SPRI con las convocatorias 2027",
+  "detalle": "SPRI abre casi todos sus programas anuales entre diciembre y marzo (Hazitek y Azpitek abrieron el 30/12/2025; Renove, Fast Track, BEINT y Ekintzaile en febrero-marzo). A mediados de febrero de 2027, comparar las fichas de spri.eus/es/ayudas/<programa>/ con publico/ayudas.json. Si faltan varias que no llegan por euskadi.eus ni la BDNS, escribir un lector de las fichas de spri.eus (el catálogo carga por JavaScript; parece FacetWP, mirar si tiene un endpoint de datos).",
+  "fuente": "Tarea spri",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 65,
+  "estado": "pendiente",
+  "fecha": "2026-11-28",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 15/02/2027."
  }
 ]
