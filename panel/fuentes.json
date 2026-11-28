@@ -284,6 +284,13 @@
    "hacer": "Revisar becas.fundaciononce.es junto con las demás fundaciones y dar de alta las convocatorias abiertas con bases publicadas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-once"
+  },
+  {
+   "nombre": "Universidad de Deusto: becas y ayudas propias",
+   "por": "Unas 15 becas y ayudas propias al año para su alumnado (Becas Deusto, Arrupe, Vizcaína Aguirre–DBS, préstamos al honor, alojamiento…), con fechas y bases publicadas.",
+   "hacer": "Leer sus páginas de becas de grado y posgrado como las de la UPV/EHU y publicar las que tienen el plazo abierto.",
+   "quien": "Claude",
+   "tarea": "fuente-deusto"
   }
  ]
 }

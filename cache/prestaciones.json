@@ -398,5 +398,23 @@
   "para": [
    "particular"
   ]
+ },
+ {
+  "id": "prest-estado-ico-empresas-emprendedores",
+  "titulo": "Préstamos ICO Empresas y Emprendedores para autónomos, empresas y comunidades de propietarios",
+  "url": "https://www.ico.es/en/ico-empresas-y-emprendedores",
+  "fuente": "ico.es",
+  "organismo": "Gobierno de España",
+  "ministerio": "Ministerio de Economía, Comercio y Empresa · Instituto de Crédito Oficial (ICO)",
+  "ambito": {
+   "nivel": "estado"
+  },
+  "resumen": "Línea de préstamos del ICO, vigente en 2026, que se pide directamente en los bancos y demás entidades de crédito que la ofrecen, sin convocatoria con plazo. Financia hasta el 100 % de proyectos de inversión, actividad empresarial o necesidades de liquidez, incluida la digitalización y la rehabilitación de viviendas y edificios, en forma de préstamo, leasing, renting o línea de crédito. Plazo de 1 a 20 años con hasta 3 de carencia; el interés (fijo o variable) lo fija la entidad de crédito, con un tope de TAE que publica el ICO.",
+  "dirigido": "Autónomos y emprendedores, empresas, y particulares y comunidades de propietarios (para rehabilitación de viviendas y edificios)",
+  "para": [
+   "autonomo",
+   "empresa",
+   "particular"
+  ]
  }
 ]

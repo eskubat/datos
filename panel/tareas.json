@@ -1060,8 +1060,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 2,
-  "estado": "pendiente",
-  "nota": "Revisado (28/11): ENISA, añadido a cache/prestaciones.json (préstamos participativos de solicitud continua, https://www.enisa.es/servicios/financiacion/startups-y-pymes/). Línea Indartuz del Gobierno Vasco (préstamos avalados por Elkargi para pymes y autónomos): solo está publicado el Decreto 168/2026 (BOPV 06/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604692a.pdf); la convocatoria saldrá por orden de Hacienda y Finanzas y entonces habrá que añadirla. Programa de apoyo financiero antiaranceles 2026 (IVF, Luzaro, Elkargi): no pude leer la página de euskadi.eus. Queda: Indartuz cuando salga la orden, antiaranceles 2026, IVF para autónomos y deducciones forales que se piden aparte (CDTI ya está en potenciales). Revisado (28/11, 2ª pasada): Programa antiaranceles y Oriente Medio 2026 añadido a cache/ayudas_extra.json (préstamos avalados por Elkargi, avales hasta el 31/12/2026; convenio en https://www.euskadi.eus/contenidos/noticia/aranceles_2026_autonomos_pymes/es_def/adjuntos/Convenio-Elkargi-SGR-Programa-Apoyo-Financiero-Antiaranceles-y-Conflicto-Oriente-Medio-2026_CAS.pdf). La orden de Indartuz sigue sin publicarse. Queda: Indartuz cuando salga la orden, IVF para autónomos y deducciones forales que se piden aparte."
+  "estado": "hecha",
+  "nota": "Revisado (28/11): ENISA, añadido a cache/prestaciones.json (préstamos participativos de solicitud continua, https://www.enisa.es/servicios/financiacion/startups-y-pymes/). Línea Indartuz del Gobierno Vasco (préstamos avalados por Elkargi para pymes y autónomos): solo está publicado el Decreto 168/2026 (BOPV 06/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604692a.pdf); la convocatoria saldrá por orden de Hacienda y Finanzas y entonces habrá que añadirla. Programa de apoyo financiero antiaranceles 2026 (IVF, Luzaro, Elkargi): no pude leer la página de euskadi.eus. Queda: Indartuz cuando salga la orden, antiaranceles 2026, IVF para autónomos y deducciones forales que se piden aparte (CDTI ya está en potenciales). Revisado (28/11, 2ª pasada): Programa antiaranceles y Oriente Medio 2026 añadido a cache/ayudas_extra.json (préstamos avalados por Elkargi, avales hasta el 31/12/2026; convenio en https://www.euskadi.eus/contenidos/noticia/aranceles_2026_autonomos_pymes/es_def/adjuntos/Convenio-Elkargi-SGR-Programa-Apoyo-Financiero-Antiaranceles-y-Conflicto-Oriente-Medio-2026_CAS.pdf). La orden de Indartuz sigue sin publicarse. Queda: Indartuz cuando salga la orden, IVF para autónomos y deducciones forales que se piden aparte. Revisado (28/11, 3ª pasada): añadida a cache/prestaciones.json la línea de préstamos ICO Empresas y Emprendedores (vigente en 2026, se pide en los bancos; https://www.ico.es/en/ico-empresas-y-emprendedores). No hay más programas del IVF para autónomos con página propia aparte del antiaranceles, y la orden de Indartuz sigue sin publicarse en el BOPV: llegará por los boletines cuando salga. Las deducciones forales se aplican en la declaración de la renta y no se piden aparte, así que no las añado.",
+  "fecha": "2026-11-28"
  },
  {
   "id": "explorar-estado-y-fundaciones",
@@ -1071,8 +1072,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 3,
-  "estado": "pendiente",
-  "nota": "Revisado (28/11): SEPE no se puede leer de forma automática (su robots.txt bloquea sepe.es); los subsidios por desempleo habrá que tomarlos de otra página oficial (BOE o administracion.gob.es). Queda el resto de la lista. Revisado (28/11, 2ª pasada): añadidas a cache/prestaciones.json la prestación por cuidado de menores con cáncer u otra enfermedad grave (https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/1941/1942) y el Cuerpo Europeo de Solidaridad (https://youth.europa.eu/solidarity/young-people/about_es). Bono Cultural Joven 2026: cerrado el 31/10/2026 (BDNS 912379; ya llega por la BDNS cada año). Fundación ONCE: becas «Oportunidad al Talento» 2026-27 cerradas (28/09/2026); propuesta como fuente nueva (tarea fuente-fundacion-once). Queda: becas del Ministerio de Educación (en Euskadi las generales las gestiona el Gobierno Vasco), IDAE, Red.es, otras líneas ICO, Carolina, Botín, Mapfre y Erasmus+."
+  "estado": "hecha",
+  "nota": "Revisado (28/11): SEPE no se puede leer de forma automática (su robots.txt bloquea sepe.es); los subsidios por desempleo habrá que tomarlos de otra página oficial (BOE o administracion.gob.es). Queda el resto de la lista. Revisado (28/11, 2ª pasada): añadidas a cache/prestaciones.json la prestación por cuidado de menores con cáncer u otra enfermedad grave (https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/1941/1942) y el Cuerpo Europeo de Solidaridad (https://youth.europa.eu/solidarity/young-people/about_es). Bono Cultural Joven 2026: cerrado el 31/10/2026 (BDNS 912379; ya llega por la BDNS cada año). Fundación ONCE: becas «Oportunidad al Talento» 2026-27 cerradas (28/09/2026); propuesta como fuente nueva (tarea fuente-fundacion-once). Queda: becas del Ministerio de Educación (en Euskadi las generales las gestiona el Gobierno Vasco), IDAE, Red.es, otras líneas ICO, Carolina, Botín, Mapfre y Erasmus+. Revisado (28/11, 3ª pasada): IDAE, Red.es, la Agencia Estatal de Investigación y las becas del Ministerio de Educación ya llegan por la BDNS (en Euskadi las becas generales las convoca el Gobierno Vasco). Líneas ICO: añadida ICO Empresas y Emprendedores a cache/prestaciones.json. Fundación «la Caixa» ya está entre las fundaciones consultadas. Sin convocatorias útiles abiertas: Fundación Mapfre (ayudas Larramendi 2026 cerradas el 22/10/2026), Fundación Botín (becas universitarias solo para Cantabria; becas de arte cerradas) y Fundación Carolina (becas para estudiantes latinoamericanos, no para residentes en Euskadi). Erasmus+ para personas se gestiona a través de los centros de estudio, no tiene convocatoria propia para particulares.",
+  "fecha": "2026-11-28"
  },
  {
   "id": "explorar-universidades",
@@ -1082,7 +1084,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 4,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (28/11): la UPV/EHU ya es fuente consultada (cache/ehu.json). Universidad de Deusto propuesta como fuente nueva (tarea fuente-deusto): unas 15 becas propias al año; hoy están abiertas la Beca Deusto Arrupe y la de la Fundación Vizcaína Aguirre–DBS hasta el 30/11/2026, sin tiempo para darlas de alta. Ikerbasque (https://ikerbasque.net/es/convocatorias) solo convoca puestos y contratos de investigación, fuera del alcance (como en la UPV/EHU). La Agencia Estatal de Investigación llega por la BDNS. Queda Mondragon Unibertsitatea."
  },
  {
   "id": "explorar-fundaciones-empresas",
@@ -1269,7 +1272,7 @@
   "fuente": "Fundación ONCE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 60,
+  "prioridad": 61,
   "estado": "pendiente"
  },
  {
@@ -1279,9 +1282,19 @@
   "fuente": "UPV/EHU",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 61,
+  "prioridad": 62,
   "estado": "pendiente",
   "fecha": "2026-11-28",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-deusto",
+  "titulo": "Fuente nueva: Universidad de Deusto",
+  "detalle": "Convoca unas 15 becas y ayudas propias al año para su alumnado de grado y posgrado: Becas Deusto de grado (junio-julio), Beca Deusto Arrupe (noviembre), becas de la Fundación Vizcaína Aguirre–Deusto Business School (noviembre), Fundación Occident, Antxieta, becas de colaboración, préstamos al honor (50 al año, aval de hasta el 80 % de la matrícula), bonificación por tercer hijo y ayudas de alojamiento en Bilbao y Donostia. Hoy (28/11/2026) hay 2 abiertas, hasta el 30/11. Catálogo oficial: grado https://www.deusto.es/en/home/study/scholarships-grants/bachelors-degrees y posgrado https://deusto.es/en/home/study/scholarships-grants/postgraduate, con fechas en la página y bases en PDF; sin datos abiertos. Se puede leer como la UPV/EHU (lista de páginas anuales). Encontrada al revisar universidades (encargo explorar-universidades).",
+  "fuente": "Universidad de Deusto",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 60,
+  "estado": "pendiente"
  }
 ]
