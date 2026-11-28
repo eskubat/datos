@@ -117,15 +117,6 @@
   "caracteres": 290361
  },
  {
-  "id": "bdns-944743",
-  "h": "f4515cfe37d41842",
-  "titulo": "Ayudas, en régimen de concurrencia competitiva, para la promoción del arte contemporáneo español",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de patrimonio cultural y bellas artes",
-  "archivo": "cache/fuentes/bdns-944743-b075222d.txt",
-  "caracteres": 183009
- },
- {
   "id": "eus-ayuda-subvencion-2026-260706defentsaproiektutaf",
   "h": "b0ecc4da6bcbfe27",
   "titulo": "EDIP, Programa Europeo de la Industria de Defensa",
@@ -207,51 +198,6 @@
   "caracteres": 300000
  },
  {
-  "id": "eus-ayuda-subvencion-2026-enp-2027-webema01-contentemakunde-es",
-  "h": "9a8f42117b88a5c7",
-  "titulo": "Subvenciones destinadas a empresas, entidades privadas",
-  "organismoSugerido": "emakunde",
-  "organismoFuente": "Emakunde - Instituto Vasco de la Mujer",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-enp-2027-webema01-contentemakunde--e12d8fe4.txt",
-  "caracteres": 119720
- },
- {
-  "id": "eus-ayuda-subvencion-2026-ind-2027-webema01-contentemakunde-es",
-  "h": "94ed3c90433b9429",
-  "titulo": "(prevención comportamientos violentos) Subvenciones a organizaciones, asociaciones y fundaciones",
-  "organismoSugerido": "emakunde",
-  "organismoFuente": "Emakunde - Instituto Vasco de la Mujer",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ind-2027-webema01-contentemakunde--0bfaee02.txt",
-  "caracteres": 299125
- },
- {
-  "id": "bdns-944661",
-  "h": "e31834479754e046",
-  "titulo": "Ayudas para financiar trabajos de conservación o enriquecimiento de bienes inmuebles del Patrimonio Histórico Español",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de agenda urbana y arquitectura",
-  "archivo": "cache/fuentes/bdns-944661-aeb7c6b6.txt",
-  "caracteres": 218645
- },
- {
-  "id": "bdns-944854",
-  "h": "cfc099463a0e70d4",
-  "titulo": "Ayudas para la difusión, el fomento y la investigación de la arquitectura correspondientes",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de agenda urbana y arquitectura",
-  "archivo": "cache/fuentes/bdns-944854-f1439d70.txt",
-  "caracteres": 117602
- },
- {
-  "id": "bdns-945358",
-  "h": "89c004764320289d",
-  "titulo": "Subvenciones para actividades culturales previstas",
-  "organismoSugerido": "ayto-oiartzun",
-  "organismoFuente": "Ayuntamiento de oiartzun",
-  "archivo": "cache/fuentes/bdns-945358-ac016497.txt",
-  "caracteres": 92452
- },
- {
   "id": "ue-crea-media-2027-tvonline-3",
   "h": "edb329094bf69b46",
   "titulo": "TV and online content Fiction projects",
@@ -279,15 +225,6 @@
   "caracteres": 6321
  },
  {
-  "id": "bdns-945164",
-  "h": "6363c7ba3153006f",
-  "titulo": "Ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
-  "archivo": "cache/fuentes/bdns-945164-2c8d6e74.txt",
-  "caracteres": 186955
- },
- {
   "id": "ara-01362004",
   "h": "a2f6dd95e1dcce18",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -313,15 +250,6 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
   "caracteres": 37231
- },
- {
-  "id": "bdns-945330",
-  "h": "74e66a2fb0ed3aa9",
-  "titulo": "Subvenciones para el aprendizaje del euskara",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-945330-6654f0ed.txt",
-  "caracteres": 203846
  },
  {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
@@ -540,15 +468,6 @@
   "caracteres": 42502
  },
  {
-  "id": "bdns-945340",
-  "h": "a64ba622fa9ba3a7",
-  "titulo": "Subvenciones, en régimen de concurrencia competitiva, para la promoción de la lectura y las letras españolas",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general del libro, del cómic y de la lectura",
-  "archivo": "cache/fuentes/bdns-945340-01cabe3e.txt",
-  "caracteres": 164684
- },
- {
   "id": "bdns-945337",
   "h": "92048708e2d34bc4",
   "titulo": "Decreto 1044-26, de 9 de noviembre y Decreto 1087-26, de 19 de noviembre",
@@ -583,15 +502,6 @@
   "organismoFuente": "Ayuntamiento de urduña/orduña",
   "archivo": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteres": 366
- },
- {
-  "id": "bdns-944809",
-  "h": "3441d0f17febb68c",
-  "titulo": "Ayudas para la participación de películas españolas en festivales celebrados entre octubre de y septiembre",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
-  "archivo": "cache/fuentes/bdns-944809-b94fa649.txt",
-  "caracteres": 163998
  },
  {
   "id": "bdns-940546",
