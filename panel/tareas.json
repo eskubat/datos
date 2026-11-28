@@ -1084,8 +1084,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 4,
-  "estado": "pendiente",
-  "nota": "Revisado (28/11): la UPV/EHU ya es fuente consultada (cache/ehu.json). Universidad de Deusto propuesta como fuente nueva (tarea fuente-deusto): unas 15 becas propias al año; hoy están abiertas la Beca Deusto Arrupe y la de la Fundación Vizcaína Aguirre–DBS hasta el 30/11/2026, sin tiempo para darlas de alta. Ikerbasque (https://ikerbasque.net/es/convocatorias) solo convoca puestos y contratos de investigación, fuera del alcance (como en la UPV/EHU). La Agencia Estatal de Investigación llega por la BDNS. Queda Mondragon Unibertsitatea."
+  "estado": "hecha",
+  "nota": "Revisado: la UPV/EHU ya es fuente consultada; Universidad de Deusto propuesta como fuente nueva (tarea fuente-deusto); Ikerbasque solo convoca puestos de investigación (fuera del alcance) y la Agencia Estatal de Investigación llega por la BDNS. Mondragon Unibertsitatea tiene unas 8 becas y ayudas propias para su alumnado (matrícula de honor, accesibilidad social, colaboración, BEKABIDE, ayudas de FP superior, becas de transición y emprendimiento juvenil…) en https://etorkizuna.mondragon.edu/es/informacion/precios-becas-ayudas/becas-ayudas, pero la página no da fechas ni plazos: la propongo como fuente nueva (tarea fuente-mondragon) para que se lean las bases.",
+  "fecha": "2026-11-28"
  },
  {
   "id": "explorar-fundaciones-empresas",
@@ -1095,7 +1096,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 5,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (28/11): Fundación Iberdrola España, becas de máster 2026-27 (residentes en España, 10.800 € más matrícula; bases en https://www.iberdrolaespana.com/documents/d/sesp/bases-convocatoria-becas-master-iberdrola-espana) cerradas el 01/04/2026; la próxima edición saldrá a principios de 2027. Laboral Kutxa: sus premios con Eusko Ikaskuntza (Gazte Saria, 6.000 €, y Premio de Humanidades, 20.000 €; https://eusko-ikaskuntza.eus/en/awards/eusko-ikaskuntza-laboral-kutxa-gazte-saria/bases/oi-30/) cerraron el 31/03/2026 y se convocan cada año de febrero a marzo; los préstamos para estudiantes son financiación bancaria, no ayuda. Queda: Fundación BBVA, Fundación Repsol, Fundación Telefónica y otras fundaciones corporativas."
  },
  {
   "id": "explorar-cultura-euskera-deporte",
@@ -1295,6 +1297,16 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 60,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-mondragon",
+  "titulo": "Fuente nueva: Mondragon Unibertsitatea",
+  "detalle": "Convoca unas 8 becas y ayudas propias para su alumnado de grado, máster, doctorado y FP superior: ayuda por matrícula de honor, beca de accesibilidad social, becas de colaboración con departamentos, becas de formación de personal investigador, ayudas para alumnado de ciclos de grado superior, BEKABIDE (pago ajustado a la situación económica), ayudas de la Fundación Basque Culinary Center (solo Gastronomía) y becas de transición y emprendimiento juvenil (dos convocatorias en PDF). Catálogo oficial: https://etorkizuna.mondragon.edu/es/informacion/precios-becas-ayudas/becas-ayudas (BEKABIDE: https://www.mondragon.edu/es/informacion/precios-becas-ayudas/bekabide). La página general no da fechas ni plazos, que están en las páginas de cada beca y en PDF; no pude leerlas y no sé cuántas están abiertas ahora. Sin datos abiertos: se leería como la UPV/EHU o Deusto (lista de páginas). Encontrada al revisar universidades (encargo explorar-universidades).",
+  "fuente": "Mondragon Unibertsitatea",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 64,
   "estado": "pendiente"
  },
  {
