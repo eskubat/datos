@@ -504,6 +504,15 @@
   "caracteres": 29159
  },
  {
+  "id": "prest-ue-cuerpo-europeo-solidaridad",
+  "h": "250a073c1ea6d793",
+  "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
+  "caracteres": 7281
+ },
+ {
   "id": "prest-euskadi-gazteaval",
   "h": "969a269889630737",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
@@ -1654,6 +1663,15 @@
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/prest-estado-enisa-prestamo-participativo-c08afaf6.txt",
   "caracteres": 296303
+ },
+ {
+  "id": "prest-ss-cuidado-menores-cancer",
+  "h": "48919de01ecaca03",
+  "titulo": "Prestación por cuidado de menores con cáncer u otra enfermedad grave (CUME)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-ss-cuidado-menores-cancer-91d03970.txt",
+  "caracteres": 89458
  },
  {
   "id": "cdti-proyectos-id",
