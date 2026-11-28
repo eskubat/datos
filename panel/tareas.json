@@ -1155,5 +1155,45 @@
   "estado": "pendiente",
   "fecha": "2026-11-28",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/1/2027."
+ },
+ {
+  "id": "explorar-mayores-salud",
+  "titulo": "Revisar mayores, salud y dependencia",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, prestaciones o descuentos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Imserso (viajes y termalismo), Osakidetza (ayudas de transporte, ortoprótesis), ayudas a personas cuidadoras, productos de apoyo y teleasistencia de las diputaciones, asociaciones de pacientes.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 8,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-descuentos-sociales",
+  "titulo": "Revisar descuentos y tarifas sociales",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, prestaciones o descuentos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Bono social térmico, tarifas sociales de agua y telefonía, descuentos de transporte (Barik, Mugi, BAT y otros), Gazte Txartela, becas de comedor y de material escolar.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 9,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-estudiar-cooperar-fuera",
+  "titulo": "Revisar becas para estudiar o cooperar fuera",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, prestaciones o descuentos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Becas Fulbright, AECID (MAEC-AECID), Fundación Rafael del Pino, eLankidetza (Agencia Vasca de Cooperación) y programas de voluntariado internacional.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 10,
+  "estado": "pendiente"
+ },
+ {
+  "id": "explorar-igualdad-migracion-social",
+  "titulo": "Revisar igualdad, migración y entidades sociales",
+  "detalle": "Encargo del responsable (28/11). Comprobar qué ayudas, becas, prestaciones o descuentos útiles desde Euskadi publican y si ya los tenemos; proponer como fuente nueva o añadir a cache/ayudas_extra.json / cache/prestaciones.json lo que falte, con página oficial. Fuentes: Emakunde, ayudas a víctimas, programas para personas migrantes (Biltzen y otros), ONG y entidades del tercer sector que convocan ayudas o becas.",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Explorador",
+  "prioridad": 11,
+  "estado": "pendiente"
  }
 ]
