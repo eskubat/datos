@@ -9,210 +9,120 @@
   "motivo": "Descartada",
   "fecha": "2026-11-16"
  },
- "eus-ayuda-subvencion-2026-260706defentsaproiektutaf": {
-  "parecidaA": "eus-ayuda-subvencion-2026-edip26edpciproiektuak",
-  "motivo": "Las dos son la misma información de euskadi.eus sobre el EDIP (proyectos europeos de defensa de interés común), con el mismo título y fin; solo cambian la fecha de inicio (6/07 y 28/09/2026) y el texto (áreas prioritarias / proyectos aprobados).",
-  "fecha": "2026-11-16"
- },
- "eus-ayuda-subvencion-2026-edip26edpciproiektuak": {
-  "parecidaA": "eus-ayuda-subvencion-2026-260706defentsaproiektutaf",
-  "motivo": "Las dos son la misma información de euskadi.eus sobre el EDIP (proyectos europeos de defensa de interés común), con el mismo título y fin; solo cambian la fecha de inicio (6/07 y 28/09/2026) y el texto (áreas prioritarias / proyectos aprobados).",
-  "fecha": "2026-11-16"
- },
- "eus-ayuda-subvencion-2026-concm-2026-weblan00-content-es": {
-  "parecidaA": "bdns-923970",
-  "motivo": "Misma convocatoria de Lanbide de contratación para la conciliación llegada por euskadi.eus (con fechas y cuantía) y por la BDNS (sin fechas ni cuantía); misma página oficial.",
-  "fecha": "2026-11-16"
- },
  "bdns-923970": {
   "parecidaA": "eus-ayuda-subvencion-2026-concm-2026-weblan00-content-es",
-  "motivo": "Misma convocatoria de Lanbide de contratación para la conciliación llegada por euskadi.eus (con fechas y cuantía) y por la BDNS (sin fechas ni cuantía); misma página oficial.",
-  "fecha": "2026-11-16"
- },
- "eus-ayuda-subvencion-2026-bono-social-termico-2025": {
-  "parecidaA": "eus-ayuda-subvencion-2023-bono-social-termico-2022",
-  "motivo": "Mismo Bono Social Térmico (Decreto 149/2023) en dos ediciones: 2025 (abierta, de 139,64 € a 400,69 €) y 2022 (histórica, de 262,25 € a 797,22 €).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-concm-2026-weblan00-content-es",
+  "fecha": "2026-11-28"
  },
  "eus-ayuda-subvencion-2023-bono-social-termico-2022": {
   "parecidaA": "eus-ayuda-subvencion-2026-bono-social-termico-2025",
-  "motivo": "Mismo Bono Social Térmico (Decreto 149/2023) en dos ediciones: 2025 (abierta, de 139,64 € a 400,69 €) y 2022 (histórica, de 262,25 € a 797,22 €).",
-  "fecha": "2026-11-16"
- },
- "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan00-content-es": {
-  "parecidaA": "eus-ayuda-subvencion-2025-hezibi-centros-de-formacion-weblan00-content-es",
-  "motivo": "HEZIBI centros de formación, ediciones 2026 y 2025 (y 2024): mismo título, 400 € por persona y mismos destinatarios; cambian las bases (Resolución de 20/10/2026 frente a la Orden de 2012) y la forma de pago.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "eus-ayuda-subvencion-2025-hezibi-centros-de-formacion-weblan00-content-es": {
   "parecidaA": "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan00-content-es",
-  "motivo": "HEZIBI centros de formación, ediciones 2026 y 2025 (y 2024): mismo título, 400 € por persona y mismos destinatarios; cambian las bases (Resolución de 20/10/2026 frente a la Orden de 2012) y la forma de pago.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "eus-ayuda-subvencion-2024-hezibi-centros-de-formacion-weblan00-content-es": {
   "parecidaA": "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan00-content-es",
-  "motivo": "Edición 2024 de HEZIBI centros de formación, igual que las de 2025 y 2026.",
-  "fecha": "2026-11-16"
- },
- "eus-ayuda-subvencion-2026-hezibi-empresa-weblan00-content-es": {
-  "parecidaA": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es",
-  "motivo": "HEZIBI empresas, ediciones 2026 y 2025 (y 2024): mismo título, 2.000 € por año de contrato y mismos destinatarios; cambian las bases y la fecha de fin (2026 frente a 2030).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es": {
   "parecidaA": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan00-content-es",
-  "motivo": "HEZIBI empresas, ediciones 2026 y 2025 (y 2024): mismo título, 2.000 € por año de contrato y mismos destinatarios; cambian las bases y la fecha de fin (2026 frente a 2030).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es": {
   "parecidaA": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan00-content-es",
-  "motivo": "Edición 2024 de HEZIBI empresas, igual que las de 2025 y 2026.",
-  "fecha": "2026-11-16"
- },
- "ara-01630001": {
-  "parecidaA": "ara-01609002",
-  "motivo": "Ayudas al gasóleo de transportistas de la Diputación Foral de Álava con el mismo texto: la nueva (RDL 25/2026, plazo 1/11–31/12/2026) y probablemente la anterior (RDL 7/2026, fin 2027-09-01 dudoso).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-01609002": {
   "parecidaA": "ara-01630001",
-  "motivo": "Ayudas al gasóleo de transportistas de la Diputación Foral de Álava con el mismo texto: la nueva (RDL 25/2026, plazo 1/11–31/12/2026) y probablemente la anterior (RDL 7/2026, fin 2027-09-01 dudoso).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "bdns-937781": {
   "parecidaA": "bdns-939969",
-  "motivo": "Mismo crédito adicional 2026CA24 (BOB 110/2026) de Barakaldo al Ilustre Colegio de la Abogacía de Bizkaia (Q4863001F), registrado dos veces en la BDNS (937781 el 26/10 y 939969 el 05/11) con el mismo documento y título.",
-  "fecha": "2026-11-16"
- },
- "bdns-939969": {
-  "parecidaA": "bdns-937781",
-  "motivo": "Mismo crédito adicional 2026CA24 (BOB 110/2026) de Barakaldo al Ilustre Colegio de la Abogacía de Bizkaia (Q4863001F), registrado dos veces en la BDNS (937781 el 26/10 y 939969 el 05/11) con el mismo documento y título.",
-  "fecha": "2026-11-16"
- },
- "ara-ayudas-ganaderas-2026": {
-  "parecidaA": "ara-ayudas-ganaderas",
-  "motivo": "Misma ayuda de la Diputación Foral de Álava (programas colectivos de cría de razas ganaderas, sanidad y producción animal) con el mismo título y resumen en dos fichas de la sede: …/fitxa/ayudas-ganaderas-2026 (fin 27/04/2027) y …/fitxa/ayudas-ganaderas (fin 29/07/2027).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-939969",
+  "fecha": "2026-11-28"
  },
  "ara-ayudas-ganaderas": {
   "parecidaA": "ara-ayudas-ganaderas-2026",
-  "motivo": "Misma ayuda de la Diputación Foral de Álava (programas colectivos de cría de razas ganaderas, sanidad y producción animal) con el mismo título y resumen en dos fichas de la sede: …/fitxa/ayudas-ganaderas-2026 (fin 27/04/2027) y …/fitxa/ayudas-ganaderas (fin 29/07/2027).",
-  "fecha": "2026-11-16"
- },
- "bdns-938077": {
-  "parecidaA": "bdns-938086",
-  "motivo": "Línea «España crece - ICO crecimiento y expansión (MRR)» (minimis general): misma convocatoria del ICO con el mismo documento; solo cambia el régimen de ayudas de Estado (minimis general, agrícola o pesquero, o exención por categorías). Llegan las cinco por la BDNS.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "bdns-938086": {
   "parecidaA": "bdns-938077",
-  "motivo": "Línea «España crece - ICO crecimiento y expansión (MRR)» (minimis agrícola): misma convocatoria del ICO con el mismo documento; solo cambia el régimen de ayudas de Estado (minimis general, agrícola o pesquero, o exención por categorías). Llegan las cinco por la BDNS.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-938077",
+  "fecha": "2026-11-28"
  },
  "bdns-938087": {
   "parecidaA": "bdns-938077",
-  "motivo": "Línea «España crece - ICO crecimiento y expansión (MRR)» (minimis pesca): misma convocatoria del ICO con el mismo documento; solo cambia el régimen de ayudas de Estado (minimis general, agrícola o pesquero, o exención por categorías). Llegan las cinco por la BDNS.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-938077",
+  "fecha": "2026-11-28"
  },
  "bdns-941145": {
   "parecidaA": "bdns-938077",
-  "motivo": "Línea «España crece - ICO crecimiento y expansión (MRR)» (exenciones por categorías): misma convocatoria del ICO con el mismo documento; solo cambia el régimen de ayudas de Estado (minimis general, agrícola o pesquero, o exención por categorías). Llegan las cinco por la BDNS.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-938077",
+  "fecha": "2026-11-28"
  },
  "bdns-941154": {
   "parecidaA": "bdns-938077",
-  "motivo": "Línea «España crece - ICO crecimiento y expansión (MRR)» (AGRI, exenciones por categorías agrícola): misma convocatoria del ICO con el mismo documento; solo cambia el régimen de ayudas de Estado (minimis general, agrícola o pesquero, o exención por categorías). Llegan las cinco por la BDNS.",
-  "fecha": "2026-11-16"
- },
- "eus-rehabilitacion-comunidad": {
-  "parecidaA": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "motivo": "Misma Orden de 21/07/2021 de rehabilitación del Gobierno Vasco: la página de obras comunitarias recoge las líneas 2 y 3, y la otra solo la línea 3 (rehabilitación integral y eficiente).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-938077",
+  "fecha": "2026-11-28"
  },
  "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en": {
   "parecidaA": "eus-rehabilitacion-comunidad",
-  "motivo": "Misma Orden de 21/07/2021 de rehabilitación del Gobierno Vasco: la página de obras comunitarias recoge las líneas 2 y 3, y la otra solo la línea 3 (rehabilitación integral y eficiente).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de eus-rehabilitacion-comunidad",
+  "fecha": "2026-11-28"
  },
  "eus-servicios-0048214": {
   "parecidaA": "eus-rehabilitacion-comunidad",
-  "motivo": "Mismo programa de rehabilitación (Orden de 21/07/2021): el trámite 0048214 mezcla los préstamos de la línea 3 para comunidades y la línea especial de accesibilidad, ya recogidos en las fichas de obras comunitarias.",
-  "fecha": "2026-11-16"
- },
- "eus-ayuda-subvencion-2026-partz-weblan00-content-es": {
-  "parecidaA": "bdns-934169",
-  "motivo": "La misma convocatoria de Lanbide de 2026 para pasar contratos a tiempo parcial a jornada completa, llegada por euskadi.eus y por la BDNS con la misma página oficial.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de eus-rehabilitacion-comunidad",
+  "fecha": "2026-11-28"
  },
  "bdns-934169": {
   "parecidaA": "eus-ayuda-subvencion-2026-partz-weblan00-content-es",
-  "motivo": "La misma convocatoria de Lanbide de 2026 para pasar contratos a tiempo parcial a jornada completa, llegada por euskadi.eus y por la BDNS con la misma página oficial.",
-  "fecha": "2026-11-16"
- },
- "ara-subvenciones-rehabilitacion-de-vivienda-entidades-locales-20": {
-  "parecidaA": "ara-subvenciones-para-la-financiacion-de-acciones-conducentes-a-",
-  "motivo": "Subvenciones de la Diputación de Álava a entidades locales para rehabilitar viviendas: dos trámites de la sede con el mismo objeto; uno es la edición 2026 y el otro no lleva año.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-partz-weblan00-content-es",
+  "fecha": "2026-11-28"
  },
  "ara-subvenciones-para-la-financiacion-de-acciones-conducentes-a-": {
   "parecidaA": "ara-subvenciones-rehabilitacion-de-vivienda-entidades-locales-20",
-  "motivo": "Subvenciones de la Diputación de Álava a entidades locales para rehabilitar viviendas: dos trámites de la sede con el mismo objeto; uno es la edición 2026 y el otro no lleva año.",
-  "fecha": "2026-11-16"
- },
- "ara-interkoop-entidades-sin-animo-de-lucro-2026": {
-  "parecidaA": "ara-interkoop-entidades-sin-animo-de-lucro-2025",
-  "motivo": "Ayudas Álava InterKOOP para entidades sin ánimo de lucro: ediciones 2025 y 2026 del mismo programa.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-interkoop-entidades-sin-animo-de-lucro-2025": {
   "parecidaA": "ara-interkoop-entidades-sin-animo-de-lucro-2026",
-  "motivo": "Ayudas Álava InterKOOP para entidades sin ánimo de lucro: ediciones 2025 y 2026 del mismo programa.",
-  "fecha": "2026-11-16"
- },
- "ara-convocatoria-de-ayudas-a-la-creacion-audiovisual-2026": {
-  "parecidaA": "ara-convocatoria-de-ayudas-a-la-creacion-audiovisual-2025",
-  "motivo": "Ayudas de la Diputación de Álava a la creación audiovisual: ediciones 2025 y 2026.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-convocatoria-de-ayudas-a-la-creacion-audiovisual-2025": {
   "parecidaA": "ara-convocatoria-de-ayudas-a-la-creacion-audiovisual-2026",
-  "motivo": "Ayudas de la Diputación de Álava a la creación audiovisual: ediciones 2025 y 2026.",
-  "fecha": "2026-11-16"
- },
- "ara-programa-innobideak-kudeabide-2026": {
-  "parecidaA": "ara-innobideak-kudeabide-2025",
-  "motivo": "Ayudas Innobideak-Kudeabide de la Diputación de Álava: ediciones 2025 y 2026.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-innobideak-kudeabide-2025": {
   "parecidaA": "ara-programa-innobideak-kudeabide-2026",
-  "motivo": "Ayudas Innobideak-Kudeabide de la Diputación de Álava: ediciones 2025 y 2026.",
-  "fecha": "2026-11-16"
- },
- "ara-convocatoria-subvenciones-medios-euskera-2026": {
-  "parecidaA": "ara-convocatoria-subvenciones-medios-euskera",
-  "motivo": "Subvenciones de la Diputación de Álava a medios de comunicación en euskera: edición 2026 y un trámite sin año con el mismo objeto.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-convocatoria-subvenciones-medios-euskera": {
   "parecidaA": "ara-convocatoria-subvenciones-medios-euskera-2026",
-  "motivo": "Subvenciones de la Diputación de Álava a medios de comunicación en euskera: edición 2026 y un trámite sin año con el mismo objeto.",
-  "fecha": "2026-11-16"
- },
- "eus-ayuda-subvencion-2026-eventos-sociales": {
-  "parecidaA": "extra-gv-eventos-sociales-medio-rural-litoral-2026",
-  "motivo": "Misma convocatoria (Orden de 20/10/2026, eventos sociales en el medio rural y litoral) llegada por la ficha de euskadi.eus y por ayudas_extra (PDF del BOPV); cambia la fecha de cierre (23/11 frente a 13/12) y la fuente.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "extra-gv-eventos-sociales-medio-rural-litoral-2026": {
   "parecidaA": "eus-ayuda-subvencion-2026-eventos-sociales",
-  "motivo": "Misma convocatoria que la ficha de euskadi.eus eus-ayuda-subvencion-2026-eventos-sociales (Orden de 20/10/2026); esta llegó por ayudas_extra con el PDF del BOPV.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-eventos-sociales",
+  "fecha": "2026-11-28"
  },
  "bdns-934108": {
   "parecidaA": "bdns-935179",
-  "motivo": "Dos subvenciones del Ayuntamiento de Vitoria-Gasteiz para promover los derechos de la Convención sobre los Derechos del Niño (934108 añade «en especial, el derecho a la participación»); de 934108 solo ha llegado la ordenanza general, sin convenio ni entidad, y 935179 ya está publicada como nominativa.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-935179",
+  "fecha": "2026-11-28"
  },
  "bdns-935179": {
   "parecidaA": "bdns-934108",
@@ -224,539 +134,279 @@
   "motivo": "Descartada",
   "fecha": "2026-11-18"
  },
- "ara-convocatoria-de-subvenciones-para-desarrollar-iniciativas-cu-f9af8a": {
-  "parecidaA": "ara-convocatoria-de-subvenciones-para-desarrollar-iniciativas-cu-2dfe7c",
-  "motivo": "Subvenciones de la Diputación de Álava para iniciativas culturales de ayuntamientos, cuadrillas y el enclave de Treviño: mismo título en dos trámites de la sede, uno con la convocatoria de 2026 (15 días hábiles desde su publicación en el BOTHA) y otro genérico «sujeta a convocatoria».",
-  "fecha": "2026-11-16"
- },
  "ara-convocatoria-de-subvenciones-para-desarrollar-iniciativas-cu-2dfe7c": {
   "parecidaA": "ara-convocatoria-de-subvenciones-para-desarrollar-iniciativas-cu-f9af8a",
-  "motivo": "Subvenciones de la Diputación de Álava para iniciativas culturales de ayuntamientos, cuadrillas y el enclave de Treviño: mismo título en dos trámites de la sede, uno con la convocatoria de 2026 (15 días hábiles desde su publicación en el BOTHA) y otro genérico «sujeta a convocatoria».",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-alava-innova-2025-empresas-y-autonomos": {
   "parecidaA": "ara-alava-innova-digitaliza-empresas-2026",
-  "motivo": "Dos trámites de la sede de Álava del mismo programa Álava Innova (DFA) para empresas y autónomos: «Álava Innova 2025» y «Álava Innova Descarboniza 2026»; la ficha oficial de 2026 (Acuerdo 751/2025) reúne innovación, digitalización y descarbonización en una sola convocatoria, con plazo del 1/1 al 16/3/2026.",
-  "fecha": "2026-11-16"
- },
- "ara-alava-innova-digitaliza-empresas-2026": {
-  "parecidaA": "ara-alava-innova-2025-empresas-y-autonomos",
-  "motivo": "Dos trámites de la sede de Álava del mismo programa Álava Innova (DFA) para empresas y autónomos: «Álava Innova 2025» y «Álava Innova Descarboniza 2026»; la ficha oficial de 2026 (Acuerdo 751/2025) reúne innovación, digitalización y descarbonización en una sola convocatoria, con plazo del 1/1 al 16/3/2026.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-alava-innova-2025-asociaciones": {
-  "parecidaA": "ara-alava-innova-descarboniza-asociaciones-2026",
-  "motivo": "Dos trámites de la sede de Álava del mismo programa Álava Innova (DFA) para asociaciones: «Álava Innova 2025» y «Álava Innova Descarboniza 2026»; la ficha oficial de 2026 (Acuerdo 751/2025) reúne innovación, digitalización y descarbonización en una sola convocatoria, con plazo del 1/1 al 16/3/2026.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ara-alava-innova-digitaliza-empresas-2026",
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-alava-innova-descarboniza-asociaciones-2026": {
-  "parecidaA": "ara-alava-innova-2025-asociaciones",
-  "motivo": "Dos trámites de la sede de Álava del mismo programa Álava Innova (DFA) para asociaciones: «Álava Innova 2025» y «Álava Innova Descarboniza 2026»; la ficha oficial de 2026 (Acuerdo 751/2025) reúne innovación, digitalización y descarbonización en una sola convocatoria, con plazo del 1/1 al 16/3/2026.",
-  "fecha": "2026-11-16"
- },
- "ara-subvenciones-desarrollo-programas-de-creacion-y-difusion-cul-a763b5": {
-  "parecidaA": "ara-subvenciones-desarrollo-programas-de-creacion-y-difusion-cul-0e100a",
-  "motivo": "Mismo título en la sede de Álava (DFA, programas de creación y difusión cultural en Álava y Treviño); solo cambia el solicitante: una para profesionales y otra para asociaciones.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ara-alava-innova-digitaliza-empresas-2026",
+  "motivo": "Descartada: repetida de ara-alava-innova-digitaliza-empresas-2026",
+  "fecha": "2026-11-28"
  },
  "ara-subvenciones-desarrollo-programas-de-creacion-y-difusion-cul-0e100a": {
   "parecidaA": "ara-subvenciones-desarrollo-programas-de-creacion-y-difusion-cul-a763b5",
-  "motivo": "Mismo título en la sede de Álava (DFA, programas de creación y difusión cultural en Álava y Treviño); solo cambia el solicitante: una para profesionales y otra para asociaciones.",
-  "fecha": "2026-11-16"
- },
- "ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-1c431c": {
-  "parecidaA": "ara-subvenciones-para-intervenciones-de-conservacion-y-o-restaur-0f0885",
-  "motivo": "Misma convocatoria de la DFA para conservar y restaurar patrimonio cultural de entidades locales, partida en la sede en cuatro trámites casi iguales (elementos menores, ermitas, edificios y bienes histórico-artísticos); esta pareja: elementos menores y ermitas.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de ara-subvenciones-desarrollo-programas-de-creacion-y-difusion-cul-a763b5",
+  "fecha": "2026-11-28"
  },
  "ara-subvenciones-para-intervenciones-de-conservacion-y-o-restaur-0f0885": {
   "parecidaA": "ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-1c431c",
-  "motivo": "Misma convocatoria de la DFA para conservar y restaurar patrimonio cultural de entidades locales, partida en la sede en cuatro trámites casi iguales (elementos menores, ermitas, edificios y bienes histórico-artísticos); esta pareja: elementos menores y ermitas.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-1c431c",
+  "fecha": "2026-11-28"
  },
  "ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-0d3c16": {
-  "parecidaA": "ara-subvenciones-para-intervenciones-de-conservacion-y-o-restaur-3ee3fb",
-  "motivo": "Misma convocatoria de la DFA para conservar y restaurar patrimonio cultural de entidades locales, partida en la sede en cuatro trámites casi iguales (elementos menores, ermitas, edificios y bienes histórico-artísticos); esta pareja: edificios y bienes histórico-artísticos.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-1c431c",
+  "motivo": "Descartada: repetida de ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-1c431c",
+  "fecha": "2026-11-28"
  },
  "ara-subvenciones-para-intervenciones-de-conservacion-y-o-restaur-3ee3fb": {
-  "parecidaA": "ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-0d3c16",
-  "motivo": "Misma convocatoria de la DFA para conservar y restaurar patrimonio cultural de entidades locales, partida en la sede en cuatro trámites casi iguales (elementos menores, ermitas, edificios y bienes histórico-artísticos); esta pareja: edificios y bienes histórico-artísticos.",
-  "fecha": "2026-11-16"
- },
- "ara-ayudas-para-la-organizacion-de-ferias-agricolas-y-ganaderas": {
-  "parecidaA": "ara-ayudas-para-la-organizacion-de-ferias-agricolas-y-ganaderas-",
-  "motivo": "Dos trámites de la DFA con el mismo título, ayudas para organizar ferias agrícolas y ganaderas; uno añade «(Entidades Locales)» y el otro no dice a quién va.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-1c431c",
+  "motivo": "Descartada: repetida de ara-solicitar-subvenciones-para-intervenciones-de-conservacion-y-1c431c",
+  "fecha": "2026-11-28"
  },
  "ara-ayudas-para-la-organizacion-de-ferias-agricolas-y-ganaderas-": {
   "parecidaA": "ara-ayudas-para-la-organizacion-de-ferias-agricolas-y-ganaderas",
-  "motivo": "Dos trámites de la DFA con el mismo título, ayudas para organizar ferias agrícolas y ganaderas; uno añade «(Entidades Locales)» y el otro no dice a quién va.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de ara-ayudas-para-la-organizacion-de-ferias-agricolas-y-ganaderas",
+  "fecha": "2026-11-28"
  },
  "bog-c2607197-htm": {
   "parecidaA": "bdns-938955",
-  "motivo": "Misma convocatoria de Eibar (ayudas al mantenimiento de ascensores comunitarios, BDNS 938955) llegada por el BOG (solo extracto, sin requisitos) y por la BDNS (ficha completa: hasta 6.000 € por ascensor y año).",
-  "fecha": "2026-11-16"
- },
- "bdns-938955": {
-  "parecidaA": "bog-c2607197-htm",
-  "motivo": "Misma convocatoria de Eibar (ascensores comunitarios) que el anuncio del BOG c2607197; la BDNS trae las bases completas.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-938955",
+  "fecha": "2026-11-28"
  },
  "bog-c2606552-htm": {
   "parecidaA": "bdns-933198",
-  "motivo": "Misma convocatoria de Ibarra (ayudas para estudiar euskera, BDNS 933198) llegada por el BOG (solo objeto) y por la BDNS (ficha completa).",
-  "fecha": "2026-11-16"
- },
- "bdns-933198": {
-  "parecidaA": "bog-c2606552-htm",
-  "motivo": "Misma convocatoria de Ibarra (estudiar euskera) que el anuncio del BOG c2606552; la BDNS trae las bases completas.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de bdns-933198",
+  "fecha": "2026-11-28"
  },
  "botha-2026-131-03265-c-pdf": {
   "parecidaA": "ara-01484",
-  "motivo": "Misma ayuda de la Diputación de Álava (60 % del peaje de la AP-68 para residentes alaveses con 15 o más viajes al mes): el BOTHA trae el Decreto Foral 42/2026 con bases nuevas (AP-1 y AP-68) y convoca la AP-68 del 11/11 al 31/12/2026; ara-01484 es el trámite permanente de la sede.",
-  "fecha": "2026-11-16"
- },
- "ara-01484": {
-  "parecidaA": "botha-2026-131-03265-c-pdf",
-  "motivo": "Trámite permanente de la sede para el peaje de la AP-68; el Decreto Foral 42/2026 (BOTHA 131) aprueba bases nuevas y convoca 2026.",
-  "fecha": "2026-11-16"
- },
- "ue-horizon-eic-2026-prize-wip": {
-  "parecidaA": "ue-horizon-eit-2026-prize-wip-leadership",
-  "motivo": "Misma convocatoria de la UE (The European Prize for Women Innovators, 2027): tres categorías del mismo premio con las mismas bases y plazo (cierre 01/12/2026); cambia solo la categoría: Women Innovators (EIC), Rising Innovators (EIC, menores de 35) y Women Leadership (EIT, vínculo con la comunidad EIT).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de ara-01484",
+  "fecha": "2026-11-28"
  },
  "ue-horizon-eit-2026-prize-wip-leadership": {
   "parecidaA": "ue-horizon-eic-2026-prize-wip",
-  "motivo": "Misma convocatoria de la UE (The European Prize for Women Innovators, 2027): tres categorías del mismo premio con las mismas bases y plazo (cierre 01/12/2026); cambia solo la categoría: Women Innovators (EIC), Rising Innovators (EIC, menores de 35) y Women Leadership (EIT, vínculo con la comunidad EIT).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de ue-horizon-eic-2026-prize-wip",
+  "fecha": "2026-11-28"
  },
  "ue-horizon-eic-2026-prize-wip-risinginnovators": {
   "parecidaA": "ue-horizon-eic-2026-prize-wip",
-  "motivo": "Misma convocatoria de la UE (The European Prize for Women Innovators, 2027): tres categorías del mismo premio con las mismas bases y plazo (cierre 01/12/2026); cambia solo la categoría: Women Innovators (EIC), Rising Innovators (EIC, menores de 35) y Women Leadership (EIT, vínculo con la comunidad EIT).",
-  "fecha": "2026-11-16"
- },
- "ue-crea-media-2027-tvonline-1": {
-  "parecidaA": "eus-ayuda-subvencion-2026-deskcreativemediadeialdia",
-  "motivo": "Misma convocatoria Europa Creativa MEDIA 2027 que la ficha paraguas de euskadi.eus (deskcreativemediadeialdia); esta llegó por el Funding & Tenders Portal con su propia línea y fechas.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de ue-horizon-eic-2026-prize-wip",
+  "fecha": "2026-11-28"
  },
  "ue-crea-media-2027-tvonline-3": {
-  "parecidaA": "eus-ayuda-subvencion-2026-deskcreativemediadeialdia",
-  "motivo": "Misma convocatoria Europa Creativa MEDIA 2027 que la ficha paraguas de euskadi.eus (deskcreativemediadeialdia); esta llegó por el Funding & Tenders Portal con su propia línea y fechas.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ue-crea-media-2027-tvonline-1",
+  "motivo": "Descartada: repetida de ue-crea-media-2027-tvonline-1",
+  "fecha": "2026-11-28"
  },
  "ue-crea-media-2027-tvonline-2": {
-  "parecidaA": "eus-ayuda-subvencion-2026-deskcreativemediadeialdia",
-  "motivo": "Misma convocatoria Europa Creativa MEDIA 2027 que la ficha paraguas de euskadi.eus (deskcreativemediadeialdia); esta llegó por el Funding & Tenders Portal con su propia línea y fechas.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ue-crea-media-2027-tvonline-1",
+  "motivo": "Descartada: repetida de ue-crea-media-2027-tvonline-1",
+  "fecha": "2026-11-28"
  },
  "ara-ayudas-directas-para-el-transporte-terrestre-por-carretera-p": {
-  "parecidaA": "ara-01609002",
-  "motivo": "Las dos son ayudas al gasóleo de transportistas por carretera de la Diputación Foral de Álava con el mismo texto de la sede; esta es la del RDL 7/2026 (abierta del 1/5 al 31/12/2026) y ara-01609002 / ara-01630001 son las del RDL 18 y RDL 25/2026, ya apartadas.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ara-01630001",
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-01122001": {
-  "parecidaA": "ara-ays-monte-plafor",
-  "motivo": "Mismo título («Ayudas forestales») y mismo organismo (Diputación Foral de Álava): dos fichas de la sede (códigos 01122001 y AYS-MONTE-PLAFOR) del mismo plan de ayudas forestales; la ficha oficial de ninguna tiene contenido que las distinga.",
-  "fecha": "2026-11-16"
+  "parecidaA": "ara-01122002",
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-ays-monte-plafor": {
-  "parecidaA": "ara-01122001",
-  "motivo": "Mismo título («Ayudas forestales») y mismo organismo (Diputación Foral de Álava): dos fichas de la sede (códigos AYS-MONTE-PLAFOR y 01122001) del mismo plan de ayudas forestales; la ficha oficial de ninguna tiene contenido que las distinga.",
-  "fecha": "2026-11-16"
- },
- "ara-convocatoria-de-ayudas-para-intervenciones-arqueologicas-y-p-33821e": {
-  "parecidaA": "ara-convocatoria-de-ayudas-para-intervenciones-arqueologicas-y-p-1d9427",
-  "motivo": "Misma convocatoria anual de la DFA (una sola orden foral, 50 % del coste de intervenciones arqueológicas o paleontológicas) partida en la sede en dos fichas: empresas y particulares; solo cambia el tipo de solicitante y la fuente (33821e trae el BOTHA de 2024, 1d9427 solo la sede).",
-  "fecha": "2026-11-16"
+  "parecidaA": "ara-01122002",
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-convocatoria-de-ayudas-para-intervenciones-arqueologicas-y-p-1d9427": {
   "parecidaA": "ara-convocatoria-de-ayudas-para-intervenciones-arqueologicas-y-p-33821e",
-  "motivo": "Misma convocatoria anual de la DFA (una sola orden foral, 50 % del coste de intervenciones arqueológicas o paleontológicas) partida en la sede en dos fichas: empresas y particulares; solo cambia el tipo de solicitante y la fuente (33821e trae el BOTHA de 2024, 1d9427 solo la sede).",
-  "fecha": "2026-11-16"
- },
- "bdns-938576": {
-  "parecidaA": "bdns-938582",
-  "motivo": "Las dos son ayudas de ICEX para la participación agrupada en la feria Maison&Objet de París (14-18/01/2027) llegadas por la BDNS con títulos casi iguales; 938576 va por ANIEME (fabricantes de mueble, cierre 25/11, cuantía no publicada) y 938582 por ASEFMA (marroquinería, cierre 20/11).",
-  "fecha": "2026-11-16"
- },
- "bdns-938582": {
-  "parecidaA": "bdns-938576",
-  "motivo": "Las dos son ayudas de ICEX para la participación agrupada en la feria Maison&Objet de París (14-18/01/2027) llegadas por la BDNS con títulos casi iguales; 938576 va por ANIEME (fabricantes de mueble, cierre 25/11, cuantía no publicada) y 938582 por ASEFMA (marroquinería, cierre 20/11).",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada: repetida de ara-convocatoria-de-ayudas-para-intervenciones-arqueologicas-y-p-33821e",
+  "fecha": "2026-11-28"
  },
  "eus-ayuda-subvencion-2026-deskcreativemediadeialdia": {
   "parecidaA": "ue-crea-media-2027-tvonline-1",
-  "motivo": "Descartada: no es ayuda (solo anuncia sesiones informativas de MEDIA 2027). Decisión del responsable, 18/11/2026.",
-  "fecha": "2026-11-16"
- },
- "ue-crea-media-2027-devslate": {
-  "parecidaA": "eus-ayuda-subvencion-2026-deskcreativemediadeialdia",
-  "motivo": "Misma convocatoria Europa Creativa MEDIA 2027 que la ficha paraguas de euskadi.eus (deskcreativemediadeialdia); esta llegó por el Funding & Tenders Portal con su propia línea y fechas.",
-  "fecha": "2026-11-16"
- },
- "ue-crea-media-2027-filmdist": {
-  "parecidaA": "eus-ayuda-subvencion-2026-deskcreativemediadeialdia",
-  "motivo": "Misma convocatoria Europa Creativa MEDIA 2027 que la ficha paraguas de euskadi.eus (deskcreativemediadeialdia); esta llegó por el Funding & Tenders Portal con su propia línea y fechas.",
-  "fecha": "2026-11-16"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "ara-01362004": {
   "parecidaA": "ara-01362003",
-  "motivo": "Dos trámites de la sede de Álava del programa de fomento del terroir de Rioja Alavesa (DF 38/2025) con título casi igual («fomento del terroir a través de la viticultura»); 01362004 añade «medidas 1, 3 y 4». Misma fuente y mismos solicitantes; sin convocatoria 2026 localizada.",
-  "fecha": "2026-11-17"
- },
- "ara-01362003": {
-  "parecidaA": "ara-01362004",
-  "motivo": "Dos trámites de la sede de Álava del programa de fomento del terroir de Rioja Alavesa (DF 38/2025) con título casi igual («fomento del terroir a través de la viticultura»); 01362004 añade «medidas 1, 3 y 4». Misma fuente y mismos solicitantes; sin convocatoria 2026 localizada.",
-  "fecha": "2026-11-17"
+  "motivo": "Descartada: repetida de ara-01362003",
+  "fecha": "2026-11-28"
  },
  "bob-bob-2026a215-ii-5802-": {
   "parecidaA": "bob-bob-2026a219-ii-6013-",
-  "motivo": "Misma convocatoria 2026 de ayudas a la emancipación juvenil de Santurtzi publicada dos veces en el BOB: el anuncio del 13/11 (BDNS 941207) sustituye al del 09/11 (BDNS 861710); mismo texto, cambia solo la referencia BDNS y la fecha de publicación (y con ella el plazo de 15 días hábiles).",
-  "fecha": "2026-11-17"
- },
- "bob-bob-2026a219-ii-6013-": {
-  "parecidaA": "bob-bob-2026a215-ii-5802-",
-  "motivo": "Anuncio del BOB del 13/11/2026 que sustituye al del 09/11/2026 de la misma convocatoria de emancipación juvenil de Santurtzi (BDNS 941207 frente a 861710).",
-  "fecha": "2026-11-17"
+  "motivo": "Descartada: repetida de bob-bob-2026a219-ii-6013-",
+  "fecha": "2026-11-28"
  },
  "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c": {
   "parecidaA": "ara-ayudas-directas-para-el-transporte-terrestre-por-carretera-p",
   "motivo": "Descartada: es el trámite de declaración responsable METSAF de los beneficiarios de los arts. 55 y 58 del RDL 7/2026, no una ayuda aparte; su contenido (declaración METSAF y línea del art. 55) se integrará en la ficha de ara-ayudas-directas-para-el-transporte-terrestre-por-carretera-p cuando se decida el grupo ara-01609002 / ara-01630001. Decisión del responsable, 18/11/2026.",
   "fecha": "2026-11-18"
  },
- "ara-ayudas-turismo-actividad-cuadrillas-2026": {
-  "parecidaA": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
-  "motivo": "Misma convocatoria de la DFA (gastos de actividad turística 2026) llegada por dos trámites de la sede: mismo servicio, finalidad y plazos; la de cuadrillas incluye también a ayuntamientos con oficina de turismo.",
-  "fecha": "2026-11-17"
- },
  "ara-ayudas-turismo-actividad-ayuntamientos-2026": {
   "parecidaA": "ara-ayudas-turismo-actividad-cuadrillas-2026",
-  "motivo": "Misma convocatoria de la DFA (gastos de actividad turística 2026) que la de cuadrillas, llegada por otro trámite de la sede; solicitantes ayuntamientos frente a cuadrillas y ayuntamientos.",
-  "fecha": "2026-11-17"
+  "motivo": "Descartada: repetida de ara-ayudas-turismo-actividad-cuadrillas-2026",
+  "fecha": "2026-11-28"
  },
  "ue-cs-resist-ii-process-innovation-open-call": {
   "parecidaA": "ue-cs-resist-ii-product-innovation-open-call",
-  "motivo": "Dos líneas de RESIST II (Euroclusters) con la misma página oficial, mismos solicitantes (pymes del ecosistema de movilidad, transporte y automoción), mismos importes (hasta 20.000 € individual, 30.000 € por pyme en colaboración) y mismo plazo; una financia innovación en procesos y la otra en productos o servicios.",
-  "fecha": "2026-11-17"
- },
- "ue-cs-resist-ii-product-innovation-open-call": {
-  "parecidaA": "ue-cs-resist-ii-process-innovation-open-call",
-  "motivo": "Dos líneas de RESIST II (Euroclusters) con la misma página oficial, mismos solicitantes (pymes del ecosistema de movilidad, transporte y automoción), mismos importes (hasta 20.000 € individual, 30.000 € por pyme en colaboración) y mismo plazo; una financia innovación en procesos y la otra en productos o servicios.",
-  "fecha": "2026-11-17"
+  "motivo": "Descartada: repetida de ue-cs-resist-ii-product-innovation-open-call",
+  "fecha": "2026-11-28"
  },
  "bdns-942548": {
   "parecidaA": "bdns-923213",
-  "motivo": "Auzotaxi de Amorebieta-Etxano, convocatoria 2027 (viajes del 1/1 al 31/12/2027); la de 2026 (bdns-923213) tiene la misma ordenanza, finalidad y solicitantes y sigue abierta hasta el 31/12/2026.",
-  "fecha": "2026-11-17"
- },
- "bdns-923213": {
-  "parecidaA": "bdns-942548",
-  "motivo": "Auzotaxi de Amorebieta-Etxano, convocatoria 2026 (abierta hasta el 31/12/2026); la de 2027 (bdns-942548) es igual para los viajes de 2027.",
-  "fecha": "2026-11-17"
+  "motivo": "Convocatoria 2027: no se publica hasta el 1/1/2027; hasta entonces vale bdns-923213 (2026). Decisión del responsable, 28/11/2026.",
+  "fecha": "2026-11-28"
  },
  "bdns-940546": {
   "parecidaA": "bdns-940549",
-  "motivo": "Mismo Decreto Foral de la DFB (segunda convocatoria 2026 de preproducción, producción y promoción audiovisual, CVE QVNV-766V-J6PI-K16I) registrado dos veces en la BDNS (940546 y 940549) con el mismo título y la misma página.",
-  "fecha": "2026-11-17"
- },
- "bdns-940549": {
-  "parecidaA": "bdns-940546",
-  "motivo": "Misma convocatoria audiovisual de la DFB que bdns-940546 (mismo decreto foral); esta trae además el BOB 216 con el plazo.",
-  "fecha": "2026-11-17"
- },
- "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026": {
-  "parecidaA": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
-  "motivo": "Misma convocatoria de la DFA (Acuerdo 172/2026, BOTHA 39/2026: inversiones turísticas de cuadrillas y ayuntamientos alaveses) llegada por dos trámites de la sede: mismos gastos y 80 % del coste; solo cambian el solicitante y el tope (48.000 € cuadrillas; 28.000 € o 20.000 € ayuntamientos).",
-  "fecha": "2026-11-17"
+  "motivo": "Descartada: repetida de bdns-940549",
+  "fecha": "2026-11-28"
  },
  "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam": {
   "parecidaA": "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
-  "motivo": "Misma convocatoria de la DFA (Acuerdo 172/2026, BOTHA 39/2026: inversiones turísticas de cuadrillas y ayuntamientos alaveses) llegada por dos trámites de la sede: mismos gastos y 80 % del coste; solo cambian el solicitante y el tope (48.000 € cuadrillas; 28.000 € o 20.000 € ayuntamientos).",
-  "fecha": "2026-11-17"
- },
- "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026": {
-  "parecidaA": "extra-gv-agrupaciones-productoras-agrarias-forestales-2026",
-  "motivo": "Misma convocatoria del Departamento de Alimentación del Gobierno Vasco (Orden de 3/11/2026, BOPV 218 de 13/11/2026: agrupaciones de productores agrarios y forestales del PEPAC, líneas 1 y 2, plazo 14-23/11/2026) llegada por dos fuentes: la ficha de euskadi.eus y la entrada añadida a mano con el PDF del BOPV.",
-  "fecha": "2026-11-17"
+  "motivo": "Descartada: repetida de ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
+  "fecha": "2026-11-28"
  },
  "extra-gv-agrupaciones-productoras-agrarias-forestales-2026": {
   "parecidaA": "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
-  "motivo": "Misma convocatoria del Departamento de Alimentación del Gobierno Vasco (Orden de 3/11/2026, BOPV 218 de 13/11/2026: agrupaciones de productores agrarios y forestales del PEPAC, líneas 1 y 2, plazo 14-23/11/2026) llegada por dos fuentes: la ficha de euskadi.eus y la entrada añadida a mano con el PDF del BOPV.",
-  "fecha": "2026-11-17"
- },
- "bdns-933213": {
-  "parecidaA": "bog-c2606563-htm",
-  "motivo": "Misma convocatoria (BDNS 933213, «Subvenciones para deportistas federados») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOG (bog-c2606563-htm), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
+  "fecha": "2026-11-28"
  },
  "bog-c2606563-htm": {
   "parecidaA": "bdns-933213",
-  "motivo": "Extracto del BOG de la convocatoria BDNS 933213 (bdns-933213, «Subvenciones para deportistas federados»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-934683": {
-  "parecidaA": "botha-2026-120-02921-c-pdf",
-  "motivo": "Misma convocatoria (BDNS 934683, «Ayudas para pagar la matrícula de cursos de euskera») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOTHA (botha-2026-120-02921-c-pdf), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-933213",
+  "fecha": "2026-11-28"
  },
  "botha-2026-120-02921-c-pdf": {
   "parecidaA": "bdns-934683",
-  "motivo": "Extracto del BOTHA de la convocatoria BDNS 934683 (bdns-934683, «Ayudas para pagar la matrícula de cursos de euskera»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-934718": {
-  "parecidaA": "botha-2026-120-02922-c-pdf",
-  "motivo": "Misma convocatoria (BDNS 934718, «Ayudas para estudiar euskera») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOTHA (botha-2026-120-02922-c-pdf), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-934683",
+  "fecha": "2026-11-28"
  },
  "botha-2026-120-02922-c-pdf": {
   "parecidaA": "bdns-934718",
-  "motivo": "Extracto del BOTHA de la convocatoria BDNS 934718 (bdns-934718, «Ayudas para estudiar euskera»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-939167": {
-  "parecidaA": "bog-c2607218-htm",
-  "motivo": "Misma convocatoria (BDNS 939167, «Ayudas para deportistas de alto nivel y menores con discapacidad») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOG (bog-c2607218-htm), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-934718",
+  "fecha": "2026-11-28"
  },
  "bog-c2607218-htm": {
   "parecidaA": "bdns-939167",
-  "motivo": "Extracto del BOG de la convocatoria BDNS 939167 (bdns-939167, «Ayudas para deportistas de alto nivel y menores con discapacidad»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-936268": {
-  "parecidaA": "bog-c2606919-htm",
-  "motivo": "Misma convocatoria (BDNS 936268, «Subvenciones para desplazamientos de clubes deportivos a campeonatos extraordinarios») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOG (bog-c2606919-htm), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-939167",
+  "fecha": "2026-11-28"
  },
  "bog-c2606919-htm": {
   "parecidaA": "bdns-936268",
-  "motivo": "Extracto del BOG de la convocatoria BDNS 936268 (bdns-936268, «Subvenciones para desplazamientos de clubes deportivos a campeonatos extraordinarios»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-937192": {
-  "parecidaA": "botha-2026-125-03048-c-pdf",
-  "motivo": "Misma convocatoria (BDNS 937192, «Subvenciones para rotular en euskera comercios, hostelería y empresas de servicios») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOTHA (botha-2026-125-03048-c-pdf), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-936268",
+  "fecha": "2026-11-28"
  },
  "botha-2026-125-03048-c-pdf": {
   "parecidaA": "bdns-937192",
-  "motivo": "Extracto del BOTHA de la convocatoria BDNS 937192 (bdns-937192, «Subvenciones para rotular en euskera comercios, hostelería y empresas de servicios»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-937839": {
-  "parecidaA": "bog-c2607069-htm",
-  "motivo": "Misma convocatoria (BDNS 937839, «Subvenciones para programas educativos y de conciliación en centros escolares») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOG (bog-c2607069-htm), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-937192",
+  "fecha": "2026-11-28"
  },
  "bog-c2607069-htm": {
   "parecidaA": "bdns-937839",
-  "motivo": "Extracto del BOG de la convocatoria BDNS 937839 (bdns-937839, «Subvenciones para programas educativos y de conciliación en centros escolares»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-932594": {
-  "parecidaA": "bog-c2606511-htm",
-  "motivo": "Misma convocatoria (BDNS 932594, «Beca Tolosa Sormen Herria para proyectos de creación artística») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOG (bog-c2606511-htm), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-937839",
+  "fecha": "2026-11-28"
  },
  "bog-c2606511-htm": {
   "parecidaA": "bdns-932594",
-  "motivo": "Extracto del BOG de la convocatoria BDNS 932594 (bdns-932594, «Beca Tolosa Sormen Herria para proyectos de creación artística»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-939989": {
-  "parecidaA": "botha-2026-131-03230-c-pdf",
-  "motivo": "Misma convocatoria (BDNS 939989, «Subvenciones para organizar programas y actividades deportivas y recreativas») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOTHA (botha-2026-131-03230-c-pdf), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-932594",
+  "fecha": "2026-11-28"
  },
  "botha-2026-131-03230-c-pdf": {
   "parecidaA": "bdns-939989",
-  "motivo": "Extracto del BOTHA de la convocatoria BDNS 939989 (bdns-939989, «Subvenciones para organizar programas y actividades deportivas y recreativas»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-934476": {
-  "parecidaA": "botha-2026-120-02912-c-pdf",
-  "motivo": "Misma convocatoria (BDNS 934476, «Ayudas para tratar las termitas en edificios urbanos») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOTHA (botha-2026-120-02912-c-pdf), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-939989",
+  "fecha": "2026-11-28"
  },
  "botha-2026-120-02912-c-pdf": {
   "parecidaA": "bdns-934476",
-  "motivo": "Extracto del BOTHA de la convocatoria BDNS 934476 (bdns-934476, «Ayudas para tratar las termitas en edificios urbanos»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-938141": {
-  "parecidaA": "botha-2026-128-03102-c-pdf",
-  "motivo": "Misma convocatoria (BDNS 938141, «Ayudas para pagar la matrícula de cursos de euskera») llegada por dos fuentes: la ficha de la BDNS (ya publicada) y el extracto del BOTHA (botha-2026-128-03102-c-pdf), que remite a la misma BDNS; mismo organismo, objeto, solicitantes y plazo.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-934476",
+  "fecha": "2026-11-28"
  },
  "botha-2026-128-03102-c-pdf": {
   "parecidaA": "bdns-938141",
-  "motivo": "Extracto del BOTHA de la convocatoria BDNS 938141 (bdns-938141, «Ayudas para pagar la matrícula de cursos de euskera»): misma convocatoria, mismo organismo, objeto, solicitantes y plazo; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-938969": {
-  "parecidaA": "bog-c2607198-htm",
-  "motivo": "Misma convocatoria de Eibar (BDNS 938969: ascensores, accesibilidad a portales y fachadas) llegada por dos fuentes: la BDNS (ya publicada) y el extracto del BOG del 6/11/2026 (bog-c2607198-htm), que remite a la misma BDNS.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-938141",
+  "fecha": "2026-11-28"
  },
  "bog-c2607198-htm": {
   "parecidaA": "bdns-938969",
-  "motivo": "Extracto del BOG de la convocatoria BDNS 938969 de Eibar (ascensores, accesibilidad y fachadas): misma convocatoria que bdns-938969; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-932435": {
-  "parecidaA": "bob-bob-2026a193-ii-5168-",
-  "motivo": "Misma convocatoria de Fruiz (cursos de euskera 2025-2026, Decreto 232/2026) llegada por dos fuentes: la BDNS (ya publicada) y el anuncio del BOB 193 de 8/10/2026 (bob-bob-2026a193-ii-5168-) con las bases.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-938969",
+  "fecha": "2026-11-28"
  },
  "bob-bob-2026a193-ii-5168-": {
   "parecidaA": "bdns-932435",
-  "motivo": "Anuncio del BOB 193 con las bases de la convocatoria de cursos de euskera 2025-2026 de Fruiz, que ya está publicada desde la BDNS (bdns-932435).",
-  "fecha": "2026-11-18"
- },
- "bob-bob-2026a194-ii-5219-": {
-  "parecidaA": "bob-bob-2026a191-ii-5111-",
-  "motivo": "Extracto (BOB 194, BDNS 932961) de la convocatoria de Güeñes de libros de texto, material escolar y equipos informáticos 2026-2027; bob-bob-2026a191-ii-5111- son sus bases (BOB 191), misma Junta de Gobierno de 4/9/2026.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-932435",
+  "fecha": "2026-11-28"
  },
  "bob-bob-2026a191-ii-5111-": {
   "parecidaA": "bob-bob-2026a194-ii-5219-",
-  "motivo": "Bases (BOB 191) de la convocatoria de Güeñes de libros de texto 2026-2027 cuyo extracto (BDNS 932961) es bob-bob-2026a194-ii-5219-: misma ayuda por dos anuncios.",
-  "fecha": "2026-11-18"
- },
- "bob-bob-2026a192-ii-5234-": {
-  "parecidaA": "bob-bob-2026a192-ii-5235-",
-  "motivo": "Mismo anuncio del BOB 192 (ayudas al alquiler para jóvenes de Elorrio, BDNS 933083, expediente 2026-01194) repetido con dos números (II-5234 y II-5235), probablemente la versión en castellano y en euskera.",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bob-bob-2026a194-ii-5219-",
+  "fecha": "2026-11-28"
  },
  "bob-bob-2026a192-ii-5235-": {
   "parecidaA": "bob-bob-2026a192-ii-5234-",
-  "motivo": "Mismo anuncio del BOB 192 que bob-bob-2026a192-ii-5234- (alquiler para jóvenes de Elorrio, BDNS 933083).",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bob-bob-2026a192-ii-5234-",
+  "fecha": "2026-11-28"
  },
  "botha-2026-125-03043-c-pdf": {
   "parecidaA": "bdns-937192",
-  "motivo": "Bases (BOTHA 125) de la convocatoria de Ayala de rotulación en euskera de comercios, hostelería y servicios, que ya llega por la BDNS (bdns-937192) y por su extracto (botha-2026-125-03048-c-pdf).",
-  "fecha": "2026-11-18"
- },
- "bdns-934941": {
-  "parecidaA": "bog-c2606798-htm",
-  "motivo": "Misma convocatoria de Errenteria (Política Lingüística, línea 4.7 Liburua opari, Decreto 2973 de 13/10/2026, BDNS 934941) llegada por la BDNS y por el extracto del BOG del 27/10/2026 (bog-c2606798-htm).",
-  "fecha": "2026-11-18"
+  "motivo": "Descartada: repetida de bdns-937192",
+  "fecha": "2026-11-28"
  },
  "bog-c2606798-htm": {
   "parecidaA": "bdns-934941",
-  "motivo": "Extracto del BOG de la convocatoria BDNS 934941 de Errenteria (línea 4.7 Liburua opari): misma convocatoria que bdns-934941; solo cambia la fuente.",
-  "fecha": "2026-11-18"
- },
- "bdns-913556": {
-  "parecidaA": "bdns-913552",
-  "motivo": "Las dos fichas de la BDNS del Ayuntamiento de Vitoria-Gasteiz son el mismo programa de activación ciudadana para conservar rapaces nocturnas, aves palustres, biodiversidad urbana y odonatos (red de ciencia ciudadana); una dice «colaborar en la financiación de los gastos» y la otra «desarrollo de un programa»; ninguna trae convocatoria, solo la ordenanza general.",
-  "fecha": "2026-11-22"
- },
- "bdns-913552": {
-  "parecidaA": "bdns-913556",
-  "motivo": "Las dos fichas de la BDNS del Ayuntamiento de Vitoria-Gasteiz son el mismo programa de activación ciudadana para conservar rapaces nocturnas, aves palustres, biodiversidad urbana y odonatos (red de ciencia ciudadana); una dice «colaborar en la financiación de los gastos» y la otra «desarrollo de un programa»; ninguna trae convocatoria, solo la ordenanza general.",
-  "fecha": "2026-11-22"
- },
- "bdns-906384": {
-  "parecidaA": "extra-spri-ciberseguridad-industrial-2026",
-  "motivo": "Misma convocatoria Ciberseguridad Industrial 2026 de SPRI (Resolución 27/04/2026, BOPV 2026/2071, misma página oficial y fechas 19/05-23/11/2026) llegada por la BDNS (bdns-906384, sin ficha) y por spri.eus (extra-spri-ciberseguridad-industrial-2026, ya con ficha); solo difiere la fuente.",
-  "fecha": "2026-11-22"
+  "motivo": "Descartada: repetida de bdns-934941",
+  "fecha": "2026-11-28"
  },
  "extra-spri-ciberseguridad-industrial-2026": {
   "parecidaA": "bdns-906384",
-  "motivo": "Misma convocatoria Ciberseguridad Industrial 2026 de SPRI (Resolución 27/04/2026, BOPV 2026/2071, misma página oficial y fechas 19/05-23/11/2026) llegada por la BDNS (bdns-906384, sin ficha) y por spri.eus (extra-spri-ciberseguridad-industrial-2026, ya con ficha); solo difiere la fuente.",
-  "fecha": "2026-11-22"
- },
- "bdns-890165": {
-  "parecidaA": "extra-onati-contratacion-desempleados-2026",
-  "motivo": "Misma convocatoria 2026 de Oñati para contratar a personas desempleadas llegada por la BDNS y por cache/ayudas_extra.json (página de trámites de oñati.eus); mismo plazo hasta el 30/11/2026 y mismos solicitantes.",
-  "fecha": "2026-11-22"
+  "motivo": "Descartada: repetida de bdns-906384",
+  "fecha": "2026-11-28"
  },
  "extra-onati-contratacion-desempleados-2026": {
   "parecidaA": "bdns-890165",
-  "motivo": "Misma convocatoria que bdns-890165 (BDNS), añadida a mano desde la web municipal.",
-  "fecha": "2026-11-22"
+  "motivo": "Descartada: repetida de bdns-890165",
+  "fecha": "2026-11-28"
  },
  "bdns-897355": {
   "parecidaA": "eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027",
-  "motivo": "Mismo programa de digitalización de la cadena alimentaria y de la madera (gv-alimentacion) con las mismas líneas A, B y C: esta es la convocatoria 2025 (plazo de un mes desde el 18/09/2025, ya cerrado) y la otra la comunicación previa de la próxima.",
-  "fecha": "2026-11-22"
- },
- "eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027": {
-  "parecidaA": "bdns-897355",
-  "motivo": "Comunicación previa de la próxima convocatoria del mismo programa que bdns-897355 (convocatoria 2025).",
-  "fecha": "2026-11-22"
+  "motivo": "Descartada",
+  "fecha": "2026-11-28"
  },
  "bdns-885396": {
   "parecidaA": "bdns-910085",
-  "motivo": "Ayudas sociales no periódicas de Arrasate/Mondragón 2026: 885396 es la 1.ª convocatoria y 910085 la 2.ª, con las mismas bases, solicitantes y plazo hasta el 1/12/2026; las dos llegan por la BDNS.",
-  "fecha": "2026-11-22"
- },
- "bdns-910085": {
-  "parecidaA": "bdns-885396",
-  "motivo": "Ayudas sociales no periódicas de Arrasate/Mondragón 2026: 885396 es la 1.ª convocatoria y 910085 la 2.ª, con las mismas bases, solicitantes y plazo hasta el 1/12/2026; las dos llegan por la BDNS.",
-  "fecha": "2026-11-22"
+  "motivo": "Descartada: repetida de bdns-910085",
+  "fecha": "2026-11-28"
  },
  "bdns-944122": {
   "parecidaA": "eus-ayuda-subvencion-2026-programa-onekin",
-  "motivo": "Misma convocatoria Onekin 2026 (Orden de 27/10/2026, misma página oficial de euskadi.eus): tres registros de la BDNS, uno por régimen de minimis (717/2014 pesca, 1408/2013 agrario, 2023/2831 general), y la ficha de euskadi.eus ya publicada; solo cambia el reglamento de minimis.",
-  "fecha": "2026-11-24"
+  "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-programa-onekin",
+  "fecha": "2026-11-28"
  },
  "bdns-944123": {
   "parecidaA": "eus-ayuda-subvencion-2026-programa-onekin",
-  "motivo": "Misma convocatoria Onekin 2026 (Orden de 27/10/2026, misma página oficial de euskadi.eus): tres registros de la BDNS, uno por régimen de minimis (717/2014 pesca, 1408/2013 agrario, 2023/2831 general), y la ficha de euskadi.eus ya publicada; solo cambia el reglamento de minimis.",
-  "fecha": "2026-11-24"
+  "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-programa-onekin",
+  "fecha": "2026-11-28"
  },
  "bdns-944124": {
   "parecidaA": "eus-ayuda-subvencion-2026-programa-onekin",
-  "motivo": "Misma convocatoria Onekin 2026 (Orden de 27/10/2026, misma página oficial de euskadi.eus): tres registros de la BDNS, uno por régimen de minimis (717/2014 pesca, 1408/2013 agrario, 2023/2831 general), y la ficha de euskadi.eus ya publicada; solo cambia el reglamento de minimis.",
-  "fecha": "2026-11-24"
- },
- "eus-ayuda-subvencion-2026-programa-onekin": {
-  "parecidaA": "bdns-944122",
-  "motivo": "Misma convocatoria Onekin 2026 (Orden de 27/10/2026, misma página oficial de euskadi.eus): tres registros de la BDNS, uno por régimen de minimis (717/2014 pesca, 1408/2013 agrario, 2023/2831 general), y la ficha de euskadi.eus ya publicada; solo cambia el reglamento de minimis.",
-  "fecha": "2026-11-24"
- },
- "ara-01122002": {
-  "parecidaA": "ara-ays-monte-plafor",
-  "motivo": "Mismo título («Ayudas forestales») y mismo organismo (Diputación Foral de Álava): ara-01122002 es el plan de ayudas forestales 2027 (Decreto Foral 40/2026, plazo del 20/11/2026 al 31/12/2028) y ara-ays-monte-plafor el del plan anterior, pendiente a su vez de decidir con ara-01122001.",
-  "fecha": "2026-11-24"
- },
- "bdns-944251": {
-  "parecidaA": "bdns-893215",
-  "motivo": "Mismo programa Auzotaxi del Ayuntamiento de Leioa (taxi subvencionado desde Santimami, Santsoena y Peruri) y misma página oficial: bdns-944251 es la convocatoria 2027 (hasta el 30/11/2027) y bdns-893215 la de 2026 (hasta el 30/11/2026), con las mismas condiciones.",
-  "fecha": "2026-11-25"
- },
- "bdns-893215": {
-  "parecidaA": "bdns-944251",
-  "motivo": "Mismo programa Auzotaxi del Ayuntamiento de Leioa (taxi subvencionado desde Santimami, Santsoena y Peruri) y misma página oficial: bdns-944251 es la convocatoria 2027 (hasta el 30/11/2027) y bdns-893215 la de 2026 (hasta el 30/11/2026), con las mismas condiciones.",
-  "fecha": "2026-11-25"
+  "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-programa-onekin",
+  "fecha": "2026-11-28"
  },
  "bdns-944630": {
   "parecidaA": "bdns-875709",
-  "motivo": "Auzotaxi de Mungia, convocatoria 2027 (viajes de enero a diciembre de 2027, salvo agosto, solicitudes hasta el 31/12/2027); la de 2026 (bdns-875709) tiene las mismas bases, los mismos bonos (10 trayectos a 20, 60 y 80 €) y los mismos destinatarios.",
-  "fecha": "2026-11-26"
- },
- "bdns-875709": {
-  "parecidaA": "bdns-944630",
-  "motivo": "Auzotaxi de Mungia, convocatoria 2026 (abierta hasta el 31/12/2026); la de 2027 (bdns-944630) repite las bases, los bonos y los destinatarios para los viajes de 2027.",
-  "fecha": "2026-11-26"
- },
- "bdns-944973": {
-  "parecidaA": "bdns-879132",
-  "motivo": "Mismo programa del Ayuntamiento de Leioa (prestación para pagar una plaza privada de vivienda comunitaria o apartamento tutelado a personas mayores de 65 años con dependencia de grado I en lista de espera), con bases casi idénticas: bdns-944973 es la convocatoria 2027 (Decreto 2026007840, hasta el 31/12/2027) y bdns-879132 la de 2026 (hasta el 31/12/2026).",
-  "fecha": "2026-11-27"
- },
- "bdns-879132": {
-  "parecidaA": "bdns-944973",
-  "motivo": "Mismo programa del Ayuntamiento de Leioa (prestación para pagar una plaza privada de vivienda comunitaria o apartamento tutelado a personas mayores de 65 años con dependencia de grado I en lista de espera), con bases casi idénticas: bdns-944973 es la convocatoria 2027 (Decreto 2026007840, hasta el 31/12/2027) y bdns-879132 la de 2026 (hasta el 31/12/2026).",
-  "fecha": "2026-11-27"
+  "motivo": "Convocatoria 2027: no se publica hasta el 1/1/2027; hasta entonces vale bdns-875709 (2026). Decisión del responsable, 28/11/2026.",
+  "fecha": "2026-11-28"
  }
 }

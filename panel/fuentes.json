@@ -249,6 +249,20 @@
    "hacer": "Medir qué falta comparando con la BDNS.",
    "quien": "Claude",
    "tarea": "comarcales"
+  },
+  {
+   "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D",
+   "por": "Instrumentos abiertos todo el año para empresas (Proyectos de I+D…) que no llegan por la BDNS; préstamos con un tramo no reembolsable del 10 % al 33 %.",
+   "hacer": "Añadir un lector de sus instrumentos permanentes y dejar pasar los préstamos con parte a fondo perdido (decisión del 28/11/2026).",
+   "quien": "Claude",
+   "tarea": "cdti-reembolsables"
+  },
+  {
+   "nombre": "UPV/EHU: becas propias para estudiantes",
+   "por": "Becas y ayudas propias para su alumnado con bases publicadas; el resto de sus convocatorias son contratos, trámites internos o ya llegan por otra vía.",
+   "hacer": "Leer solo las becas propias para estudiantes, no la página de investigación (decisión del 28/11/2026).",
+   "quien": "Claude",
+   "tarea": "upv-ehu-becas"
   }
  ]
 }

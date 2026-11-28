@@ -54,10 +54,10 @@
   "fuente": "SPRI",
   "quien": "Claude",
   "prioridad": 6,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "seccion": "fuentes",
-  "fecha": "2026-11-16",
-  "nota": "No he podido leer el catálogo de spri.eus: la red de la sesión no llega a spri.eus ni a la BDNS y WebFetch pide un permiso que nadie responde, así que la medición es parcial. Por búsquedas y noticias oficiales (Irekia) solo teníamos 2 ayudas SPRI abiertas (Gauzatu Internacional); faltaba Ciberseguridad Industrial 2026 (abierta hasta el 23/11), que he añadido a cache/ayudas_extra.json (1 ayuda nueva esperada). Causa probable de los huecos: el lector de la BDNS solo mira 120 días atrás y las convocatorias SPRI de primavera con plazo largo se quedan fuera; lo dejo como tarea nueva."
+  "fecha": "2026-11-28",
+  "nota": "Reabierta el 28/11/2026: el responsable ya ha permitido spri.eus e infosubvenciones.es en la red de las tareas programadas (tarea red-spri). Nota anterior: No he podido leer el catálogo de spri.eus: la red de la sesión no llega a spri.eus ni a la BDNS y WebFetch pide un permiso que nadie responde, así que la medición es parcial. Por búsquedas y noticias oficiales (Irekia) solo teníamos 2 ayudas SPRI abiertas (Gauzatu Internacional); faltaba Ciberseguridad Industrial 2026 (abierta hasta el 23/11), que he añadido a cache/ayudas_extra.json (1 ayuda nueva esperada). Causa probable de los huecos: el lector de la BDNS solo mira 120 días atrás y las convocatorias SPRI de primavera con plazo largo se quedan fuera; lo dejo como tarea nueva."
  },
  {
   "id": "eve",
@@ -102,10 +102,10 @@
   "fuente": "Ayuntamientos de las capitales",
   "quien": "Claude",
   "prioridad": 10,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "seccion": "fuentes",
-  "fecha": "2026-11-16",
-  "nota": "La red de la sesión no llega a bilbao.eus, donostia.eus ni vitoria-gasteiz.org (el proxy rechaza la conexión) y WebFetch de sus catálogos pide un permiso que nadie responde en una pasada programada. Por lo que se ve en datos.gob.es, sus portales de datos abiertos publican subvenciones concedidas, no convocatorias abiertas, así que habría que leer el HTML de sus catálogos de trámites; hoy tenemos 3 ayudas de Bilbao, 2 de Donostia y 9 de Vitoria-Gasteiz (por BDNS y boletines). No he cambiado código."
+  "fecha": "2026-11-28",
+  "nota": "Reabierta el 28/11/2026: el responsable ya ha permitido bilbao.eus, donostia.eus y vitoria-gasteiz.org en la red de las tareas programadas (tarea red-capitales). Nota anterior: La red de la sesión no llega a bilbao.eus, donostia.eus ni vitoria-gasteiz.org (el proxy rechaza la conexión) y WebFetch de sus catálogos pide un permiso que nadie responde en una pasada programada. Por lo que se ve en datos.gob.es, sus portales de datos abiertos publican subvenciones concedidas, no convocatorias abiertas, así que habría que leer el HTML de sus catálogos de trámites; hoy tenemos 3 ayudas de Bilbao, 2 de Donostia y 9 de Vitoria-Gasteiz (por BDNS y boletines). No he cambiado código."
  },
  {
   "id": "comarcales",
@@ -337,8 +337,10 @@
   "fuente": "SPRI",
   "quien": "Tú",
   "prioridad": 19,
-  "estado": "pendiente",
-  "seccion": "fuentes"
+  "estado": "hecha",
+  "seccion": "fuentes",
+  "fecha": "2026-11-28",
+  "nota": "Hecha por el responsable: hecho, reábreme la tarea porfa"
  },
  {
   "id": "vinculo-territorial",
@@ -515,8 +517,10 @@
   "fuente": "Ayuntamientos de las capitales",
   "quien": "Tú",
   "prioridad": 24,
-  "estado": "pendiente",
-  "seccion": "fuentes"
+  "estado": "hecha",
+  "seccion": "fuentes",
+  "fecha": "2026-11-28",
+  "nota": "Hecha por el responsable: hecho, reábreme la tarea porfa"
  },
  {
   "id": "oarsoaldea-catalogo",
@@ -1103,5 +1107,53 @@
   "quien": "Explorador",
   "prioridad": 7,
   "estado": "pendiente"
+ },
+ {
+  "id": "cdti-reembolsables",
+  "titulo": "Añadir las ayudas parcialmente reembolsables del CDTI",
+  "detalle": "Decisión del responsable (28/11/2026, cuestión manual-fuente-cdti): se publican las ayudas mixtas con tramo no reembolsable, marcadas como «préstamo con parte a fondo perdido» y con el porcentaje no reembolsable en la ficha (regla ya en docs/CATEGORIZACION.md). Qué hacer: (1) añadir al recolector un lector de los instrumentos abiertos todo el año del CDTI para empresas (p. ej. Proyectos de I+D, convocatoria permanentemente abierta: https://www.cdti.es/sites/default/files/2026-09/1._proyectos_de_id_2026_07_0.pdf), que no llegan por la BDNS; (2) que el filtro que hoy descarta los préstamos deje pasar los que tienen tramo no reembolsable (CDTI, «España crece» del ICO con tramo no reembolsable…). Las convocatorias anuales de subvención del CDTI (Neotec, Misiones, Cervera) ya llegan por la BDNS. Comprobación: los Proyectos de I+D del CDTI salen en la cola de fichas.",
+  "fuente": "CDTI",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 3,
+  "estado": "pendiente",
+  "fecha": "2026-11-28",
+  "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "upv-ehu-becas",
+  "titulo": "Añadir las becas propias de la UPV/EHU para estudiantes",
+  "detalle": "Decisión del responsable (28/11/2026, cuestión manual-fuente-upv-ehu): no leer la página de convocatorias de investigación (https://www.ehu.eus/es/web/ikerketaren-kudeaketa/deialdiak: casi todo son contratos PIF, convocatorias externas que ya llegan o trámites internos). Sí añadir las becas y ayudas propias de la UPV/EHU para su alumnado con bases publicadas (p. ej. becas de emprendimiento juvenil 2026-27), marcadas como ayudas de la universidad; contratos y plazas fuera, como los concursos de empleo (también las plazas de Ikerbasque). Qué hacer: localizar la página de becas propias de la UPV/EHU para estudiantes, añadir un lector y la entrada del organismo en recolector/organismos.js si falta. Regla ya en docs/RESUMIR.md («Universidades»).",
+  "fuente": "UPV/EHU",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 4,
+  "estado": "pendiente",
+  "fecha": "2026-11-28",
+  "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "vinculo-otra-persona-comprobacion",
+  "titulo": "Avisar cuando el único empadronamiento de la ficha es el de otra persona",
+  "detalle": "Decisión del responsable (28/11/2026, cuestión manual-vinculo-quien-solicita, punto 2): que la comprobación de recolector/resumen.js dé error cuando la ficha dice vinculo_territorial «empadronamiento» y todas las frases que citan el empadronamiento hablan de otra persona (contratada, trabajadora, alumnado, público, participantes) y ninguna de quien solicita, pidiendo usar «actividad» o reescribir el requisito. La regla ya está en docs/CATEGORIZACION.md («Vínculo territorial»). Comprobación: probar con las 11 fichas corregidas el 19/11 (tarea vinculo-territorial-revisar) en su versión antigua.",
+  "fuente": "Revisión de fichas",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 5,
+  "estado": "pendiente",
+  "fecha": "2026-11-28",
+  "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "auzotaxi-2027-publicar",
+  "titulo": "El 1/1/2027, publicar las convocatorias 2027 de Auzotaxi de Amorebieta-Etxano y Mungia",
+  "detalle": "Decisión del responsable (28/11/2026, cuestiones parecidas-bdns-942548 y parecidas-bdns-944630): hasta el 31/12/2026 solo se publican las convocatorias 2026 (bdns-923213 y bdns-875709). A partir del 1/1/2027 (no antes): quitar bdns-942548 y bdns-944630 de cache/excluidas.json y dejar en su lugar bdns-923213 y bdns-875709 con {\"parecidaA\": <la de 2027>, \"motivo\": \"Descartada\"}. Las de 2027 se redactan como las demás (reutilizando lo de la ficha de 2026 que siga valiendo).",
+  "fuente": "Revisión de fichas",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 57,
+  "estado": "pendiente",
+  "fecha": "2026-11-28",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 1/1/2027."
  }
 ]
