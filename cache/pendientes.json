@@ -126,6 +126,15 @@
   "caracteres": 300000
  },
  {
+  "id": "vg-solicitud-de-la-ayuda-cheque-autonomo-3135982",
+  "h": "4599d79a5cac5e49",
+  "titulo": "Subvenciones a las comparsas participantes en las fiestas de carnaval",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
+  "archivo": "cache/fuentes/vg-solicitud-de-la-ayuda-cheque-autonomo-3135982-21586886.txt",
+  "caracteres": 299
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan00-content-es",
   "h": "6927caa6414716da",
   "titulo": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo",
@@ -277,6 +286,15 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
   "caracteres": 37451
+ },
+ {
+  "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
+  "h": "66b852f87633e86a",
+  "titulo": "Subvenciones destinadas al diseño, desarrollo o evaluación de proyectos",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
+  "archivo": "cache/fuentes/vg--los-centros-educativos-que-participan-en-programas-educa-c5bafce1.txt",
+  "caracteres": 300000
  },
  {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
@@ -1683,15 +1701,6 @@
   "caracteres": 136656
  },
  {
-  "id": "cdti-proyectos-id",
-  "h": "783cf89c930e0aef",
-  "titulo": "Proyectos de I+D del CDTI",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
-  "caracteres": 121048
- },
- {
   "id": "cdti-linea-directa-innovacion",
   "h": "12480f8fa4bb09a1",
   "titulo": "Línea Directa de Innovación (LIC) del CDTI",
@@ -1699,5 +1708,14 @@
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
   "caracteres": 61623
+ },
+ {
+  "id": "cdti-proyectos-id",
+  "h": "783cf89c930e0aef",
+  "titulo": "Proyectos de I+D del CDTI",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "caracteres": 121048
  }
 ]
