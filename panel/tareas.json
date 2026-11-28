@@ -1096,8 +1096,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 5,
-  "estado": "pendiente",
-  "nota": "Revisado (28/11): Fundación Iberdrola España, becas de máster 2026-27 (residentes en España, 10.800 € más matrícula; bases en https://www.iberdrolaespana.com/documents/d/sesp/bases-convocatoria-becas-master-iberdrola-espana) cerradas el 01/04/2026; la próxima edición saldrá a principios de 2027. Laboral Kutxa: sus premios con Eusko Ikaskuntza (Gazte Saria, 6.000 €, y Premio de Humanidades, 20.000 €; https://eusko-ikaskuntza.eus/en/awards/eusko-ikaskuntza-laboral-kutxa-gazte-saria/bases/oi-30/) cerraron el 31/03/2026 y se convocan cada año de febrero a marzo; los préstamos para estudiantes son financiación bancaria, no ayuda. Queda: Fundación BBVA, Fundación Repsol, Fundación Telefónica y otras fundaciones corporativas."
+  "estado": "hecha",
+  "nota": "Sin convocatorias abiertas hoy. Iberdrola y Laboral Kutxa (revisadas antes) y Fundación BBVA (Becas Leonardo 2026 cerraron el 20/03/2026), Fundación Repsol (15º Fondo de Emprendedores ya resuelto; sale cada año a principios de año) y Fundación Telefónica (Premios Tecnológicos, https://www.fundaciontelefonica.com/premios-tecnologicos/, solo por nominación de los jurados, sin autocandidatura; sus becas de máster 2026 ya adjudicadas) no tienen nada que se pueda pedir ahora. Propongo como fuentes nuevas, de prioridad baja porque convocan cada año, la Fundación Mutua Madrileña (tarea fuente-fundacion-mutua) y la Fundación MAPFRE (tarea fuente-fundacion-mapfre).",
+  "fecha": "2026-11-28"
  },
  {
   "id": "explorar-cultura-euskera-deporte",
@@ -1332,5 +1333,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-28",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/02/2027."
+ },
+ {
+  "id": "fuente-fundacion-mutua",
+  "titulo": "Fuente nueva: Fundación Mutua Madrileña",
+  "detalle": "Convoca cada año, abiertas a toda España: ayudas a proyectos de investigación médica en hospitales (unos 2,3 M€; bases 2026 en https://idipaz.es/sites/default/files/2025-12/BasesSalud2026.pdf, publicadas en diciembre), ayudas a proyectos de acción social de entidades sin ánimo de lucro (~1 M€) y Premios al Voluntariado Universitario (XIV edición 2026). Hoy no he visto ninguna abierta; la de investigación médica 2027 debería salir en diciembre. Web oficial: https://www.fundacionmutua.es (bases en PDF, sin datos abiertos). Encontrada en el encargo explorar-fundaciones-empresas.",
+  "fuente": "Fundación Mutua Madrileña",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 66,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-mapfre",
+  "titulo": "Fuente nueva: Fundación MAPFRE",
+  "detalle": "Convoca cada año las Ayudas a la Investigación Ignacio H. de Larramendi (salud y seguros/previsión social, ~275.000 €, abiertas a investigadores de cualquier país; bases 2026 en https://www.fundacionmapfre.org/media/premios-ayudas/investigacion-ignacio-larramendi/bases-larramendi-es-2026.pdf, salen hacia julio) y los Premios Sociales (personas y entidades, salen en primavera). Unas 2-3 convocatorias al año, hoy ninguna abierta. Solo páginas y PDF en https://www.fundacionmapfre.org, sin datos abiertos. Encontrada en el encargo explorar-fundaciones-empresas.",
+  "fuente": "Fundación MAPFRE",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 67,
+  "estado": "pendiente"
  }
 ]

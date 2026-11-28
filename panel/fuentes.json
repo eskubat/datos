@@ -298,6 +298,20 @@
    "hacer": "Leer sus páginas de becas como las de la UPV/EHU y Deusto y publicar las que tienen el plazo abierto.",
    "quien": "Claude",
    "tarea": "fuente-mondragon"
+  },
+  {
+   "nombre": "Fundación Mutua Madrileña: ayudas y premios",
+   "por": "Ayudas anuales a investigación médica y a proyectos sociales de entidades, y premios al voluntariado universitario, abiertas a toda España.",
+   "hacer": "Leer sus bases en fundacionmutua.es cuando salgan (la de investigación médica, en diciembre) y publicar las abiertas.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-mutua"
+  },
+  {
+   "nombre": "Fundación MAPFRE: ayudas a la investigación y premios sociales",
+   "por": "Ayudas a la Investigación Ignacio H. de Larramendi y Premios Sociales, cada año y abiertas a gente de Euskadi.",
+   "hacer": "Comprobar en fundacionmapfre.org cuándo abren y publicar las abiertas.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-mapfre"
   }
  ]
 }
