@@ -6,12 +6,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-const VERSION = 'c3'; // c2: pasos previos (todas se revisan; mientras tanto se mantienen los criterios anteriores)
+const VERSION = 'c4'; // c4: temas asignados por la tarea (en lugar de palabras clave del título) // c2: pasos previos (todas se revisan; mientras tanto se mantienen los criterios anteriores)
 export const huellaC = (t) => crypto.createHash('sha1').update(VERSION + ':' + String(t || '')).digest('hex').slice(0, 16);
 export const USOS_VIVIENDA = ['alquiler', 'comprar', 'reformar', 'arrendar', 'invertir'];
 export const SECTORES = ['cultura', 'tecnologia', 'agrario', 'comercio', 'industria', 'educacion', 'salud', 'construccion', 'transporte', 'hosteleria', 'pesca', 'alimentacion', 'otros'];
 const NIVEL = ['exige', 'mas', 'no'];
 // Pasos previos que la persona tiene que dar antes de pedir la ayuda (lista cerrada; la app explica cada uno)
+export const TEMAS = ['vivienda', 'empleo', 'cultura', 'estudios', 'digitalizacion', 'familia', 'energia', 'comercio', 'emprendimiento', 'educacion', 'deporte', 'social', 'rural'];
 export const SITUACION = ['trabajo', 'paro', 'estudio', 'jubilado'];
 export const ESTUDIOS = ['eso', 'fp', 'universidad', 'master', 'idiomas', 'extranjero'];
 export const ENERGIA = ['placas', 'aerotermia', 'aislamiento', 'coche', 'recarga'];
@@ -35,6 +36,7 @@ export function comprobarCriterios(r) {
     if (new Set(r.pasos.map((p) => p.k)).size !== r.pasos.length) e.push('pasos: cada paso una sola vez');
     for (const p of r.pasos) if (p.anos !== undefined && p.anos !== null && (p.k !== 'empadronamiento' || !(Number(p.anos) > 0 && Number(p.anos) <= 20))) e.push('pasos: anos solo en empadronamiento, entre 1 y 20');
   }
+  if (!Array.isArray(r.temas) || !r.temas.length || r.temas.length > 3 || r.temas.some((t) => !TEMAS.includes(t))) e.push(`temas: de 1 a 3, de ${TEMAS.join(', ')}`);
   if (!NIVEL.includes(r.discapacidad)) e.push('discapacidad: exige, mas o no');
   for (const k of ['edad_min', 'edad_max']) { const v = num(r[k]); if (Number.isNaN(v) || (v !== null && (v < 0 || v > 120))) e.push(`${k}: edad en años (0 a 120) o null`); }
   for (const [k, ok] of [['situacion', SITUACION], ['estudios', ESTUDIOS], ['energia', ENERGIA], ['entidad', ENTIDADES]]) if (!Array.isArray(r[k]) || r[k].some((x) => !ok.includes(x))) e.push(`${k}: lista con ${ok.join(', ')} (vacía si no limita)`);
@@ -54,6 +56,7 @@ export function validarCriterios(r) {
     vivienda: (r.vivienda || []).filter((u) => USOS_VIVIENDA.includes(u)),
     sectores: (r.sectores || []).filter((x) => SECTORES.includes(x)),
     ingresos_max: Number.isFinite(num(r.ingresos_max)) ? num(r.ingresos_max) : null,
+    temas: [...new Set((r.temas || []).filter((t) => TEMAS.includes(t)))].slice(0, 3),
     discapacidad: NIVEL.includes(r.discapacidad) ? r.discapacidad : 'no',
     edad_min: Number.isFinite(num(r.edad_min)) ? num(r.edad_min) : null,
     edad_max: Number.isFinite(num(r.edad_max)) ? num(r.edad_max) : null,
@@ -72,7 +75,13 @@ export function validarCriterios(r) {
 // Pone a.criterios. Si la documentación cambió, se mantienen los últimos criterios hasta que la tarea los revise.
 export function aplicarCriterios(ayudas, cache) {
   let n = 0;
-  for (const a of ayudas) { const c = cache[a.id]; if (c && c.r) { a.criterios = c.r; n++; } }
+  for (const a of ayudas) {
+    const c = cache[a.id]; if (!c || !c.r) continue;
+    // Los temas de la tarea sustituyen a los sacados por palabras clave; no se publican dentro de criterios
+    const { temas, ...resto } = c.r;
+    if ((temas || []).length) { a.temas = temas; a.temasIA = true; }
+    a.criterios = resto; n++;
+  }
   return n;
 }
 
@@ -80,7 +89,7 @@ export function aplicarCriterios(ayudas, cache) {
 export function pendientesCriterios(ayudas, fuentes, archivo) {
   const cache = leer(path.join('cache', 'criterios.json'), {});
   const pend = ayudas
-    .filter((a) => (a.para || []).some((t) => PARA.includes(t)) && fuentes[a.id])
+    .filter((a) => fuentes[a.id])
     .filter((a) => !cache[a.id] || cache[a.id].h !== huellaC(fuentes[a.id]))
     .sort((x, y) => (x.fin ? 0 : 1) - (y.fin ? 0 : 1) || String(x.fin || '').localeCompare(String(y.fin || '')))
     .map((a) => ({ id: a.id, h: huellaC(fuentes[a.id]), titulo: a.titulo, para: a.para, temas: a.temas || [], archivo: archivo(a.id), revisar: !!cache[a.id] }));

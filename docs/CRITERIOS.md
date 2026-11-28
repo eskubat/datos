@@ -1,6 +1,6 @@
 # Criterios de filtro de cada ayuda
 
-La bienvenida de la app hace preguntas extra según el tipo de solicitante y los temas: hijos, familia numerosa o monoparental, para qué es la vivienda, sector de actividad e ingresos del hogar. Para que esas respuestas filtren, cada ayuda necesita estos **criterios** como datos. La tarea programada los saca de la documentación.
+La bienvenida de la app hace preguntas extra según el tipo de solicitante y los temas: hijos, familia numerosa o monoparental, para qué es la vivienda, sector de actividad e ingresos del hogar. Para que esas respuestas filtren, cada ayuda necesita estos **criterios** como datos. También se asignan aquí los **temas** de todas las ayudas (sustituyen a los sacados por palabras clave del título). La tarea programada los saca de la documentación.
 
 La app filtra **en suave**: solo oculta una ayuda cuando la persona ha contestado y queda claro que no la cumple. Ante la duda, el criterio se deja en su valor neutro (`false`, `"no"`, `[]`, `null`) y la ayuda se muestra a todos.
 
@@ -19,6 +19,7 @@ La app filtra **en suave**: solo oculta una ayuda cuando la persona ha contestad
 ```json
 {
   "id": "…",
+  "temas": ["vivienda", "social"],
   "hijos": { "exige": true, "edad_max": 14, "minimo": null },
   "familia_numerosa": "no",
   "monoparental": "mas",
@@ -40,6 +41,20 @@ La app filtra **en suave**: solo oculta una ayuda cuando la persona ha contestad
 }
 ```
 
+- **temas**: de 1 a 3 temas de la ayuda, el principal primero, según **para qué es el dinero** (no por palabras sueltas del título). La app los usa para «¿Qué te interesa?» y para agrupar. Valores:
+  - `vivienda`: alquiler, compra, rehabilitación, accesibilidad de edificios, comunidades de propietarios.
+  - `empleo`: contratar personas, inserción laboral, desempleados, conciliación en el trabajo.
+  - `cultura`: artes, música, teatro, libros, cine, patrimonio, fiestas, euskera.
+  - `estudios`: becas, estudios, formación, investigación, doctorados, idiomas.
+  - `digitalizacion`: digitalización, tecnología, I+D+i, ciberseguridad.
+  - `familia`: hijos, natalidad, infancia, personas mayores, dependencia y cuidados.
+  - `energia`: medio ambiente, energía, renovables, eficiencia, movilidad sostenible, residuos.
+  - `comercio`: comercio, hostelería, consumo, bonos de compra.
+  - `emprendimiento`: crear o hacer crecer empresas, autónomos, industria, internacionalización.
+  - `educacion`: centros educativos, AMPAS, actividades escolares.
+  - `deporte`: clubes, deportistas, competiciones, instalaciones deportivas.
+  - `social`: inclusión, ingresos mínimos, discapacidad, igualdad, cooperación, voluntariado, juventud, emergencias sociales.
+  - `rural`: agricultura, ganadería, forestal, pesca, caseríos, desarrollo rural.
 - **hijos.exige**: `true` solo si para pedirla hay que tener hijos o menores a cargo (o esperar uno, adoptar o acoger). `edad_max`: edad máxima del hijo que da derecho (menores de 14 → 13; «menores de edad» → 17; «hasta los 25 que conviven» → 25). `minimo`: número mínimo de hijos si lo exige (ayuda por tercer hijo → 3). Si no exige hijos, `false` y los dos a `null`.
 - **familia_numerosa** y **monoparental**: `"exige"` si es requisito tenerlo (con título o reconocimiento); `"mas"` si solo da más dinero, más puntos o un límite de ingresos mayor; `"no"` si no influye.
 - **vivienda**: solo en ayudas de vivienda; para qué uso es, uno o varios:
