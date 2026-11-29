@@ -344,7 +344,7 @@
  {
   "original": "Subvención gallarta pelotazale",
   "actual": "Subvención gallarta pelotazale",
-  "organismo": "Ayuntamiento de abanto y ciérvana-abanto zierbena",
+  "organismo": "Ayuntamiento de Abanto-Zierbena",
   "id": "bdns-931930"
  },
  {
@@ -740,7 +740,7 @@
  {
   "original": "Bases para la concesión de subvenciones a aquellas actividades que fomentan el euskera en el municipio de Amasa-Villabona",
   "actual": "Bases para la concesión de subvenciones a aquellas actividades",
-  "organismo": "Ayuntamiento de villabona",
+  "organismo": "Ayuntamiento de Amasa-Villabona",
   "id": "bdns-930748"
  },
  {
@@ -816,16 +816,16 @@
   "id": "prest-euskadi-ayudas-desplazamiento-sanitario"
  },
  {
-  "original": "Gazte-txartela: carné joven gratuito de Euskadi (14 a 29 años) con descuentos y seguro de viaje",
-  "actual": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
-  "organismo": "Gobierno Vasco",
-  "id": "prest-euskadi-gazte-txartela"
- },
- {
   "original": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
   "actual": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
   "organismo": "Gobierno de España",
   "id": "prest-estado-fundae-formacion-bonificada"
+ },
+ {
+  "original": "Gazte-txartela: carné joven gratuito de Euskadi (14 a 29 años) con descuentos y seguro de viaje",
+  "actual": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
+  "organismo": "Gobierno Vasco",
+  "id": "prest-euskadi-gazte-txartela"
  },
  {
   "original": "Tarjeta Mugi de colectivo: transporte público más barato en Gipuzkoa para jóvenes, mayores, familias numerosas, personas con discapacidad y perfil social",
