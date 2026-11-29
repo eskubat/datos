@@ -1629,7 +1629,7 @@
   "fuente": "Fundación Inocente Inocente",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 84,
+  "prioridad": 85,
   "estado": "pendiente"
  },
  {
@@ -1639,7 +1639,7 @@
   "fuente": "Fundación Banco Santander",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 85,
+  "prioridad": 86,
   "estado": "pendiente"
  },
  {
@@ -1649,7 +1649,7 @@
   "fuente": "Fundación Daniel y Nina Carasso",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 86,
+  "prioridad": 87,
   "estado": "pendiente"
  },
  {
@@ -1659,7 +1659,7 @@
   "fuente": "Asociación Española Contra el Cáncer (AECC)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 87,
+  "prioridad": 88,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1671,7 +1671,7 @@
   "fuente": "Fundación Novia Salcedo",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 88,
+  "prioridad": 89,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/03/2027."
@@ -1683,7 +1683,7 @@
   "fuente": "Mondragon Unibertsitatea",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 89,
+  "prioridad": 90,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes de agosto de 2027."
@@ -1695,7 +1695,7 @@
   "fuente": "Fundación Adecco",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 90,
+  "prioridad": 91,
   "estado": "pendiente"
  },
  {
@@ -1715,7 +1715,7 @@
   "fuente": "Fundaciones privadas (BOE sección V)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 91,
+  "prioridad": 92,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1727,7 +1727,7 @@
   "fuente": "Tarea fuente-entidades-cultura-vasca",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 92,
+  "prioridad": 93,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
@@ -1739,7 +1739,7 @@
   "fuente": "Museo de Bellas Artes de Bilbao y Museo Guggenheim Bilbao",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 93,
+  "prioridad": 94,
   "estado": "pendiente"
  },
  {
@@ -1749,7 +1749,7 @@
   "fuente": "Fundación Bizkaia Bizkaialde",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 94,
+  "prioridad": 95,
   "estado": "pendiente"
  },
  {
@@ -1759,9 +1759,19 @@
   "fuente": "Fundación SGAE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 95,
+  "prioridad": 96,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-fundacion-sepi",
+  "titulo": "Fuente nueva: Fundación SEPI (becas de formación práctica)",
+  "detalle": "La Fundación SEPI (sector público estatal) convoca varias veces al año programas de becas remuneradas de formación práctica para jóvenes titulados universitarios y de FP de toda España, en el ICO, el CDTI (Madrid, Bruselas, CERN, Tokio), Red Eléctrica, Airbus («Iniciación en la empresa»), sector seguros y otras entidades (1.000-4.200 €/mes, 6-24 meses). No nos llegan: se anuncian en su web y no como convocatoria en la BDNS ni en la sección V del BOE (solo salen en el BOE III los convenios, p. ej. BOE-A-2026-23995 de 16/11/2026, adenda del convenio CDTI-Fundación SEPI). Catálogo oficial: https://www.fundacionsepi.es/indice.asp (bases en https://www.fundacionsepi.es/becas/Bases/…, p. ej. BasesICO32024.pdf). Hoy no he podido confirmar ninguna convocatoria abierta: no he podido leer fundacionsepi.es (la lectura web pide un permiso que nadie concede en la pasada programada) y la última convocatoria ICO que enlaza la Universidad de Alicante cerró el 5/11/2025. Calculo unas 5-10 convocatorias al año. Solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Leer el listado de becas de fundacionsepi.es y publicar en cache/ayudas_extra.json las que tengan el plazo abierto.",
+  "fuente": "Fundación SEPI",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 84,
+  "estado": "pendiente"
  }
 ]

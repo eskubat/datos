@@ -494,6 +494,13 @@
    "hacer": "Comprobar el plazo de 2026/2027 y publicarla cada año cuando abra (agosto-septiembre).",
    "quien": "Claude",
    "tarea": "fuente-bizkaialde"
+  },
+  {
+   "nombre": "Fundación SEPI: becas de formación práctica para titulados",
+   "por": "Varios programas al año de becas remuneradas de prácticas (ICO, CDTI, Red Eléctrica, Airbus…) abiertos a titulados de toda España que se anuncian en su web y no llegan por la BDNS ni por la sección V del BOE.",
+   "hacer": "Leer el listado de becas de fundacionsepi.es y publicar las convocatorias con plazo abierto.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-sepi"
   }
  ]
 }
