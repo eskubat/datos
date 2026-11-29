@@ -481,5 +481,21 @@
    "empresa",
    "autonomo"
   ]
+ },
+ {
+  "id": "prest-euskadi-gazte-txartela",
+  "titulo": "Gazte-txartela: carné joven gratuito de Euskadi (14 a 29 años) con descuentos y seguro de viaje",
+  "url": "https://www.euskadi.eus/gobierno-vasco/-/faq-preguntas-frecuentes-sobre-gazte-txartela/",
+  "fuente": "euskadi.eus",
+  "organismo": "Gobierno Vasco",
+  "ministerio": "Departamento de Bienestar, Juventud y Reto Demográfico · Dirección de Juventud",
+  "ambito": {
+   "nivel": "euskadi"
+  },
+  "resumen": "Carné joven del Gobierno Vasco, gratuito y homologado en Europa (EYCA): da descuentos en comercios y servicios de Euskadi (cultura, deporte, transporte, alojamiento, formación…), cupones anuales, sorteos, las ventajas de los carnés jóvenes de otras comunidades y países europeos, y un seguro de asistencia en viaje gratuito (viajes de hasta 3 meses a más de 30 km de casa). A los 14 años llega a casa una carta con el número para descargarla; quien no la recibió o se empadrona después la pide en la web de Gazteaukera (https://www.gazteaukera.euskadi.eus/gazte-txartela/inicio/). Es digital (desde los 16 años, en la app NIK Patrika), no hay que renovarla y caduca al cumplir 30 años.",
+  "dirigido": "Jóvenes de 14 a 29 años empadronados en la Comunidad Autónoma del País Vasco",
+  "para": [
+   "particular"
+  ]
  }
 ]

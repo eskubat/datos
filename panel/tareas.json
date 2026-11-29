@@ -1180,8 +1180,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 8,
-  "estado": "pendiente",
-  "nota": "Revisado (29/11): Imserso Termalismo 2027 abierto (5/11-5/12/2026 y hasta 12/05/2027) y ayudas al copago farmacéutico 2026 del Gobierno Vasco (hasta 10/12/2026, https://www.euskadi.eus/web01-a3koorda/es/contenidos/informacion/copia_ayudas_adherencia_2026/es_def/index.shtml) añadidos a cache/ayudas_extra.json; el Turismo del Imserso 2026-2027 cerró el 10/07/2026. Añadidos a prestaciones el reintegro de gastos, la prestación ortoprotésica y las ayudas por desplazamiento de Osakidetza (https://www.euskadi.eus/informacion/inspeccion-medica/web01-a2inform/es/). Queda: personas cuidadoras, productos de apoyo y teleasistencia de las diputaciones, y asociaciones de pacientes."
+  "estado": "hecha",
+  "nota": "Imserso Termalismo 2027 y ayudas al copago farmacéutico 2026 añadidos a cache/ayudas_extra.json; reintegro de gastos, prestación ortoprotésica y ayudas por desplazamiento de Osakidetza añadidos a prestaciones (el Turismo del Imserso 2026-2027 cerró el 10/07/2026). Personas cuidadoras y productos de apoyo ya los tenemos (PECEF/PECE de las tres diputaciones, PVS descanso de Bizkaia y ayudas de Bizkaia para productos de apoyo, bdns-878679); las ayudas individuales a personas con discapacidad de Álava son una convocatoria anual en el BOTHA, hoy sin plazo abierto, y Gizatek (https://www.bizkaia.eus/es/gizatek) es un servicio de orientación cuya página bloquea la lectura automática. La teleasistencia (Betiondo) es un servicio, no una ayuda, y las asociaciones de pacientes no convocan ayudas propias.",
+  "fecha": "2026-11-29"
  },
  {
   "id": "explorar-descuentos-sociales",
@@ -1191,7 +1192,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 9,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (29/11): el bono social térmico y el eléctrico ya los tenemos; añadida a prestaciones la Gazte-txartela (https://www.euskadi.eus/gobierno-vasco/-/faq-preguntas-frecuentes-sobre-gazte-txartela/). Las becas no universitarias 2026-2027 del Gobierno Vasco (comedor, material) cerraron el 2/10/2026. Las tarifas de Bizkaibus (https://www.bizkaia.eus/es/web/bizkaibus/tarifas) piden captcha y no se han podido leer. Queda: descuentos de transporte (Barik, Mugi, BAT) y tarifas sociales de agua y telefonía."
  },
  {
   "id": "explorar-estudiar-cooperar-fuera",
