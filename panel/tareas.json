@@ -1555,5 +1555,15 @@
   "quien": "Claude",
   "prioridad": 77,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-eroski-solidaria",
+  "titulo": "Fuente nueva: Eroski (Convocatoria Solidaria)",
+  "detalle": "Eroski S. Coop. (Elorrio) abre cada año la Convocatoria Solidaria para elegir las entidades sociales que reciben los «Céntimos Solidarios» (donativos de clientes y aportaciones del grupo) durante el año siguiente. Proyectos en cualquier parte de España o en países en desarrollo; el País Vasco es una de las zonas prioritarias. Es una convocatoria al año (quinta edición en 2025, inscripción del 15/05 al 02/07/2025, bases https://www.eroski.es/wp-content/uploads/2025/05/Bases_2025_Castellano.pdf); hoy no hay ninguna abierta y no he encontrado aún la de 2026. No indica importe por entidad. Solo páginas y PDF en eroski.es, sin datos abiertos; la página https://www.eroski.es/bases-solidaridad/ da error. Encontrada por búsqueda web (Explorador, 29/11/2026). Basta con vigilarla cada primavera (o añadirla a la revisión diaria de fundaciones) y publicarla en cache/ayudas_extra.json cuando salga.",
+  "fuente": "Eroski",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 78,
+  "estado": "pendiente"
  }
 ]

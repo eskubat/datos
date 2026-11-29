@@ -403,6 +403,13 @@
    "hacer": "Leer sus convocatorias en fundacionbancosabadell.com y publicar las abiertas que no lleguen ya por el BOE.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-banco-sabadell"
+  },
+  {
+   "nombre": "Eroski: Convocatoria Solidaria para entidades sociales",
+   "por": "Cooperativa vasca que cada año elige por convocatoria con bases las entidades sociales que reciben sus Céntimos Solidarios; el País Vasco es zona prioritaria y hoy no la recogemos.",
+   "hacer": "Vigilar eroski.es cada primavera (la de 2025 estuvo abierta del 15/05 al 02/07) y publicar la convocatoria cuando salga.",
+   "quien": "Claude",
+   "tarea": "fuente-eroski-solidaria"
   }
  ]
 }
