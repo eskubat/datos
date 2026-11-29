@@ -1627,7 +1627,7 @@
   "fuente": "Fundación Inocente Inocente",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 83,
+  "prioridad": 84,
   "estado": "pendiente"
  },
  {
@@ -1637,7 +1637,7 @@
   "fuente": "Fundación Banco Santander",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 84,
+  "prioridad": 85,
   "estado": "pendiente"
  },
  {
@@ -1647,7 +1647,7 @@
   "fuente": "Fundación Daniel y Nina Carasso",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 85,
+  "prioridad": 86,
   "estado": "pendiente"
  },
  {
@@ -1657,7 +1657,7 @@
   "fuente": "Asociación Española Contra el Cáncer (AECC)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 86,
+  "prioridad": 87,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1669,7 +1669,7 @@
   "fuente": "Fundación Novia Salcedo",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 87,
+  "prioridad": 88,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/03/2027."
@@ -1681,7 +1681,7 @@
   "fuente": "Mondragon Unibertsitatea",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 88,
+  "prioridad": 89,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes de agosto de 2027."
@@ -1693,7 +1693,17 @@
   "fuente": "Fundación Adecco",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 89,
+  "prioridad": 90,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-vital",
+  "titulo": "Fuente nueva: Vital Fundazioa (Fundación Vital)",
+  "detalle": "La fundación bancaria de Álava (Kutxabank) publica convocatorias propias para gente y entidades de Álava que hoy no recogemos (ya leemos las de Fundación BBK y Kutxa Fundazioa). Confirmadas en documentos oficiales de fundacionvital.eus: Becas Erasmus FP para prácticas en empresas (600 €, alumnado de FP empadronado en Álava; la edición 2025/26 se pidió del 15/12/2025 al 16/01/2026, https://www.fundacionvital.eus/print/pdf/node/6447, página https://www.fundacionvital.eus/becas-erasmus-fp-practicas-en-empresas) y ayudas para equipaciones y material deportivo a clubes y entidades alavesas de deporte base (1.100-4.400 €, plazo 23/03-05/06/2026, https://www.fundacionvital.eus/sites/default/files/2026-03/BASES%20CONVOCATORIA%20DE%20AYUDAS%20EQUIPACIONES%202026_cast.pdf); hay además convocatorias de colaboración con entidades sociales en años anteriores (/sites/default/files/Colaboramos/). Unas 3-4 convocatorias al año; hoy ninguna abierta de las vistas, pero la de Erasmus FP 2026/27 debería abrir hacia mediados de diciembre. No he podido leer la portada (la lectura web pidió un permiso que nadie concede en la pasada programada), así que falta localizar la URL del listado oficial. Solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Confirmar el catálogo y publicar en cache/ayudas_extra.json las que abran, empezando por Erasmus FP en diciembre.",
+  "fuente": "Vital Fundazioa (Fundación Vital)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 83,
   "estado": "pendiente"
  },
  {
@@ -1703,7 +1713,7 @@
   "fuente": "Fundaciones privadas (BOE sección V)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 90,
+  "prioridad": 91,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
