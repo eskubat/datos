@@ -1474,7 +1474,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 64,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "No he podido leer ninguna página de los cuatro centros: desde la tarea programada la red de la sesión no llega a tabakalera.eus, azkunazentroa.eus, bilbaoarte.eus ni artium.eus, y la lectura de páginas (WebFetch) quedó sin permiso. Sin ver las convocatorias no puedo comprobar plazos ni escribir el lector, así que no he cambiado código y no se esperan ayudas nuevas por ahora; se puede retomar en una pasada con lectura de páginas (o permitiendo esas webs en la red de las tareas programadas)."
  },
  {
   "id": "fuente-fundacion-sgae",
