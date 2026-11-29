@@ -1,5 +1,20 @@
 [
  {
+  "id": "bdns-890111",
+  "h": "ac8c7f926724a627",
+  "titulo": "Ayudas para crear o traspasar un negocio y alquilar el local",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890111-55bde52b.txt",
+  "revisar": true
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-bioaniztasunfundaziohirin",
   "h": "6c66e2d249f1ef58",
   "titulo": "Medio ambiente urbano y FEDER. Ayudas mediante el Fondo Europeo de Desarrollo Regional y la Fundación Biodiversidad",
@@ -2401,15 +2416,6 @@
   "revisar": false
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "0d0c32aeb9159b3c",
-  "titulo": "TV and online content Animation projects",
-  "para": [],
-  "temas": [],
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "revisar": false
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "198fba2311b3979f",
   "titulo": "TV and online content Documentary projects",
@@ -2419,15 +2425,12 @@
   "revisar": false
  },
  {
-  "id": "ue-cs-grail-open-call-genesis-1st-open-call",
-  "h": "48957ce3cfce5024",
-  "titulo": "Ayudas Grail para crear datos para la inteligencia artificial de robots industriales",
-  "para": [
-   "empresa",
-   "ayuntamiento"
-  ],
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "0d0c32aeb9159b3c",
+  "titulo": "TV and online content Animation projects",
+  "para": [],
   "temas": [],
-  "archivo": "cache/fuentes/ue-cs-grail-open-call-genesis-1st-open-call-ff3a1021.txt",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "revisar": false
  },
  {
@@ -3867,6 +3870,20 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cuots-2026-weblan00-content-es-7d717f9f.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "3cd0fb65d7ccd454",
+  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
   "revisar": false
  },
  {
@@ -5846,20 +5863,6 @@
   "revisar": false
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "394f716775f49e9c",
-  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "familia",
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "revisar": false
- },
- {
   "id": "prest-araba-pnc",
   "h": "fefa0d59a50fb9bd",
   "titulo": "Pensión no contributiva de jubilación o invalidez para personas sin recursos",
@@ -5872,6 +5875,20 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-araba-pnc-6fc67e01.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "394f716775f49e9c",
+  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
   "revisar": false
  },
  {
@@ -5903,6 +5920,17 @@
   "revisar": false
  },
  {
+  "id": "prest-araba-pevs",
+  "h": "14df01a9b2e7803b",
+  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-bizkaia-lismi-movilidad",
   "h": "a129441e56805990",
   "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
@@ -5913,17 +5941,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "revisar": false
- },
- {
-  "id": "prest-araba-pevs",
-  "h": "14df01a9b2e7803b",
-  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
-  "para": [
-   "particular"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
   "revisar": false
  },
  {
@@ -6049,6 +6066,20 @@
   "revisar": false
  },
  {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "c57eb556a416970a",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "revisar": false
+ },
+ {
   "id": "cdti-proyectos-id",
   "h": "8080197440998ca5",
   "titulo": "Proyectos de I+D del CDTI",
@@ -6061,20 +6092,6 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
-  "revisar": false
- },
- {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "c57eb556a416970a",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
-  "para": [
-   "empresa"
-  ],
-  "temas": [
-   "digitalizacion",
-   "emprendimiento"
-  ],
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
   "revisar": false
  },
  {
