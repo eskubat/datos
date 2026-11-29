@@ -9,6 +9,7 @@ import * as boletines from './boletines.js';
 import * as prestaciones from './prestaciones.js';
 import * as cdti from './cdti.js';
 import * as ehu from './ehu.js';
+import * as deusto from './deusto.js';
 import * as vitoria from './vitoria.js';
 import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
@@ -33,6 +34,7 @@ const FUENTES = [
   { clave: 'prestaciones', nombre: 'Prestaciones permanentes (lista de páginas oficiales)', mod: prestaciones },
   { clave: 'cdti', nombre: 'CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)', mod: cdti },
   { clave: 'ehu', nombre: 'UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)', mod: ehu },
+  { clave: 'deusto', nombre: 'Universidad de Deusto: becas y ayudas propias para su alumnado (solo con plazo abierto)', mod: deusto },
   { clave: 'vitoria', nombre: 'Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)', mod: vitoria },
 ];
 
@@ -432,6 +434,10 @@ async function main() {
     const nuevasEhu = (resultados.ehu || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.8));
     ayudas.push(...nuevasEhu);
     log(`UPV/EHU: ${nuevasEhu.length} nuevas`);
+    // Universidad de Deusto (tarea fuente-deusto): mismos criterios
+    const nuevasDeusto = (resultados.deusto || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.8));
+    ayudas.push(...nuevasDeusto);
+    log(`Deusto: ${nuevasDeusto.length} nuevas`);
     // Sede de Vitoria-Gasteiz (tarea capitales): mismos criterios, para no repetir lo que ya llega por la BDNS o el BOTHA
     const nuevasVg = (resultados.vitoria || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.6));
     ayudas.push(...nuevasVg);

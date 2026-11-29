@@ -174,6 +174,20 @@
    ]
   },
   {
+   "clave": "deusto",
+   "que": "Becas y ayudas propias de la Universidad de Deusto para su alumnado con bases publicadas (Becas Deusto de grado, Arrupe, colaboración, Antxieta, Fundación Vizcaína Aguirre–DBS, másteres de DBS, Deusto–The Social Hub). Universidad privada: sus becas se marcan como privadas. Contratos y convocatorias externas (predoctorales del Gobierno Vasco, FPU) quedan fuera.",
+   "como": "Lista de páginas de convocatorias anuales en cache/deusto.json; el recolector lee cada página y publica solo las que tienen el plazo de solicitud abierto (fechas en castellano o en inglés).",
+   "pendiente": "Primera prueba real en el recolector de las 05:41 (la sesión no llegó a deusto.es). Faltan en la lista los préstamos al honor, la bonificación por tercer hijo, Fundación Occident y las ayudas de alojamiento: añadir sus páginas cuando se puedan leer.",
+   "quien": "Claude (código)",
+   "grupo": "Universidad de Deusto",
+   "filas": [
+    {
+     "nombre": "Páginas de becas propias de Deusto",
+     "fuente": []
+    }
+   ]
+  },
+  {
    "clave": "vitoria",
    "que": "Ayudas, subvenciones, becas y premios del Ayuntamiento de Vitoria-Gasteiz con el paso de solicitud abierto en su sede electrónica, que no lleguen ya por la BDNS o el BOTHA.",
    "como": "Buscador de trámites de la sede (HTML, hasta 6 páginas de 60); se queda con los pasos de solicitud «Abierto desde … Hasta …» y baja la ficha de cada uno.",
@@ -298,13 +312,6 @@
    "hacer": "Revisar becas.fundaciononce.es junto con las demás fundaciones y dar de alta las convocatorias abiertas con bases publicadas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-once"
-  },
-  {
-   "nombre": "Universidad de Deusto: becas y ayudas propias",
-   "por": "Unas 15 becas y ayudas propias al año para su alumnado (Becas Deusto, Arrupe, Vizcaína Aguirre–DBS, préstamos al honor, alojamiento…), con fechas y bases publicadas.",
-   "hacer": "Leer sus páginas de becas de grado y posgrado como las de la UPV/EHU y publicar las que tienen el plazo abierto.",
-   "quien": "Claude",
-   "tarea": "fuente-deusto"
   },
   {
    "nombre": "Mondragon Unibertsitatea: becas y ayudas propias",
