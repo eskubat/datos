@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-11-29T11:07:03.383Z",
-  "total": 656,
+  "generado": "2026-11-29T11:52:10.481Z",
+  "total": 674,
   "porAmbito": {
     "municipio": 254,
     "euskadi": 88,
-    "territorio": 93,
-    "estado": 204,
-    "ue": 17
+    "territorio": 92,
+    "estado": 205,
+    "ue": 35
   },
   "porEstado": {
-    "abierta": 512,
+    "abierta": 530,
     "proxima": 67,
     "sinfecha": 77
   },
@@ -20,14 +20,14 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 34,
+      "segundos": 31,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 23,
+      "segundos": 19,
       "erroresFicha": 0
     },
     "araba": {
@@ -41,21 +41,21 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1333,
-      "segundos": 210,
+      "segundos": 207,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 6,
+      "segundos": 5,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 31,
-      "segundos": 32,
+      "segundos": 28,
       "erroresFicha": 0
     },
     "cdti": {
@@ -69,21 +69,21 @@
       "nombre": "UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 8,
+      "segundos": 10,
       "erroresFicha": 0
     },
     "vitoria": {
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 23,
+      "segundos": 21,
       "erroresFicha": 0
     },
     "boefundaciones": {
@@ -103,21 +103,21 @@
     "mapfre": {
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
       "ok": true,
-      "registros": 0,
-      "segundos": 0,
+      "registros": 1,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 12,
+      "registros": 30,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1214,
-    "rotos": 3,
+    "comprobados": 1229,
+    "rotos": 4,
     "sustituidos": 0,
-    "quitados": 3
+    "quitados": 4
   }
 }
