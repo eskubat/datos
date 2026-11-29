@@ -1,0 +1,10 @@
+{
+ "catalogos": [
+  "https://www.fundacionmapfre.org/en/awards-aids/calls-for-applications/"
+ ],
+ "excluir": "ganador|winner|fallo|jurado|jury|finalista|finalist|edici[oó]n anterior|previous edition|gala|entrega|ceremony|news|noticia|faq",
+ "paginas": [
+  {"id": "mapfre-innovacion-social", "titulo": "", "url": "https://www.fundacionmapfre.org/en/awards-aids/awards/awards-fundacion-mapfre-innovation-social/", "para": ["empresa", "particular"], "dirigido": "Personas emprendedoras, startups y equipos de investigación con proyectos de innovación social (convocatoria internacional)", "docs": ["https://www.fundacionmapfre.org/en/awards-aids/awards/awards-fundacion-mapfre-innovation-social/selection-criteria-bases/"]},
+  {"id": "mapfre-larramendi", "titulo": "", "url": "https://www.fundacionmapfre.org/en/awards-aids/ignacio-larramendi-research-grants/", "para": ["particular"], "dirigido": "Investigadores y equipos de investigación de cualquier país (salud, y seguros y previsión social)"}
+ ]
+}

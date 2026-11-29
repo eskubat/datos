@@ -296,6 +296,20 @@
      "fuente": []
     }
    ]
+  },
+  {
+   "clave": "mapfre",
+   "que": "Ayudas a la Investigación Ignacio H. de Larramendi (salud y seguros/previsión social), Premios a la Innovación Social y Premios Sociales de la Fundación MAPFRE. Convocatorias anuales abiertas a personas y entidades de cualquier país. Fundación privada: sus convocatorias se marcan como privadas.",
+   "como": "Lista de páginas en cache/mapfre.json más las páginas de premios y ayudas que enlaza el listado de convocatorias de fundacionmapfre.org (máx. 10); el recolector lee cada una y publica solo las que tienen el plazo de solicitud abierto (reconoce fechas en castellano y en inglés).",
+   "pendiente": "Primera prueba real en el recolector de las 05:41 (la sesión no llegó a fundacionmapfre.org). Revisar en su salida qué páginas descubre el listado y si reconoce los plazos.",
+   "quien": "Claude (código)",
+   "grupo": "Fundaciones y obras sociales",
+   "filas": [
+    {
+     "nombre": "fundacionmapfre.org · convocatorias de premios y ayudas",
+     "fuente": []
+    }
+   ]
   }
  ],
  "potenciales": [
@@ -354,13 +368,6 @@
    "hacer": "Leer sus bases en fundacionmutua.es cuando salgan (la de investigación médica, en diciembre) y publicar las abiertas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-mutua"
-  },
-  {
-   "nombre": "Fundación MAPFRE: ayudas a la investigación y premios sociales",
-   "por": "Ayudas a la Investigación Ignacio H. de Larramendi y Premios Sociales, cada año y abiertas a gente de Euskadi.",
-   "hacer": "Comprobar en fundacionmapfre.org cuándo abren y publicar las abiertas.",
-   "quien": "Claude",
-   "tarea": "fuente-fundacion-mapfre"
   },
   {
    "nombre": "Cámaras de Comercio de Bilbao, Gipuzkoa y Álava: programas para pymes y comercios",

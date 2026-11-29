@@ -1400,7 +1400,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 68,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "La sesión no pudo leer fundacionmapfre.org (sin red; solo búsqueda): según la búsqueda, la 10.ª edición de los Premios a la Innovación Social abrió el 29/10/2026 y las Ayudas Larramendi 2026 abrieron en julio, sin poder comprobar plazos. Lector nuevo recolector/mapfre.js: lee las páginas de cache/mapfre.json (Innovación Social y Larramendi) y las que enlaza el listado de convocatorias (máx. 10), reconoce plazos en castellano e inglés y publica solo las abiertas, de ámbito estatal y con la Fundación MAPFRE como organismo privado (fund-mapfre). La primera prueba real será el recolector de las 05:41; espero 0–1 (la de Innovación Social, si su plazo sigue abierto)."
  },
  {
   "id": "capitales-donostia",
@@ -1565,5 +1567,17 @@
   "quien": "Claude",
   "prioridad": 78,
   "estado": "pendiente"
+ },
+ {
+  "id": "mapfre-revisar-salida",
+  "titulo": "Revisar la primera salida del lector de la Fundación MAPFRE y completar cache/mapfre.json",
+  "detalle": "Tras el recolector de las 05:41, mirar en su salida las líneas «Fundación MAPFRE»: si el listado https://www.fundacionmapfre.org/en/awards-aids/calls-for-applications/ no existe o no enlaza convocatorias, poner la dirección correcta (o la versión en castellano) en cache/mapfre.json; añadir la página de los Premios Sociales; comprobar que reconoce los plazos y fijar título, dirigido y resumen de cada convocatoria.",
+  "fuente": "Fundación MAPFRE",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 79,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras"
  }
 ]
