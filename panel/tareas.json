@@ -1205,7 +1205,7 @@
   "quien": "Explorador",
   "prioridad": 10,
   "estado": "pendiente",
-  "nota": "Revisado (29/11): AECID (MAEC) y eLankidetza ya los leemos. Becas Fulbright 2027-2028 para funcionarios de ministerios (BOE-B-2026-32561 y BOE-B-2026-33137) cerraron en noviembre y no son para el público general. Becas de Excelencia Rafael del Pino: la próxima convocatoria abre el 11/01/2027 (https://frdelpino.es/en_gb/scholarship/convocatoria-becas-de-excelencia-rafael-del-pino/). Queda: becas Fulbright generales (https://fulbright.es/programas-y-becas/becas-para-espanoles) y voluntariado internacional."
+  "nota": "Revisado (29/11): AECID (MAEC) y eLankidetza ya los leemos. Becas Fulbright 2027-2028 para funcionarios de ministerios (BOE-B-2026-32561 y BOE-B-2026-33137) cerraron en noviembre y no son para el público general. Becas de Excelencia Rafael del Pino: la próxima convocatoria abre el 11/01/2027 (https://frdelpino.es/en_gb/scholarship/convocatoria-becas-de-excelencia-rafael-del-pino/). Queda: becas Fulbright generales (https://fulbright.es/programas-y-becas/becas-para-espanoles) y voluntariado internacional. Pasada 29/11 (2): voluntariado internacional: el programa Juventud Vasca Cooperante del Gobierno Vasco ya lo tenemos (dos fichas, https://www.euskadi.eus/servicios/0127910). Las becas Fulbright generales siguen sin confirmar: en esta pasada no se han podido leer páginas web (solo búsqueda), así que no sé si la convocatoria 2027-2028 está abierta."
  },
  {
   "id": "explorar-igualdad-migracion-social",
@@ -1215,7 +1215,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 11,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Sin convocatorias nuevas: Emakunde (3 fichas), las ayudas a víctimas del terrorismo (https://www.euskadi.eus/servicios/1053305) y a mujeres víctimas de violencia de género, y las subvenciones a asociaciones de personas inmigrantes ya las tenemos. Biltzen es un servicio de asesoramiento sobre convivencia intercultural y no he encontrado que convoque ayudas propias; tampoco he encontrado otra entidad del tercer sector con convocatorias abiertas y página oficial."
  },
  {
   "id": "explorar-rehabilitacion-vivienda",
@@ -1225,7 +1227,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 12,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Sin fuentes nuevas: ya tenemos las ayudas del Gobierno Vasco a obras comunitarias, accesibilidad y rehabilitación (https://www.euskadi.eus/gobierno-vasco/-/ayudas-para-obras-comunitarias/), las de Surbisa y las municipales de Bilbao, Vitoria-Gasteiz y otros ayuntamientos (unas 15 fichas). No he encontrado convocatoria propia de Opengela (son oficinas de barrio que tramitan las ayudas existentes) ni un «Renove» de vivienda abierto en 2026; el Renove que tenemos es el de Smart Industry."
  },
  {
   "id": "explorar-energia-movilidad",
@@ -1235,7 +1239,10 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 13,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "Revisado: EVE Eguzki Hotz (autoconsumo y bomba de calor, hasta 2028) ya lo tenemos; el último MOVES III de Euskadi es el de 2025 (https://www.euskadi.eus/ayuda_subvencion/2025/programa-moves-iii-2025/web01-tramite/es/) y en 2026 lo sustituye el Programa Auto+ estatal, que tenemos (bdns-931088) pero marcado solo para autónomos y empresas: según La Moncloa (https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/paginas/2026/plan-auto-plus-requisitos.aspx) también es para particulares; conviene que Claude revise su campo «para» (no he podido leer la página en esta pasada). Las bonificaciones municipales del IBI y del impuesto de circulación son ordenanzas fiscales, no convocatorias: queda en «Para ti» si las recogemos.",
+  "cuestion": "¿Recogemos como prestaciones las bonificaciones fiscales municipales (IBI por placas solares, impuesto de circulación por coche eléctrico) de las capitales y municipios grandes? Propuesta: sí, una ficha por capital (Bilbao, Donostia, Vitoria-Gasteiz) con el porcentaje y cómo se pide, tomada de su ordenanza fiscal 2026."
  },
  {
   "id": "explorar-emprendimiento-local",
@@ -1245,7 +1252,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 14,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (29/11): las ayudas de emprendimiento de la Diputación de Bizkaia (Áreas 1-3, https://www.bizkaia.eus/es/emprendimiento) llegan por la sede de Bizkaia, que ya leemos; las agencias comarcales ya están en potenciales. Queda: comprobar si BEAZ, Bizkaia Talent, BIC y Araba Emprende convocan algo propio (en esta pasada no se han podido leer páginas, solo búsqueda)."
  },
  {
   "id": "explorar-bonos-comercio",
@@ -1255,7 +1263,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 15,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (29/11): ya tenemos bonos municipales de Getxo, Mungia, Sestao, Leioa y otros. Candidato: «Bizkaia Repara» de la Diputación de Bizkaia, 6.000 bonos de descuento para reparar en 90 comercios, canje desde el 4/11/2026 (https://www.bizkaia.eus/es/bizkaiarepara); no está en los datos, pero no he podido leer la página para confirmar plazo y cómo se consigue, así que no lo he añadido. No he encontrado una edición 2026 de Euskadi Bono Denda. Queda: confirmar Bizkaia Repara y bonos de Bilbao y Donostia."
  },
  {
   "id": "medir-espana-fuera-euskadi",
