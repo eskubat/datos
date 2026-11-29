@@ -174,20 +174,6 @@
    ]
   },
   {
-   "clave": "deusto",
-   "que": "Becas y ayudas propias de la Universidad de Deusto para su alumnado con bases publicadas (Becas Deusto de grado, Arrupe, colaboración, Antxieta, Fundación Vizcaína Aguirre–DBS, másteres de DBS, Deusto–The Social Hub). Universidad privada: sus becas se marcan como privadas. Contratos y convocatorias externas (predoctorales del Gobierno Vasco, FPU) quedan fuera.",
-   "como": "Lista de páginas de convocatorias anuales en cache/deusto.json; el recolector lee cada página y publica solo las que tienen el plazo de solicitud abierto (fechas en castellano o en inglés).",
-   "pendiente": "Primera prueba real en el recolector de las 05:41 (la sesión no llegó a deusto.es). Faltan en la lista los préstamos al honor, la bonificación por tercer hijo, Fundación Occident y las ayudas de alojamiento: añadir sus páginas cuando se puedan leer.",
-   "quien": "Claude (código)",
-   "grupo": "Universidad de Deusto",
-   "filas": [
-    {
-     "nombre": "Páginas de becas propias de Deusto",
-     "fuente": []
-    }
-   ]
-  },
-  {
    "clave": "mondragon",
    "que": "Becas y ayudas propias de Mondragon Unibertsitatea para su alumnado (BEKABIDE, ciclos de grado superior y las que enlace su catálogo: matrícula de honor, accesibilidad social, colaboración, formación de investigadores, transición y emprendimiento juvenil…). Universidad privada (cooperativa): sus becas se marcan como privadas. Las becas del Gobierno Vasco o del Ministerio quedan fuera.",
    "como": "Lista de páginas en cache/mondragon.json más las páginas de becas de mondragon.edu que enlaza el catálogo (máx. 15); el recolector lee cada una y publica solo las que tienen el plazo de solicitud abierto.",
@@ -326,6 +312,13 @@
    "hacer": "Revisar becas.fundaciononce.es junto con las demás fundaciones y dar de alta las convocatorias abiertas con bases publicadas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-once"
+  },
+  {
+   "nombre": "Universidad de Deusto: becas y ayudas propias",
+   "por": "Unas 15 becas y ayudas propias al año para su alumnado (Becas Deusto, Arrupe, Vizcaína Aguirre–DBS, préstamos al honor, alojamiento…), con fechas y bases publicadas.",
+   "hacer": "Leer sus páginas de becas de grado y posgrado como las de la UPV/EHU y publicar las que tienen el plazo abierto. deusto.es responde 403 al recolector (EskubatBot), así que hace falta otra vía de acceso.",
+   "quien": "Claude",
+   "tarea": "fuente-deusto"
   },
   {
    "nombre": "Fundación Mutua Madrileña: ayudas y premios",

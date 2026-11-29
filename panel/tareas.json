@@ -1328,9 +1328,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 60,
-  "estado": "hecha",
+  "estado": "bloqueada",
   "fecha": "2026-11-29",
-  "nota": "Lector nuevo recolector/deusto.js (como el de la UPV/EHU, con fechas en castellano o inglés) con 7 páginas de becas propias en cache/deusto.json (Becas Deusto de grado, Arrupe, colaboración, Antxieta, Vizcaína Aguirre–DBS, másteres DBS y Deusto–The Social Hub), y organismo «Universidad de Deusto» marcado como privado. La sesión no pudo abrir deusto.es (las URL salen de una búsqueda), así que la primera prueba real será el recolector de las 05:41; se esperan 1-3 becas abiertas ahora (Arrupe y Vizcaína Aguirre cierran hacia el 30/11) y unas 10-15 al año."
+  "nota": "En el recolector del 29/11 (05:53 UTC) deusto.es respondió HTTP 403 a las 7 páginas de becas pedidas como EskubatBot, así que la fuente dio 0 registros. No se puede arreglar sin identificarse como navegador (solo permitido para euskadi.eus), por lo que he retirado el lector (recolector/deusto.js y cache/deusto.json; las URL quedan en el historial de git) y la fuente vuelve a «potenciales». Hace falta otra vía de acceso: pedir a Deusto permiso para EskubatBot o dar de alta sus becas a mano en cache/ayudas_extra.json."
  },
  {
   "id": "fuente-mondragon",
@@ -1438,7 +1438,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 71,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "Depende del lector de Deusto, retirado en la comprobación del 29/11 porque deusto.es responde 403 a EskubatBot (ver fuente-deusto)."
  },
  {
   "id": "mondragon-revisar-salida",
