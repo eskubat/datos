@@ -189,6 +189,33 @@ export function versionesEmpadronamientoAjeno(vs) {
     return menciones.length && menciones.every(Boolean);
   }).map(([k]) => k);
 }
+// Empadronamiento como una opción entre varias (docs/CATEGORIZACION.md: si un colectivo puede pedirla sin vínculo, vale
+// el abierto): «empadronados o no en…», «que entrenan en un club de…, o empadronadas en…», «residen o estudian en…»
+// o unas bases generales que dicen que cada convocatoria «puede incluir» el empadronamiento. Si en una versión todas las
+// menciones son así (o de otra persona) y al menos una es una alternativa, esa versión no lo exige a quien solicita.
+const RE_VINC_PALABRA = /empadron|padr[oó]n|resid|vecin|domicili|\bsede\b|nacionalidad/i;
+const mencionAlternativa = (f, i, len) => {
+  const antes = f.slice(0, i).split(/[.;:]/).pop();
+  const despues = f.slice(i + len).split(/[.;:]/)[0];
+  if (/^\s+o\s+no\b/i.test(despues)) return true;
+  if (/^\s+o\s+(?:en\s+)?(?:estudi|trabaj|entren|educ|practic|particip)\w*/i.test(despues)) return true;
+  if (/\b(?:pueden?|podr[aá]n?)\s+(?:incluir|exigir|pedir|requerir)\b/i.test(antes)) return true;
+  const m = antes.match(/^(.*)\bo\s+(?:bien\s+)?(?:que\s+)?(?:est[eé]n?\s+|sean\s+)?$/is);
+  return !!(m && m[1].trim() && !RE_VINC_PALABRA.test(m[1].split(/,/).pop()));
+};
+export function versionesEmpadronamientoAlternativo(vs) {
+  const tipo = (x) => (mencion) => (mencionAlternativa(x.f, mencion.index, mencion[0].length) ? 'alt' : mencionDeOtra(x, mencion.index) ? 'otra' : 'propia');
+  const clases = (x) => [...x.f.matchAll(RE_EMPADRONA)].map(tipo(x));
+  return Object.entries(vs && typeof vs === 'object' ? vs : {}).filter(([, v]) => {
+    // Requisitos comunes (grupo «Todos» o sin grupo) que piden el empadronamiento a quien solicita: lo exigen a todos
+    const comunes = (Array.isArray(v && v.requisitos) ? v.requisitos : []).filter((g) => g && (!g.grupo || /^tod[oa]s\b/i.test(String(g.grupo).trim())));
+    if (comunes.some((g) => (Array.isArray(g.requisitos) ? g.requisitos : []).some((f) => clases({ f: String(f), q: false }).includes('propia')))) return false;
+    // Basta un colectivo de «Quién puede pedirla» (o la versión entera, si solo hay requisitos) que lo tenga solo como alternativa
+    const qs = Array.isArray(v && v.quien_puede_pedirla) ? v.quien_puede_pedirla.map((q) => clases({ f: String((q && q.texto) || ''), q: true })) : [];
+    const todo = frasesVersion(v).flatMap(clases);
+    return qs.some((c) => c.includes('alt') && !c.includes('propia')) || (todo.includes('alt') && !todo.includes('propia'));
+  }).map(([k]) => k);
+}
 
 export function comprobar(r, fuente = '') {
   const e = [];
@@ -203,6 +230,8 @@ export function comprobar(r, fuente = '') {
     else if (vt === 'empadronamiento') {
       const ajenas = versionesEmpadronamientoAjeno(r.versiones);
       if (ajenas.length) e.push(`«vinculo_territorial» es «empadronamiento» pero en ${ajenas.join(', ')} el empadronamiento solo se pide a otra persona (la contratada, el alumnado, el público o quienes participan), no a quien solicita: usa «actividad» (o «domicilio» si a quien solicita se le pide domicilio o sede allí), o reescribe el requisito si también se le pide a quien solicita`);
+      const alternas = versionesEmpadronamientoAlternativo(r.versiones);
+      if (alternas.length) e.push(`«vinculo_territorial» es «empadronamiento» pero en ${alternas.join(', ')} el empadronamiento es solo una de varias opciones («empadronados o no», «… o empadronadas en…», «residen o estudian», «puede incluir…»): vale el colectivo abierto, usa «actividad» (entrenar, estudiar o tener la actividad allí) o «ninguno», o reescribe el requisito si de verdad se exige a todos`);
     }
   }
   const vs = r.versiones && typeof r.versiones === 'object' ? r.versiones : {};

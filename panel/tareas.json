@@ -1344,9 +1344,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 63,
-  "estado": "pendiente",
-  "fecha": "2026-11-28",
-  "nota": "Añadida al plan de mejoras"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "recolector/resumen.js da ahora error cuando una ficha foral o municipal tiene «empadronamiento» y algún colectivo de «Quién puede pedirla» solo lo cita como una opción entre varias («empadronados o no», «entrenan en un club de…, o empadronadas en…», «residen o estudian», «puede incluir…»), salvo que un requisito común se lo pida a todos; pide usar «actividad» o «ninguno». Con la ficha de Ordizia (formación deportiva) en su versión «empadronamiento» avisa, y en las 810 fichas actuales solo avisaba en 2, que eran ciertas y se han corregido a «ninguno»: el concurso infantil de postales de Berantevilla («empadronados o no») y las bases generales de Portugalete («pueden incluir» el empadronamiento). No cambia el número de ayudas; la de Berantevilla pasa a verse en todos los municipios."
  },
  {
   "id": "spri-2027-medir",
