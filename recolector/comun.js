@@ -137,7 +137,17 @@ export const MUNI_IDX = (() => {
   }
   [['vitoria', 'Vitoria-Gasteiz'], ['san sebastian', 'Donostia / San Sebastián'], ['guernica', 'Gernika-Lumo'], ['mondragon', 'Arrasate/Mondragón'],
     ['renteria', 'Errenteria'], ['fuenterrabia', 'Hondarribia'], ['pasajes', 'Pasaia'], ['oñate', 'Oñati'], ['vergara', 'Bergara'],
-    ['llodio', 'Laudio/Llodio'], ['orduña', 'Urduña/Orduña'], ['sopelana', 'Sopela'], ['lejona', 'Leioa'], ['munguia', 'Mungia'], ['guecho', 'Getxo']]
+    ['llodio', 'Laudio/Llodio'], ['orduña', 'Urduña/Orduña'], ['sopelana', 'Sopela'], ['lejona', 'Leioa'], ['munguia', 'Mungia'], ['guecho', 'Getxo'],
+    // Nombres con los que la BDNS (DIR3/INE) da algunos ayuntamientos (tarea bdns-municipios-nombre-bdns, 29/11/2026):
+    // «ABANTO Y CIÉRVANA-ABANTO ZIERBENA» (bdns-931930), «VILLABONA» (bdns-930748) y los nombres oficiales nuevos o antiguos
+    // de Legutio, Erriberabeitia, Arratzua-Ubarrundia, Bidegoian (Bidania-Goiatz), Leaburu y Etxebarri
+    ['abanto y ciervana-abanto zierbena', 'Abanto-Zierbena'], ['abanto y ciervana', 'Abanto-Zierbena'], ['abanto zierbena', 'Abanto-Zierbena'],
+    ['villabona', 'Amasa-Villabona'], ['amasa villabona', 'Amasa-Villabona'], ['legutio', 'Legutiano'], ['erriberabeitia', 'Ribera Baja/Erribera Beitia'],
+    ['arratzua-ubarrundia', 'Arrazua-Ubarrundia'], ['bidegoian', 'Bidania-Goiatz'], ['leaburu', 'Leaburu-Txarama'], ['txarama', 'Leaburu-Txarama'],
+    ['etxebarri, anteiglesia de san esteban-etxebarri doneztebeko elizatea', 'Etxebarri'], ['etxebarri doneztebeko elizatea', 'Etxebarri'],
+    ['valle de trapaga', 'Valle de Trápaga-Trapagaran'], ['trapagaran', 'Valle de Trápaga-Trapagaran'], ['karrantza', 'Karrantza Harana/Valle de Carranza'],
+    ['soraluze', 'Soraluze-Placencia de las Armas'], ['placencia de las armas', 'Soraluze-Placencia de las Armas'], ['oion', 'Oyón-Oion'], ['oyon', 'Oyón-Oion'],
+    ['moreda araba', 'Moreda de Álava'], ['moreda de alava/moreda araba', 'Moreda de Álava'], ['agurain/salvatierra', 'Salvatierra/Agurain']]
     .forEach(([v, n]) => { const m = MUNIS.find((x) => x[0] === n); if (m) idx[norm(v)] = { nombre: n, terr: m[1] }; });
   return idx;
 })();

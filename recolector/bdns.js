@@ -53,7 +53,10 @@ export function clasifica(n1, n2, n3) {
       const esDip = /foral|foru|diputaci/.test(b + ' ' + c) && parts.some((p) => (b + ' ' + c).indexOf(p) >= 0);
       if (esProv || esDip) return { nivel: 'territorio', nombre: TERRS[k], terr: TERRS[k] };
     }
-    for (const x of [b, limpiaOrgano(b), limpiaOrgano(c)]) {
+    // Nombres bilingües con «/» en otro orden que recolector/municipios.js («Agurain/Salvatierra»): se prueba cada parte
+    const nombres = [b, limpiaOrgano(b), limpiaOrgano(c)];
+    for (const x of nombres.slice()) if (x.includes('/')) x.split(/\s*\/\s*/).forEach((p) => nombres.push(p));
+    for (const x of nombres) {
       if (MUNI_IDX[x]) return { nivel: 'municipio', nombre: MUNI_IDX[x].nombre, terr: MUNI_IDX[x].terr };
     }
   }

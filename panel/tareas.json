@@ -1436,7 +1436,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 70,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Solo 2 fichas publicadas salían como «España» siendo de ayuntamientos vascos: bdns-931930 (la BDNS da «ABANTO Y CIÉRVANA-ABANTO ZIERBENA») y bdns-930748 («VILLABONA», que es Amasa-Villabona). He añadido en recolector/comun.js alias para estos y para otros nombres oficiales que la BDNS puede usar (Legutio, Erriberabeitia, Arratzua-Ubarrundia, Bidegoian, Leaburu, Etxebarri con su nombre largo, Trapagaran, Soraluze, Oion…), y clasifica() prueba ahora cada parte de los nombres con «/» (Agurain/Salvatierra); la categorización no cambia y ninguna otra convocatoria de fuera pasa a Euskadi. Desde el recolector de mañana esas 2 ayudas saldrán con su municipio (la red de la sesión no llega a la BDNS para probarlo en vivo)."
  },
  {
   "id": "deusto-ampliar-lista",
