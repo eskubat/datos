@@ -480,6 +480,20 @@
    "hacer": "Localizar el listado oficial en fundacionvital.eus y publicar las convocatorias cuando abran (Erasmus FP hacia diciembre, equipaciones hacia marzo).",
    "quien": "Claude",
    "tarea": "fuente-fundacion-vital"
+  },
+  {
+   "nombre": "Museos de Bilbao: becas del Bellas Artes (Gondra Barandiarán, Iberdrola, BBK) y programas del Guggenheim",
+   "por": "Unas 5 convocatorias al año para jóvenes, estudiantes y artistas de Euskadi (becas de formación, de investigación artística, Basque Artist Program y Basque Internship en Nueva York) que hoy no recogemos.",
+   "hacer": "Revisar sus páginas de empleo y becas y publicar las convocatorias cuando abran (marzo-junio y octubre-noviembre).",
+   "quien": "Claude",
+   "tarea": "fuente-museos-bilbao"
+  },
+  {
+   "nombre": "Fundación Bizkaia Bizkaialde: ayudas a clubes deportivos",
+   "por": "Convocatoria anual de entregas dinerarias a clubes vizcaínos de máximas categorías (unos 950.000 €) que sale en el BOB y no nos llega.",
+   "hacer": "Comprobar el plazo de 2026/2027 y publicarla cada año cuando abra (agosto-septiembre).",
+   "quien": "Claude",
+   "tarea": "fuente-bizkaialde"
   }
  ]
 }

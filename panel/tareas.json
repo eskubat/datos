@@ -1731,5 +1731,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
+ },
+ {
+  "id": "fuente-museos-bilbao",
+  "titulo": "Fuente nueva: Museo de Bellas Artes de Bilbao y Museo Guggenheim Bilbao",
+  "detalle": "Los dos museos convocan cada año becas propias para jóvenes y artistas de Euskadi que no tenemos: Bellas Artes (https://bilbaomuseoa.eus/museo/transparencia/empleo, sección «Empleo y becas»): becas de formación Museo-Fundación Gondra Barandiarán (7 becas; 2026-2027 del 25/05 al 14/06/2026), Beca Iberdrola-Museo de conservación y restauración (2 becas; del 20/04 al 10/05/2026) y Ayudas a la investigación artística BBK-Museo (posgrado 10.000 € y posdoctoral 14.000 €; del 27/10 al 28/11/2025). Guggenheim (https://www.guggenheim-bilbao.eus/en/employment-and-internships/basque-artist-program y .../basque-internships): Basque Artist Program (2 artistas vascos, 4.000 USD, plazo hasta el 26/06/2026) y Basque Internship en el Guggenheim de Nueva York (4 becas para estudiantes y recién titulados vascos, plazo en marzo-abril). Unas 5 convocatorias al año, hoy todas cerradas: publicarlas cuando abran (las próximas, hacia marzo-junio de 2027) o dejarlas en próximas. Solo páginas web, sin datos abiertos. Encontrada en la búsqueda general del Explorador (29/11).",
+  "fuente": "Museo de Bellas Artes de Bilbao y Museo Guggenheim Bilbao",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 93,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-bizkaialde",
+  "titulo": "Fuente nueva: Fundación Bizkaia Bizkaialde",
+  "detalle": "Fundación foral que convoca cada año las entregas dinerarias a clubes deportivos vizcaínos de máximas categorías estatales (2025/2026: 950.000 €, hasta 45.000-65.000 € por club, plazo del 22/09 al 16/10/2025, BOB 04/09/2025). La de la temporada 2026/2027 está enlazada en https://bizkaialde.eus/es/info/entregas-dinerarias (BOB 05/08/2026, https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/08/05/I-903_cas.pdf) y no está en nuestros datos (no parece llegar por la BDNS); no he podido leer su plazo, probablemente ya cerrado. Una convocatoria al año, solo páginas web y anuncio en el BOB: comprobar el plazo de 2026/2027 y publicarla cuando abra la de 2027/2028 (agosto-septiembre). Encontrada en la búsqueda general del Explorador (29/11).",
+  "fuente": "Fundación Bizkaia Bizkaialde",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 94,
+  "estado": "pendiente"
  }
 ]
