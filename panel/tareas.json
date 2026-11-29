@@ -1370,7 +1370,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 66,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "El listado de trámites de la sede electrónica de las cámaras (sede.camara.es/sede/bilbao) no se puede leer desde la sesión (la petición de acceso al dominio no se aprueba); solo se leen fichas sueltas como la de MOB 2026, que cerró el 16/11/2026. Ninguna ayuda de las cámaras está hoy en publico/ayudas.json y no he encontrado ninguna abierta, así que no se esperan ayudas nuevas por ahora. Hace falta que el responsable permita sede.camara.es (cuestión manual-fuente-camaras-comercio) o retomarla cuando las cámaras abran los programas de 2027."
  },
  {
   "id": "fuente-fundacion-mutua",
