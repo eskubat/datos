@@ -1411,8 +1411,10 @@
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
   "prioridad": 69,
-  "estado": "pendiente",
-  "seccion": "fuentes"
+  "estado": "bloqueada",
+  "seccion": "fuentes",
+  "fecha": "2026-11-29",
+  "nota": "En esta pasada no se pudo leer donostia.eus: desde la sesión la red no llega al dominio (403 del proxy) y la lectura web de las fichas de Tramites.nsf se quedó esperando un permiso que nadie aprobó (pasada automática). No se ha cambiado código; hoy entran 9 ayudas de Donostia y Fomento de San Sebastián por la BDNS. Para seguir hace falta que las pasadas automáticas puedan leer donostia.eus (ver cuestión en «Para ti»)."
  },
  {
   "id": "capitales-bilbao",
