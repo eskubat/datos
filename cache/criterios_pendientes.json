@@ -3769,6 +3769,17 @@
   "revisar": false
  },
  {
+  "id": "ue-horizon-widera-2027-03-widening-01",
+  "h": "9d2604bb6a1cc3af",
+  "titulo": "Becas ERA Fellowships para investigar en países europeos que refuerzan su ciencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-horizon-widera-2027-03-widening-01-a38cdad2.txt",
+  "revisar": false
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-morrokotudak-c-weblan00-content-es",
   "h": "b33af484be5a3c5c",
   "titulo": "Ayudas Morrokotudak para contratar en profesiones masculinizadas o feminizadas",
@@ -4394,20 +4405,6 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cuots-2026-weblan00-content-es-7d717f9f.txt",
-  "revisar": false
- },
- {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "3cd0fb65d7ccd454",
-  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
-  "para": [
-   "particular",
-   "asociacion"
-  ],
-  "temas": [
-   "vivienda"
-  ],
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
   "revisar": false
  },
  {
@@ -6237,19 +6234,6 @@
   "revisar": false
  },
  {
-  "id": "prest-bizkaia-pnc-incapacidad",
-  "h": "57e5db0e31cada37",
-  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
-  "revisar": false
- },
- {
   "id": "prest-bono-social-electrico",
   "h": "34653bbc6c6f3f99",
   "titulo": "Bono social para pagar menos en la factura de la luz",
@@ -6262,6 +6246,19 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-bizkaia-pnc-incapacidad",
+  "h": "57e5db0e31cada37",
+  "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
   "revisar": false
  },
  {
@@ -6387,6 +6384,20 @@
   "revisar": false
  },
  {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "394f716775f49e9c",
+  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-araba-pnc",
   "h": "fefa0d59a50fb9bd",
   "titulo": "Pensión no contributiva de jubilación o invalidez para personas sin recursos",
@@ -6416,20 +6427,6 @@
   "revisar": false
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "394f716775f49e9c",
-  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "familia",
-   "social"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "revisar": false
- },
- {
   "id": "prest-araba-peap",
   "h": "f6292178a6aa00c3",
   "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
@@ -6444,17 +6441,6 @@
   "revisar": false
  },
  {
-  "id": "prest-araba-pevs",
-  "h": "14df01a9b2e7803b",
-  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
-  "para": [
-   "particular"
-  ],
-  "temas": [],
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "revisar": false
- },
- {
   "id": "prest-bizkaia-lismi-movilidad",
   "h": "a129441e56805990",
   "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
@@ -6465,6 +6451,17 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "14df01a9b2e7803b",
+  "titulo": "Prestación para pagar un servicio de atención a la dependencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
   "revisar": false
  },
  {
@@ -6542,15 +6539,6 @@
   "revisar": false
  },
  {
-  "id": "prest-euskadi-ortoprotesica",
-  "h": "17aede3c42734ee4",
-  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
-  "para": [],
-  "temas": [],
-  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
-  "revisar": false
- },
- {
   "id": "prest-euskadi-gazteaval",
   "h": "29bb997b63064a38",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
@@ -6562,6 +6550,15 @@
    "familia"
   ],
   "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "17aede3c42734ee4",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
   "revisar": false
  },
  {
@@ -6590,20 +6587,6 @@
   "revisar": false
  },
  {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "11fe4909455a87fe",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
-  "para": [
-   "empresa"
-  ],
-  "temas": [
-   "digitalizacion",
-   "emprendimiento"
-  ],
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
-  "revisar": false
- },
- {
   "id": "cdti-proyectos-id",
   "h": "8080197440998ca5",
   "titulo": "Proyectos de I+D del CDTI",
@@ -6616,6 +6599,33 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "revisar": false
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "c57eb556a416970a",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "revisar": false
+ },
+ {
+  "id": "cdti-infraestructuras-ensayo",
+  "h": "e24f1b66a20e5168",
+  "titulo": "Línea de Ayuda a Infraestructuras de Ensayo y Experimentación (LIEE) del CDTI",
+  "para": [
+   "empresa",
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/cdti-infraestructuras-ensayo-7852ddc5.txt",
   "revisar": false
  },
  {
