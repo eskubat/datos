@@ -1388,7 +1388,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 67,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "La web oficial (fundacionmutua.es) y las bases 2026 en idipaz.es no se pudieron leer en esta pasada programada: la lectura web pide un permiso para esos sitios que nadie concede sin alguien delante, y la red de la sesión no llega a ellos (403 del proxy). Sin ver las páginas no se puede escribir un lector fiable (direcciones y redacción del plazo), así que no se ha cambiado código ni añadido ayudas; hoy no consta ninguna convocatoria abierta (la de investigación médica 2027 debería salir en diciembre). Reintentarla en una pasada con alguien delante que conceda el acceso a www.fundacionmutua.es e idipaz.es."
  },
  {
   "id": "fuente-fundacion-mapfre",
