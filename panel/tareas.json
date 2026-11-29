@@ -1497,5 +1497,15 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-novia-salcedo",
+  "titulo": "Fuente nueva: Fundación Novia Salcedo",
+  "detalle": "Fundación de Bilbao de empleo juvenil que publica cada año sus propias convocatorias de becas en noviasalcedo.es: «Convocatoria Becas Excelencia Académica 2026» (PDF de marzo de 2026, https://www.noviasalcedo.es/wp-content/uploads/2026/03/CONVOCATORIA-BECAS-EXCELENCIA-ACADEMICA-2026_cas-eus.pdf), bases de su convocatoria anual de becas (https://www.noviasalcedo.es/wp-content/uploads/2025/04/BASES-CONVOCATORIA-DE-BECA-2025.pdf) y programas para jóvenes (bases «Empresa Reactívate 2026»). Unas 2-3 convocatorias al año; hoy no he visto ninguna abierta. Solo páginas y PDF (archivo de noticias en https://www.noviasalcedo.es/tag/becas), sin datos abiertos. Encontrada por búsqueda web en la pasada general del 29/11; no he podido leer los PDF (en esta tarea no hay lectura de páginas), así que hay que confirmar requisitos, a quién van dirigidas (las becas de prácticas pueden ser empleo y quedar fuera) y fechas antes de publicar nada.",
+  "fuente": "Fundación Novia Salcedo",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 71,
+  "estado": "pendiente"
  }
 ]

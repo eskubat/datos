@@ -368,6 +368,13 @@
    "hacer": "Leer la sección «actividad» de fundacionsgae.org y publicar las abiertas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-sgae"
+  },
+  {
+   "nombre": "Fundación Novia Salcedo: becas para jóvenes",
+   "por": "Fundación de Bilbao que convoca cada año becas propias (excelencia académica, becas y programas de empleo juvenil) para gente de Euskadi y que hoy no recogemos.",
+   "hacer": "Leer sus convocatorias en noviasalcedo.es y publicar las abiertas que sean ayudas (no ofertas de empleo).",
+   "quien": "Claude",
+   "tarea": "fuente-novia-salcedo"
   }
  ]
 }
