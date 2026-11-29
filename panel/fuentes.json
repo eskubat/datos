@@ -445,6 +445,20 @@
    "hacer": "Vigilar fundacioninocente.org y publicar la convocatoria cuando esté abierta.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-inocente"
+  },
+  {
+   "nombre": "Fundación Banco Santander: convocatoria Santander Ayuda",
+   "por": "Convocatoria anual de hasta 20.000 € por proyecto para entidades sociales de toda España (infancia y adolescencia vulnerable); la última abrió a finales de noviembre y hoy no la recogemos.",
+   "hacer": "Comprobar en fundacionbancosantander.com si la III edición está abierta y publicarla; si no, vigilarla cada noviembre.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-banco-santander"
+  },
+  {
+   "nombre": "Fundación Daniel y Nina Carasso: becas y ayudas de arte y cultura",
+   "por": "Becas Complemento Directo (mediación cultural) y ayudas Arte por venir, abiertas a toda España; convocatorias anuales que hoy no recogemos.",
+   "hacer": "Confirmar su catálogo en la web de la fundación y publicar las convocatorias cuando abran.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-carasso"
   }
  ]
 }

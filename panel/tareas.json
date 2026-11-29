@@ -1623,5 +1623,25 @@
   "quien": "Claude",
   "prioridad": 83,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-banco-santander",
+  "titulo": "Fuente nueva: Fundación Banco Santander",
+  "detalle": "La Fundación Banco Santander convoca cada año «Santander Ayuda»: hasta 20.000 € por proyecto (300.000 € en total) para entidades sin ánimo de lucro de toda España con proyectos de educación para la infancia y la adolescencia vulnerable. La II edición (bases oficiales: https://www.fundacionbancosantander.com/content/dam/fundacion-banco-santander/es/documentos-/accion-social/santander-ayuda/2026/bases_legales_II_convocatoria_santander_ayuda_educacion_infancia_y_adolescencia_vulnerable.pdf) estuvo abierta del 25/11/2025 al 18/12/2025, así que la III podría salir ahora (finales de noviembre de 2026); no he podido leer https://www.fundacionbancosantander.com/es/accion-social/santander-ayuda para confirmarlo. Una o dos convocatorias al año; solo PDF de bases, sin datos abiertos. «Euros de tu Nómina» no vale (los proyectos los proponen empleados del banco). Encontrada por búsqueda web (Explorador, 29/11/2026). Comprobar si la III edición está abierta y publicarla en cache/ayudas_extra.json; si no, vigilarla cada noviembre.",
+  "fuente": "Fundación Banco Santander",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 84,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-carasso",
+  "titulo": "Fuente nueva: Fundación Daniel y Nina Carasso",
+  "detalle": "La Fundación Daniel y Nina Carasso convoca cada año becas y ayudas de arte y cultura abiertas a toda España: «Complemento Directo» (14 becas de 2.200 € para estudiantes de posgrado en mediación cultural, con hablarenarte; la de 2026-27 estuvo abierta del 25/06 al 07/09/2026: https://www.hablarenarte.com/en/proyecto/id/complemento-directo-2026-27-open-call) y «Arte por venir» (ayudas a proyectos de arte y ciudadanía). Unas dos convocatorias al año, hoy cerradas. Solo páginas, sin datos abiertos; no he leído la web propia de la fundación (fundacioncarasso.org), así que falta confirmar allí su catálogo. Encontrada por búsqueda web (Explorador, 29/11/2026). Vigilar y publicar en cache/ayudas_extra.json cuando abran (Complemento Directo, hacia junio).",
+  "fuente": "Fundación Daniel y Nina Carasso",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 85,
+  "estado": "pendiente"
  }
 ]
