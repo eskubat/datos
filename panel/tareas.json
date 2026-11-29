@@ -1579,5 +1579,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-fundacion-princesa-girona",
+  "titulo": "Fuente nueva: Fundación Princesa de Girona",
+  "detalle": "La Fundación Princesa de Girona (FPdGi) convoca cada año los Premios Princesa de Girona para jóvenes de 16 a 35 años residentes en España, con candidatura abierta: categorías Social, CreaEmpresa, Investigación Científica, Arte y la Internacional (unos 5 premios al año, con bases publicadas por categoría: https://www.fpdgi.org/Bases-Premios-Social-2026, https://www.fpdgi.org/Bases-Premios-CreaEmpresa-2026, https://www.fpdgi.org/Bases-Premio-Investigacion-2026, https://www.fpdgi.org/Bases-Premios-Arte-2026). Hoy no los tenemos (ni en publico/ayudas.json ni por el lector de fundaciones del BOE). Por la búsqueda aparecen ya unas «Bases Premios 2027 Generales», así que la edición 2027 podría estar abierta ahora, pero no he podido leer fpdgi.org en esta pasada (solo búsqueda, sin lectura de páginas): hay que confirmar plazo y requisitos. Solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Basta con añadir sus páginas de bases a la revisión diaria de fundaciones o a cache/ayudas_extra.json cuando estén abiertas.",
+  "fuente": "Fundación Princesa de Girona",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 80,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-rural-kutxa",
+  "titulo": "Fuente nueva: Rural Kutxa (Caja Rural de Navarra)",
+  "detalle": "Rural Kutxa, marca de Caja Rural de Navarra en Euskadi, convoca cada año dentro de su acción social la «Beka Bikain» para alumnado de Formación Profesional (tercera edición en mayo de 2026 según Deia, https://www.deia.eus/economia/2026/05/19/rural-kutxa-beca-bikain-accion-social-alumnado-formacion-profesional-11087495.html; bases oficiales de la primera edición: https://www.ruralkutxa.com/sites/default/files/2024-04/bases-beka-bikain.pdf) y una «beca sobresaliente» con bases en ruralkutxa.com (https://www.ruralkutxa.com/sites/default/files/2025-05/bases-beca-sobresaliente-2024-2025-euskera.pdf). Son unas 2 convocatorias al año, en primavera; hoy no la tenemos y no parece que haya ninguna abierta (la de 2026 salió en mayo), pero no he podido leer ruralkutxa.com en esta pasada para confirmarlo. Solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Basta con vigilarla cada primavera (o añadirla a la revisión diaria de fundaciones) y publicarla en cache/ayudas_extra.json cuando salga.",
+  "fuente": "Rural Kutxa",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 81,
+  "estado": "pendiente"
  }
 ]

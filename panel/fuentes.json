@@ -417,6 +417,20 @@
    "hacer": "Vigilar eroski.es cada primavera (la de 2025 estuvo abierta del 15/05 al 02/07) y publicar la convocatoria cuando salga.",
    "quien": "Claude",
    "tarea": "fuente-eroski-solidaria"
+  },
+  {
+   "nombre": "Fundación Princesa de Girona: premios para jóvenes",
+   "por": "Premios anuales con candidatura abierta (Social, CreaEmpresa, Investigación, Arte, Internacional) para jóvenes de 16 a 35 años residentes en España; hoy no los recogemos.",
+   "hacer": "Confirmar la edición 2027 en fpdgi.org y publicarla cuando esté abierta (o añadir sus bases a la revisión diaria de fundaciones).",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-princesa-girona"
+  },
+  {
+   "nombre": "Rural Kutxa: Beka Bikain y beca sobresaliente",
+   "por": "Becas anuales de la acción social de Rural Kutxa (Caja Rural de Navarra) para alumnado de FP y estudiantes con buen expediente en Euskadi y Navarra; hoy no las recogemos.",
+   "hacer": "Vigilar ruralkutxa.com cada primavera y publicar la convocatoria cuando salga.",
+   "quien": "Claude",
+   "tarea": "fuente-rural-kutxa"
   }
  ]
 }
