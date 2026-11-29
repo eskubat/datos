@@ -1453,5 +1453,35 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-boe-fundaciones",
+  "titulo": "Fuente nueva: fundaciones privadas que anuncian sus becas en el BOE",
+  "detalle": "Varias fundaciones privadas de ámbito estatal publican el anuncio de sus convocatorias de becas y premios en la sección V-B del BOE, que no llega por la BDNS (en publico/ayudas.json solo hay anuncios BOE-B de convocatorias públicas que vienen de la BDNS). Ejemplos vistos por búsqueda: Fundación Ramón Areces, becas de posgrado y postdoctorales en el extranjero (BOE-B-2026-1427, 1428 y 1429, https://boe.es/boe/dias/2026/01/21/pdfs/BOE-B-2026-1427.pdf), Fundación Amancio Ortega, becas de bachillerato en Canadá y EE. UU. 2027-2028 (BOE-B-2026-28421, cerró el 23/09/2026), Fundación Universia, becas para personas con discapacidad 2026-2027 (BOE-B-2026-24906) y BOE-B-2026-28355; calculo varias decenas al año, hoy no sé cuántas abiertas (esta tarea no puede leer páginas, solo buscar). El BOE tiene datos abiertos: sumario diario en XML/JSON (https://www.boe.es/datosabiertos/), donde se pueden filtrar los anuncios de la sección V-B que digan «convocatoria», «becas» o «premios». Encontrada en la búsqueda general del 29/11/2026. Ojo: el BOE ya es fuente consultada, pero solo para completar datos de fichas; esto sería leer sus anuncios de fundaciones como fuente propia.",
+  "fuente": "Fundaciones privadas (BOE sección V-B)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 63,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-centros-arte",
+  "titulo": "Fuente nueva: centros de arte vascos (Tabakalera, Azkuna Zentroa, BilbaoArte y Artium)",
+  "detalle": "Convocan cada año residencias, ayudas a la producción y programas para artistas que hoy no recogemos: Tabakalera (Donostia: residencias para proyectos artísticos de otoño e invierno, estudios de trabajo, proyectos de mediación, Ikusmira Berriak, Plaza_Co; catálogo en https://www.tabakalera.eus/es/profesionales-de-la-cultura/ — en inglés https://www.tabakalera.eus/en/culture-professionals/), Azkuna Zentroa (Bilbao: Babestu, Lanean, Residencia Internacional del Cómic 2027, https://www.azkunazentroa.eus/wp-content/uploads/sites/3/2026/04/BASES_2027_ES_Convocatoria-Residencia-Internacional-del-Co%CC%81mic.pdf), BilbaoArte (ayudas a la producción con cesión de estudio, salen en abril, https://bilbaoarte.eus/web/wp-content/uploads/2026/04/BASES_AYUDAS_BILBAOARTE_26-27.pdf) y Artium (Vitoria-Gasteiz: JAI con Tabakalera y beca de investigación Juncal Ballestín, https://artium.eus/en/contratacion/scholarships-and-job-exchanges). Unas 10-15 convocatorias al año entre los cuatro; no he podido comprobar cuáles están abiertas hoy (esta tarea solo puede buscar, no leer páginas; Tabakalera tiene una de invierno 2027 en su web). Solo páginas y PDF, sin datos abiertos. Encontrada en la búsqueda general del 29/11/2026; también podría mirarse Eusko Ikaskuntza (programa de fomento de la investigación y premio Gazte Saria, https://eusko-ikaskuntza.eus).",
+  "fuente": "Tabakalera, Azkuna Zentroa, BilbaoArte y Artium",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 64,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-sgae",
+  "titulo": "Fuente nueva: Fundación SGAE",
+  "detalle": "Convoca cada año ayudas para autores (en la mayoría hay que ser socio de la SGAE, abiertas a toda España): ayudas a viajes para la promoción internacional de artes escénicas, audiovisual y música, ayudas a la publicación de discos y libros, ayudas a la traducción de textos teatrales, incentivos a la creación musical y premios (teatro, guion…). Unas 8-10 convocatorias al año; las de 2026 que he visto por búsqueda son https://fundacionsgae.org/actividad/ayudas-a-viajes-para-la-promocion-internacional-de-las-artes-escenicas-2026/, https://fundacionsgae.org/actividad/ayudas-a-la-publicacion-de-discos-y-libros-2026/ y https://fundacionsgae.org/actividad/ayudas-a-la-traduccion-de-textos-teatrales-2026/; no he podido comprobar plazos (solo búsqueda). Solo páginas en https://fundacionsgae.org (sección «actividad»), sin datos abiertos. Encontrada en la búsqueda general del 29/11/2026.",
+  "fuente": "Fundación SGAE",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 66,
+  "estado": "pendiente"
  }
 ]

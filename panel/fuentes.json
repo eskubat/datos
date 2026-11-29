@@ -340,6 +340,27 @@
    "hacer": "Leer los trámites de sede.camara.es (Bilbao, Gipuzkoa, Álava) y publicar las abiertas.",
    "quien": "Claude",
    "tarea": "fuente-camaras-comercio"
+  },
+  {
+   "nombre": "Fundaciones privadas que anuncian sus becas en el BOE (sección V-B)",
+   "por": "Becas y premios de fundaciones estatales (Ramón Areces, Amancio Ortega, Universia…) que se anuncian en el BOE y no llegan por la BDNS.",
+   "hacer": "Leer el sumario diario del BOE (datos abiertos) y quedarse con los anuncios V-B de convocatorias de fundaciones.",
+   "quien": "Claude",
+   "tarea": "fuente-boe-fundaciones"
+  },
+  {
+   "nombre": "Centros de arte vascos: Tabakalera, Azkuna Zentroa, BilbaoArte y Artium",
+   "por": "Residencias, ayudas a la producción y programas para artistas que convocan cada año y hoy no recogemos.",
+   "hacer": "Leer sus páginas de convocatorias y publicar las abiertas.",
+   "quien": "Claude",
+   "tarea": "fuente-centros-arte"
+  },
+  {
+   "nombre": "Fundación SGAE: ayudas y premios para autores",
+   "por": "Ayudas a viajes de promoción internacional, a la publicación de discos y libros, a la traducción teatral y premios, cada año y abiertas a autores de Euskadi.",
+   "hacer": "Leer la sección «actividad» de fundacionsgae.org y publicar las abiertas.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-sgae"
   }
  ]
 }
