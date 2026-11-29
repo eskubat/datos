@@ -1532,7 +1532,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 75,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Revisadas las convocatorias propias de las tres entidades: ninguna tiene hoy el plazo abierto (Mintzola de Euskaltzaindia cerró el 30/4 y el 31/5/2026; la 2ª convocatoria de investigación de Eusko Ikaskuntza cerró el 23/11/2025 y no he visto una 3ª; el premio Eusko Ikaskuntza-Laboral Kutxa y el Gazte Saria abren en enero; los premios CAF-Elhuyar están en pausa desde julio de 2025; la inscripción de Elhuyar Zientzia Azoka abre en otoño y la edición 2026 ya pasó). No añado nada ni escribo lector: son 4-5 convocatorias al año con bases en PDF y plazos distintos, mejor añadirlas a mano a cache/ayudas_extra.json cuando abran (tarea nueva entidades-cultura-vasca-2027). Ayudas nuevas esperadas hoy: 0."
  },
  {
   "id": "sgae-revisar-salida",
@@ -1717,5 +1719,17 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "entidades-cultura-vasca-2027",
+  "titulo": "Añadir las convocatorias 2027 de Eusko Ikaskuntza, Euskaltzaindia y Elhuyar cuando abran",
+  "detalle": "Calendario visto el 29/11/2026: premio Eusko Ikaskuntza-Laboral Kutxa y Gazte Saria (convocatoria en enero, https://www.eusko-ikaskuntza.eus/en/awards/eusko-ikaskuntza-laboral-kutxa-gazte-saria/bases/oi-30/ y https://eusko-ikaskuntza.eus/en/awards/eusko-ikaskuntza-laboral-kutxa-prize-of-humanities-culture-arts-and-social-sciences/bases/oi-2/); Mintzola de Euskaltzaindia (bases en primavera, https://www.euskaltzaindia.eus/dok/mintzola/<año>/, plazo hasta el 30/4 y el 31/5 en 2026); programa de fomento de la investigación de Eusko Ikaskuntza con las universidades (2ª convocatoria del 8/9 al 23/11/2025; mirar si hay 3ª); premios CAF-Elhuyar en pausa desde 2025 (mirar si vuelven). En enero de 2027 y en abril de 2027 buscar las que estén abiertas y añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md, con la URL de las bases y organismo el de la entidad.",
+  "fuente": "Tarea fuente-entidades-cultura-vasca",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 92,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
  }
 ]
