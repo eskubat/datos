@@ -408,5 +408,25 @@
   "parecidaA": "bdns-875709",
   "motivo": "Convocatoria 2027: no se publica hasta el 1/1/2027; hasta entonces vale bdns-875709 (2026). Decisión del responsable, 28/11/2026.",
   "fecha": "2026-11-28"
+ },
+ "extra-euskadi-adherencia-copago-2026": {
+  "parecidaA": "eus-servicios-0336326",
+  "motivo": "Misma convocatoria (Orden de 29/04/2026 de Salud, devolución del copago farmacéutico) llegada como página paraguas por ayudas_extra; eus-servicios-0336326 es su trámite de vía simplificada (y 0336325 la vía ordinaria).",
+  "fecha": "2026-11-29"
+ },
+ "eus-servicios-0336326": {
+  "parecidaA": "extra-euskadi-adherencia-copago-2026",
+  "motivo": "Trámite de vía simplificada de la misma convocatoria de devolución del copago farmacéutico que la página paraguas extra-euskadi-adherencia-copago-2026.",
+  "fecha": "2026-11-29"
+ },
+ "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532": {
+  "parecidaA": "bdns-911829",
+  "motivo": "Misma convocatoria de ayudas de transporte a centros educativos de Vitoria-Gasteiz (BOTHA nº 70 de 19/06/2026, curso 2026-2027) llegada por la sede electrónica; bdns-911829 llega por la BDNS.",
+  "fecha": "2026-11-29"
+ },
+ "bdns-911829": {
+  "parecidaA": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
+  "motivo": "Misma convocatoria de transporte a centros educativos de Vitoria-Gasteiz que la ficha de la sede electrónica vg-…-2509532.",
+  "fecha": "2026-11-29"
  }
 }

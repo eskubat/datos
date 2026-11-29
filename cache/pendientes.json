@@ -1,41 +1,5 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias-y-forestales-2026",
-  "h": "113d1b44c4bb5f08",
-  "titulo": "Ayudas a las agrupaciones de personas productoras agrarias y forestales incluidas en el pepac",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-agrupaciones-productoras-agrarias--db315c56.txt",
-  "caracteres": 225524
- },
- {
-  "id": "eus-ayuda-subvencion-2026-partz-weblan00-content-es",
-  "h": "26e279a1f12f5c42",
-  "titulo": "Subvenciones destinadas a incentivar la conversión de contratos indefinidos a tiempo parcial en contratos indefinidos a tiempo completo",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-partz-weblan00-content-es-90157b89.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-937192",
-  "h": "6f43eab7d195ac24",
-  "titulo": "Subvenciones por inserción de euskera en rotulación de comercio, hostelería y empresas de servicio",
-  "organismoSugerido": "ayto-ayala-aiara",
-  "organismoFuente": "Ayuntamiento de ayala/aiara",
-  "archivo": "cache/fuentes/bdns-937192-d18db168.txt",
-  "caracteres": 110675
- },
- {
-  "id": "bdns-890165",
-  "h": "dc1319fe00d3cc1e",
-  "titulo": "Bases reguladoras y convocatoria de las subvenciones para la contratación de personas desempleadas",
-  "organismoSugerido": "ayto-onati",
-  "organismoFuente": "Ayuntamiento de oñati",
-  "archivo": "cache/fuentes/bdns-890165-eb8748cc.txt",
-  "caracteres": 257834
- },
- {
   "id": "bob-bob-2026a215-ii-5802-",
   "h": "ed43e2ba0faec9be",
   "titulo": "Convocatoria de subvenciones destinadas a facilitar la emancipación de las personas jóvenes",
@@ -81,15 +45,6 @@
   "caracteres": 12248
  },
  {
-  "id": "bob-bob-2026a219-ii-6013-",
-  "h": "1c3c0ab2ed5fa248",
-  "titulo": "Convocatoria de subvenciones destinadas a facilitar la emancipación de las personas jóvenes",
-  "organismoSugerido": "ayto-santurtzi",
-  "organismoFuente": "Ayuntamiento de Santurtzi",
-  "archivo": "cache/fuentes/bob-bob-2026a219-ii-6013--34b23e54.txt",
-  "caracteres": 5840
- },
- {
   "id": "bdns-944124",
   "h": "eb11b96431e9f018",
   "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 717/",
@@ -124,96 +79,6 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/extra-euskadi-adherencia-copago-2026-25963974.txt",
   "caracteres": 119640
- },
- {
-  "id": "eus-ayuda-subvencion-2026-eventos-sociales",
-  "h": "4bfa7e7d62701afe",
-  "titulo": "Ayudas, acogidas al régimen de mínimis, para la realización de eventos sociales",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eventos-sociales-97a480d0.txt",
-  "caracteres": 300000
- },
- {
-  "id": "vg-solicitud-de-la-ayuda-cheque-autonomo-3135982",
-  "h": "4599d79a5cac5e49",
-  "titulo": "Subvenciones a las comparsas participantes en las fiestas de carnaval",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/vg-solicitud-de-la-ayuda-cheque-autonomo-3135982-21586886.txt",
-  "caracteres": 299
- },
- {
-  "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan00-content-es",
-  "h": "6927caa6414716da",
-  "titulo": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ceesa-2027-weblan00-content-es-acded901.txt",
-  "caracteres": 299999
- },
- {
-  "id": "eus-ayuda-subvencion-2026-concm-2026-weblan00-content-es",
-  "h": "fd4ec3d8274504c9",
-  "titulo": "Ayudas a la contratación para la conciliación",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-concm-2026-weblan00-content-es-59cd3386.txt",
-  "caracteres": 300000
- },
- {
-  "id": "eus-ayuda-subvencion-2026-bono-social-termico-2025",
-  "h": "f9ffee090b68b386",
-  "titulo": "Bono Social Térmico",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-bono-social-termico-2025-98bd4264.txt",
-  "caracteres": 295242
- },
- {
-  "id": "eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027",
-  "h": "4598303b26ee1a41",
-  "titulo": "Comunicación previa - Digitalización",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027-176c6914.txt",
-  "caracteres": 358199
- },
- {
-  "id": "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan00-content-es",
-  "h": "ecced1a1583970ed",
-  "titulo": "HEZIBI-Centros de formación. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan-bf3202f8.txt",
-  "caracteres": 300000
- },
- {
-  "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan00-content-es",
-  "h": "6766e847b0784950",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan00-content-es-198b9319.txt",
-  "caracteres": 300000
- },
- {
-  "id": "ara-01630001",
-  "h": "b95883816fb69b0a",
-  "titulo": "Ayudas directas al transporte",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01630001-c3540eb7.txt",
-  "caracteres": 153790
- },
- {
-  "id": "ara-01484",
-  "h": "510d70f9abdc6204",
-  "titulo": "Peaje Social AP-68",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01484-c398074a.txt",
-  "caracteres": 57863
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -261,15 +126,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "594ec78e4c088425",
-  "titulo": "TV and online content Animation projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 6321
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -286,24 +142,6 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteres": 36508
- },
- {
-  "id": "ue-crea-media-2027-filmdist",
-  "h": "93d43372d8be537d",
-  "titulo": "European Film Distribution",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-filmdist-9cdefc48.txt",
-  "caracteres": 3631
- },
- {
-  "id": "ara-01362003",
-  "h": "caa26d107da9b324",
-  "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir a traves de la viticultura",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
-  "caracteres": 37451
  },
  {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
@@ -324,24 +162,6 @@
   "caracteres": 4954
  },
  {
-  "id": "ue-cs-resist-ii-product-innovation-open-call",
-  "h": "f09824129f1f3b5a",
-  "titulo": "Resist II product innovation OPEN CALL",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-cs-resist-ii-product-innovation-open-call-385d00a0.txt",
-  "caracteres": 4876
- },
- {
-  "id": "bdns-944251",
-  "h": "8d83d1062436d1b3",
-  "titulo": "Bases reguladoras de la convocatoria de subvenciones Auzotaxi",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-944251-7669a78e.txt",
-  "caracteres": 300000
- },
- {
   "id": "bdns-942548",
   "h": "c0338974134d4fef",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
@@ -349,15 +169,6 @@
   "organismoFuente": "Ayuntamiento de amorebieta-etxano",
   "archivo": "cache/fuentes/bdns-942548-835312a3.txt",
   "caracteres": 47711
- },
- {
-  "id": "bdns-944973",
-  "h": "c0fa2e5e28a9b53f",
-  "titulo": "Bases prestación vinculada alojamiento personas mayores",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-944973-647589b2.txt",
-  "caracteres": 73938
  },
  {
   "id": "bdns-944630",
@@ -405,33 +216,6 @@
   "caracteres": 300000
  },
  {
-  "id": "eus-rehabilitacion-comunidad",
-  "h": "055ab6f2151c0d90",
-  "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Bizkaia",
-  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
-  "caracteres": 299999
- },
- {
-  "id": "ara-01122002",
-  "h": "3ef37cae7b7df2ea",
-  "titulo": "Ayudas forestales",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01122002-f280766c.txt",
-  "caracteres": 17120
- },
- {
-  "id": "ara-alava-innova-digitaliza-empresas-2026",
-  "h": "0876c21458a38a9d",
-  "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
-  "caracteres": 221115
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -439,15 +223,6 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
   "caracteres": 34820
- },
- {
-  "id": "ara-ayudas-turismo-actividad-cuadrillas-2026",
-  "h": "f85534386cb529a8",
-  "titulo": "Ayudas gastos de actividad turística en cuadrillas",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-cuadrillas-2026-49eef6db.txt",
-  "caracteres": 35602
  },
  {
   "id": "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
