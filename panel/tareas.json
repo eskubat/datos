@@ -1423,8 +1423,10 @@
   "fuente": "Ayuntamiento de Bilbao",
   "quien": "Claude",
   "prioridad": 69,
-  "estado": "pendiente",
-  "seccion": "fuentes"
+  "estado": "bloqueada",
+  "seccion": "fuentes",
+  "fecha": "2026-11-29",
+  "nota": "No he podido leer ninguna página de Bilbao en la tarea programada: bilbao.eus, bilbaoeuskaraz.bilbao.eus y bilbaoekintza.eus no se abren (la lectura de páginas no tiene permiso en esta pasada y la red de la sesión no llega a bilbao.eus), y la búsqueda web no indexa su catálogo. Hoy tenemos 3 ayudas de Bilbao, todas por la BDNS. Hace falta que el responsable permita esos dominios (o la lectura de páginas en la tarea) para poder compararlas."
  },
  {
   "id": "bdns-municipios-nombre-bdns",
