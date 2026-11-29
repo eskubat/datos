@@ -1580,7 +1580,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 79,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-30",
+  "nota": "Hace falta una decisión del responsable: las convocatorias Interreg (POCTEFA, Sudoe, Espacio Atlántico, Interreg Europe) solo financian proyectos de socios de varios países, y el criterio del 15/11/2026 deja fuera las convocatorias europeas en consorcio internacional, así que no he escrito el lector. Además, en esta pasada la red de la sesión no llega a interreg.eu y la lectura de páginas quedó sin permiso. No he cambiado código ni se esperan ayudas nuevas; pregunta en «Para ti» (manual-fuente-interreg)."
  },
  {
   "id": "fuente-eurorregion-naen",
