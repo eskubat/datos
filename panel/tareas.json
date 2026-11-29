@@ -1544,9 +1544,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 76,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-29",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Primera salida (recolector de las 19:51 UTC): el catálogo https://fundacionsgae.org/actividad/ da 404 y las 3 páginas de la lista se leyeron bien, con el plazo reconocido y cerrado (viajes 27/11, discos y libros 31/07, traducción 29/05). He cambiado los catálogos de cache/sgae.json a /actividades/ayudas/, /actividades/premios/ y /actividades/culturales/?c=convocatorias; su listado principal se carga por JavaScript, así que solo se descubren las 2-3 convocatorias destacadas. Hoy no hay ninguna con plazo abierto (Julio Alejandro 2027 cerró el 11/10/2026 e Investigación en cultura el 22/10/2026): se esperan 0 ayudas hasta que abran las de 2027; no hacía falta fijar títulos ni resúmenes."
  },
  {
   "id": "fuente-fundacion-endesa",
@@ -1751,5 +1751,17 @@
   "quien": "Claude",
   "prioridad": 94,
   "estado": "pendiente"
+ },
+ {
+  "id": "sgae-listado-js",
+  "titulo": "Fundación SGAE: leer el listado completo de convocatorias, que se carga por JavaScript",
+  "detalle": "Las páginas https://fundacionsgae.org/actividades/ayudas/ y /actividades/premios/ muestran «No se encontraron actividades» y un botón «cargar más actividades»: la lista llega por JavaScript y el lector solo ve las actividades destacadas del carrusel. Buscar la petición de datos que usa la página (p. ej. admin-ajax.php o /wp-json/wp/v2/...) y leerla en recolector/sgae.js para descubrir todas las convocatorias (premios Julio Alejandro, Investigación en cultura, SGAE en Corto, Interautor, incentivos a la creación musical...). Revisar también que «excluir» no deje fuera «Incentivos a la Creación Musical: estrenos de obras» por la palabra «estreno».",
+  "fuente": "Fundación SGAE",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 95,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

@@ -1,6 +1,8 @@
 {
  "catalogos": [
-  "https://fundacionsgae.org/actividad/"
+  "https://fundacionsgae.org/actividades/ayudas/",
+  "https://fundacionsgae.org/actividades/premios/",
+  "https://fundacionsgae.org/actividades/culturales/?c=convocatorias"
  ],
  "excluir": "jornada|concierto|estreno|presentaci[oó]n|ciclo de|festival|gala|entrega de premios|fallo|ganador|resoluci[oó]n|taller|curso",
  "paginas": [
