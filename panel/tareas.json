@@ -1533,5 +1533,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-fundacion-endesa",
+  "titulo": "Fuente nueva: Fundación Endesa",
+  "detalle": "Convoca cada año ayudas de ámbito estatal para entidades sin ánimo de lucro: Emprendimiento Verde (la II convocatoria está abierta del 16/11 al 18/12/2026, 2 proyectos de 45.000 €; ya añadida a mano en cache/ayudas_extra.json como extra-fund-endesa-emprendimiento-verde-2026) y Biodiversidad para especies amenazadas (II convocatoria, 15/09-16/10/2026, 2 proyectos de 100.000 €, cerrada). Unas 2-3 convocatorias al año, hoy 1 abierta. Catálogo: páginas de https://www.fundacionendesa.org (formacion-empleo, biodiversidad) y notas de prensa en https://www.endesa.com/es/prensa/sala-de-prensa/noticias/social; sin datos abiertos ni API, solo páginas y PDF de bases. Encontrada por búsqueda web (Explorador, 29/11/2026); la página de la fundación no se pudo leer desde la tarea, los datos salen de la nota de prensa oficial.",
+  "fuente": "Fundación Endesa",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 76,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-banco-sabadell",
+  "titulo": "Fuente nueva: Fundación Banco Sabadell",
+  "detalle": "Convoca cada año la Convocatoria de Proyectos (cultura y artes, investigación y educación; entidades sin ánimo de lucro de toda España; la de 2027 estuvo abierta del 15/07 al 15/09/2026, bases https://www.fundacionbancosabadell.com/wp-content/uploads/BASES-CONVO-2027-ES.pdf), los Premios a la investigación biomédica, a las ciencias e ingeniería y a la investigación económica (salen hacia febrero y se anuncian en el BOE, p. ej. BOE-B-2026-3037 a 3040, así que el lector de fundaciones del BOE puede recogerlos) y las 15 Ayudas a la Investigación. Unas 4-5 convocatorias al año, hoy ninguna abierta. Solo páginas y PDF en https://www.fundacionbancosabadell.com, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026); antes de escribir el lector, comprobar qué premios ya llegan por fuente-boe-fundaciones.",
+  "fuente": "Fundación Banco Sabadell",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 77,
+  "estado": "pendiente"
  }
 ]

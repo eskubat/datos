@@ -389,6 +389,20 @@
    "hacer": "Leer sus páginas de convocatorias y publicar las abiertas.",
    "quien": "Claude",
    "tarea": "fuente-entidades-cultura-vasca"
+  },
+  {
+   "nombre": "Fundación Endesa: ayudas a emprendimiento verde y biodiversidad",
+   "por": "Fundación de empresa que convoca cada año ayudas de ámbito estatal para entidades sin ánimo de lucro (Emprendimiento Verde, Biodiversidad) y que hoy no recogemos.",
+   "hacer": "Leer sus páginas de convocatorias en fundacionendesa.org y publicar las abiertas con bases.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-endesa"
+  },
+  {
+   "nombre": "Fundación Banco Sabadell: convocatoria de proyectos, premios y ayudas a la investigación",
+   "por": "Fundación de empresa con varias convocatorias anuales de ámbito estatal (proyectos culturales y educativos de entidades, premios y ayudas a la investigación) que hoy no recogemos, salvo los premios que puedan llegar por el BOE.",
+   "hacer": "Leer sus convocatorias en fundacionbancosabadell.com y publicar las abiertas que no lleguen ya por el BOE.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-banco-sabadell"
   }
  ]
 }
