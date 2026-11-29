@@ -117,6 +117,15 @@
   "caracteres": 233884
  },
  {
+  "id": "extra-euskadi-adherencia-copago-2026",
+  "h": "860cd86bb89f5d6b",
+  "titulo": "Ayudas para la adherencia a los tratamientos médicos (devolución del copago farmacéutico)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/extra-euskadi-adherencia-copago-2026-25963974.txt",
+  "caracteres": 119640
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-eventos-sociales",
   "h": "4bfa7e7d62701afe",
   "titulo": "Ayudas, acogidas al régimen de mínimis, para la realización de eventos sociales",
@@ -531,6 +540,15 @@
   "caracteres": 7281
  },
  {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "83f7018890065cba",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteres": 300000
+ },
+ {
   "id": "prest-euskadi-gazteaval",
   "h": "969a269889630737",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
@@ -538,6 +556,15 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
   "caracteres": 93549
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "0487e451ae2112b2",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "caracteres": 13474
  },
  {
   "id": "bdns-940076",
@@ -1251,6 +1278,15 @@
   "caracteres": 62097
  },
  {
+  "id": "extra-imserso-termalismo-2027",
+  "h": "84c9ba5c5ab77dd2",
+  "titulo": "Programa de Termalismo del Imserso (estancias en balnearios para personas pensionistas)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/extra-imserso-termalismo-2027-bbd105bc.txt",
+  "caracteres": 17956
+ },
+ {
   "id": "bdns-945271",
   "h": "5d0bec9006d939e1",
   "titulo": "Programa propio -: ayuda adicional para la matrícula de máster oficial",
@@ -1699,6 +1735,15 @@
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/prest-estado-ico-empresas-emprendedores-89ce0097.txt",
   "caracteres": 136656
+ },
+ {
+  "id": "prest-estado-fundae-formacion-bonificada",
+  "h": "836ece2b3c1b5c92",
+  "titulo": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
+  "caracteres": 782
  },
  {
   "id": "cdti-linea-directa-innovacion",
