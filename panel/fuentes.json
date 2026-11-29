@@ -501,6 +501,20 @@
    "hacer": "Leer el listado de becas de fundacionsepi.es y publicar las convocatorias con plazo abierto.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-sepi"
+  },
+  {
+   "nombre": "Fundación Randstad: premios, becas y Plan Tú Sumas Plus",
+   "por": "Premios anuales a la inclusión laboral de personas con discapacidad, becas para estudiantes con discapacidad y el Plan Tú Sumas Plus, abiertos a toda España y que no nos llegan.",
+   "hacer": "Localizar su catálogo oficial y publicar las convocatorias cuando abran.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-randstad"
+  },
+  {
+   "nombre": "Fundación EDP: EDP Energía Solidaria",
+   "por": "Convocatoria anual de ayudas a proyectos de entidades sociales (energía, inclusión, clima, educación) en España; próxima edición prevista en 2027.",
+   "hacer": "Comprobar en 2027 cuándo abre y publicarla.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-edp"
   }
  ]
 }

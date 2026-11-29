@@ -1775,5 +1775,25 @@
   "quien": "Claude",
   "prioridad": 84,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-randstad",
+  "titulo": "Fuente nueva: Fundación Randstad",
+  "detalle": "La Fundación Randstad convoca cada año, para toda España (también Euskadi), los Premios Fundación Randstad a la inclusión laboral de personas con discapacidad (XXI edición abierta en enero de 2026, bases: https://dghqs88jwcgws.cloudfront.net/wp-content/uploads/2026/01/bases_21_edicion_premios_fundacion_randstad_2025_.pdf), becas para estudiantes con discapacidad y el «Plan Tú Sumas Plus» (bases 2026: https://dghqs88jwcgws.cloudfront.net/wp-content/uploads/2026/05/bases_plan_tu_sumas_plus_def2026.pdf). Calculo 2-4 convocatorias al año; hoy no he visto ninguna con plazo abierto (solo he podido ver resultados de búsqueda, no leer su web). No están en los datos ni en la BDNS. Solo páginas y PDF (alojados en el CDN de su web), sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Localizar el catálogo oficial en la web de la fundación, comprobar que los PDF son suyos y publicar en cache/ayudas_extra.json las que abran.",
+  "fuente": "Fundación Randstad",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 97,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-edp",
+  "titulo": "Fuente nueva: Fundación EDP (EDP Energía Solidaria)",
+  "detalle": "La Fundación EDP convoca cada año «EDP Energía Solidaria», ayudas a proyectos de entidades sin ánimo de lucro (energía, inclusión, eficiencia en el medio rural, clima y educación) en España, sin restricción territorial que excluya Euskadi (décima edición en 2025). Según la página de EDP (https://edp.com/en/europe/spain/social-impact/yes-program-spain/our-initiatives/edp-solidarity-energy) la próxima edición en España está prevista para 2027, sin fechas publicadas; catálogo oficial: https://www.fundacionedp.es/es/transicion-sostenible/edp-energia-solidaria/ (no leído). Una convocatoria al año; solo páginas, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Comprobar en 2027 cuándo abre y publicarla en cache/ayudas_extra.json.",
+  "fuente": "Fundación EDP",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 98,
+  "estado": "pendiente"
  }
 ]
