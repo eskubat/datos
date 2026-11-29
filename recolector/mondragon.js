@@ -20,6 +20,22 @@ function hoyMadrid() {
 }
 
 const limpiaUrl = (u) => u.replace(/[#?].*$/, '').replace(/\/$/, '');
+// Plazo con fecha en cifras («Plazo límite entrega documentación … 25.09.2026», tabla de las ayudas de FP de MGEP), que
+// plazo() de ehu.js no reconoce porque solo lee fechas con el mes en letra. Se toma la fecha más tardía del tramo.
+export function plazoNumerico(t) {
+  let fin = null;
+  for (const m of String(t || '').matchAll(/plazo\s+l[ií]mite|fecha\s+l[ií]mite/gi)) {
+    const v = t.slice(m.index, m.index + 600);
+    for (const f of v.matchAll(/\b(\d{1,2})[./-](\d{1,2})[./-](20\d{2})\b/g)) {
+      const d = +f[1]; const mes = +f[2];
+      if (d < 1 || d > 31 || mes < 1 || mes > 12) continue;
+      const iso = `${f[3]}-${String(mes).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+      if (!fin || iso > fin) fin = iso;
+    }
+  }
+  return fin;
+}
+
 const idDe = (u) => 'mondragon-' + limpiaUrl(u).split('/').pop().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 
 // Enlaces del catálogo a páginas de becas o ayudas de mondragon.edu (solo en castellano, sin PDF)
@@ -51,6 +67,18 @@ export async function recoger(log = console.log) {
   const excluir = cfg.excluir ? new RegExp(cfg.excluir, 'i') : null;
   const lista = (cfg.paginas || []).filter((x) => x && x.id && x.titulo && /^https?:\/\//.test(x.url || ''));
   const conocidas = new Set(lista.map((x) => limpiaUrl(x.url)));
+  const ids = new Set(lista.map((x) => x.id));
+  // Ids únicos: varias páginas acaban igual (…/ingenieria-tecnologia/ayudas-becas, …/innovacion-educacion/ayudas-becas)
+  const idUnico = (u) => {
+    let id = idDe(u);
+    if (ids.has(id)) {
+      const seg = limpiaUrl(u).split('/').slice(-2, -1)[0] || '';
+      id = (id + '-' + seg.toLowerCase().replace(/[^a-z0-9]+/g, '-')).replace(/-+$/, '').slice(0, 80);
+    }
+    for (let n = 2; ids.has(id); n++) id = `${id.replace(/-\d+$/, '')}-${n}`;
+    ids.add(id);
+    return id;
+  };
   // 1) Catálogo: páginas de becas que enlaza y aún no están en la lista
   let descubiertas = 0;
   for (const c of cfg.catalogos || []) {
@@ -59,7 +87,7 @@ export async function recoger(log = console.log) {
       for (const e of enlacesBecas(html, c, excluir)) {
         if (descubiertas >= MAX_DESCUBIERTAS || conocidas.has(e.url)) continue;
         conocidas.add(e.url); descubiertas++;
-        lista.push({ id: idDe(e.url), titulo: '', enlace: e.titulo, url: e.url, para: ['particular'], descubierta: true });
+        lista.push({ id: idUnico(e.url), titulo: '', enlace: e.titulo, url: e.url, para: ['particular'], descubierta: true });
       }
     } catch (e) { log(`Mondragon: no se pudo leer el catálogo ${c} (${e.message}); solo se leen las páginas de la lista`); }
   }
@@ -74,7 +102,9 @@ export async function recoger(log = console.log) {
     if (!titulo) { log(`Mondragon: ${x.url} sin título; no se publica`); return; }
     if (excluir && x.descubierta && excluir.test(titulo)) { log(`Mondragon: ${x.id} («${titulo}») es una convocatoria externa; no se publica`); return; }
     if (/plazo (de solicitud )?(cerrado|finalizado)|convocatoria cerrada/i.test(pagina)) { log(`Mondragon: ${x.id} cerrada según la página`); return; }
-    const { inicio, fin } = plazo(pagina, hoy);
+    const p = plazo(pagina, hoy);
+    const inicio = p.inicio;
+    const fin = p.fin || plazoNumerico(pagina);
     if (!fin) { log(`Mondragon: ${x.id} («${titulo}») sin plazo de solicitud reconocible; no se publica`); return; }
     if (fin < hoy) { log(`Mondragon: ${x.id} cerrada (plazo hasta ${fin}); no se publica`); return; }
     if (inicio && inicio > hoy) log(`Mondragon: ${x.id} próxima (abre el ${inicio})`);

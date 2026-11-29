@@ -1460,9 +1460,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 73,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-29",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "La primera salida leyó 6 páginas y 0 con plazo: el catálogo de etorkizuna solo enlazaba tres páginas de investigación (con el mismo id) y un Bekabide duplicado que no cargaba, y en mondragon.edu las becas propias (matrícula de honor, accesibilidad social, colaboración, personal investigador) son texto sin página ni plazo; BCC remite a bculinary.com y las de transición y emprendimiento solo tienen PDF. He cambiado el catálogo a la página de becas de www.mondragon.edu, excluido investigación y etorkizuna, hecho únicos los ids y añadido la lectura de fechas en cifras («Plazo límite … 25.09.2026» de las ayudas de FP de MGEP). Hoy no se espera ninguna ayuda nueva (el plazo de FP 2026 cerró el 25/09); la próxima saldrá cuando se publique la tabla 2027-2028."
  },
  {
   "id": "fuente-boe-fundaciones",
@@ -1673,5 +1673,17 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/03/2027."
+ },
+ {
+  "id": "mondragon-2027-comprobar",
+  "titulo": "Comprobar en septiembre de 2027 que el lector de Mondragon publica las ayudas de FP de MGEP y las becas de transición y emprendimiento",
+  "detalle": "recolector/mondragon.js ahora lee el «Plazo límite entrega documentación» en cifras de https://www.mondragon.edu/es/informacion/becas-ayudas/becas-formacion-profesional. Cuando se publique la tabla del curso 2027-2028 (agosto-septiembre), mirar en la salida del recolector que la ayuda sale con su fecha. Revisar también si las becas de transición y emprendimiento juvenil (hoy solo PDF en mondragon.edu/documents/20182/501738/…) tienen convocatoria 2027 con plazo abierto y, si es así, añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md.",
+  "fuente": "Mondragon Unibertsitatea",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 88,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras. No hacer antes de agosto de 2027."
  }
 ]
