@@ -1,0 +1,10 @@
+{
+ "catalogos": [
+  "https://etorkizuna.mondragon.edu/es/informacion/precios-becas-ayudas/becas-ayudas"
+ ],
+ "excluir": "gobierno vasco|eusko jaurlaritza|ministerio|ministerio de educaci|beca general|becas del estado|erasmus|financiaci[oó]n bancaria|pr[eé]stamo|precios? p[uú]blicos|preguntas frecuentes",
+ "paginas": [
+  {"id": "mondragon-bekabide", "titulo": "BEKABIDE: pago de la matrícula de Mondragon Unibertsitatea ajustado a la situación económica", "url": "https://www.mondragon.edu/es/informacion/precios-becas-ayudas/bekabide", "dirigido": "Estudiantes de Mondragon Unibertsitatea", "para": ["particular"]},
+  {"id": "mondragon-becas-fp", "titulo": "Becas y ayudas de Mondragon Unibertsitatea para alumnado de ciclos de grado superior", "url": "https://www.mondragon.edu/es/informacion/becas-ayudas/becas-formacion-profesional", "dirigido": "Alumnado de ciclos formativos de grado superior de Mondragon Unibertsitatea", "para": ["particular"]}
+ ]
+}

@@ -1334,7 +1334,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 64,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "La sesión no pudo leer mondragon.edu (ni WebFetch ni la red), así que no sé cuántas becas están abiertas ahora. Lector nuevo recolector/mondragon.js: lee las páginas de cache/mondragon.json (BEKABIDE y ciclos de grado superior) y las páginas de becas que enlaza el catálogo oficial (máx. 15, sin las del Gobierno Vasco o el Ministerio), y publica solo las que tienen plazo abierto, con la universidad como organismo privado. La primera prueba real será el recolector de las 05:41; hoy (fin de noviembre) se esperan 0–2 ayudas, porque la mayoría se convocan en primavera y verano."
  },
  {
   "id": "vinculo-alternativo-comprobacion",
@@ -1429,5 +1431,17 @@
   "quien": "Claude",
   "prioridad": 71,
   "estado": "pendiente"
+ },
+ {
+  "id": "mondragon-revisar-salida",
+  "titulo": "Revisar la primera salida del lector de Mondragon Unibertsitatea y completar cache/mondragon.json",
+  "detalle": "Tras el primer recolector con recolector/mondragon.js, mirar en su salida qué páginas descubre el catálogo (etorkizuna.mondragon.edu), quitar con «excluir» las que no sean becas propias y fijar en cache/mondragon.json id, título, resumen y PDF de bases de las que sí lo son (matrícula de honor, accesibilidad social, colaboración, personal investigador, Basque Culinary Center, transición y emprendimiento juvenil). Si el catálogo no enlaza páginas de mondragon.edu/es, añadirlas a mano.",
+  "fuente": "Mondragon Unibertsitatea",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 72,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

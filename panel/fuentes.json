@@ -188,6 +188,20 @@
    ]
   },
   {
+   "clave": "mondragon",
+   "que": "Becas y ayudas propias de Mondragon Unibertsitatea para su alumnado (BEKABIDE, ciclos de grado superior y las que enlace su catálogo: matrícula de honor, accesibilidad social, colaboración, formación de investigadores, transición y emprendimiento juvenil…). Universidad privada (cooperativa): sus becas se marcan como privadas. Las becas del Gobierno Vasco o del Ministerio quedan fuera.",
+   "como": "Lista de páginas en cache/mondragon.json más las páginas de becas de mondragon.edu que enlaza el catálogo (máx. 15); el recolector lee cada una y publica solo las que tienen el plazo de solicitud abierto.",
+   "pendiente": "Primera prueba real en el recolector de las 05:41 (la sesión no llegó a mondragon.edu). Revisar en su salida qué páginas descubre el catálogo y fijar en cache/mondragon.json título y resumen de las que sean becas propias.",
+   "quien": "Claude (código)",
+   "grupo": "Mondragon Unibertsitatea",
+   "filas": [
+    {
+     "nombre": "Páginas de becas propias de Mondragon Unibertsitatea",
+     "fuente": []
+    }
+   ]
+  },
+  {
    "clave": "vitoria",
    "que": "Ayudas, subvenciones, becas y premios del Ayuntamiento de Vitoria-Gasteiz con el paso de solicitud abierto en su sede electrónica, que no lleguen ya por la BDNS o el BOTHA.",
    "como": "Buscador de trámites de la sede (HTML, hasta 6 páginas de 60); se queda con los pasos de solicitud «Abierto desde … Hasta …» y baja la ficha de cada uno.",
@@ -312,13 +326,6 @@
    "hacer": "Revisar becas.fundaciononce.es junto con las demás fundaciones y dar de alta las convocatorias abiertas con bases publicadas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-once"
-  },
-  {
-   "nombre": "Mondragon Unibertsitatea: becas y ayudas propias",
-   "por": "Unas 8 becas y ayudas propias para su alumnado (matrícula de honor, accesibilidad social, colaboración, BEKABIDE, FP superior, transición y emprendimiento juvenil…), con bases en sus páginas y PDF.",
-   "hacer": "Leer sus páginas de becas como las de la UPV/EHU y Deusto y publicar las que tienen el plazo abierto.",
-   "quien": "Claude",
-   "tarea": "fuente-mondragon"
   },
   {
    "nombre": "Fundación Mutua Madrileña: ayudas y premios",
