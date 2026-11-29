@@ -1462,7 +1462,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 63,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Lector nuevo recolector/boefundaciones.js: lee el sumario diario del BOE (datos abiertos, JSON) de los últimos 60 días con caché en cache/boe_fundaciones/, se queda con los anuncios V-B y V-C de fundaciones sobre becas, premios o ayudas y publica solo los que tienen plazo de solicitud abierto (sin repetir los que ya llegan por otra vía). Probado con un sumario simulado porque la red de la sesión no llega a boe.es: la primera prueba real será el recolector de las 05:41. Espero pocas a la vez (de 0 a 5 abiertas; varias decenas de anuncios al año)."
  },
  {
   "id": "fuente-centros-arte",
@@ -1483,5 +1485,17 @@
   "quien": "Claude",
   "prioridad": 66,
   "estado": "pendiente"
+ },
+ {
+  "id": "boe-fundaciones-revisar-salida",
+  "titulo": "Revisar la primera salida del lector de fundaciones en el BOE",
+  "detalle": "Tras el recolector de las 05:41, mirar en su salida la línea «BOE fundaciones: …»: cuántos sumarios leyó, cuántos anuncios de fundaciones encontró y cuáles quedaron «sin plazo reconocible». Si el sumario del BOE tiene otra estructura (los códigos de sección 5B/5C, departamento, epigrafe, item), ajustar anuncios(); si hay anuncios con plazo en días desde la publicación («en el plazo de un mes desde…»), calcular el fin a partir de la fecha del BOE. Comprobar también que las becas salen marcadas como privadas (organismos.js solo marca las fundaciones que conoce).",
+  "fuente": "Fundaciones privadas (BOE sección V)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 73,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

@@ -91,6 +91,13 @@
       "ok": true,
       "registros": 30,
       "erroresFicha": 0
+    },
+    "boefundaciones": {
+      "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
+      "ok": true,
+      "registros": 0,
+      "segundos": 0,
+      "erroresFicha": 0
     }
   },
   "enlaces": {

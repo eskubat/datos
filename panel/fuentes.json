@@ -268,6 +268,20 @@
      "fuente": []
     }
    ]
+  },
+  {
+   "clave": "boefundaciones",
+   "que": "Becas, premios y ayudas de fundaciones privadas de ámbito estatal (Ramón Areces, Amancio Ortega, Universia…) que anuncian su convocatoria en la sección V del BOE y no llegan por la BDNS.",
+   "como": "Sumario diario de los datos abiertos del BOE (JSON) de los últimos 60 días, con caché en cache/boe_fundaciones/; se queda con los anuncios V-B y V-C de fundaciones que hablan de becas, premios, ayudas o convocatorias, lee cada anuncio y publica solo los que tienen el plazo de solicitud abierto.",
+   "pendiente": "Primera prueba real en el recolector de las 05:41 (la red de la tarea no llega a boe.es). Revisar en su salida cuántos anuncios encuentra y cuántos quedan «sin plazo reconocible».",
+   "quien": "Claude (código)",
+   "grupo": "Fundaciones y obras sociales",
+   "filas": [
+    {
+     "nombre": "BOE · sumario diario (datos abiertos), sección V",
+     "fuente": []
+    }
+   ]
   }
  ],
  "potenciales": [
@@ -340,13 +354,6 @@
    "hacer": "Leer los trámites de sede.camara.es (Bilbao, Gipuzkoa, Álava) y publicar las abiertas.",
    "quien": "Claude",
    "tarea": "fuente-camaras-comercio"
-  },
-  {
-   "nombre": "Fundaciones privadas que anuncian sus becas en el BOE (sección V-B)",
-   "por": "Becas y premios de fundaciones estatales (Ramón Areces, Amancio Ortega, Universia…) que se anuncian en el BOE y no llegan por la BDNS.",
-   "hacer": "Leer el sumario diario del BOE (datos abiertos) y quedarse con los anuncios V-B de convocatorias de fundaciones.",
-   "quien": "Claude",
-   "tarea": "fuente-boe-fundaciones"
   },
   {
    "nombre": "Centros de arte vascos: Tabakalera, Azkuna Zentroa, BilbaoArte y Artium",

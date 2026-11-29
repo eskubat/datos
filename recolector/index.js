@@ -11,6 +11,7 @@ import * as cdti from './cdti.js';
 import * as ehu from './ehu.js';
 import * as mondragon from './mondragon.js';
 import * as vitoria from './vitoria.js';
+import * as boefundaciones from './boefundaciones.js';
 import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
@@ -36,6 +37,7 @@ const FUENTES = [
   { clave: 'ehu', nombre: 'UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)', mod: ehu },
   { clave: 'mondragon', nombre: 'Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)', mod: mondragon },
   { clave: 'vitoria', nombre: 'Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)', mod: vitoria },
+  { clave: 'boefundaciones', nombre: 'Fundaciones privadas en el BOE (sección V, solo con plazo abierto)', mod: boefundaciones },
 ];
 
 // Completa con la ficha de euskadi.eus las ayudas que enlazan a ella (las fichas sí son accesibles)
@@ -442,6 +444,10 @@ async function main() {
     const nuevasVg = (resultados.vitoria || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.6));
     ayudas.push(...nuevasVg);
     log(`Vitoria-Gasteiz (sede): ${nuevasVg.length} nuevas de ${(resultados.vitoria || []).length}`);
+    // Fundaciones privadas en el BOE (tarea fuente-boe-fundaciones): mismos criterios, para no repetir una beca que ya llegue por la BDNS o por cache/ayudas_extra.json
+    const nuevasBoeF = (resultados.boefundaciones || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => parecido(claves(p.titulo), x.k) >= 0.8));
+    ayudas.push(...nuevasBoeF);
+    log(`BOE fundaciones: ${nuevasBoeF.length} nuevas de ${(resultados.boefundaciones || []).length}`);
   }
   // Ayudas añadidas por la tarea a partir de noticias, y marca de posibles noticias (se cotejan antes de publicar)
   try { ayudas.push(...extras(log)); } catch (e) { log(`Extras: ${e.message}`); }
