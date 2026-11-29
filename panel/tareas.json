@@ -1556,7 +1556,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 77,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "No se ha podido leer fundacionendesa.org desde la tarea: la red de la sesión no llega (403 del proxy) y WebFetch no obtiene permiso en las pasadas sin nadie delante, así que no se puede ver cómo están hechas las páginas para escribir un lector fiable. La única convocatoria abierta (Emprendimiento Verde, hasta el 18/12/2026) ya está en cache/ayudas_extra.json; la siguiente (Biodiversidad) suele abrir en septiembre. Se puede desbloquear lanzándola con «Ejecutar ahora» con alguien delante que apruebe la lectura de fundacionendesa.org."
  },
  {
   "id": "fuente-fundacion-banco-sabadell",
