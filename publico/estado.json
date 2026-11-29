@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generado": "2026-11-29T12:06:52.951Z",
-  "total": 676,
+  "generado": "2026-11-29T13:11:17.775Z",
+  "total": 673,
   "porAmbito": {
     "municipio": 254,
     "euskadi": 88,
-    "territorio": 93,
+    "territorio": 92,
     "estado": 205,
-    "ue": 36
+    "ue": 34
   },
   "porEstado": {
-    "abierta": 531,
-    "proxima": 68,
+    "abierta": 529,
+    "proxima": 67,
     "sinfecha": 77
   },
   "previstas": 620,
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 36,
+      "segundos": 34,
       "erroresFicha": 0
     },
     "gipuzkoa": {
@@ -41,21 +41,21 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1333,
-      "segundos": 214,
+      "segundos": 238,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 8,
+      "segundos": 6,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 31,
-      "segundos": 31,
+      "segundos": 32,
       "erroresFicha": 0
     },
     "cdti": {
@@ -76,7 +76,7 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 8,
+      "segundos": 51,
       "erroresFicha": 0
     },
     "vitoria": {
@@ -97,7 +97,7 @@
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 8,
+      "segundos": 9,
       "erroresFicha": 0
     },
     "mapfre": {
@@ -110,12 +110,12 @@
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 31,
+      "registros": 29,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1231,
+    "comprobados": 1228,
     "rotos": 4,
     "sustituidos": 0,
     "quitados": 4
