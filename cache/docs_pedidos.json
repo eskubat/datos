@@ -1046,6 +1046,19 @@
   "botha": [],
   "urls": [
    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/941207"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-11-29",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/941207",
+    "motivo": "BDNS: Unexpected end of JSON input"
+   },
+   {
+    "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/BOB-2026a219.pdf",
+    "motivo": "no es PDF (text/html, 49378 bytes)"
+   }
   ]
  },
  "vg-solicitud-de-la-ayuda-cheque-autonomo-3135982": {
@@ -1056,28 +1069,44 @@
   "urls": [
    "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/subvenciones-a-las-comparsas-participantes-en-las-fiestas-de-carnaval",
    "https://www.araba.eus/botha/Boletines/2025/117/2025_117_02920_C.pdf"
-  ]
+  ],
+  "estado": "ok",
+  "url": "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/subvenciones-a-las-comparsas-participantes-en-las-fiestas-de-carnaval",
+  "fecha": "2026-11-29",
+  "probadas": []
  },
  "ue-horizon-eic-2026-prize-wip": {
   "titulo": "Rules of Contest, European Prize for Women Innovators 2027",
   "botha": [],
   "urls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026/roc_horizon-eic-2026-prize-wip_horizon-eit-2026-prize-wip_en.pdf"
-  ]
+  ],
+  "estado": "ok",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026/roc_horizon-eic-2026-prize-wip_horizon-eit-2026-prize-wip_en.pdf",
+  "fecha": "2026-11-29",
+  "probadas": []
  },
  "ue-crea-media-2027-tvonline-1": {
   "titulo": "Call document CREA-MEDIA-2027-TVONLINE",
   "botha": [],
   "urls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-tvonline_en.pdf"
-  ]
+  ],
+  "estado": "ok",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-tvonline_en.pdf",
+  "fecha": "2026-11-29",
+  "probadas": []
  },
  "ue-crea-media-2027-filmdist": {
   "titulo": "Call document CREA-MEDIA-2027-FILMDIST",
   "botha": [],
   "urls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-filmdist_en.pdf"
-  ]
+  ],
+  "estado": "ok",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-filmdist_en.pdf",
+  "fecha": "2026-11-29",
+  "probadas": []
  },
  "ara-alava-innova-digitaliza-empresas-2026": {
   "titulo": "Álava Innova – Descarboniza 2026 (Acuerdo 751/2025)",
@@ -1087,6 +1116,23 @@
   "urls": [
    "https://www.araba.eus/botha/Boletines/2025/145/2025_145_03623_C.pdf",
    "https://egoitza.araba.eus/documents/d/egoitza/ficha-ai-descarboniza-2026-pdf"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-11-29",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.araba.eus/botha/Boletines/2025/145/2025_145_03623_C.pdf",
+    "motivo": "red: fetch failed"
+   },
+   {
+    "url": "https://egoitza.araba.eus/documents/d/egoitza/ficha-ai-descarboniza-2026-pdf",
+    "motivo": "Invalid code point 1924117"
+   },
+   {
+    "url": "https://www.araba.eus/botha/Boletines/2025/145/2025_145_03623_c.pdf",
+    "motivo": "red: fetch failed"
+   }
   ]
  },
  "ara-01362003": {
@@ -1097,6 +1143,19 @@
   "urls": [
    "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362003",
    "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362004"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-11-29",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362003",
+    "motivo": "es de otra convocatoria"
+   },
+   {
+    "url": "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362004",
+    "motivo": "es de otra convocatoria"
+   }
   ]
  },
  "eus-rehabilitacion-comunidad": {
@@ -1104,13 +1163,21 @@
   "botha": [],
   "urls": [
    "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2022/06/2202988a.pdf"
-  ]
+  ],
+  "estado": "ok",
+  "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2022/06/2202988a.pdf",
+  "fecha": "2026-11-29",
+  "probadas": []
  },
  "ue-cs-resist-ii-product-innovation-open-call": {
   "titulo": "Resist II open call – Guide for applicants",
   "botha": [],
   "urls": [
    "https://0273250431.wiin.io/en/applications/resist-ii-process-innovation-open-call-1st-cut-off"
-  ]
+  ],
+  "estado": "ok",
+  "url": "https://0273250431.wiin.io/en/applications/resist-ii-process-innovation-open-call-1st-cut-off",
+  "fecha": "2026-11-29",
+  "probadas": []
  }
 }

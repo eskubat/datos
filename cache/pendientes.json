@@ -27,15 +27,6 @@
   "caracteres": 12241
  },
  {
-  "id": "ue-horizon-eic-2026-prize-wip",
-  "h": "ed2bdc6e55313d53",
-  "titulo": "The European Prize for Women Innovators",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-horizon-eic-2026-prize-wip-fe1aec45.txt",
-  "caracteres": 12244
- },
- {
   "id": "ue-horizon-eic-2026-prize-wip-risinginnovators",
   "h": "40b562d93f954fa5",
   "titulo": "Rising Innovators category",
@@ -90,15 +81,6 @@
   "caracteres": 1778
  },
  {
-  "id": "bdns-931930",
-  "h": "06cac8af8297d593",
-  "titulo": "Subvención gallarta pelotazale",
-  "organismoSugerido": "ayto-abanto-zierbena",
-  "organismoFuente": "Ayuntamiento de abanto y ciérvana-abanto zierbena",
-  "archivo": "cache/fuentes/bdns-931930-194aa357.txt",
-  "caracteres": 5374
- },
- {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -106,15 +88,6 @@
   "organismoFuente": "Departamento de alimentación, desarrollo rural, agricultura y pesca",
   "archivo": "cache/fuentes/bdns-897355-04ebc981.txt",
   "caracteres": 300000
- },
- {
-  "id": "extra-euskadi-antiaranceles-2026",
-  "h": "0afc9a85950ad19e",
-  "titulo": "Préstamos avalados por los aranceles de EE. UU. y el conflicto de Oriente Medio",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/extra-euskadi-antiaranceles-2026-5d0dd244.txt",
-  "caracteres": 63702
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -135,6 +108,15 @@
   "caracteres": 6324
  },
  {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "e61d14a439aa9363",
+  "titulo": "TV and online content Animation projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteres": 78117
+ },
+ {
   "id": "ara-01362004",
   "h": "a2f6dd95e1dcce18",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -142,6 +124,15 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteres": 36508
+ },
+ {
+  "id": "ue-crea-media-2027-filmdist",
+  "h": "62d15429accf069b",
+  "titulo": "European Film Distribution",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-filmdist-9cdefc48.txt",
+  "caracteres": 75471
  },
  {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
@@ -160,6 +151,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteres": 4954
+ },
+ {
+  "id": "ue-cs-resist-ii-product-innovation-open-call",
+  "h": "57163d74aa914a7a",
+  "titulo": "Resist II product innovation OPEN CALL",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-cs-resist-ii-product-innovation-open-call-385d00a0.txt",
+  "caracteres": 5578
  },
  {
   "id": "bdns-942548",
@@ -214,6 +214,15 @@
   "organismoFuente": "Lanbide - Servicio Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
   "caracteres": 300000
+ },
+ {
+  "id": "eus-rehabilitacion-comunidad",
+  "h": "ca42d6c987b4843d",
+  "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Delegación Territorial de Vivienda - Bizkaia",
+  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
+  "caracteres": 299999
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -1557,15 +1566,6 @@
   "caracteres": 782
  },
  {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "b2f45e2b0aff4a97",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
-  "caracteres": 64458
- },
- {
   "id": "cdti-proyectos-id",
   "h": "783cf89c930e0aef",
   "titulo": "Proyectos de I+D del CDTI",
@@ -1573,6 +1573,15 @@
   "organismoFuente": "CDTI",
   "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
   "caracteres": 121048
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "b2f45e2b0aff4a97",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "CDTI",
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "caracteres": 64458
  },
  {
   "id": "cdti-infraestructuras-ensayo",
