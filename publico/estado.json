@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-11-29T10:17:31.379Z",
-  "total": 674,
+  "generado": "2026-11-29T10:39:10.414Z",
+  "total": 673,
   "porAmbito": {
     "municipio": 254,
     "euskadi": 88,
-    "territorio": 93,
-    "estado": 203,
-    "ue": 36
+    "territorio": 92,
+    "estado": 204,
+    "ue": 35
   },
   "porEstado": {
-    "abierta": 529,
+    "abierta": 528,
     "proxima": 68,
     "sinfecha": 77
   },
@@ -20,14 +20,14 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 30,
+      "segundos": 32,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 23,
+      "segundos": 18,
       "erroresFicha": 0
     },
     "araba": {
@@ -41,21 +41,21 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1333,
-      "segundos": 204,
+      "segundos": 199,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 6,
+      "segundos": 5,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 31,
-      "segundos": 38,
+      "segundos": 29,
       "erroresFicha": 0
     },
     "cdti": {
@@ -76,7 +76,7 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 9,
+      "segundos": 51,
       "erroresFicha": 0
     },
     "vitoria": {
@@ -97,20 +97,20 @@
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 9,
+      "segundos": 8,
       "erroresFicha": 0
     },
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 31,
+      "registros": 30,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1229,
+    "comprobados": 1228,
     "rotos": 3,
     "sustituidos": 0,
-    "quitados": 4
+    "quitados": 3
   }
 }
