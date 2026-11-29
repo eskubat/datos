@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-11-29T08:07:38.147Z",
-  "total": 673,
+  "generado": "2026-11-29T09:06:53.692Z",
+  "total": 672,
   "porAmbito": {
     "municipio": 254,
     "euskadi": 88,
-    "territorio": 93,
+    "territorio": 92,
     "estado": 203,
     "ue": 35
   },
   "porEstado": {
-    "abierta": 529,
+    "abierta": 528,
     "proxima": 67,
     "sinfecha": 77
   },
@@ -20,14 +20,14 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 53,
+      "segundos": 34,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 23,
+      "segundos": 22,
       "erroresFicha": 0
     },
     "araba": {
@@ -41,7 +41,7 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1333,
-      "segundos": 234,
+      "segundos": 216,
       "erroresFicha": 0
     },
     "boletines": {
@@ -55,7 +55,7 @@
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 31,
-      "segundos": 29,
+      "segundos": 31,
       "erroresFicha": 0
     },
     "cdti": {
@@ -69,28 +69,28 @@
       "nombre": "UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 8,
+      "segundos": 7,
       "erroresFicha": 0
     },
     "vitoria": {
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 26,
+      "segundos": 22,
       "erroresFicha": 0
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 7,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "europa": {
@@ -101,9 +101,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 1228,
-    "rotos": 6,
+    "comprobados": 1227,
+    "rotos": 3,
     "sustituidos": 0,
-    "quitados": 7
+    "quitados": 3
   }
 }
