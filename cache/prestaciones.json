@@ -416,5 +416,70 @@
    "empresa",
    "particular"
   ]
+ },
+ {
+  "id": "prest-euskadi-reintegro-gastos-sanitarios",
+  "titulo": "Reintegro de gastos sanitarios de Osakidetza (asistencia urgente en centros privados, transporte sanitario y farmacia)",
+  "url": "https://www.euskadi.eus/informacion/inspeccion-medica/web01-a2inform/es/",
+  "fuente": "euskadi.eus",
+  "organismo": "Gobierno Vasco",
+  "ministerio": "Departamento de Salud · Osakidetza",
+  "ambito": {
+   "nivel": "euskadi"
+  },
+  "resumen": "La Inspección Médica del Departamento de Salud devuelve, en los casos que prevé la normativa, los gastos de asistencia sanitaria ya recibida fuera del sistema público (centros privados), de transporte sanitario y de farmacia. Se pide en cualquier momento, después de recibir la asistencia, por internet o con el impreso oficial, sin convocatoria con plazo.",
+  "dirigido": "Personas con derecho a la asistencia sanitaria de Osakidetza",
+  "para": [
+   "particular"
+  ]
+ },
+ {
+  "id": "prest-euskadi-ortoprotesica",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "url": "https://www.euskadi.eus/informacion/inspeccion-medica/web01-a2inform/es/",
+  "fuente": "euskadi.eus",
+  "organismo": "Gobierno Vasco",
+  "ministerio": "Departamento de Salud · Osakidetza",
+  "ambito": {
+   "nivel": "euskadi"
+  },
+  "resumen": "Financiación o ayuda económica para sillas de ruedas, prótesis externas, ortesis y otros productos ortoprotésicos del catálogo (Decreto 9/1997 y Orden SCB/45/2019), sin convocatoria con plazo. El producto debe recetarlo un médico especialista de Osakidetza y adquirirse en un establecimiento con convenio; se pide a la Inspección Médica por internet o con el impreso oficial.",
+  "dirigido": "Personas con derecho a la asistencia sanitaria de Osakidetza con prescripción de un especialista",
+  "para": [
+   "particular"
+  ]
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera de Euskadi (transporte, alojamiento y manutención)",
+  "url": "https://www.euskadi.eus/contenidos/informacion/dac_inspeccion_medica/es_def/adjuntos/Directriz-1-2026.pdf",
+  "fuente": "euskadi.eus",
+  "organismo": "Gobierno Vasco",
+  "ministerio": "Departamento de Salud · Osakidetza",
+  "ambito": {
+   "nivel": "euskadi"
+  },
+  "resumen": "Cuando Osakidetza autoriza la atención de un paciente en un centro fuera de Euskadi, el Departamento de Salud ayuda a pagar el transporte, el alojamiento y la manutención del paciente y, en los casos previstos, de su acompañante, según la Directriz General 1/2026 de la Inspección Médica. Requiere la autorización previa de la derivación y se pide sin convocatoria con plazo.",
+  "dirigido": "Pacientes de Osakidetza derivados con autorización a centros sanitarios de fuera de Euskadi, y sus acompañantes en los casos previstos",
+  "para": [
+   "particular"
+  ]
+ },
+ {
+  "id": "prest-estado-fundae-formacion-bonificada",
+  "titulo": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
+  "url": "https://fundae.es/atencionusuario/faq",
+  "fuente": "fundae.es",
+  "organismo": "Gobierno de España",
+  "ministerio": "Ministerio de Trabajo y Economía Social · Fundación Estatal para la Formación en el Empleo (Fundae)",
+  "ambito": {
+   "nivel": "estado"
+  },
+  "resumen": "Las empresas con centros de trabajo en España que cotizan por formación profesional tienen cada año un crédito para formar gratis a su plantilla, que se descuentan de las cotizaciones a la Seguridad Social una vez hecha la formación. El crédito es un porcentaje de lo cotizado el año anterior (100 % hasta 9 personas, 75 % de 10 a 49, 60 % de 50 a 249 y 50 % desde 250), con un mínimo de 420 €. Se gestiona en la aplicación de Fundae, comunicando el inicio y el fin de cada curso, y la bonificación debe aplicarse antes del cierre del ejercicio.",
+  "dirigido": "Empresas y autónomos con personas trabajadoras asalariadas, al corriente con Hacienda y la Seguridad Social",
+  "para": [
+   "empresa",
+   "autonomo"
+  ]
  }
 ]

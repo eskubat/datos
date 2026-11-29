@@ -1120,8 +1120,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 7,
-  "estado": "pendiente",
-  "nota": "Revisado (29/11): PAC: la Solicitud Única 2026 cerró el 30/04/2026 (https://www.euskadi.eus/noticia/2026/el-gobierno-vasco-abre-plazo-solicitud-ayudas-pac-2026/web01-a2nekaza/es/); la de 2027 abrirá hacia el 1 de febrero y conviene añadirla entonces. Cámaras de comercio: publican convocatorias propias para pymes en https://sede.camara.es/sede/bilbao (p. ej. diagnósticos de innovación comercial MOB 2026, cerrada el 16/11/2026) que no tenemos: propuestas como fuente nueva (tarea fuente-camaras-comercio). Queda: Fundae (no pude leer fundae.es) y sindicatos agrarios."
+  "estado": "hecha",
+  "nota": "PAC 2026 cerrada (30/04/2026; la de 2027 abrirá hacia febrero) y las ayudas agrarias llegan por euskadi.eus y las diputaciones; los sindicatos agrarios no convocan ayudas propias. Cámaras de comercio propuestas como fuente nueva (tarea fuente-camaras-comercio). Fundae: añadida a prestaciones la formación bonificada para empresas (https://fundae.es/atencionusuario/faq).",
+  "fecha": "2026-11-29"
  },
  {
   "id": "cdti-reembolsables",
@@ -1179,7 +1180,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 8,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (29/11): Imserso Termalismo 2027 abierto (5/11-5/12/2026 y hasta 12/05/2027) y ayudas al copago farmacéutico 2026 del Gobierno Vasco (hasta 10/12/2026, https://www.euskadi.eus/web01-a3koorda/es/contenidos/informacion/copia_ayudas_adherencia_2026/es_def/index.shtml) añadidos a cache/ayudas_extra.json; el Turismo del Imserso 2026-2027 cerró el 10/07/2026. Añadidos a prestaciones el reintegro de gastos, la prestación ortoprotésica y las ayudas por desplazamiento de Osakidetza (https://www.euskadi.eus/informacion/inspeccion-medica/web01-a2inform/es/). Queda: personas cuidadoras, productos de apoyo y teleasistencia de las diputaciones, y asociaciones de pacientes."
  },
  {
   "id": "explorar-descuentos-sociales",
