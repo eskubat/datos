@@ -1568,7 +1568,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 78,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "No se puede leer fundacionbancosabadell.com desde la tarea (la red de la sesión da 403 y no hay lectura de páginas), así que no se puede ver cómo están hechas sus páginas para escribir un lector fiable; hoy no tiene ninguna convocatoria abierta. Los cuatro premios (biomédica, ciencias e ingeniería, economía, talento) se anuncian en la sección V-B del BOE (BOE-B-2026-3037 a 3040) y los recogerá el lector de fundaciones del BOE cuando salgan en febrero; quedan fuera la Convocatoria de Proyectos (julio-septiembre) y las 15 Ayudas a la Investigación, para las que he añadido la tarea sabadell-proyectos-2027-vigilar."
  },
  {
   "id": "fuente-eroski-solidaria",
@@ -1795,5 +1797,17 @@
   "quien": "Claude",
   "prioridad": 98,
   "estado": "pendiente"
+ },
+ {
+  "id": "sabadell-proyectos-2027-vigilar",
+  "titulo": "Publicar la Convocatoria de Proyectos y las 15 Ayudas a la Investigación de la Fundación Banco Sabadell cuando abran en 2027",
+  "detalle": "Son dos convocatorias anuales que no llegan por el BOE (la Convocatoria de Proyectos 2027 estuvo abierta del 15/07 al 15/09/2026, bases https://www.fundacionbancosabadell.com/wp-content/uploads/BASES-CONVO-2027-ES.pdf). Desde julio de 2027, buscar con WebSearch la convocatoria nueva y, si tiene página oficial y plazo abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md. En febrero de 2027 comprobar también que los premios llegan por el lector de fundaciones del BOE.",
+  "fuente": "Fundación Banco Sabadell",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 99,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras. No hacer antes de julio de 2027."
  }
 ]
