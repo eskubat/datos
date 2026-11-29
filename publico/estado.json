@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generado": "2026-11-29T03:05:46.187Z",
+  "generado": "2026-11-29T03:54:25.523Z",
   "total": 674,
   "porAmbito": {
     "municipio": 255,
     "euskadi": 88,
-    "territorio": 93,
+    "territorio": 92,
     "estado": 203,
-    "ue": 35
+    "ue": 36
   },
   "porEstado": {
     "abierta": 529,
@@ -20,42 +20,42 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 47,
+      "segundos": 97,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 22,
+      "segundos": 19,
       "erroresFicha": 0
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 20,
+      "segundos": 25,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1334,
-      "segundos": 230,
+      "segundos": 233,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 6,
+      "segundos": 5,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 31,
-      "segundos": 33,
+      "segundos": 31,
       "erroresFicha": 0
     },
     "cdti": {
@@ -83,20 +83,20 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 24,
+      "segundos": 22,
       "erroresFicha": 0
     },
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 30,
+      "registros": 31,
       "erroresFicha": 0
     }
   },
   "enlaces": {
     "comprobados": 1230,
-    "rotos": 6,
+    "rotos": 3,
     "sustituidos": 0,
-    "quitados": 7
+    "quitados": 3
   }
 }
