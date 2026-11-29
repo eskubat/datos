@@ -515,6 +515,20 @@
    "hacer": "Comprobar en 2027 cuándo abre y publicarla.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-edp"
+  },
+  {
+   "nombre": "Programas Interreg: POCTEFA, Sudoe, Espacio Atlántico e Interreg Europe",
+   "por": "Convocatorias de proyectos de cooperación europea abiertas a entidades vascas (administraciones, universidades, centros tecnológicos, empresas, asociaciones) que no llegan por la BDNS ni por Funding & Tenders.",
+   "hacer": "Leer el catálogo común interreg.eu/calls-for-projects y las webs de los programas con Euskadi en su zona; añadir un lector.",
+   "quien": "Claude",
+   "tarea": "fuente-interreg"
+  },
+  {
+   "nombre": "Eurorregión Nueva Aquitania-Euskadi-Navarra",
+   "por": "Convocatorias anuales propias (cultura, ciudadanía, juventud, euskera, investigación, premio de series) para entidades y personas de Euskadi.",
+   "hacer": "Leer el apartado de convocatorias de euroregio.eu y añadir un lector o fichas en cache/ayudas_extra.json.",
+   "quien": "Claude",
+   "tarea": "fuente-eurorregion-naen"
   }
  ]
 }
