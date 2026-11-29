@@ -1,1 +1,116 @@
-[]
+[
+ {
+  "id": "bdns-918655",
+  "h": "8a0cf7add95de366",
+  "titulo": "Bonos de descuento para comprar en el comercio local",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-918655-c5a1a785.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901439",
+  "h": "59997258a50cc5d7",
+  "titulo": "Subvenciones para grabar discos y videoclips de grupos y solistas locales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-901439-e65022be.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890633",
+  "h": "56ad1fc7c2bb5003",
+  "titulo": "Subvenciones para poner en euskera rótulos, imagen corporativa y webs de comercios",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-890633-5ce754ff.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944442",
+  "h": "0abb9a1b3f23ae82",
+  "titulo": "Convocatoria extraordinaria de subvenciones de resiliencia energética enfrente de las consecuencias económicas de la guerra en el Oriente Medio",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-944442-a56777d1.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-941291",
+  "h": "407de475c7ff0efa",
+  "titulo": "Xxv certamen de teatro aficionado ana mª vidal. brunete",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-879086",
+  "h": "325c520e15da6426",
+  "titulo": "Ayudas para que personas sin hogar coman en bares y restaurantes",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "revisar": true
+ }
+]

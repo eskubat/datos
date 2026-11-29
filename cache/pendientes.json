@@ -243,15 +243,6 @@
   "caracteres": 300000
  },
  {
-  "id": "bdns-879086",
-  "h": "55e575650ee4c213",
-  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
-  "caracteres": 128191
- },
- {
   "id": "extra-euskadi-antiaranceles-2026",
   "h": "0afc9a85950ad19e",
   "titulo": "Préstamos avalados por los aranceles de EE. UU. y el conflicto de Oriente Medio",
@@ -874,12 +865,12 @@
  },
  {
   "id": "bdns-944442",
-  "h": "ad7c0e12069252c4",
+  "h": "5cd6e48dd805ab37",
   "titulo": "Convocatoria extraordinaria de subvenciones de resiliencia energética enfrente de las consecuencias económicas de la guerra en el Oriente Medio",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Consell insular de mallorca",
   "archivo": "cache/fuentes/bdns-944442-a56777d1.txt",
-  "caracteres": 162869
+  "caracteres": 162755
  },
  {
   "id": "bdns-932807",
@@ -910,7 +901,7 @@
  },
  {
   "id": "bdns-941291",
-  "h": "ba005b02a75cd4bd",
+  "h": "c0a6b76fc04179b6",
   "titulo": "Xxv certamen de teatro aficionado ana mª vidal. brunete",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Ayuntamiento de brunete",
@@ -1791,15 +1782,6 @@
   "caracteres": 782
  },
  {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "b2f45e2b0aff4a97",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
-  "caracteres": 64458
- },
- {
   "id": "cdti-proyectos-id",
   "h": "783cf89c930e0aef",
   "titulo": "Proyectos de I+D del CDTI",
@@ -1807,6 +1789,15 @@
   "organismoFuente": "CDTI",
   "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
   "caracteres": 121048
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "b2f45e2b0aff4a97",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "CDTI",
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "caracteres": 64458
  },
  {
   "id": "cdti-infraestructuras-ensayo",
