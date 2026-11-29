@@ -1685,5 +1685,15 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes de agosto de 2027."
+ },
+ {
+  "id": "fuente-fundacion-adecco",
+  "titulo": "Fuente nueva: Fundación Adecco",
+  "detalle": "La Fundación Adecco convoca cada año programas útiles desde Euskadi para personas con discapacidad: el «Plan Familia» (formación, orientación y apoyo al empleo para familiares con discapacidad de empleados de empresas colaboradoras; la inscripción de la edición 2026 abrió en otoño de 2025, notas de prensa en https://fundacionadecco.org/wp-content/uploads/2023/10/231023-NDP-PLAN-FAMILIA-2024-.pdf) y becas complementarias para estudiantes con discapacidad de grado, máster y FP de grado (difundidas por las universidades, p. ej. https://canal.ugr.es/wp-content/uploads/2025/06/BG7FAFundacion-Adecco-FP-Grado-180625.pdf). Unas dos o tres convocatorias al año; no he podido leer la web de la fundación (https://fundacionadecco.org) en esta pasada, así que no sé si alguna está abierta hoy. Solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Confirmar el catálogo y publicar en cache/ayudas_extra.json las que estén abiertas; vigilar el Plan Familia cada otoño y las becas hacia junio.",
+  "fuente": "Fundación Adecco",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 89,
+  "estado": "pendiente"
  }
 ]

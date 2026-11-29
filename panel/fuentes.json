@@ -466,6 +466,13 @@
    "hacer": "Confirmar su catálogo en la web de la fundación y publicar las convocatorias cuando abran.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-carasso"
+  },
+  {
+   "nombre": "Fundación Adecco: Plan Familia y becas para estudiantes con discapacidad",
+   "por": "Convocatorias anuales abiertas a toda España para personas con discapacidad y sus familias (Plan Familia, becas complementarias de grado, máster y FP) que hoy no recogemos.",
+   "hacer": "Confirmar su catálogo en fundacionadecco.org y publicar las convocatorias cuando abran (Plan Familia en otoño, becas hacia junio).",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-adecco"
   }
  ]
 }
