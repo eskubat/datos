@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generado": "2026-11-29T10:39:10.414Z",
-  "total": 673,
+  "generado": "2026-11-29T11:07:03.383Z",
+  "total": 656,
   "porAmbito": {
     "municipio": 254,
     "euskadi": 88,
-    "territorio": 92,
+    "territorio": 93,
     "estado": 204,
-    "ue": 35
+    "ue": 17
   },
   "porEstado": {
-    "abierta": 528,
-    "proxima": 68,
+    "abierta": 512,
+    "proxima": 67,
     "sinfecha": 77
   },
   "previstas": 620,
@@ -20,70 +20,70 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 32,
+      "segundos": 34,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 18,
+      "segundos": 23,
       "erroresFicha": 0
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 19,
+      "segundos": 20,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1333,
-      "segundos": 199,
+      "segundos": 210,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 161,
-      "segundos": 5,
+      "segundos": 6,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 31,
-      "segundos": 29,
+      "segundos": 32,
       "erroresFicha": 0
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 10,
+      "segundos": 9,
       "erroresFicha": 0
     },
     "ehu": {
       "nombre": "UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 51,
+      "segundos": 8,
       "erroresFicha": 0
     },
     "vitoria": {
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 21,
+      "segundos": 23,
       "erroresFicha": 0
     },
     "boefundaciones": {
@@ -103,12 +103,12 @@
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 30,
+      "registros": 12,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1228,
+    "comprobados": 1214,
     "rotos": 3,
     "sustituidos": 0,
     "quitados": 3
