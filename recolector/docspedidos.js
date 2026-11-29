@@ -13,7 +13,7 @@
 // revisión manual de las fichas (cache/resumenes.json) de ayudas sin documento del BOTHA.
 import fs from 'node:fs';
 import path from 'node:path';
-import { norm, pedir } from './comun.js';
+import { norm, pedir, sinSecretos } from './comun.js';
 import { bajarPdfBotha, numeroBobDeFecha } from './boletines.js';
 import { api as apiBdns, docsBdns } from './bdns.js';
 
@@ -201,7 +201,7 @@ export async function resolverPedidos({ log = console.log, resumenes = null, rei
       if (!r.txt) { probadas.push({ url: u, motivo: r.motivo }); continue; }
       if (p.titulo && !esDeLaAyuda(r.txt, sinCitaBob(p.titulo))) { probadas.push({ url: u, motivo: 'es de otra convocatoria' }); continue; }
       hallada = u;
-      try { fs.mkdirSync(DIR_TEXTOS, { recursive: true }); fs.writeFileSync(path.join(DIR_TEXTOS, `${id}.txt`), `URL: ${u}\nDescargado: ${hoy}\n\n${r.txt}`); } catch {}
+      try { fs.mkdirSync(DIR_TEXTOS, { recursive: true }); fs.writeFileSync(path.join(DIR_TEXTOS, `${id}.txt`), `URL: ${u}\nDescargado: ${hoy}\n\n${sinSecretos(r.txt)}`); } catch {}
       break;
     }
     if (hallada) {

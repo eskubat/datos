@@ -71,6 +71,11 @@ export function entidades(s) {
     });
 }
 
+// Claves de acceso de terceros que traen algunas páginas descargadas (p. ej. el token de Mapbox de los mapas de
+// wiin.io): GitHub rechaza el push si van en cache/ (push protection), así que se tachan antes de guardar el texto.
+const SECRETOS = /\b(?:[spt]k\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|gh[pousr]_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]{40,}|xox[abprs]-[A-Za-z0-9-]{10,}|[sr]k_live_[A-Za-z0-9]{16,})/g;
+export const sinSecretos = (s) => String(s ?? '').replace(SECRETOS, '[clave retirada]');
+
 // HTML a texto con saltos de línea en los bloques
 export function texto(html) {
   return entidades(String(html || '')

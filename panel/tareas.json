@@ -1508,9 +1508,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 74,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-29",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Salida del recolector de las 16:51 UTC: 51 sumarios leídos sin fallos, 1 solo anuncio candidato en 60 días y era un falso positivo (subvención del Instituto de las Mujeres al «movimiento asociativo y fundacional», sin plazo reconocible); 0 publicadas. He hecho que «fundacional» ya no cuente como fundación. No he podido comprobar la estructura de la sección 5C porque esta sesión no llega a boe.es; de momento no se esperan ayudas nuevas de esta fuente (tarea de seguimiento boe-fundaciones-comprobar-5c). Además, los dos últimos recolectores (17:27 y 17:39 UTC) no pudieron publicar: GitHub bloqueó el push por un token de Mapbox copiado de una página de wiin.io en cache/pedidos; ahora el recolector tacha esas claves antes de guardar los textos."
  },
  {
   "id": "fuente-novia-salcedo",
@@ -1695,5 +1695,17 @@
   "quien": "Claude",
   "prioridad": 89,
   "estado": "pendiente"
+ },
+ {
+  "id": "boe-fundaciones-comprobar-5c",
+  "titulo": "Comprobar que el lector de fundaciones del BOE lee la sección V-C (anuncios particulares)",
+  "detalle": "En 60 días de sumarios el lector solo encontró un candidato, de la sección 5B. Buscar en el BOE un anuncio reciente de una fundación (Ramón Areces, Amancio Ortega, Universia…) en la sección V-C y comprobar en el JSON del sumario de ese día cómo vienen sus datos (departamento, epígrafe, item): si el emisor no está en departamento.nombre o el título no nombra la fundación, ajustar anuncios() en recolector/boefundaciones.js. Hace falta una sesión que pueda leer boe.es (WebFetch).",
+  "fuente": "Fundaciones privadas (BOE sección V)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 90,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

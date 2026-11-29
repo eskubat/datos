@@ -1,7 +1,7 @@
 // Recolector de Eskubat: lee todas las fuentes, une duplicados y publica publico/ayudas.json
 import fs from 'node:fs';
 import path from 'node:path';
-import { norm, pedir, enParalelo, paraDeTexto, temasDe, tituloCorto, organismoCorto, ortografia, NO_ES_REQUISITO, ajustaListas } from './comun.js';
+import { norm, pedir, enParalelo, paraDeTexto, temasDe, tituloCorto, organismoCorto, ortografia, NO_ES_REQUISITO, ajustaListas, sinSecretos } from './comun.js';
 import * as euskadi from './euskadi.js';
 import * as bdns from './bdns.js';
 import * as forales from './forales.js';
@@ -833,7 +833,7 @@ async function main() {
     const partes = String(a.id).startsWith('ue-') ? [extracto, docs[a.id] || ''] : [docs[a.id] || '', !docs[a.id] ? extracto : ''];
     // Extractos de boletín unidos por el número de la BDNS: al final, si su texto no está ya en la documentación
     for (const e of a._extractos || []) partes.push(`### Extracto del boletín (${e.nombre}): ${e.url}\n${e.texto}`);
-    const t = quitaRepetidas(partes.filter(Boolean).join('\n\n').trim());
+    const t = sinSecretos(quitaRepetidas(partes.filter(Boolean).join('\n\n').trim()));
     if (t) { fuentes[a.id] = t; fs.writeFileSync(path.join(DIR_F, nombreF(a.id)), t); }
     delete a._texto; delete a._docs; delete a._ficha; delete a._urls; delete a._extractos; delete a._secciones;
   }

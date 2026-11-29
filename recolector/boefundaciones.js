@@ -16,7 +16,8 @@ import { plazo } from './ehu.js';
 const DIAS = 60;
 const CACHE = path.join('cache', 'boe_fundaciones');
 const SECCIONES = /^5[BC]$/;
-const ES_FUNDACION = /fundaci[oó]n|fundazio/i;
+// «Fundación»/«Fundazioa», no «fundacional» (salía el movimiento asociativo y fundacional del Instituto de las Mujeres)
+const ES_FUNDACION = /fundaci[oó]n(?:es)?(?![a-záéíóú])|fundazio/i;
 const ES_CONVOCATORIA = /\bbecas?\b|\bpremios?\b|\bayudas?\b|convocatoria|\bconcurso\b|residencias? art[ií]stic/i;
 const NO = /licitaci|formalizaci[oó]n|contrat(o|aci[oó]n)|extrav[ií]o|fusi[oó]n|disoluci|transformaci[oó]n|cambio de denominaci|subasta|notar[ií]a|junta general|resoluci[oó]n de concesi|concedid|adjudica/i;
 
