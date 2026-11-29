@@ -1455,7 +1455,7 @@
   "fuente": "Mondragon Unibertsitatea",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 72,
+  "prioridad": 73,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1503,7 +1503,7 @@
   "fuente": "Fundaciones privadas (BOE sección V)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 73,
+  "prioridad": 74,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1515,7 +1515,7 @@
   "fuente": "Fundación Novia Salcedo",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 71,
+  "prioridad": 72,
   "estado": "pendiente"
  },
  {
@@ -1525,7 +1525,7 @@
   "fuente": "Eusko Ikaskuntza, Euskaltzaindia y Elhuyar",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 74,
+  "prioridad": 75,
   "estado": "pendiente"
  },
  {
@@ -1535,7 +1535,7 @@
   "fuente": "Fundación SGAE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 75,
+  "prioridad": 76,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1547,7 +1547,7 @@
   "fuente": "Fundación Endesa",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 76,
+  "prioridad": 77,
   "estado": "pendiente"
  },
  {
@@ -1557,7 +1557,7 @@
   "fuente": "Fundación Banco Sabadell",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 77,
+  "prioridad": 78,
   "estado": "pendiente"
  },
  {
@@ -1567,7 +1567,7 @@
   "fuente": "Eroski",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 78,
+  "prioridad": 79,
   "estado": "pendiente"
  },
  {
@@ -1577,7 +1577,7 @@
   "fuente": "Fundación MAPFRE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 79,
+  "prioridad": 80,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1589,7 +1589,7 @@
   "fuente": "Fundación Princesa de Girona",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 80,
+  "prioridad": 81,
   "estado": "pendiente"
  },
  {
@@ -1599,7 +1599,27 @@
   "fuente": "Rural Kutxa",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 81,
+  "prioridad": 82,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-aecc",
+  "titulo": "Fuente nueva: Asociación Española Contra el Cáncer (AECC)",
+  "detalle": "La Fundación Científica de la AECC convoca cada año unas diez ayudas a la investigación en cáncer abiertas a investigadores y centros de toda España (también de Euskadi: Biocruces, Biogipuzkoa, UPV/EHU…). Ya están publicadas las de 2027, cada una con su página en el área del investigador: Proyectos Generales (https://www.contraelcancer.es/es/area-investigador/ayudas/proyectos/proyectos-generales-aecc-2027), LAB, AECC Innova, Proyectos Estratégicos, Predoctoral, Clínico Junior en el Territorio, Prácticas de Laboratorio de Verano y el resto de Ayudas a Talento (https://www.contraelcancer.es/es/area-investigador/ayudas/talento); la UPV/EHU ya difunde los resúmenes de las predoctorales y postdoctorales 2027. No las tenemos (no llegan por la BDNS ni por el BOE). Solo páginas y PDF de bases, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026); no he podido leer las páginas en esta pasada (la lectura de páginas no está disponible en la tarea programada), así que falta confirmar plazos y requisitos en cada página antes de publicarlas. Fundación privada: marcarlas como privadas.",
+  "fuente": "Asociación Española Contra el Cáncer (AECC)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 71,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-inocente",
+  "titulo": "Fuente nueva: Fundación Inocente Inocente",
+  "detalle": "La Fundación Inocente Inocente convoca cada año ayudas para entidades de toda España: proyectos asistenciales y de investigación (en 2026, sobre cáncer infantil). Bases oficiales 2026: https://fundacioninocente.org/uploads/convocatorias/Bases_Convocatoria_Asistenciales_2026_Cancer_Infantil.pdf y https://fundacioninocente.org/uploads/convocatorias/Bases_Convocatoria_Investigacin_2026_Cancer_Infantil.pdf. Unas 2 convocatorias al año; no la tenemos. No he podido leer la web en esta pasada para saber si hay alguna abierta ahora (lo más probable es que la de 2027 salga a lo largo del año). Solo PDF de bases, sin datos abiertos. Encontrada por búsqueda web (Explorador, 29/11/2026). Basta con vigilarla (o añadirla a la revisión diaria de fundaciones) y publicarla en cache/ayudas_extra.json cuando esté abierta.",
+  "fuente": "Fundación Inocente Inocente",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 83,
   "estado": "pendiente"
  }
 ]
