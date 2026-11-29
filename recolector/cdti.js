@@ -25,7 +25,8 @@ export async function recoger(log = console.log) {
     items.push({
       id: x.id,
       titulo: x.titulo,
-      organismo: x.organismo || 'Gobierno de España',
+      // «CDTI»: index.js lo asigna al organismo estado-cdti de recolector/organismos.js
+      organismo: x.organismo || 'CDTI',
       ministerio: x.ministerio || 'Ministerio de Ciencia, Innovación y Universidades',
       ambito: { nivel: 'estado', nombre: 'España', terr: null },
       inicio: null, fin: null, permanente: true,

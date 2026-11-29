@@ -14,7 +14,7 @@ import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
 import { docsCopiados } from './textos.js';
-import { resolver, POR_ID, CATALOGO } from './organismos.js';
+import { resolver, estatal, POR_ID, CATALOGO } from './organismos.js';
 import { aplicarTitulos } from './titulos.js';
 import { convocatoriasUE, ayudasDirectasUE } from './europa.js';
 import { esPosibleNoticia, cotejar, extras, separar } from './noticias.js';
@@ -560,6 +560,13 @@ async function main() {
       return;
     }
     if (a.ambito && a.ambito.nivel === 'estado') {
+      // Organismo estatal con entrada propia en la tabla (CDTI, ICEX, IDAE…): ese, en vez del ministerio
+      const ent = estatal(fuente);
+      if (ent) {
+        Object.assign(a, { organismoFuente: fuente, organismoId: ent.id, organismo: ent.corto, organismoCompleto: ent.completo, organismoEu: ent.eu, organismoCompletoEu: ent.completoEu });
+        delete a.revisarOrganismo; delete a.organismoDetalle; delete a.ministerio;
+        return;
+      }
       const min = String(a.ministerio || '').toLowerCase().replace(/(^|\s)(\S)/g, (m, e, c) => e + c.toUpperCase()).replace(/\b(De|Del|La|Las|Los|Y|E|Para|El|En|Con|A|Al)\b/g, (w) => w.toLowerCase());
       Object.assign(a, { organismoFuente: fuente, organismoId: 'estado', organismo: 'Gobierno de España', organismoCompleto: min ? `Gobierno de España - ${min}` : 'Gobierno de España', organismoEu: 'Espainiako Gobernua', organismoCompletoEu: min ? `Espainiako Gobernua - ${min}` : 'Espainiako Gobernua' });
       delete a.revisarOrganismo; delete a.organismoDetalle; delete a.ministerio;

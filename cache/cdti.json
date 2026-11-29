@@ -6,15 +6,31 @@
   "fuente": "cdti.es",
   "resumen": "Ayuda parcialmente reembolsable del CDTI, con un tramo reembolsable y un tramo no reembolsable (sujeto a disponibilidad de fondos), para proyectos empresariales de investigación industrial o desarrollo experimental en España, individuales o en cooperación. Cubre hasta el 85 % del presupuesto aprobado, con un presupuesto mínimo de 175.000 euros por empresa y una duración de 12 a 36 meses.",
   "dirigido": "Empresas válidamente constituidas, con personalidad jurídica propia, que desarrollen un proyecto de I+D en España (también agrupaciones de 2 a 6 empresas en cooperación nacional)",
-  "para": ["empresa"]
+  "para": [
+   "empresa"
+  ]
  },
  {
   "id": "cdti-linea-directa-innovacion",
   "titulo": "Línea Directa de Innovación (LIC) del CDTI",
-  "url": "https://www.cdti.es/sites/default/files/2026-02/3.lic_2026_02.pdf",
+  "url": "https://www.cdti.es/sites/default/files/2026-09/3._lic_2026_07.pdf",
   "fuente": "cdti.es",
   "resumen": "Ayuda parcialmente reembolsable del CDTI para proyectos de innovación tecnológica de empresas, con un tramo no reembolsable. Presupuesto elegible de 175.000 euros a 6 millones de euros, en régimen de minimis, y duración de 9 a 24 meses.",
   "dirigido": "Empresas con actividad económica y domicilio fiscal en España",
-  "para": ["empresa"]
+  "para": [
+   "empresa"
+  ]
+ },
+ {
+  "id": "cdti-infraestructuras-ensayo",
+  "titulo": "Línea de Ayuda a Infraestructuras de Ensayo y Experimentación (LIEE) del CDTI",
+  "url": "https://www.cdti.es/sites/default/files/2026-03/linea_de_ayuda_a_infraestructuras_ee_2026_02_web.pdf",
+  "fuente": "cdti.es",
+  "resumen": "Ayuda parcialmente reembolsable del CDTI para inversiones en infraestructuras de ensayo y experimentación, con un tramo no reembolsable del 15 %. Cubre hasta el 75 % del presupuesto aprobado, con un presupuesto de 175.000 a 25 millones de euros y una duración de 9 a 24 meses. Las solicitudes se presentan todo el año, hasta agotar los fondos.",
+  "dirigido": "Centros tecnológicos inscritos en el registro estatal o territorial, asociaciones y fundaciones con actividad económica regular y empresas, con personalidad jurídica propia y domicilio fiscal en España",
+  "para": [
+   "empresa",
+   "asociacion"
+  ]
  }
 ]

@@ -1273,7 +1273,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 59,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Añadido el organismo estado-cdti («Gobierno de España - Centro para el Desarrollo Tecnológico y la Innovación (CDTI)») en recolector/organismos.js; index.js asigna ahora a las ayudas estatales el organismo propio (CDTI, ICEX, IDAE…) cuando el convocante coincide con sus alias, así que las fichas de recolector/cdti.js y las convocatorias del CDTI de la BDNS (Neotec, Misiones…) quedan bajo el CDTI. En cache/cdti.json se actualiza la ficha de la LIC a su versión de julio de 2026 y se añade la LIEE (infraestructuras de ensayo, tramo no reembolsable del 15 %): una ayuda nueva esperada; la LIC A no se añade porque solo vale en zonas asistidas y su tramo no reembolsable no queda claro en la ficha."
  },
  {
   "id": "fuente-fundacion-once",

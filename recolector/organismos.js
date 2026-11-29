@@ -74,6 +74,7 @@ const ESTATALES = [
   ['estado-miteco', 'Gobierno de España - Ministerio para la Transición Ecológica y el Reto Demográfico', ['ministerio para la transicion ecologica y el reto demografico', 'miteco', 'secretaria de estado de energia']],
   ['estado-red-es', 'Gobierno de España - Red.es', ['red.es', 'entidad publica empresarial red.es']],
   ['estado-cis', 'Gobierno de España - CIS (Ministerio de la Presidencia)', ['centro de investigaciones sociologicas']],
+  ['estado-cdti', 'Gobierno de España - Centro para el Desarrollo Tecnológico y la Innovación (CDTI)', ['cdti', 'cdti innovacion', 'centro para el desarrollo tecnologico y la innovacion', 'centro para el desarrollo tecnologico industrial']],
 ];
 const FORALES = [
   ['dfa', 'Diputación Foral de Álava', 'Arabako Foru Aldundia', ['diputacion foral de alava', 'diputacion foral de araba', 'arabako foru aldundia', 'dfa']],
@@ -119,6 +120,16 @@ export const CATALOGO = [
   ...ESTATALES.map(([id, completo, alias]) => ({ id, corto: 'Gobierno de España', completo, eu: 'Espainiako Gobernua', completoEu: completo.replace(/^Gobierno de España/, 'Espainiako Gobernua'), alias })),
 ];
 export const POR_ID = Object.fromEntries(CATALOGO.map((o) => [o.id, o]));
+
+// Organismo estatal con entrada propia (ICEX, IDAE, CDTI…) cuyo alias aparece en el texto del convocante; null si no hay.
+// Lo usa index.js para las ayudas de ámbito estatal, que si no quedan como «Gobierno de España - <ministerio>».
+const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export function estatal(texto) {
+  const t = norm(texto || '');
+  if (!t) return null;
+  const e = ESTATALES.find(([id, , alias]) => id !== 'estado' && alias.some((x) => new RegExp(`\\b${escRe(x)}\\b`).test(t)));
+  return e ? POR_ID[e[0]] : null;
+}
 
 // Asigna un registro de la tabla a partir del texto de la fuente y del ámbito de la ayuda.
 // Devuelve { id, revisar } — revisar = no se encontró el departamento/organismo exacto.
