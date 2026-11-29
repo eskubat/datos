@@ -1978,6 +1978,17 @@
   "revisar": false
  },
  {
+  "id": "ue-horizon-widera-2027-03-widening-01",
+  "h": "9d2604bb6a1cc3af",
+  "titulo": "Becas ERA Fellowships para investigar en países europeos que refuerzan su ciencia",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-horizon-widera-2027-03-widening-01-a38cdad2.txt",
+  "revisar": false
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-morrokotudak-c-weblan00-content-es",
   "h": "b33af484be5a3c5c",
   "titulo": "Ayudas Morrokotudak para contratar en profesiones masculinizadas o feminizadas",
@@ -2603,20 +2614,6 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cuots-2026-weblan00-content-es-7d717f9f.txt",
-  "revisar": false
- },
- {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "3cd0fb65d7ccd454",
-  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
-  "para": [
-   "particular",
-   "asociacion"
-  ],
-  "temas": [
-   "vivienda"
-  ],
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
   "revisar": false
  },
  {
@@ -4720,20 +4717,6 @@
   "revisar": false
  },
  {
-  "id": "prest-euskadi-gazteaval",
-  "h": "29bb997b63064a38",
-  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "vivienda",
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
-  "revisar": false
- },
- {
   "id": "prest-estado-ico-empresas-emprendedores",
   "h": "99326c92258282b8",
   "titulo": "Préstamos ICO Empresas y Emprendedores para autónomos, empresas y comunidades de propietarios",
@@ -4748,6 +4731,20 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/prest-estado-ico-empresas-emprendedores-89ce0097.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-euskadi-gazteaval",
+  "h": "29bb997b63064a38",
+  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
   "revisar": false
  },
  {
@@ -4776,15 +4773,6 @@
   "revisar": false
  },
  {
-  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
-  "h": "9639c2cde29fa3ed",
-  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
-  "para": [],
-  "temas": [],
-  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
-  "revisar": false
- },
- {
   "id": "prest-euskadi-gazte-txartela",
   "h": "a551693011874d4a",
   "titulo": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
@@ -4799,6 +4787,15 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "9639c2cde29fa3ed",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
   "revisar": false
  },
  {
