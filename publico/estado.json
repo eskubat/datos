@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generado": "2026-11-28T23:05:52.563Z",
-  "total": 668,
+  "generado": "2026-11-29T00:09:18.018Z",
+  "total": 666,
   "porAmbito": {
     "municipio": 256,
     "euskadi": 84,
-    "territorio": 92,
+    "territorio": 91,
     "estado": 200,
-    "ue": 36
+    "ue": 35
   },
   "porEstado": {
-    "abierta": 523,
-    "proxima": 68,
+    "abierta": 522,
+    "proxima": 67,
     "sinfecha": 77
   },
   "previstas": 620,
@@ -20,28 +20,28 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 30,
+      "segundos": 31,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 16,
+      "segundos": 15,
       "erroresFicha": 0
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 18,
+      "segundos": 19,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1350,
-      "segundos": 217,
+      "segundos": 216,
       "erroresFicha": 0
     },
     "boletines": {
@@ -55,7 +55,7 @@
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 25,
-      "segundos": 21,
+      "segundos": 22,
       "erroresFicha": 0
     },
     "cdti": {
@@ -82,14 +82,14 @@
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 31,
+      "registros": 30,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1225,
-    "rotos": 4,
+    "comprobados": 1223,
+    "rotos": 3,
     "sustituidos": 0,
-    "quitados": 5
+    "quitados": 3
   }
 }
