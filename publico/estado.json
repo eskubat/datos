@@ -98,6 +98,13 @@
       "ok": true,
       "registros": 30,
       "erroresFicha": 0
+    },
+    "sgae": {
+      "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
+      "ok": true,
+      "registros": 0,
+      "segundos": 0,
+      "erroresFicha": 0
     }
   },
   "enlaces": {

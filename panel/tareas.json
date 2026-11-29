@@ -1486,7 +1486,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 66,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "La sesión no pudo leer fundacionsgae.org (sin red y WebFetch sin permiso en la pasada programada), así que no sé cuántas convocatorias hay abiertas hoy. Lector nuevo recolector/sgae.js: lee las páginas de cache/sgae.json y las convocatorias que enlaza la sección «actividad» (máx. 15, sin conciertos, fallos ni jornadas), publica solo las que tienen plazo abierto, de ámbito estatal y con la Fundación SGAE como organismo privado (fund-sgae). La primera prueba real será el recolector de las 05:41; a fin de noviembre espero 0–2, porque la mayoría se convocan en primavera."
  },
  {
   "id": "boe-fundaciones-revisar-salida",
@@ -1519,5 +1521,17 @@
   "quien": "Claude",
   "prioridad": 74,
   "estado": "pendiente"
+ },
+ {
+  "id": "sgae-revisar-salida",
+  "titulo": "Revisar la primera salida del lector de la Fundación SGAE y completar cache/sgae.json",
+  "detalle": "Tras el recolector de las 05:41, mirar en su salida las líneas «Fundación SGAE»: si el catálogo https://fundacionsgae.org/actividad/ no existe o no enlaza convocatorias, poner en cache/sgae.json la dirección correcta del listado; comprobar que reconoce los plazos y fijar título, dirigido y resumen de las convocatorias que sean ayudas o premios con bases.",
+  "fuente": "Fundación SGAE",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 75,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

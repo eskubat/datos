@@ -1,0 +1,11 @@
+{
+ "catalogos": [
+  "https://fundacionsgae.org/actividad/"
+ ],
+ "excluir": "jornada|concierto|estreno|presentaci[oó]n|ciclo de|festival|gala|entrega de premios|fallo|ganador|resoluci[oó]n|taller|curso",
+ "paginas": [
+  {"id": "sgae-viajes-artes-escenicas", "titulo": "", "url": "https://fundacionsgae.org/actividad/ayudas-a-viajes-para-la-promocion-internacional-de-las-artes-escenicas-2026/", "para": ["particular"]},
+  {"id": "sgae-publicacion-discos-libros", "titulo": "", "url": "https://fundacionsgae.org/actividad/ayudas-a-la-publicacion-de-discos-y-libros-2026/", "para": ["particular"]},
+  {"id": "sgae-traduccion-textos-teatrales", "titulo": "", "url": "https://fundacionsgae.org/actividad/ayudas-a-la-traduccion-de-textos-teatrales-2026/", "para": ["particular"]}
+ ]
+}
