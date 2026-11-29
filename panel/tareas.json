@@ -1289,7 +1289,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 61,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-29",
+  "nota": "La web oficial (becas.fundaciononce.es) no se pudo leer en esta pasada programada: la lectura web pide un permiso para ese sitio que nadie concede de madrugada, y la red de la sesión no llega a él. Según becas.com, las becas Oportunidad al Talento 2026-27 de FP (07/07-28/09/2026) y de máster (07/07-10/10/2026) ya cerraron y cada año se publican en el portal ayudasybecas.fundaciononce.es con una página nueva por año (…/becas-de-formación-profesional-2026), así que no sirve una lista fija como la de la UPV/EHU; las becas Por Talento Digital (hasta 31/12/2026) y las prácticas ONCE-Crue (hasta 30/11/2026) figuran abiertas pero sin confirmar en la fuente oficial. No se ha cambiado código ni añadido ayudas; hay que reintentarla en una pasada con alguien delante (para conceder el acceso a becas.fundaciononce.es y ayudasybecas.fundaciononce.es)."
  },
  {
   "id": "upv-ehu-2027-comprobar",
