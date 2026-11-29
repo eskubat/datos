@@ -1192,8 +1192,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 9,
-  "estado": "pendiente",
-  "nota": "Revisado (29/11): el bono social térmico y el eléctrico ya los tenemos; añadida a prestaciones la Gazte-txartela (https://www.euskadi.eus/gobierno-vasco/-/faq-preguntas-frecuentes-sobre-gazte-txartela/). Las becas no universitarias 2026-2027 del Gobierno Vasco (comedor, material) cerraron el 2/10/2026. Las tarifas de Bizkaibus (https://www.bizkaia.eus/es/web/bizkaibus/tarifas) piden captcha y no se han podido leer. Queda: descuentos de transporte (Barik, Mugi, BAT) y tarifas sociales de agua y telefonía."
+  "estado": "hecha",
+  "nota": "Bono social térmico y eléctrico ya los teníamos; añadidas a prestaciones la Gazte-txartela y la tarjeta Mugi de colectivo de Gipuzkoa (jóvenes, mayores, familia numerosa, discapacidad y perfil social con AES/RGI/IMV, https://www.mugi.eus/index.php/en/solicitud-de-la-tarjeta-mugi). Las becas no universitarias del Gobierno Vasco cerraron el 2/10/2026; Bizkaibus/Barik (bizkaia.eus pide captcha) y la BAT social de Vitoria-Gasteiz (sede electrónica no legible) no se han podido confirmar en página oficial. La tarifa asequible de internet y teléfono fijo para perceptores del IMV (25 % de descuento, RD aprobado el 17/11/2026, https://digital.gob.es/comunicacion/notas-prensa/secretaria-estado-telecomunicaciones-e-infraestructuras-digitales/2026/11/los-perceptores-del-salario-minimo-vital-podran-beneficiarse-de-) entra en vigor el 1/1/2027: conviene añadirla entonces; no he encontrado tarifa social de agua con página oficial.",
+  "fecha": "2026-11-29"
  },
  {
   "id": "explorar-estudiar-cooperar-fuera",
@@ -1203,7 +1204,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 10,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "nota": "Revisado (29/11): AECID (MAEC) y eLankidetza ya los leemos. Becas Fulbright 2027-2028 para funcionarios de ministerios (BOE-B-2026-32561 y BOE-B-2026-33137) cerraron en noviembre y no son para el público general. Becas de Excelencia Rafael del Pino: la próxima convocatoria abre el 11/01/2027 (https://frdelpino.es/en_gb/scholarship/convocatoria-becas-de-excelencia-rafael-del-pino/). Queda: becas Fulbright generales (https://fulbright.es/programas-y-becas/becas-para-espanoles) y voluntariado internacional."
  },
  {
   "id": "explorar-igualdad-migracion-social",

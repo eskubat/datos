@@ -497,5 +497,23 @@
   "para": [
    "particular"
   ]
+ },
+ {
+  "id": "prest-gipuzkoa-mugi-colectivos",
+  "titulo": "Tarjeta Mugi de colectivo: transporte público más barato en Gipuzkoa para jóvenes, mayores, familias numerosas, personas con discapacidad y perfil social",
+  "url": "https://www.mugi.eus/index.php/en/solicitud-de-la-tarjeta-mugi",
+  "fuente": "mugi.eus",
+  "organismo": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
+  "ministerio": "Diputación Foral de Gipuzkoa · Autoridad Territorial del Transporte de Gipuzkoa",
+  "ambito": {
+   "nivel": "territorio",
+   "nombre": "Gipuzkoa",
+   "terr": "Gipuzkoa"
+  },
+  "resumen": "Tarjeta Mugi personalizada «de colectivo» (tarifa reducida, intransferible, con nombre, foto y una letra del grupo) que da saldo extra al recargar en Dbus, Lurraldebus, Euskotren, Renfe y otros autobuses de Gipuzkoa. Grupos: jóvenes, mayores, familia numerosa, personas con discapacidad y perfil social. Para jóvenes, mayores, discapacidad y familia numerosa no hay que aportar documentos, porque Mugi lo comprueba con las instituciones; para el perfil social hay que presentar un certificado de menos de un mes de los servicios sociales municipales (Ayudas de Emergencia Social) o de Lanbide (RGI o Ingreso Mínimo Vital). Se pide por internet (https://solicitudes.atgipuzkoa.eus:8453/es), con ayuda en los KZgunea (cita previa), en el CAU Mugi (Easo kalea 74, Donostia) o en puntos de venta de prensa; la emisión cuesta 5 € y se paga con tarjeta bancaria. La tarjeta caduca y se renueva con el mismo formulario. El porcentaje de bonificación de cada grupo no aparece en la página de solicitud.",
+  "dirigido": "Personas usuarias del transporte público de Gipuzkoa que sean jóvenes, mayores, de familia numerosa, con discapacidad o perceptoras de AES, RGI o IMV",
+  "para": [
+   "particular"
+  ]
  }
 ]
