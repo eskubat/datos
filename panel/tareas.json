@@ -1520,7 +1520,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 72,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Novia Salcedo no convoca becas propias con regularidad: la única con bases es la de Excelencia Académica (2 becas de 11.500 € para un máster en el extranjero, empadronamiento en Bizkaia), que convoca la Fundación Instituto de Selección Escolar de Bizkaia y Novia Salcedo solo publica y preselecciona; la de 2026 cerró el 15/06/2026. Reactívate y los demás programas son de orientación o experiencia laboral (empleo), no ayudas. No hay nada abierto ni hace falta lector (una convocatoria al año, en PDF): 0 ayudas nuevas; queda una tarea para revisar la convocatoria 2027 en primavera."
  },
  {
   "id": "fuente-entidades-cultura-vasca",
@@ -1659,5 +1661,17 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "novia-salcedo-excelencia-2027",
+  "titulo": "Añadir las Becas de Excelencia Académica 2027 (Novia Salcedo / Instituto de Selección Escolar de Bizkaia)",
+  "detalle": "Cada primavera se publican en noviasalcedo.es (PDF de bases en wp-content/uploads/<año>/<mes>/, p. ej. CONVOCATORIA-BECAS-EXCELENCIA-ACADEMICA-2026_cas-eus.pdf, y página https://www.noviasalcedo.es/2-becas-para-estudios-de-postgrado-en-el-extranjeroen-el-curso-2026-27-materias-stem-y-humanidades/). En 2026: 2 becas de 11.500 € brutos para un máster en una universidad extranjera, para graduados de universidades vascas empadronados en Bizkaia; plazo hasta el 15/06/2026. A partir de marzo de 2027, buscar la convocatoria 2027 y, si está abierta, añadirla a cache/ayudas_extra.json con organismo «Fundación Instituto de Selección Escolar de Bizkaia» (convoca y elige; Novia Salcedo publica y preselecciona) y ámbito territorio Bizkaia. Proponer el organismo en recolector/organismos.js si no existe.",
+  "fuente": "Fundación Novia Salcedo",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 87,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 1/03/2027."
  }
 ]
