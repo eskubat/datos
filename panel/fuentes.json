@@ -310,6 +310,20 @@
      "fuente": []
     }
    ]
+  },
+  {
+   "clave": "aecc",
+   "que": "Ayudas a la investigación en cáncer de la Fundación Científica de la AECC (proyectos, talento, predoctorales, prácticas de verano…), abiertas a investigadores y centros de toda España, también de Euskadi. Asociación privada: sus convocatorias se marcan como privadas.",
+   "como": "Lista de páginas en cache/aecc.json más las convocatorias (direcciones terminadas en el año) que enlazan las secciones «proyectos» y «talento» del área del investigador de contraelcancer.es (máx. 15); el recolector lee cada una y publica solo las que tienen el plazo de solicitud abierto.",
+   "pendiente": "Primera prueba real en el recolector de las 05:41 (la sesión no llegó a contraelcancer.es). Revisar en su salida qué páginas descubren los catálogos y si reconoce los plazos.",
+   "quien": "Claude (código)",
+   "grupo": "Fundaciones y obras sociales",
+   "filas": [
+    {
+     "nombre": "contraelcancer.es · área del investigador (proyectos y talento)",
+     "fuente": []
+    }
+   ]
   }
  ],
  "potenciales": [
@@ -431,13 +445,6 @@
    "hacer": "Vigilar ruralkutxa.com cada primavera y publicar la convocatoria cuando salga.",
    "quien": "Claude",
    "tarea": "fuente-rural-kutxa"
-  },
-  {
-   "nombre": "AECC: ayudas a la investigación en cáncer",
-   "por": "Unas diez ayudas anuales (proyectos, talento, predoctorales, prácticas de verano…) de la Fundación Científica de la AECC, abiertas a investigadores de toda España; las de 2027 ya están publicadas y hoy no las recogemos.",
-   "hacer": "Confirmar plazos y requisitos en contraelcancer.es (área del investigador) y publicarlas, o añadir sus páginas a la revisión diaria de fundaciones.",
-   "quien": "Claude",
-   "tarea": "fuente-aecc"
   },
   {
    "nombre": "Fundación Inocente Inocente: ayudas a proyectos para la infancia",

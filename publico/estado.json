@@ -112,6 +112,13 @@
       "ok": true,
       "registros": 31,
       "erroresFicha": 0
+    },
+    "aecc": {
+      "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
+      "ok": true,
+      "registros": 0,
+      "segundos": 0,
+      "erroresFicha": 0
     }
   },
   "enlaces": {

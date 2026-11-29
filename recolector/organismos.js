@@ -63,6 +63,7 @@ const FUNDACIONES = [
   ['fund-vital', 'Fundación Vital', 'Fundación Vital Fundazioa', 'Vital Fundazioa', ['fundacion vital', 'vital fundazioa']],
   ['fund-sgae', 'Fundación SGAE', 'Fundación SGAE', 'SGAE Fundazioa', ['fundacion sgae', 'sgae fundazioa', 'fundacion de la sociedad general de autores']],
   ['fund-mapfre', 'Fundación MAPFRE', 'Fundación MAPFRE', 'MAPFRE Fundazioa', ['fundacion mapfre', 'mapfre fundazioa']],
+  ['fund-aecc', 'Asociación Española Contra el Cáncer (AECC)', 'AECC', 'Minbiziaren Aurkako Espainiako Elkartea (AECC)', ['asociacion espanola contra el cancer', 'aecc', 'fundacion cientifica de la aecc', 'contra el cancer']],
   ['fund-lacaixa', 'Fundación «la Caixa»', 'Fundación «la Caixa»', '«la Caixa» Fundazioa', ['fundacion la caixa', 'la caixa']],
   // Universidad privada (tarea fuente-deusto): sus becas propias no son ayudas públicas
   ['deusto', 'Universidad de Deusto', 'Universidad de Deusto', 'Deustuko Unibertsitatea', ['universidad de deusto', 'deustuko unibertsitatea', 'deusto business school']],

@@ -1,0 +1,10 @@
+{
+ "catalogos": [
+  "https://www.contraelcancer.es/es/area-investigador/ayudas/proyectos",
+  "https://www.contraelcancer.es/es/area-investigador/ayudas/talento"
+ ],
+ "excluir": "resoluci[oó]n|adjudicad|concedid|beneficiari|preguntas frecuentes|faq|evaluaci[oó]n|jornada|webinar|seminario",
+ "paginas": [
+  {"id": "aecc-proyectos-generales", "titulo": "", "url": "https://www.contraelcancer.es/es/area-investigador/ayudas/proyectos/proyectos-generales-aecc-2027", "para": ["particular"]}
+ ]
+}

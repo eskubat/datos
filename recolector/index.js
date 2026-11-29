@@ -14,6 +14,7 @@ import * as vitoria from './vitoria.js';
 import * as boefundaciones from './boefundaciones.js';
 import * as sgae from './sgae.js';
 import * as mapfre from './mapfre.js';
+import * as aecc from './aecc.js';
 import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
@@ -42,6 +43,7 @@ const FUENTES = [
   { clave: 'boefundaciones', nombre: 'Fundaciones privadas en el BOE (sección V, solo con plazo abierto)', mod: boefundaciones },
   { clave: 'sgae', nombre: 'Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)', mod: sgae },
   { clave: 'mapfre', nombre: 'Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)', mod: mapfre },
+  { clave: 'aecc', nombre: 'AECC: ayudas a la investigación en cáncer (solo con plazo abierto)', mod: aecc },
 ];
 
 // Completa con la ficha de euskadi.eus las ayudas que enlazan a ella (las fichas sí son accesibles)
@@ -460,6 +462,10 @@ async function main() {
     const nuevasMapfre = (resultados.mapfre || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => parecido(claves(p.titulo), x.k) >= 0.8));
     ayudas.push(...nuevasMapfre);
     log(`Fundación MAPFRE: ${nuevasMapfre.length} nuevas de ${(resultados.mapfre || []).length}`);
+    // AECC (tarea fuente-aecc): mismos criterios, para no repetir una convocatoria que ya llegue por el BOE o cache/ayudas_extra.json
+    const nuevasAecc = (resultados.aecc || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => parecido(claves(p.titulo), x.k) >= 0.8));
+    ayudas.push(...nuevasAecc);
+    log(`AECC: ${nuevasAecc.length} nuevas de ${(resultados.aecc || []).length}`);
   }
   // Ayudas añadidas por la tarea a partir de noticias, y marca de posibles noticias (se cotejan antes de publicar)
   try { ayudas.push(...extras(log)); } catch (e) { log(`Extras: ${e.message}`); }

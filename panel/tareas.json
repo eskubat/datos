@@ -1614,7 +1614,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 71,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-29",
+  "nota": "Nuevo lector recolector/aecc.js (mismo método que SGAE y MAPFRE) con cache/aecc.json: lee las secciones «proyectos» y «talento» del área del investigador de contraelcancer.es, sigue las páginas de convocatoria con el año en la dirección y solo publica las que tienen plazo abierto, como «Asociación Española Contra el Cáncer (AECC)» (fund-aecc, privada, ámbito estatal). La sesión no llegó a contraelcancer.es (ni por la red ni por la lectura de páginas), así que la primera prueba real será el recolector de las 05:41; se esperan entre 0 y 10 ayudas, según cuántas convocatorias 2027 sigan abiertas."
  },
  {
   "id": "fuente-fundacion-inocente",
@@ -1645,5 +1647,17 @@
   "quien": "Claude",
   "prioridad": 85,
   "estado": "pendiente"
+ },
+ {
+  "id": "aecc-revisar-salida",
+  "titulo": "Revisar la primera salida del lector de la AECC y completar cache/aecc.json",
+  "detalle": "Tras el primer recolector con recolector/aecc.js, mirar en su salida qué páginas descubren los catálogos de contraelcancer.es (proyectos y talento), si reconoce los plazos de cada convocatoria 2027 y si los enlaces siguen el patrón …/ayudas/<sección>/<convocatoria>-2027. Ajustar «excluir», fijar en cache/aecc.json título, resumen, a quién va dirigida y PDF de bases de cada una, y decidir «para» (investigadores: particular; centros: asociacion).",
+  "fuente": "Asociación Española Contra el Cáncer (AECC)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 86,
+  "estado": "pendiente",
+  "fecha": "2026-11-29",
+  "nota": "Añadida al plan de mejoras"
  }
 ]
