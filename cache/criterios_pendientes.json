@@ -1,5 +1,20 @@
 [
  {
+  "id": "bdns-890111",
+  "h": "5ee739effa57189b",
+  "titulo": "Ayudas para crear o traspasar un negocio y alquilar el local",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890111-55bde52b.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-939974",
   "h": "33b56f49c00a54e5",
   "titulo": "Subvención para la cuota anual de la asociación Bosques sin Fronteras",
@@ -1855,15 +1870,6 @@
   "revisar": false
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "0d0c32aeb9159b3c",
-  "titulo": "TV and online content Animation projects",
-  "para": [],
-  "temas": [],
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "revisar": false
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "198fba2311b3979f",
   "titulo": "TV and online content Documentary projects",
@@ -1873,15 +1879,12 @@
   "revisar": false
  },
  {
-  "id": "ue-cs-grail-open-call-genesis-1st-open-call",
-  "h": "48957ce3cfce5024",
-  "titulo": "Ayudas Grail para crear datos para la inteligencia artificial de robots industriales",
-  "para": [
-   "empresa",
-   "ayuntamiento"
-  ],
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "0d0c32aeb9159b3c",
+  "titulo": "TV and online content Animation projects",
+  "para": [],
   "temas": [],
-  "archivo": "cache/fuentes/ue-cs-grail-open-call-genesis-1st-open-call-ff3a1021.txt",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "revisar": false
  },
  {
@@ -3321,6 +3324,20 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cuots-2026-weblan00-content-es-7d717f9f.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "3cd0fb65d7ccd454",
+  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
   "revisar": false
  },
  {
@@ -5137,6 +5154,19 @@
   "revisar": false
  },
  {
+  "id": "prest-bizkaia-pnc-jubilacion",
+  "h": "531e9720646614e5",
+  "titulo": "Pensión no contributiva de jubilación para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-bono-social-electrico",
   "h": "34653bbc6c6f3f99",
   "titulo": "Bono social para pagar menos en la factura de la luz",
@@ -5152,19 +5182,6 @@
   "revisar": false
  },
  {
-  "id": "prest-bizkaia-pnc-jubilacion",
-  "h": "531e9720646614e5",
-  "titulo": "Pensión no contributiva de jubilación para personas sin recursos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "vivienda"
-  ],
-  "archivo": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
-  "revisar": false
- },
- {
   "id": "prest-bizkaia-pnc-incapacidad",
   "h": "57e5db0e31cada37",
   "titulo": "Pensión no contributiva de incapacidad para personas sin recursos",
@@ -5175,19 +5192,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
-  "revisar": false
- },
- {
-  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
-  "h": "307fc285d1c73f17",
-  "titulo": "Ayudas para pagar el alquiler a pensionistas no contributivos",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "vivienda"
-  ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
   "revisar": false
  },
  {
@@ -5215,6 +5219,20 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-bizkaia-peap",
+  "h": "13978f93ca4cc892",
+  "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
   "revisar": false
  },
  {
@@ -5246,17 +5264,16 @@
   "revisar": false
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "394f716775f49e9c",
-  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "307fc285d1c73f17",
+  "titulo": "Ayudas para pagar el alquiler a pensionistas no contributivos",
   "para": [
    "particular"
   ],
   "temas": [
-   "familia",
-   "social"
+   "vivienda"
   ],
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
   "revisar": false
  },
  {
@@ -5315,6 +5332,20 @@
   "revisar": false
  },
  {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "394f716775f49e9c",
+  "titulo": "Pensión no contributiva de jubilación o incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-araba-pecef",
   "h": "cbbb7a2d13011ff6",
   "titulo": "Ayuda para cuidar en familia a una persona en situación de dependencia",
@@ -5354,31 +5385,16 @@
   "revisar": false
  },
  {
-  "id": "prest-bizkaia-peap",
-  "h": "13978f93ca4cc892",
-  "titulo": "Ayuda para contratar asistencia personal a personas dependientes",
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "a129441e56805990",
+  "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
   "para": [
    "particular"
   ],
   "temas": [
-   "empleo",
-   "familia"
+   "social"
   ],
-  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
-  "revisar": false
- },
- {
-  "id": "prest-euskadi-gazteaval",
-  "h": "29bb997b63064a38",
-  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "vivienda",
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "revisar": false
  },
  {
@@ -5465,16 +5481,26 @@
   "revisar": false
  },
  {
-  "id": "prest-bizkaia-lismi-movilidad",
-  "h": "a129441e56805990",
-  "titulo": "Ayudas para gastos de transporte de personas con discapacidad",
+  "id": "prest-euskadi-gazteaval",
+  "h": "29bb997b63064a38",
+  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
   "para": [
    "particular"
   ],
   "temas": [
-   "social"
+   "vivienda",
+   "familia"
   ],
-  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "9639c2cde29fa3ed",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
   "revisar": false
  },
  {
@@ -5491,15 +5517,6 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
-  "revisar": false
- },
- {
-  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
-  "h": "9639c2cde29fa3ed",
-  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
-  "para": [],
-  "temas": [],
-  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
   "revisar": false
  },
  {
@@ -5520,17 +5537,18 @@
   "revisar": false
  },
  {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "c57eb556a416970a",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "id": "prest-gipuzkoa-mugi-colectivos",
+  "h": "bcc8740fb7eefd67",
+  "titulo": "Tarjeta Mugi de colectivo",
   "para": [
-   "empresa"
+   "particular"
   ],
   "temas": [
-   "digitalizacion",
-   "emprendimiento"
+   "empleo",
+   "familia",
+   "social"
   ],
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
   "revisar": false
  },
  {
@@ -5546,6 +5564,20 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "revisar": false
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "c57eb556a416970a",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
   "revisar": false
  },
  {
