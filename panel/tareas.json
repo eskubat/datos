@@ -1509,5 +1509,15 @@
   "quien": "Claude",
   "prioridad": 71,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-entidades-cultura-vasca",
+  "titulo": "Fuente nueva: Eusko Ikaskuntza, Euskaltzaindia y Elhuyar",
+  "detalle": "Entidades de la cultura y la ciencia vascas que convocan cada año premios y ayudas propias abiertas a gente de Euskadi y que hoy no recogemos (no están en publico/ayudas.json; lo de Elhuyar que tenemos es una subvención pública a su feria, no una convocatoria suya). Eusko Ikaskuntza: premio Eusko Ikaskuntza-Laboral Kutxa y Gazte Saria (bases 2025 en https://www.eusko-ikaskuntza.eus/files/galeria/files/EI-LK_Saria/GS_Bases_2025.pdf; documento «Bourses 2026» en la misma carpeta) y «Programa de fomento y apoyo a la investigación» (2ª convocatoria, https://eusko-ikaskuntza.eus/en/projects/2-deialdia-eusko-ikaskuntzaren-ikerketa-sustatzeko-eta-babesteko-programa-/pr-80/). Euskaltzaindia: convocatorias Mintzola 2026 de trabajos de investigación y GRAL-MAL, con bases y hoja de solicitud (https://www.euskaltzaindia.eus/dok/mintzola/2026/2026_Mintzola_Ikerketa-lanak%20deialdia_Oinarriak.pdf). Elhuyar: premios CAF-Elhuyar (plazo hasta el 1 de julio en 2025, https://www.elhuyar.eus/en/press-room/deadline-participation-caf-elhuyar-awards-ends-1-july) y Elhuyar Zientzia Azoka. Unas 5-7 convocatorias al año entre las tres; no he podido ver cuáles están abiertas hoy (esta tarea solo puede buscar, no leer páginas). Solo páginas y PDF, sin datos abiertos. Encontrada en la búsqueda general del 29/11/2026 (Eusko Ikaskuntza ya se citaba de pasada en fuente-centros-arte).",
+  "fuente": "Eusko Ikaskuntza, Euskaltzaindia y Elhuyar",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 74,
+  "estado": "pendiente"
  }
 ]

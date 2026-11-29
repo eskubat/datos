@@ -375,6 +375,13 @@
    "hacer": "Leer sus convocatorias en noviasalcedo.es y publicar las abiertas que sean ayudas (no ofertas de empleo).",
    "quien": "Claude",
    "tarea": "fuente-novia-salcedo"
+  },
+  {
+   "nombre": "Eusko Ikaskuntza, Euskaltzaindia y Elhuyar: premios y ayudas a la investigación",
+   "por": "Premios (Eusko Ikaskuntza-Laboral Kutxa, Gazte Saria, CAF-Elhuyar) y ayudas a la investigación (Mintzola, programa de Eusko Ikaskuntza) que convocan cada año y hoy no recogemos.",
+   "hacer": "Leer sus páginas de convocatorias y publicar las abiertas.",
+   "quien": "Claude",
+   "tarea": "fuente-entidades-cultura-vasca"
   }
  ]
 }
