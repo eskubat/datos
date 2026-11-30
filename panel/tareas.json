@@ -1740,7 +1740,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 85,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "Catálogo confirmado por búsqueda y documentos oficiales: unas 2 convocatorias propias al año (Becas Erasmus FP para prácticas, 600 €, plazo 15/12/2025-16/01/2026; ayudas a equipaciones de deporte base, 23/03-05/06/2026), las dos cerradas hoy, así que no he añadido nada; la portada y la página de becas no se pueden leer desde la tarea (piden un permiso que nadie concede). No hace falta lector: la tarea de fichas ya revisa Fundación Vital a diario (docs/RESUMIR.md, paso 8 bis) y el organismo fund-vital existe. 0 ayudas nuevas hoy; añadida tarea para vigilar la edición 2026/27 de Erasmus FP a mediados de diciembre."
  },
  {
   "id": "boe-fundaciones-comprobar-5c",
@@ -1947,5 +1949,17 @@
   "quien": "Claude",
   "prioridad": 111,
   "estado": "pendiente"
+ },
+ {
+  "id": "vital-erasmus-fp-2026-27",
+  "titulo": "Publicar las Becas Erasmus FP 2026/27 de Fundación Vital cuando abran (mediados de diciembre)",
+  "detalle": "La edición 2025/26 (600 € para alumnado de FP empadronado en Álava admitido en Erasmus de grado superior, solicitud por correo a becas@fundacionvital.eus) se pidió del 15/12/2025 al 16/01/2026; bases en https://www.fundacionvital.eus/sites/default/files/2025-12/BASES%20ERASMUS%20FP%20Bases%202025-2026%20(castellano).pdf y página https://www.fundacionvital.eus/print/pdf/node/6447. Hacia el 15/12/2026 buscar las bases 2026-2027 (suelen subirse a /sites/default/files/2026-12/) y, si están publicadas y el plazo abierto, añadirlas a cache/ayudas_extra.json con organismo «Fundación Vital Fundazioa», ámbito territorio Araba/Álava y para [\"particular\"]. Comprobar antes que no la haya añadido ya la tarea de fichas (paso 8 bis).",
+  "fuente": "Vital Fundazioa (Fundación Vital)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 112,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 14/12/2026."
  }
 ]
