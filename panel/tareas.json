@@ -1419,10 +1419,10 @@
   "fuente": "Ayuntamiento de Bilbao",
   "quien": "Claude",
   "prioridad": 69,
-  "estado": "pendiente",
+  "estado": "bloqueada",
   "seccion": "fuentes",
   "fecha": "2026-11-30",
-  "nota": "Reabierta (30/11/2026, cuestión manual-capitales-bilbao): el responsable confirma permitir www.bilbao.eus, bilbaoekintza.eus y bilbaoeuskaraz.bilbao.eus. Comparar su catálogo con las 3 ayudas de Bilbao que entran por la BDNS y, si faltan varias, escribir un lector. Si en la pasada siguen sin abrirse, volver a bloquearla diciendo exactamente qué falla (red del entorno o permiso de lectura). Nota anterior: No he podido leer ninguna página de Bilbao en la tarea programada: bilbao.eus, bilbaoeuskaraz.bilbao.eus y bilbaoekintza.eus no se abren (la lectura de páginas no tiene permiso en esta pasada y la red de la sesión no llega a bilbao.eus), y la búsqueda web no indexa su catálogo. Hoy tenemos 3 ayudas de Bilbao, todas por la BDNS. Hace falta que el responsable permita esos dominios (o la lectura de páginas en la tarea) para poder compararlas."
+  "nota": "Sigue sin poder leerse (30/11/2026, pasada de las 14:30): la red de la sesión no llega a www.bilbao.eus, bilbaoekintza.eus ni bilbaoeuskaraz.bilbao.eus (la conexión ni se establece), y la lectura de páginas (WebFetch) de esos cuatro enlaces, catálogo cid=1279127419260 incluido, falla porque la petición de permiso para el dominio no se responde en una tarea programada. No he cambiado nada; seguimos con las 3 ayudas de Bilbao que entran por la BDNS. Para avanzar hace falta que esos dominios estén permitidos de antemano en la lectura de páginas de la tarea programada (no basta con aprobarlos en el chat), o hacerla en una sesión con alguien delante."
  },
  {
   "id": "bdns-municipios-nombre-bdns",
