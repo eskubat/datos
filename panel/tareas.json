@@ -1780,7 +1780,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 98,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-12-01",
+  "nota": "Ni bilbaomuseoa.eus ni guggenheim-bilbao.eus se pueden leer desde la sesión (el proxy rechaza los dos dominios) y una búsqueda web no muestra ninguna convocatoria abierta de los dos museos: las cinco de 2026 están cerradas y las próximas se esperan hacia marzo-junio de 2027 (las ayudas BBK de investigación, hacia octubre). No he cambiado código ni se esperan ayudas nuevas por ahora; hace falta que el responsable permita esos dos dominios (cuestión manual-fuente-museos-bilbao) y retomarla en marzo de 2027."
  },
  {
   "id": "fuente-bizkaialde",
