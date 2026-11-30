@@ -1756,9 +1756,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 96,
-  "estado": "pendiente",
-  "fecha": "2026-11-29",
-  "nota": "Añadida al plan de mejoras"
+  "estado": "bloqueada",
+  "fecha": "2026-11-30",
+  "nota": "Esta sesión no puede leer boe.es (ni la API de sumarios ni las páginas: la petición de acceso no se aprueba), así que no he podido ver cómo vienen los anuncios de la sección V-C. He añadido a recolector/boefundaciones.js una muestra en el registro: para el sumario del día escribe, por sección 5B y 5C, cuántos departamentos, epígrafes y anuncios trae y hasta 4 ejemplos «departamento › epígrafe › título» (primero los que nombran una fundación). No cambia qué se publica; la revisión de esa muestra sigue en la tarea boe-fundaciones-revisar-muestra."
  },
  {
   "id": "entidades-cultura-vasca-2027",
@@ -2282,5 +2282,17 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/06/2027."
+ },
+ {
+  "id": "boe-fundaciones-revisar-muestra",
+  "titulo": "Revisar la muestra de la sección V-C en la salida del recolector y ajustar el lector de fundaciones del BOE",
+  "detalle": "Desde el 30/11/2026, recolector/boefundaciones.js escribe en el registro líneas «BOE fundaciones (muestra AAAAMMDD): sección 5C: …» con la estructura del sumario del día. Mirarlas en la salida de varios recolectores (en días con anuncios particulares de fundaciones): si en 5C el emisor no está en departamento.nombre (p. ej. todos bajo «ANUNCIOS PARTICULARES») o va en el epígrafe, ajustar anuncios() para usar el campo correcto; si los títulos de las fundaciones no llevan «beca/premio/ayuda/convocatoria», ampliar ES_CONVOCATORIA. Después se puede quitar la muestra.",
+  "fuente": "Fundaciones privadas (BOE sección V)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 134,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

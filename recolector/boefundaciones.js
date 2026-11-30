@@ -58,6 +58,26 @@ function anuncios(sumario) {
   return out;
 }
 
+// Muestra de cómo vienen las secciones V-B y V-C en el sumario (tarea boe-fundaciones-comprobar-5c): cuántos
+// departamentos, epígrafes y anuncios trae cada una y unos ejemplos «departamento › epígrafe › título», dando
+// prioridad a los que nombran una fundación en cualquier campo. Solo se escribe en el registro para el sumario de hoy.
+function muestra(sumario) {
+  const lineas = [];
+  for (const d of lista(sumario?.data?.sumario?.diario)) for (const s of lista(d.seccion)) {
+    if (!SECCIONES.test(String(s.codigo || ''))) continue;
+    let deps = 0; let epis = 0; const ej = [];
+    for (const dep of lista(s.departamento)) {
+      deps++;
+      for (const it of lista(dep.item)) ej.push([dep.nombre || '', '', it.titulo || '']);
+      for (const e of lista(dep.epigrafe)) { epis++; for (const it of lista(e.item)) ej.push([dep.nombre || '', e.nombre || '', it.titulo || '']); }
+    }
+    const fund = ej.filter((x) => ES_FUNDACION.test(x.join(' ')));
+    const ejemplos = [...fund, ...ej.filter((x) => !fund.includes(x))].slice(0, 4).map((x) => x.map((y) => String(y).slice(0, 90)).join(' › '));
+    lineas.push(`sección ${s.codigo}: ${deps} departamentos, ${epis} epígrafes, ${ej.length} anuncios (${fund.length} nombran una fundación); ejemplos: ${ejemplos.join(' | ') || 'ninguno'}`);
+  }
+  return lineas;
+}
+
 export async function recoger(log = console.log) {
   fs.mkdirSync(CACHE, { recursive: true });
   const hoy = hoyMadrid();
@@ -75,6 +95,7 @@ export async function recoger(log = console.log) {
     if (fs.existsSync(archivo)) { try { candidatos.push(...JSON.parse(fs.readFileSync(archivo, 'utf8'))); leidos++; return; } catch { /* se vuelve a pedir */ } }
     try {
       const s = await pedir(`https://www.boe.es/datosabiertos/api/boe/sumario/${f}`, { json: true, tries: 2 });
+      if (f === fechas[0]) { try { for (const l of muestra(s)) log(`BOE fundaciones (muestra ${f}): ${l}`); } catch { /* la muestra nunca impide leer el sumario */ } }
       const c = anuncios(s).map((x) => ({ ...x, fecha: `${f.slice(0, 4)}-${f.slice(4, 6)}-${f.slice(6, 8)}` }));
       candidatos.push(...c);
       // El sumario de hoy no se guarda hasta el día siguiente (por si aún no está completo)
