@@ -1993,5 +1993,15 @@
   "quien": "Claude",
   "prioridad": 115,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-iberdrola",
+  "titulo": "Fuente nueva: Fundación Iberdrola España",
+  "detalle": "Convoca cada año el Programa Social para entidades sin ánimo de lucro con proyectos en toda España (hasta 40.000 € por proyecto y como máximo el 50 % del coste; infancia y juventud en pobreza, mujeres, discapacidad y adicciones). La convocatoria 2027 estuvo abierta del 22/06 al 10/07/2026 (bases: https://static.fundacioniberdrolaespana.org/fundacioniberdrola/wp-content/uploads/2026/06/bases_de_la_convocatoria_2027.pdf), así que hoy no hay nada abierto; la de 2028 se espera en junio de 2027. También tiene las Becas Iberdrola España de máster (bases: https://www.iberdrolaespana.com/documents/d/sesp/bases-convocatoria-becas-master-iberdrola-espana; la del curso 2026-27 ya cerró). Catálogo: https://www.fundacioniberdrolaespana.org (pestaña «Acción social / Convocatoria Programa Social»); solo páginas y PDF, sin datos abiertos. Encontrada en la búsqueda general del Explorador (30/11): no estaba entre las consultadas ni las potenciales. Qué hacer: alta del organismo y vigilancia anual (junio para el Programa Social, primavera para las becas de máster), publicando cada convocatoria con su página oficial mientras esté abierta.",
+  "fuente": "Fundación Iberdrola España",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 116,
+  "estado": "pendiente"
  }
 ]
