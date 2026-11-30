@@ -2022,9 +2022,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 3,
-  "estado": "pendiente",
+  "estado": "bloqueada",
   "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "No he podido leer la página oficial (bizkaia.eus/es/bizkaiarepara) ni la nota de prensa del 4/11/2026: en esta ejecución programada el acceso web a bizkaia.eus quedó pendiente de permiso sin respuesta, y la búsqueda web solo devuelve los títulos, sin fechas ni si quedan bonos. No he añadido nada a cache/prestaciones.json para no inventar datos; se puede reintentar en una pasada con acceso a bizkaia.eus (o en «Ejecutar ahora» con alguien delante para aprobar el acceso)."
  },
  {
   "id": "fulbright-espanoles-2027",
