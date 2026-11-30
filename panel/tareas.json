@@ -1732,7 +1732,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 95,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "Hoy no hay ninguna convocatoria abierta: la IX Convocatoria de Becas de FP, Grado y Máster (hasta 1.500 €, 300.000 € en total, discapacidad ≥33 %, sin límite territorial) estuvo abierta del 15/06 al 30/09/2026 (bases https://fundacionadecco.org/wp-content/uploads/2026/06/BASES_BECAS_2026.pdf, anuncio BOE-B-2026-20764), y el Plan Familia es un programa de acompañamiento con inscripción en octubre (no he encontrado la edición 2027). Con una o dos convocatorias al año y solo PDF, no compensa un lector: no he cambiado código ni se esperan ayudas nuevas ahora; he dejado una tarea para publicar las becas 2027 cuando abran en junio."
  },
  {
   "id": "fuente-fundacion-vital",
@@ -2268,5 +2270,17 @@
   "fuente": "BDNS",
   "seccion": "base",
   "prioridad": 132
+ },
+ {
+  "id": "fundacion-adecco-becas-2027-vigilar",
+  "titulo": "Publicar la X Convocatoria de Becas de FP, Grado y Máster de la Fundación Adecco cuando abra (junio de 2027)",
+  "detalle": "En 2026 la IX convocatoria (UNIDOS 360º hasta 1.500 € y UNIDOS START hasta 750 €; 300.000 € en total; certificado de discapacidad ≥33 %, nacidos en 1996 o después, matriculados en FP de grado medio o superior, grado o máster; sin límite territorial) estuvo abierta del 15/06 al 30/09/2026, con bases en https://fundacionadecco.org/wp-content/uploads/2026/06/BASES_BECAS_2026.pdf, página https://fundacionadecco.org/becas-y-ayudas/personas-discapacidad/becas-2026/ y anuncio en el BOE (sección V-B). A partir de mediados de junio de 2027 buscar la convocatoria 2027 y, si está abierta, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md (para: particular, ámbito estatal). Mirar también en octubre de 2027 si abre el Plan Familia 2028 (https://fundacionadecco.org/plan-familia/) y si encaja como ayuda.",
+  "fuente": "Fundación Adecco",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 133,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 15/06/2027."
  }
 ]
