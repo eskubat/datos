@@ -1672,7 +1672,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 90,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "La página de Santander Ayuda (versión en inglés; la española y el PDF no se dejan leer desde la sesión) dice «CALL CLOSED» y «The call for 2026 is closed», pero ya enlaza las bases de la III edición (carpeta 2027), sin fechas visibles. No hay nada abierto, así que no añado ninguna ficha ni lector (una sola convocatoria al año con PDF); se esperan 0 ayudas nuevas ahora y he dejado una tarea para vigilar la apertura de la III edición."
  },
  {
   "id": "fuente-fundacion-carasso",
@@ -2205,5 +2207,17 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
+ },
+ {
+  "id": "santander-ayuda-iii-vigilar",
+  "titulo": "Publicar la III convocatoria de Santander Ayuda (Fundación Banco Santander) cuando abra",
+  "detalle": "La página https://www.fundacionbancosantander.com/en/social-action/santander-ayuda dice que la convocatoria 2026 está cerrada, pero ya enlaza las bases de la III edición: https://www.fundacionbancosantander.com/content/dam/fundacion-banco-santander/es/documentos-/accion-social/santander-ayuda/2027/bases_legales_III_convocatoria_santander_ayuda_educación_infancia_y_adolescencia_vulnerable.pdf (proyectos de educación para la infancia y adolescencia vulnerable, entidades sin ánimo de lucro; la II dio hasta 20.000 € por proyecto y estuvo abierta del 25/11/2025 al 18/12/2025). En diciembre de 2026 leer las bases y la página española; si el plazo está abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md.",
+  "fuente": "Fundación Banco Santander",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 130,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
  }
 ]
