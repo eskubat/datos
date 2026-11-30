@@ -1628,7 +1628,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 83,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "La Fundación Princesa de Girona anuncia cada edición en el BOE (sección V-C): las «Bases Premios Princesa de Girona 2027» salieron el 8/7/2026 (BOE-B-2026-23520) con candidaturas hasta las 23:59 de hoy, 30/11/2026, así que no la añado (cerraría hoy). En vez de un lector propio, el lector de fundaciones del BOE (recolector/boefundaciones.js) ahora también reconoce plazos escritos sin la palabra «plazo» («las candidaturas deberán enviarse antes de las 23:59 horas del 30 de noviembre de 2026», solo con año explícito), que es como lo redacta la FPdGi; hoy no se espera ninguna ayuda nueva y la próxima edición (premios 2028) debería entrar sola cuando se anuncie, hacia julio de 2027."
  },
  {
   "id": "fuente-rural-kutxa",
@@ -1889,5 +1891,17 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "princesa-girona-2028-comprobar",
+  "titulo": "Comprobar en julio-agosto de 2027 que el lector de fundaciones del BOE publica los Premios Princesa de Girona 2028",
+  "detalle": "La FPdGi anuncia las bases de cada edición en el BOE, sección V-C (las de 2027 el 8/7/2026, BOE-B-2026-23520, candidaturas hasta el 30/11/2026, unos 5 premios: Social, CreaEmpresa, Investigación Científica, Arte e Internacional). Cuando salga el anuncio de 2028, mirar en la salida del recolector que el lector de fundaciones del BOE lo publica con su fecha de cierre (función finAntesDe); si sale «sin plazo de solicitud reconocible», ajustar la expresión. No hacer antes del 15/07/2027.",
+  "fuente": "Fundación Princesa de Girona",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 107,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 15/07/2027."
  }
 ]

@@ -22,6 +22,13 @@ const ES_CONVOCATORIA = /\bbecas?\b|\bpremios?\b|\bayudas?\b|convocatoria|\bconc
 const NO = /licitaci|formalizaci[oó]n|contrat(o|aci[oó]n)|extrav[ií]o|fusi[oó]n|disoluci|transformaci[oó]n|cambio de denominaci|subasta|notar[ií]a|junta general|resoluci[oó]n de concesi|concedid|adjudica/i;
 
 const p2 = (n) => String(n).padStart(2, '0');
+// Plazo escrito sin la palabra «plazo» (Premios Princesa de Girona en el BOE, V-C): «Las candidaturas deberán enviarse
+// antes de las 23:59 horas del 30 de noviembre de 2026». Solo con año explícito, para no adivinarlo.
+const MESES_FIN = { enero: 1, febrero: 2, marzo: 3, abril: 4, mayo: 5, junio: 6, julio: 7, agosto: 8, septiembre: 9, setiembre: 9, octubre: 10, noviembre: 11, diciembre: 12 };
+function finAntesDe(t) {
+  const m = String(t || '').toLowerCase().match(/(?:candidaturas|solicitudes|propuestas)[^.]{0,120}?antes (?:de las \d{1,2}[:.]\d{2}(?: horas?)? )?del? (?:d[ií]a )?(\d{1,2}) de (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre) de (20\d\d)/);
+  return m ? `${m[3]}-${p2(MESES_FIN[m[2]])}-${p2(m[1])}` : null;
+}
 function hoyMadrid() {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 }
@@ -86,7 +93,9 @@ export async function recoger(log = console.log) {
   await enParalelo(unicos, 2, async (x) => {
     let pagina = '';
     try { pagina = texto(await pedir(x.html, { tries: 2 })); } catch (e) { log(`BOE fundaciones: no se pudo leer ${x.id} (${e.message}); se salta`); return; }
-    const { inicio, fin } = plazo(pagina, hoy);
+    const r = plazo(pagina, hoy);
+    const inicio = r.inicio;
+    const fin = r.fin || finAntesDe(pagina);
     if (!fin) { sinPlazo++; log(`BOE fundaciones: ${x.id} sin plazo de solicitud reconocible; no se publica («${x.titulo.slice(0, 80)}»)`); return; }
     if (fin < hoy) { cerradas++; return; }
     const organismo = ES_FUNDACION.test(x.emisor) ? capital(x.emisor) : (x.titulo.match(/fundaci[oó]n\s+[^,.;:]+/i) || [x.emisor])[0];
