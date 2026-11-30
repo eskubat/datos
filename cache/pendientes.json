@@ -360,15 +360,6 @@
   "caracteres": 300000
  },
  {
-  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
-  "h": "0487e451ae2112b2",
-  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
-  "caracteres": 13474
- },
- {
   "id": "prest-euskadi-gazte-txartela",
   "h": "bf12a86bedf252a8",
   "titulo": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
@@ -376,6 +367,15 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
   "caracteres": 19295
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "0487e451ae2112b2",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "caracteres": 13474
  },
  {
   "id": "prest-gipuzkoa-mugi-colectivos",
@@ -594,15 +594,6 @@
   "caracteres": 29733
  },
  {
-  "id": "bdns-941981",
-  "h": "80869c3cef89c98b",
-  "titulo": "Ayudas para los Planes de Producción y Comercialización, con posibilidad de anticipos a los mismos",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de pesca",
-  "archivo": "cache/fuentes/bdns-941981-fc1516aa.txt",
-  "caracteres": 300000
- },
- {
   "id": "bdns-944730",
   "h": "fa07b2cd342fbfe6",
   "titulo": "Bases concurso de creación del logo del programa de prevención de conductas adictivas",
@@ -619,15 +610,6 @@
   "organismoFuente": "Ayuntamiento de zaragoza",
   "archivo": "cache/fuentes/bdns-944086-e3c3369e.txt",
   "caracteres": 44143
- },
- {
-  "id": "bdns-942928",
-  "h": "d87c406c52fe628f",
-  "titulo": "Resolución de 13 de noviembre de de la Secretaría de Estado de Cultura de convocatoria de subvenciones en régimen de concurrencia competitiva",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general del libro, del cómic y de la lectura",
-  "archivo": "cache/fuentes/bdns-942928-51a34b8e.txt",
-  "caracteres": 71108
  },
  {
   "id": "bdns-935647",
@@ -754,15 +736,6 @@
   "organismoFuente": "Ayuntamiento de cabra",
   "archivo": "cache/fuentes/bdns-939684-2ec5511e.txt",
   "caracteres": 33391
- },
- {
-  "id": "bdns-944743",
-  "h": "57f13517afca0dba",
-  "titulo": "Ayudas, en régimen de concurrencia competitiva, para la promoción del arte contemporáneo español",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de patrimonio cultural y bellas artes",
-  "archivo": "cache/fuentes/bdns-944743-b075222d.txt",
-  "caracteres": 99586
  },
  {
   "id": "bdns-940683",
@@ -990,6 +963,15 @@
   "caracteres": 299999
  },
  {
+  "id": "bdns-921732",
+  "h": "e570fee7084a9e4b",
+  "titulo": "Concurso de fotografía turística: Guadalajara en Relieve: miradas geométricas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de guadalajara",
+  "archivo": "cache/fuentes/bdns-921732-e96e72c8.txt",
+  "caracteres": 19609
+ },
+ {
   "id": "bdns-943287",
   "h": "4ead4cffa0bfd68a",
   "titulo": "Incentivos al alumnado por la cumplimentación de las encuestas sobre la docencia",
@@ -1024,24 +1006,6 @@
   "organismoFuente": "Consejería de empleo, empresa y trabajo autónomo",
   "archivo": "cache/fuentes/bdns-932953-b347e514.txt",
   "caracteres": 58104
- },
- {
-  "id": "bdns-944661",
-  "h": "1b5aaec1442148c0",
-  "titulo": "Ayudas para financiar trabajos de conservación o enriquecimiento de bienes inmuebles del Patrimonio Histórico Español",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de agenda urbana y arquitectura",
-  "archivo": "cache/fuentes/bdns-944661-aeb7c6b6.txt",
-  "caracteres": 24837
- },
- {
-  "id": "bdns-944854",
-  "h": "32b9706a834c9689",
-  "titulo": "Ayudas para la difusión, el fomento y la investigación de la arquitectura correspondientes",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de agenda urbana y arquitectura",
-  "archivo": "cache/fuentes/bdns-944854-f1439d70.txt",
-  "caracteres": 98208
  },
  {
   "id": "bdns-928057",
@@ -1117,12 +1081,12 @@
  },
  {
   "id": "bdns-945346",
-  "h": "16dca90475c62038",
+  "h": "abf706d39fb98cf1",
   "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
   "organismoSugerido": "estado-icex",
   "organismoFuente": "Icex españa exportación e inversiones, ep e.",
   "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
-  "caracteres": 88159
+  "caracteres": 176675
  },
  {
   "id": "bdns-942276",
@@ -1132,24 +1096,6 @@
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-942276-f994c5bf.txt",
   "caracteres": 103937
- },
- {
-  "id": "bdns-945164",
-  "h": "89d63fea25da3ac0",
-  "titulo": "Ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
-  "archivo": "cache/fuentes/bdns-945164-2c8d6e74.txt",
-  "caracteres": 97497
- },
- {
-  "id": "bdns-944671",
-  "h": "db597d5bc48db713",
-  "titulo": "Ayudas selectivas para la producción de largometrajes sobre proyecto",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
-  "archivo": "cache/fuentes/bdns-944671-10554ba6.txt",
-  "caracteres": 170126
  },
  {
   "id": "bdns-941760",
@@ -1602,15 +1548,6 @@
   "caracteres": 782
  },
  {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "b2f45e2b0aff4a97",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
-  "caracteres": 64458
- },
- {
   "id": "cdti-proyectos-id",
   "h": "783cf89c930e0aef",
   "titulo": "Proyectos de I+D del CDTI",
@@ -1618,6 +1555,15 @@
   "organismoFuente": "CDTI",
   "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
   "caracteres": 121048
+ },
+ {
+  "id": "cdti-linea-directa-innovacion",
+  "h": "b2f45e2b0aff4a97",
+  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "CDTI",
+  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
+  "caracteres": 64458
  },
  {
   "id": "cdti-infraestructuras-ensayo",
