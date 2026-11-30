@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generado": "2026-11-30T18:00:27.987Z",
-  "total": 585,
+  "generado": "2026-11-30T18:13:19.371Z",
+  "total": 584,
   "porAmbito": {
     "euskadi": 86,
     "territorio": 95,
@@ -10,7 +10,7 @@
     "ue": 37
   },
   "porEstado": {
-    "abierta": 474,
+    "abierta": 473,
     "proxima": 61,
     "sinfecha": 50
   },
@@ -20,14 +20,14 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 33,
+      "segundos": 62,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 15,
+      "segundos": 18,
       "erroresFicha": 0
     },
     "araba": {
@@ -41,7 +41,7 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1343,
-      "segundos": 211,
+      "segundos": 215,
       "erroresFicha": 0
     },
     "boletines": {
@@ -55,7 +55,7 @@
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 30,
+      "segundos": 36,
       "erroresFicha": 0
     },
     "cdti": {
@@ -90,7 +90,7 @@
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "sgae": {
@@ -111,7 +111,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 13,
+      "segundos": 3,
       "erroresFicha": 0
     },
     "europa": {
@@ -122,8 +122,8 @@
     }
   },
   "enlaces": {
-    "comprobados": 1064,
-    "rotos": 4,
+    "comprobados": 1063,
+    "rotos": 1,
     "sustituidos": 0,
     "quitados": 5
   }
