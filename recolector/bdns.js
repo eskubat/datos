@@ -238,8 +238,11 @@ async function antiguasAbiertas(yaEnIndice, desde, log) {
   for (const it of año.convocatorias || []) {
     const num = String(it.numeroConvocatoria || '');
     if (!num || yaEnIndice.has(num) || (iso(it.fechaRecepcion) || '') >= limite) continue;
-    const amb = clasifica(it.nivel1, it.nivel2, it.nivel3);
-    if (!amb || amb.nivel === 'estado' || RUIDO.test(it.descripcion || '') || tituloDeEntidad(limpiaTitulo(it.descripcion || ''))) continue;
+    let amb = clasifica(it.nivel1, it.nivel2, it.nivel3);
+    // Estado y otros convocantes: solo las que el histórico marcó con ámbito toda España o País Vasco (abiertaEuskadi);
+    // después pasan el mismo filtro de regiones de la ficha (estatalOk) que las recientes
+    if (it.abiertaEuskadi && !amb) amb = { nivel: 'estado', nombre: 'España', convocante: frase(it.nivel2 || it.nivel3 || '') };
+    if (!amb || (amb.nivel === 'estado' && !it.abiertaEuskadi) || RUIDO.test(it.descripcion || '') || tituloDeEntidad(limpiaTitulo(it.descripcion || ''))) continue;
     const v = vistas[num];
     if (v && v.fin && v.fin < hoy) continue; // cerrada: no se vuelve a pedir
     if (v && !v.fin && !v.abierta && v.visto >= repaso) continue; // sin fecha y no abierta: se repasa más adelante

@@ -2058,9 +2058,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 6,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Auto+ son dos convocatorias distintas: bdns-931088 es la Línea 2 (empresas y autónomos, bien publicada) y la de particulares es la Línea 1, bdns-922783 (BOE-B-2026-26062, abierta del 4/8 al 31/12/2026, 350 M€), que ya tenía ficha resumida pero dejó de publicarse al pasar 120 días desde su registro, porque el repaso de convocatorias antiguas abiertas no miraba las del Estado. He ampliado historico.js (guarda también las del Estado y otros con ámbito toda España o País Vasco del último año) y bdns.js (las revisa como las de Euskadi y aplica el mismo filtro de regiones); el push lanza el histórico y se espera que el recolector de mañana recupere la Línea 1 de Auto+ y otras estatales antiguas aún abiertas."
  },
  {
   "id": "fuente-fundacion-telefonica",
@@ -2137,5 +2137,17 @@
   "quien": "Claude",
   "prioridad": 103,
   "estado": "pendiente"
+ },
+ {
+  "id": "bdns-estatales-antiguas-comprobar",
+  "titulo": "Comprobar que vuelven las convocatorias estatales antiguas abiertas (Auto+ particulares)",
+  "detalle": "Tras el histórico lanzado el 30/11 y el recolector siguiente, comprobar en el registro «BDNS antiguas abiertas» cuántas fichas estatales se piden y que bdns-922783 (Auto+ Línea 1, particulares) vuelve a publicado/ayudas.json. Si la cola de estatales retrasa a las de Euskadi (MAX_ANTIGUAS = 250 al día), dar prioridad a las de Euskadi.",
+  "fuente": "BDNS",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 124,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

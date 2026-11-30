@@ -13,6 +13,12 @@ const AÑOS_ATRAS = 3;
 // de la BDNS (que solo busca los últimos 120 días) recoja las antiguas que siguen abiertas
 const DIAS_ABIERTAS = 365;
 const BDNS_AÑO = [];
+// Ids de /regiones de la BDNS: 1 = toda España, 13 = País Vasco, 14-16 = sus territorios (ver recolector/bdns.js).
+// Las convocatorias del Estado (y de otras comunidades u otros convocantes) con esas regiones también se guardan en
+// cache/bdns_anio.json, marcadas con abiertaEuskadi, para que el lector diario recoja las que siguen abiertas pasados
+// 120 días (tarea auto-plus-particulares, 30/11: la Línea 1 de Auto+, bdns-922783, abierta hasta el 31/12, se perdió así).
+const REGIONES_ABIERTAS = [1, 13, 14, 15, 16];
+const MAX_PAGINAS_REGION = 60;
 const log = (m) => console.log(new Date().toISOString().slice(11, 19), m);
 
 // Clave estable de una línea de ayuda: título sin años, ediciones ni números
@@ -26,8 +32,26 @@ export function claveLinea(titulo, organismo) {
 
 function ddmmyyyy(d) { return String(d.getUTCDate()).padStart(2, '0') + '/' + String(d.getUTCMonth() + 1).padStart(2, '0') + '/' + d.getUTCFullYear(); }
 
+async function numerosRegionAño(desde) {
+  const nums = new Set();
+  for (const reg of REGIONES_ABIERTAS) {
+    try {
+      for (let p = 0; p < MAX_PAGINAS_REGION; p++) {
+        const r = await pedir(`${API}/convocatorias/busqueda?vpd=GE&page=${p}&pageSize=200&fechaDesde=${encodeURIComponent(ddmmyyyy(desde))}&regiones=${reg}&order=fechaRecepcion&direccion=desc`, { json: true });
+        const c = r.content || [];
+        for (const it of c) if (it.numeroConvocatoria) nums.add(String(it.numeroConvocatoria));
+        if (!c.length || r.last === true || c.length < 200) break;
+      }
+    } catch (e) { log(`BDNS histórico: no se ha podido buscar por la región ${reg} (${e.message || e})`); }
+  }
+  log(`BDNS histórico: ${nums.size} convocatorias del último año con ámbito toda España o País Vasco`);
+  return nums;
+}
+
 async function bdnsHistorico() {
   const hoy = new Date();
+  const regionAño = await numerosRegionAño(new Date(Date.now() - DIAS_ABIERTAS * 864e5));
+  let estatales = 0;
   const meses = [];
   for (let k = 1; k <= AÑOS_ATRAS * 12 + 1; k++) {
     const ini = new Date(Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth() - k, 1));
@@ -44,6 +68,11 @@ async function bdnsHistorico() {
       revisadas += c.length;
       for (const it of c) {
         const amb = clasifica(it.nivel1, it.nivel2, it.nivel3);
+        if ((!amb || amb.nivel === 'estado') && regionAño.has(String(it.numeroConvocatoria)) && !RUIDO.test(it.descripcion || '')
+          && (iso(it.fechaRecepcion) || '') >= desdeAbiertas) {
+          BDNS_AÑO.push({ numeroConvocatoria: it.numeroConvocatoria, descripcion: it.descripcion, descripcionLeng: it.descripcionLeng || '', nivel1: it.nivel1, nivel2: it.nivel2, nivel3: it.nivel3, fechaRecepcion: it.fechaRecepcion, abiertaEuskadi: true });
+          estatales++;
+        }
         if (!amb || amb.nivel === 'estado' || RUIDO.test(it.descripcion || '')) continue;
         // Convocatorias del último año: el lector diario de la BDNS mira si alguna sigue abierta (tarea bdns-abiertas-antiguas)
         if ((iso(it.fechaRecepcion) || '') >= desdeAbiertas) {
@@ -54,7 +83,7 @@ async function bdnsHistorico() {
       if (!c.length || r.last === true || c.length < 200) break;
     }
   });
-  log(`BDNS histórico: ${revisadas} convocatorias revisadas, ${out.length} de Euskadi`);
+  log(`BDNS histórico: ${revisadas} convocatorias revisadas, ${out.length} de Euskadi; ${estatales} del Estado u otros con ámbito toda España o País Vasco guardadas para el lector diario`);
   return out;
 }
 
