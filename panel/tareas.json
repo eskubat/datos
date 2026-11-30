@@ -1833,5 +1833,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes de julio de 2027."
+ },
+ {
+  "id": "fuente-fundacion-moeve",
+  "titulo": "Fuente nueva: Fundación Moeve (antes Fundación Cepsa)",
+  "detalle": "Convoca cada año los Premios Fundación Moeve a proyectos de transición ecológica justa (economía circular, movilidad, renovables, empleabilidad, innovación social) para pymes, startups, entidades sociales, centros educativos y ONG con sede y actuación en España o Portugal, sin límite territorial interno (País Vasco incluido). Edición 2026: plazo del 17/02 al 11/03/2026, hasta 120.000 € en un máximo de tres premios (bases: https://fundacion.moeveglobal.com/stfls/fundacion/Ficheros_Fundacion/bases-legales-fundacion-moeve-2026-es.pdf); hoy no hay ninguna abierta. Los Premios al Valor Social 2025 eran solo para Canarias y no sirven. Solo páginas y PDF en fundacion.moeveglobal.com, sin datos abiertos. Encontrada por búsqueda web (Explorador, 30/11/2026). Una convocatoria al año: basta con vigilarla cada enero-febrero (o añadirla a la revisión de fundaciones) y publicarla en cache/ayudas_extra.json cuando salga.",
+  "fuente": "Fundación Moeve",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 102,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-orange",
+  "titulo": "Fuente nueva: Fundación Orange",
+  "detalle": "Convocatorias estatales al año: Premio Mujer y Tecnología (XI edición, del 09/03 al 20/04/2026, 4.000 €, candidatura propia o de terceros, sin límite territorial: https://masorange.es/wp-content/uploads/2026/03/2026.03.09_Convocatoria-XI-Premio-Mujer-y-Tecnologia.pdf), GarageLAB para centros educativos y entidades que trabajan con jóvenes en riesgo de exclusión (2026-2027: del 08/06 al 26/06/2026, 25.000 € por centro, abierta a todos los territorios aunque País Vasco no está entre las zonas prioritarias: https://masorange.es/wp-content/uploads/2026/06/2026.06.08_Nueva-convocatoria-GarageLAB.pdf) y la convocatoria TIC-TEA de proyectos tecnológicos para personas con autismo (VI edición en 2024, con Autismo España; no he confirmado si hay edición 2026). Ninguna abierta hoy. Solo notas de prensa y PDF en masorange.es / orange.es, sin datos abiertos ni catálogo único. Encontrada por búsqueda web (Explorador, 30/11/2026). Vigilar en primavera (Mujer y Tecnología, marzo; GarageLAB, junio) y publicar en cache/ayudas_extra.json cuando salgan, comprobando las bases completas.",
+  "fuente": "Fundación Orange",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 103,
+  "estado": "pendiente"
  }
 ]

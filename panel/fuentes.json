@@ -529,6 +529,20 @@
    "hacer": "Leer el apartado de convocatorias de euroregio.eu y añadir un lector o fichas en cache/ayudas_extra.json.",
    "quien": "Claude",
    "tarea": "fuente-eurorregion-naen"
+  },
+  {
+   "nombre": "Fundación Moeve: Premios a la transición ecológica justa",
+   "por": "Premios anuales de hasta 120.000 € para pymes, startups y entidades sociales de toda España (País Vasco incluido); la edición 2026 cerró el 11/03/2026.",
+   "hacer": "Vigilar la convocatoria cada enero-febrero y publicarla en cache/ayudas_extra.json cuando salga.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-moeve"
+  },
+  {
+   "nombre": "Fundación Orange: Premio Mujer y Tecnología, GarageLAB y TIC-TEA",
+   "por": "Premios y convocatorias estatales para mujeres en tecnología, centros educativos y proyectos para personas con autismo; las de 2026 ya cerraron.",
+   "hacer": "Vigilarlas en primavera y publicarlas en cache/ayudas_extra.json cuando salgan.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-orange"
   }
  ]
 }
