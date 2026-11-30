@@ -342,6 +342,15 @@
   "caracteres": 7281
  },
  {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "83f7018890065cba",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteres": 300000
+ },
+ {
   "id": "prest-euskadi-gazteaval",
   "h": "969a269889630737",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
@@ -351,13 +360,13 @@
   "caracteres": 93549
  },
  {
-  "id": "prest-euskadi-ortoprotesica",
-  "h": "83f7018890065cba",
-  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "0487e451ae2112b2",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
   "organismoSugerido": "gv",
   "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
-  "caracteres": 300000
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "caracteres": 13474
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -369,15 +378,6 @@
   "caracteres": 19295
  },
  {
-  "id": "prest-ue-erasmus-jovenes-emprendedores",
-  "h": "984a2ead4f3e5e35",
-  "titulo": "Erasmus para Jóvenes Emprendedores: estancia de 1 a 6 meses con un empresario de otro país",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
-  "caracteres": 101943
- },
- {
   "id": "prest-gipuzkoa-mugi-colectivos",
   "h": "e2ef5adc1125d622",
   "titulo": "Tarjeta Mugi de colectivo",
@@ -387,6 +387,15 @@
   "caracteres": 21763
  },
  {
+  "id": "prest-ue-erasmus-jovenes-emprendedores",
+  "h": "984a2ead4f3e5e35",
+  "titulo": "Erasmus para Jóvenes Emprendedores: estancia de 1 a 6 meses con un empresario de otro país",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
+  "caracteres": 101943
+ },
+ {
   "id": "prest-vitoria-bonificaciones-energia",
   "h": "e66797a656b07605",
   "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
@@ -394,15 +403,6 @@
   "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
   "archivo": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
   "caracteres": 200111
- },
- {
-  "id": "prest-vitoria-bonificaciones-energia",
-  "h": "f840c12ce1efbf58",
-  "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
-  "caracteres": 1708
  },
  {
   "id": "bdns-940076",
@@ -448,6 +448,15 @@
   "organismoFuente": "Consejería de presidencia, reto demográfico, igualdad y turismo",
   "archivo": "cache/fuentes/bdns-925972-b2f98609.txt",
   "caracteres": 1123
+ },
+ {
+  "id": "bdns-922165",
+  "h": "bf5b9b283561841b",
+  "titulo": "Premio “Enric Valor” de novela en valenciano, edición xxxii",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Diputación provincial de alacant/alicante",
+  "archivo": "cache/fuentes/bdns-922165-f9e2e123.txt",
+  "caracteres": 49349
  },
  {
   "id": "mapfre-innovacion-social-2026",
@@ -1521,15 +1530,6 @@
   "caracteres": 782
  },
  {
-  "id": "cdti-proyectos-id",
-  "h": "783cf89c930e0aef",
-  "titulo": "Proyectos de I+D del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
-  "caracteres": 121048
- },
- {
   "id": "cdti-linea-directa-innovacion",
   "h": "b2f45e2b0aff4a97",
   "titulo": "Línea Directa de Innovación (LIC) del CDTI",
@@ -1537,6 +1537,15 @@
   "organismoFuente": "CDTI",
   "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
   "caracteres": 64458
+ },
+ {
+  "id": "cdti-proyectos-id",
+  "h": "783cf89c930e0aef",
+  "titulo": "Proyectos de I+D del CDTI",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "CDTI",
+  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "caracteres": 121048
  },
  {
   "id": "cdti-infraestructuras-ensayo",
