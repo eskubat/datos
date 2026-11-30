@@ -1604,7 +1604,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 81,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "Hoy no hay ninguna Convocatoria Solidaria de Eroski abierta: la última fue la de 2025 (15/05 al 02/07/2025) y no hay rastro en la web de una edición 2026 ni de la de 2027. Al ser una sola convocatoria al año, sin datos abiertos, no compensa un lector; se vigila con la tarea nueva eroski-solidaria-2027-vigilar (desde mayo de 2027) y se publicará en cache/ayudas_extra.json cuando abra. No se espera ninguna ayuda nueva ahora."
  },
  {
   "id": "mapfre-revisar-salida",
@@ -1853,5 +1855,17 @@
   "quien": "Claude",
   "prioridad": 103,
   "estado": "pendiente"
+ },
+ {
+  "id": "eroski-solidaria-2027-vigilar",
+  "titulo": "Publicar la Convocatoria Solidaria de Eroski cuando abra en 2027",
+  "detalle": "Eroski abre cada año la Convocatoria Solidaria para elegir las entidades sociales que reciben los «Céntimos Solidarios» (la de 2025 estuvo abierta del 15/05 al 02/07/2025, bases https://www.eroski.es/wp-content/uploads/2025/05/Bases_2025_Castellano.pdf). Desde mayo de 2027, buscar con WebSearch en eroski.es y corporativo.eroski.es la convocatoria nueva y, si tiene página o bases oficiales y plazo abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md.",
+  "fuente": "Eroski",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 104,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras. No hacer antes de mayo de 2027."
  }
 ]
