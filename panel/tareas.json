@@ -1252,8 +1252,8 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 14,
-  "estado": "pendiente",
-  "nota": "Reabierta (30/11/2026, cuestión manual-fuente-explorar-emprendimiento-local): el responsable da permiso de lectura de páginas a «buscar fuentes nuevas». Queda confirmar si BIC Bizkaia, BIC Gipuzkoa, BIC Araba y Araba Emprende convocan ayudas propias (no las de las diputaciones, que ya leemos). Si la lectura de páginas sigue fallando, volver a bloquearla diciendo qué falla. Nota anterior: Revisado (29/11): las ayudas de emprendimiento de la Diputación de Bizkaia (Áreas 1-3, https://www.bizkaia.eus/es/emprendimiento) llegan por la sede de Bizkaia, que ya leemos; las agencias comarcales ya están en potenciales. Queda: comprobar si BEAZ, Bizkaia Talent, BIC y Araba Emprende convocan algo propio (en esta pasada no se han podido leer páginas, solo búsqueda). Pasada 29/11 (2): por búsqueda, BEAZ y Bizkaia Talent aparecen como gestores de programas de la Diputación de Bizkaia (plan de 63 M€ de 2026, Áreas 1-3 y Talentek), que ya llegan por la sede de Bizkaia; no he visto convocatorias propias, pero sin poder leer sus webs no lo confirmo. Queda: BIC y Araba Emprende. Pasada 29/11 (4): sin lectura de páginas otra vez (solo títulos de búsqueda). Para Álava aparecen fichas de emprendimiento en la sede foral (https://egoitza.araba.eus/documents/d/egoitza/ficha-ea-2026-pdf) y el BOTHA, que llegan por la Diputación de Álava; no he visto convocatorias propias de BIC Bizkaia/Gipuzkoa/Araba ni de Araba Emprende, pero no lo puedo confirmar. Queda: BIC y Araba Emprende. Pasada 29/11 (5): tampoco se pueden leer páginas con el lector delegado (WebFetch rechaza las URL por falta de permiso en la tarea programada) y la búsqueda solo da títulos. Lo dejo bloqueado para no repetir pasadas vacías. Queda confirmar si BIC Bizkaia/Gipuzkoa/Araba y Araba Emprende convocan algo propio.",
+  "estado": "hecha",
+  "nota": "Hecha (30/11): BIC Gipuzkoa no convoca ayudas propias; su página https://www.bicgipuzkoa.eus/en/grants/ difunde Txekintek/Barnetekin (Diputación de Gipuzkoa, que ya leemos por su sede), Ekintzaile de SPRI (ya publicada, bdns-893896) y financiación reembolsable (Basquefondo, Fondo Aurrera, Deeptek: préstamos/convertibles, fuera por la regla de préstamos). BIC Araba y BIC Bizkaia Ezkerraldea solo figuran como entidades colaboradoras de Ekintzaile (BOPV https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/03/2601174a.shtml); Álava Emprende (BIC Araba, Diputación, Ayuntamiento de Vitoria y Fundación Vital) convoca solo el concurso anual «Tu idea cuenta», cuya edición 2026 cerró el 13/03/2026 (no pude leer alavaemprende.com para la próxima). No añado fuentes ni ayudas; sin confirmar: Premios Toribio Echevarría y premios Entreprenari (BIC Gipuzkoa + UPV/EHU), cuyas webs no se pudieron leer.",
   "fecha": "2026-11-30"
  },
  {
@@ -2061,5 +2061,15 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-fundacion-telefonica",
+  "titulo": "Fuente nueva: Fundación Telefónica",
+  "detalle": "Convoca cada año las Becas Fundación Telefónica de máster en centros de excelencia internacionales: 50 becas al año de hasta 80.000 € cada una (4 M€ en 2026), en ocho áreas tecnológicas, para personas de nacionalidad española de hasta 35 años con expediente de 7 a 10 y B2 de inglés. La 1.ª edición (junio de 2026) está cerrada y la página solo ofrece un aviso para la segunda, sin fechas, así que hoy no hay nada abierto (previsiblemente primavera-verano de 2027). Catálogo: https://www.fundaciontelefonica.com/becas/ (bases: https://legal.fundaciontelefonica.com/bases-de-la-convocatoria-becas); solo páginas, sin datos abiertos. Los nuevos Premios Tecnológicos (bases de 11/2026) no admiten candidaturas propias, así que no sirven. Encontrada en la búsqueda general del Explorador (30/11). Qué hacer: alta del organismo y vigilancia anual de la convocatoria de becas, publicándola con su página oficial mientras esté abierta.",
+  "fuente": "Fundación Telefónica",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 118,
+  "estado": "pendiente"
  }
 ]
