@@ -323,7 +323,8 @@ export function aplicar(ayudas, fuentes, cache) {
     a.para = ks;
     if (r.organismo_id && POR_ID[r.organismo_id]) {
       const o = POR_ID[r.organismo_id];
-      Object.assign(a, { organismoId: o.id, organismo: o.corto, organismoCompleto: o.completo, organismoEu: o.eu });
+      // «fuera-euskadi» (otras comunidades, entidades locales de fuera…): se queda el convocante que trae la fuente
+      if (!(o.conservaFuente && a.organismoId === o.id && a.organismo)) Object.assign(a, { organismoId: o.id, organismo: o.corto, organismoCompleto: o.completo, organismoEu: o.eu });
       if (o.privada) a.privada = true; else delete a.privada;
       delete a.revisarOrganismo;
     }

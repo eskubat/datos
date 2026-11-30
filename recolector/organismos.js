@@ -125,6 +125,10 @@ export const CATALOGO = [
   ...PROPIOS.map(([id, corto, completo, eu, alias]) => ({ id, corto, completo, eu, completoEu: PROPIOS_EU[id] || eu, alias })),
   ...FUNDACIONES.map(([id, corto, completo, eu, alias]) => ({ id, corto, completo, eu, completoEu: eu, alias, privada: true })),
   ...ESTATALES.map(([id, completo, alias]) => ({ id, corto: 'Gobierno de España', completo, eu: 'Espainiako Gobernua', completoEu: completo.replace(/^Gobierno de España/, 'Espainiako Gobernua'), alias })),
+  // Convocantes de otras comunidades, entidades locales de fuera y otros abiertos a toda España que llegan por la BDNS
+  // (index.js, normalizaOrganismo): no tienen entrada propia, y la ayuda conserva el nombre que trae la fuente
+  // («Diputación de Alicante», «Ayuntamiento de Calahorra»). conservaFuente: aplicar() no lo sustituye por el de la tabla.
+  { id: 'fuera-euskadi', corto: 'Otras administraciones', completo: 'Otras administraciones de fuera de Euskadi', eu: 'Beste administrazio batzuk', completoEu: 'Euskaditik kanpoko beste administrazio batzuk', alias: [], conservaFuente: true },
 ];
 export const POR_ID = Object.fromEntries(CATALOGO.map((o) => [o.id, o]));
 
