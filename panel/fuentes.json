@@ -648,6 +648,13 @@
    "hacer": "Vigilar https://www.caixabankdualiza.es en enero y en abril-mayo y publicar las convocatorias abiertas con sus bases.",
    "quien": "Claude",
    "tarea": "fuente-caixabank-dualiza"
+  },
+  {
+   "nombre": "Portal Europeo de la Juventud: DiscoverEU",
+   "por": "Pases de viaje gratuitos por Europa para jóvenes de 18 años, dos rondas al año (la de octubre de 2026 ya cerró). No llega por el Funding & Tenders Portal.",
+   "hacer": "Vigilar la próxima ronda y añadirla a cache/ayudas_extra.json cuando tenga fechas.",
+   "quien": "Claude",
+   "tarea": "fuente-discovereu"
   }
  ]
 }

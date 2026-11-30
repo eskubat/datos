@@ -2243,5 +2243,16 @@
   "fuente": "Funding & Tenders Portal (Comisión Europea)",
   "seccion": "datos",
   "prioridad": 40
+ },
+ {
+  "id": "fuente-discovereu",
+  "titulo": "Fuente nueva: Portal Europeo de la Juventud (DiscoverEU)",
+  "detalle": "La Comisión Europea convoca en el Portal Europeo de la Juventud DiscoverEU: pases de viaje gratuitos (sobre todo tren, 1 a 30 días) para jóvenes de 18 años residentes en la UE, también en Euskadi; dos rondas al año, unos 40.000 pases por ronda (casi 4.000 en España). La ronda de octubre de 2026 (nacidos en 2008) estuvo abierta del 1 al 15/10/2026 a las 12:00 de Bruselas, para viajar entre el 1/03/2027 y el 31/05/2028 (https://youth.europa.eu/news/get-ready-discovereu-call_es); hoy no hay ronda abierta y la página no dice cuándo será la siguiente (suele ser en primavera). Solo páginas, sin API. Hacer: vigilar https://youth.europa.eu/discovereu_es y, cuando se anuncie la próxima ronda con fechas, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md (una ficha por ronda). No llega por el Funding & Tenders Portal. Encontrada en la búsqueda general del Explorador (30/11/2026).",
+  "fuente": "Portal Europeo de la Juventud (Comisión Europea)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 131,
+  "estado": "pendiente",
+  "fecha": "2026-11-30"
  }
 ]
