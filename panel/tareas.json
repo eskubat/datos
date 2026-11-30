@@ -1407,10 +1407,10 @@
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
   "prioridad": 69,
-  "estado": "pendiente",
+  "estado": "bloqueada",
   "seccion": "fuentes",
   "fecha": "2026-11-30",
-  "nota": "Reabierta (30/11/2026, cuestión manual-capitales-donostia): el responsable confirma activar la aprobación automática de «Eskubat · plan de mejoras» o permitir donostia.eus en la red del entorno. Leer el catálogo de trámites de donostia.eus, compararlo con las 9 ayudas de Donostia que entran por la BDNS y, si compensa, escribir un lector. Si en la pasada sigue sin abrirse, volver a bloquearla diciendo exactamente qué falla. Nota anterior: En esta pasada no se pudo leer donostia.eus: desde la sesión la red no llega al dominio (403 del proxy) y la lectura web de las fichas de Tramites.nsf se quedó esperando un permiso que nadie aprobó (pasada automática). No se ha cambiado código; hoy entran 9 ayudas de Donostia y Fomento de San Sebastián por la BDNS. Para seguir hace falta que las pasadas automáticas puedan leer donostia.eus (ver cuestión en «Para ti»)."
+  "nota": "Sigue sin poder leerse (30/11/2026, 13:40): desde la shell de la sesión el proxy responde 403 «no rule or network setting allows this host» para www.donostia.eus, y la lectura web (WebFetch) de https://www.donostia.eus/ falla con «The permission request for this URL was not answered in time», o sea, la aprobación automática no cubre este dominio. No se ha cambiado código; Donostia sigue entrando solo por la BDNS (9 ayudas). Hace falta añadir donostia.eus a los dominios permitidos de la red del entorno (ver cuestión manual-capitales-donostia)."
  },
  {
   "id": "capitales-bilbao",
