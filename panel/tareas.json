@@ -2234,9 +2234,9 @@
  },
  {
   "quien": "Claude",
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-30",
-  "nota": "",
+  "nota": "Las comprobaciones de recolector/resumen.js no leían «EUR 70 000» ni «1 200 EUR» de las fuentes europeas como 70000 y 1200. Ahora, en la documentación oficial, un espacio (normal, no separable o fino) seguido de exactamente tres dígitos cuenta también como separador de miles; solo se añade esa lectura, así que ninguna ficha válida deja de serlo (probado con las fuentes: 70.000 €, 2.000.000 € y 1.200 € ya cuadran). He reabierto ue-crea-media-2027-tvonline-1 y prest-ue-erasmus-jovenes-emprendedores para que la próxima pasada de categorización rehaga sus fichas con esas cifras; no hay ayudas nuevas.",
   "id": "comprobar-miles-espacio",
   "titulo": "Comprobaciones: aceptar cifras con espacio de miles (EUR 70 000)",
   "detalle": "numeros() de recolector/resumen.js no lee como número las cifras de las fuentes que separan los miles con espacio («EUR 70 000», «1 200 EUR»), habituales en los documentos de la Comisión Europea, así que «70.000 €» de la ficha se da por no encontrado. Tratar un espacio (normal o fino/no separable) seguido de exactamente 3 dígitos como separador de miles en las fuentes, igual que se hizo con la coma en comprobar-miles-coma. Afecta a ue-crea-media-2027-tvonline-1 (tabla de importes de 70.000 € a 2.000.000 € según presupuesto) y prest-ue-erasmus-jovenes-emprendedores (máximo de 1.200 € al mes), que se publicaron sin esas cifras; después hay que reabrirlas.",

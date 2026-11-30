@@ -72,13 +72,17 @@ function numerosFuente(t) {
   const s = String(t || '');
   const miles = [...s.matchAll(/(?<![\d.,])\d{1,3}(?:,\d{3})+(?:\.\d+)?(?!\d|,\d)/g)]
     .map((m) => m[0].replace(/,/g, '').replace(/\.0+$/, '').replace(/\.$/, ''));
+  // Espacio de miles (normal, no separable, fino o estrecho) seguido de exactamente 3 dígitos, como en los
+  // documentos de la Comisión Europea («EUR 70 000», «1 200 EUR», «2 000 000»): se añade la lectura sin espacios.
+  const milesEsp = [...s.matchAll(/(?<![\d.,])\d{1,3}(?:[ \u00a0\u2009\u202f]\d{3})+(?!\d|[.,]\d|[ \u00a0\u2009\u202f]\d)/g)]
+    .map((m) => m[0].replace(/[ \u00a0\u2009\u202f]/g, ''));
   // «€30k», «up to €40K», «30k€», «€1.5M», «2m EUR»: k = × 1.000 y m = × 1.000.000, solo junto al símbolo o la palabra del euro
   const multip = (n, u) => String(Math.round(parseFloat(n.replace(',', '.')) * (/k/i.test(u) ? 1e3 : 1e6)));
   const kM = [
     ...[...s.matchAll(/(?:€|\bEUR|\beuros?)\s?(\d+(?:[.,]\d+)?)\s?([kKmM])\b/g)].map((m) => multip(m[1], m[2])),
     ...[...s.matchAll(/(?<![\d.,])(\d+(?:[.,]\d+)?)\s?([kKmM])\s?(?:€|EUR\b|euros?\b)/g)].map((m) => multip(m[1], m[2])),
   ];
-  return [...numeros(s), ...miles, ...kM];
+  return [...numeros(s), ...miles, ...milesEsp, ...kM];
 }
 const cifrasOk = (frase, nums) => numeros(frase).every((n) => n.length < 2 || nums.has(n));
 const limpia = (x) => String(x || '').replace(/\s+/g, ' ').replace(/\s+([,.;:])/g, '$1').trim();
