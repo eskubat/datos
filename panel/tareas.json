@@ -1696,7 +1696,7 @@
   "prioridad": 91,
   "estado": "pendiente",
   "fecha": "2026-11-29",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Primera salida (30/11, 06:22 UTC): los catálogos descubren 15 convocatorias con el patrón …/<sección>/<convocatoria>-2027 y se leen todas, pero solo 2 tenían plazo reconocible (cerradas). En la comprobación diaria he añadido a recolector/aecc.js fechas en número y una muestra del texto del plazo en el registro; queda mirar esa muestra en el próximo recolector, ajustar el plazo si hace falta y fijar títulos, resúmenes y «para» en cache/aecc.json."
  },
  {
   "id": "novia-salcedo-excelencia-2027",

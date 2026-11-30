@@ -1,4 +1,4 @@
 {
- "fecha": "2026-11-29",
- "nota": "Tras el recolector de hoy (05:53 UTC) todas las fuentes están bien y sin errores de ficha (672 ayudas; CDTI 3 con la LIEE, Vitoria-Gasteiz 4, Mondragon 0 porque las páginas leídas no tienen plazo abierto), salvo Deusto, que dio 0 registros porque deusto.es responde 403 a EskubatBot: he retirado su lector y la tarea fuente-deusto queda bloqueada."
+ "fecha": "2026-11-30",
+ "nota": "Tras el recolector de hoy (06:28 UTC, 674 ayudas) todas las fuentes van bien y sin errores de ficha; dan 0 con motivo UPV/EHU, Mondragon, SGAE y BOE fundaciones (sin plazos abiertos), pero la AECC leyó 16 convocatorias y no reconoció el plazo en 14 (el lector solo entendía fechas en letra tras «plazo»): he añadido a recolector/aecc.js fechas en número junto a plazo/cierre/fecha límite y una muestra del texto en el registro para ver la redacción en el próximo recolector."
 }

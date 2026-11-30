@@ -18,6 +18,41 @@ function hoyMadrid() {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 }
 
+// Fechas en número (13/11/2026, 13-11-2026, 13.11.2026)
+const NUM = '(\\d{1,2})[/.-](\\d{1,2})[/.-](20\\d\\d)';
+const isoNum = (d, m, y) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+const fechaOk = (d, m) => Number(m) >= 1 && Number(m) <= 12 && Number(d) >= 1 && Number(d) <= 31;
+
+// Segundo intento cuando plazo() (fechas en letra tras «plazo») no encuentra nada: fechas en número junto a
+// «plazo», «cierre», «fecha límite» o «solicitudes», con el año explícito. Se toma la última fecha de cierre
+// («hasta», «cierre», «fin», «límite», o la segunda de un rango «del X al Y» / «X - Y»). Sin palabra de plazo
+// cerca, no se publica: mejor 0 que un plazo equivocado.
+export function plazoNumerico(t) {
+  let inicio = null; let fin = null;
+  const v = String(t || '').toLowerCase();
+  const clave = /plazo|cierre|fecha l[ií]mite|presentaci[oó]n de solicitudes|solicitudes/g;
+  for (const m of v.matchAll(clave)) {
+    const tramo = v.slice(m.index, m.index + 200);
+    if (/resoluci[oó]n|publicaci[oó]n de (la )?resoluci|incorporaci[oó]n|inicio del proyecto/.test(tramo.slice(0, 60))) continue;
+    const rango = tramo.match(new RegExp(`${NUM}\\s*(?:-|–|al|a|hasta(?: el)?)\\s*${NUM}`));
+    let ff = null; let ii = null;
+    if (rango && fechaOk(rango[1], rango[2]) && fechaOk(rango[4], rango[5])) { ii = isoNum(rango[1], rango[2], rango[3]); ff = isoNum(rango[4], rango[5], rango[6]); }
+    else {
+      const f = tramo.match(new RegExp(`(?:hasta(?: el)?|cierre[^0-9]{0,30}|fin[^0-9]{0,30}|l[ií]mite[^0-9]{0,30}|:)\\s*(?:d[ií]a\\s+)?${NUM}`));
+      if (f && fechaOk(f[1], f[2])) ff = isoNum(f[1], f[2], f[3]);
+    }
+    if (ff && (!fin || ff > fin)) { fin = ff; inicio = ii && ii <= ff ? ii : null; }
+  }
+  return { inicio, fin };
+}
+
+// Para el registro: 160 caracteres alrededor de la primera mención de plazo o fechas, y ver así cómo lo escribe la página
+function muestraPlazo(t) {
+  const v = String(t || '');
+  const m = v.match(/plazo|fecha l[ií]mite|cierre|apertura|calendario/i);
+  return m ? v.slice(Math.max(0, m.index - 20), m.index + 140).replace(/\s+/g, ' ').trim() : '';
+}
+
 const limpiaUrl = (u) => u.replace(/[#?].*$/, '').replace(/\/$/, '');
 // Sin el año del final, para que la convocatoria de cada año tenga el mismo id base (el año se añade con el plazo)
 const idDe = (u) => 'aecc-' + limpiaUrl(u).split('/').pop().toLowerCase().replace(/-?20\d\d$/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
@@ -74,8 +109,9 @@ export async function recoger(log = console.log) {
     if (!titulo) { log(`AECC: ${x.url} sin título; no se publica`); return; }
     if (excluir && x.descubierta && excluir.test(titulo)) { log(`AECC: ${x.id} («${titulo}») no es una convocatoria; no se publica`); return; }
     if (/plazo (de (solicitud|presentaci[oó]n) )?(cerrado|finalizado)|convocatoria cerrada/i.test(pagina)) { log(`AECC: ${x.id} cerrada según la página`); return; }
-    const { inicio, fin } = plazo(pagina, hoy);
-    if (!fin) { log(`AECC: ${x.id} («${titulo}») sin plazo de solicitud reconocible; no se publica`); return; }
+    let { inicio, fin } = plazo(pagina, hoy);
+    if (!fin) ({ inicio, fin } = plazoNumerico(pagina));
+    if (!fin) { const mu = muestraPlazo(pagina); log(`AECC: ${x.id} («${titulo}») sin plazo de solicitud reconocible; no se publica${mu ? ` · texto: «${mu}»` : ' · la página no menciona plazo ni fechas'}`); return; }
     if (fin < hoy) { log(`AECC: ${x.id} cerrada (plazo hasta ${fin}); no se publica`); return; }
     if (inicio && inicio > hoy) log(`AECC: ${x.id} próxima (abre el ${inicio})`);
     items.push({
