@@ -641,6 +641,13 @@
    "hacer": "Leer https://www.eitfood.eu/open-calls-overview y publicar las abiertas con su página oficial; después valorar EIT Manufacturing, Health e InnoEnergy.",
    "quien": "Claude",
    "tarea": "fuente-eit-food"
+  },
+  {
+   "nombre": "CaixaBank Dualiza: ayudas a centros de FP (Ayudas Dualiza y Dualiza-Orienta)",
+   "por": "Dos convocatorias al año para centros de FP de toda España, también de Euskadi (hasta 25.000 € por proyecto); las de 2026 ya cerraron, la próxima (Dualiza-Orienta) hacia enero de 2027.",
+   "hacer": "Vigilar https://www.caixabankdualiza.es en enero y en abril-mayo y publicar las convocatorias abiertas con sus bases.",
+   "quien": "Claude",
+   "tarea": "fuente-caixabank-dualiza"
   }
  ]
 }

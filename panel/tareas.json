@@ -2181,5 +2181,15 @@
   "estado": "bloqueada",
   "fecha": "2026-11-30",
   "nota": "No he podido leer el catálogo de EIT Food: desde la sesión no se aprueba el acceso a eitfood.eu (ni con la lectura de páginas ni desde la red de la sesión), y sin leer cada ficha no se pueden confirmar plazos, si España puede participar ni si hace falta consorcio. No he cambiado código ni añadido ayudas. Hace falta que el responsable permita eitfood.eu (cuestión manual-fuente-eit-food); varias convocatorias cierran pronto (7/12/2026, 5/01 y 15-27/01/2027), así que conviene retomarla en cuanto se permita."
+ },
+ {
+  "id": "fuente-caixabank-dualiza",
+  "titulo": "Fuente nueva: CaixaBank Dualiza (ayudas a centros de FP)",
+  "detalle": "CaixaBank Dualiza (con la Asociación FPEmpresa) convoca cada año dos líneas de ayudas para centros públicos o privados de FP de toda España, sin exclusión territorial (también Euskadi): (1) Ayudas Dualiza, proyectos de colaboración entre centros de FP y empresas (X convocatoria 2026: hasta 10.000 € por proyecto local y 25.000 € en red; plazo del 5 al 28/05/2026, cerrado; bases https://www.caixabankdualiza.es/wp-content/uploads/2026/04/1_AyudasDualiza_2026_Bases.pdf); (2) Dualiza-Orienta, acciones de orientación hacia la FP (VII edición: hasta 2.500 € por centro; plazo del 12/01 al 02/02/2026, cerrado; bases https://www.caixabankdualiza.es/wp-content/uploads/2026/01/Orientacion-Activa_Bases_2026.pdf). Hoy no hay nada abierto; la próxima Dualiza-Orienta debería abrir hacia enero de 2027. Solo páginas y PDF en www.caixabankdualiza.es, sin API. No es la Fundación «la Caixa» (que ya leemos) sino el programa de FP de CaixaBank. Encontrada en la búsqueda general del Explorador (30/11). Qué hacer: alta del organismo; vigilar www.caixabankdualiza.es en enero (Orienta) y en abril-mayo (Ayudas Dualiza) y publicarlas con sus bases mientras estén abiertas (marcadas como privadas).",
+  "fuente": "CaixaBank Dualiza",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 128,
+  "estado": "pendiente"
  }
 ]
