@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T06:56:09.583Z",
+  "generado": "2026-11-30T07:08:38.693Z",
   "total": 672,
   "porAmbito": {
     "euskadi": 87,
@@ -10,8 +10,8 @@
     "ue": 36
   },
   "porEstado": {
-    "abierta": 530,
-    "proxima": 65,
+    "abierta": 529,
+    "proxima": 66,
     "sinfecha": 77
   },
   "previstas": 620,
@@ -20,42 +20,42 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 34,
+      "segundos": 27,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 21,
+      "segundos": 15,
       "erroresFicha": 0
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 19,
+      "segundos": 18,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1324,
-      "segundos": 202,
+      "segundos": 208,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 163,
-      "segundos": 5,
+      "segundos": 6,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 32,
-      "segundos": 29,
+      "segundos": 26,
       "erroresFicha": 0
     },
     "cdti": {
@@ -83,14 +83,14 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 21,
+      "segundos": 19,
       "erroresFicha": 0
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "sgae": {
@@ -111,7 +111,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 3,
+      "segundos": 12,
       "erroresFicha": 0
     },
     "europa": {
