@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-11-30T17:21:08.721Z",
-  "total": 584,
+  "generado": "2026-11-30T17:50:04.435Z",
+  "total": 583,
   "porAmbito": {
     "euskadi": 86,
-    "territorio": 95,
+    "territorio": 94,
     "municipio": 257,
     "estado": 110,
     "ue": 36
   },
   "porEstado": {
-    "abierta": 473,
+    "abierta": 472,
     "proxima": 61,
     "sinfecha": 50
   },
@@ -20,14 +20,14 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 44,
+      "segundos": 32,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 22,
+      "segundos": 19,
       "erroresFicha": 0
     },
     "araba": {
@@ -41,21 +41,21 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1343,
-      "segundos": 227,
+      "segundos": 217,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 163,
-      "segundos": 6,
+      "segundos": 5,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 47,
+      "segundos": 34,
       "erroresFicha": 0
     },
     "cdti": {
@@ -76,21 +76,21 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "vitoria": {
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 27,
+      "segundos": 21,
       "erroresFicha": 0
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "sgae": {
@@ -104,14 +104,14 @@
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "aecc": {
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "europa": {
@@ -122,9 +122,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 1063,
-    "rotos": 5,
+    "comprobados": 1062,
+    "rotos": 1,
     "sustituidos": 0,
-    "quitados": 6
+    "quitados": 1
   }
 }
