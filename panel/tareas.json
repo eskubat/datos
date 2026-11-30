@@ -2046,9 +2046,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 5,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Vitoria-Gasteiz añadida a cache/prestaciones.json (prest-vitoria-bonificaciones-energia) con su ordenanza fiscal 2026 oficial: IBI por energía solar 50/35/15 % según sea comunidad energética, autoconsumo colectivo o individual (3-5 años, rogada) e impuesto de circulación 90 % (eléctricos, PHEV ≥40 km) o 50 % (híbridos, gas) durante 6 años; se espera 1 prestación nueva tras el recolector. No se pudo leer el texto oficial de Donostia (el PDF de la tarea devuelve la portada de donostia.eus) ni de Bilbao (bilbao.eus no responde a la lectura): quedan como tareas aparte."
  },
  {
   "id": "auto-plus-particulares",
@@ -2103,5 +2103,29 @@
   "quien": "Claude",
   "prioridad": 121,
   "estado": "pendiente"
+ },
+ {
+  "id": "bonificaciones-fiscales-donostia",
+  "titulo": "Bonificaciones fiscales de Donostia por placas solares y coche eléctrico",
+  "detalle": "Sigue a bonificaciones-fiscales-capitales (mismo criterio, docs/CATEGORIZACION.md «Bonificaciones fiscales municipales»). El PDF https://www.donostia.eus/home.nsf/0/3E74050C8416C383C1258CCF00291EA6//Zerga%20Arau%20Proposamena_Propuesta%20Ordenanzas%20Fiscales_2026.pdf devuelve la portada de donostia.eus con WebFetch y además es la propuesta, no el texto aprobado. Buscar la ordenanza fiscal 2026 aprobada (sección «Zergak eta isunak / Impuestos» de donostia.eus o BOG) y añadir prest-donostia-bonificaciones-energia a cache/prestaciones.json como la de Vitoria-Gasteiz.",
+  "fuente": "Ayuntamiento de Donostia / San Sebastián",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 122,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "bonificaciones-fiscales-bilbao",
+  "titulo": "Bonificaciones fiscales de Bilbao por placas solares y coche eléctrico",
+  "detalle": "Sigue a bonificaciones-fiscales-capitales. bilbao.eus no deja leer sus páginas con WebFetch. Las ordenanzas fiscales 2026 se publicaron en el BOB n.º 192 de 8/10/2025 (según guiafiscal.es, no oficial: IBI 10 % durante 3 años por autoconsumo solar y IVTM 95 % para eléctricos, art. 8.4). Leer el texto oficial en el BOB (bizkaia.eus) o en el PDF de bilbao.eus (blobwhere=1274420683420) y añadir prest-bilbao-bonificaciones-energia a cache/prestaciones.json solo con lo que diga la ordenanza.",
+  "fuente": "Ayuntamiento de Bilbao",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 122,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
  }
 ]
