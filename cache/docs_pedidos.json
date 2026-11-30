@@ -1174,7 +1174,20 @@
    "2025_120_02870",
    "2025/120"
   ],
-  "urls": []
+  "urls": [],
+  "estado": "fallo",
+  "fecha": "2026-11-30",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.araba.eus/botha/Boletines/2025/120/2025_120_02870_C.pdf",
+    "motivo": "es de otra convocatoria"
+   },
+   {
+    "url": "https://www.araba.eus/botha/Boletines/2025/120/2025_120_02870_c.pdf",
+    "motivo": "es de otra convocatoria"
+   }
+  ]
  },
  "bdns-945552": {
   "titulo": "Subvención para acciones de promoción de la movilidad activa y autónoma al centro escolar, curso 2026-2027, del Centro de Estudios Ambientales (CEA) de Vitoria-Gasteiz (acuerdo del Consejo Rector de 12/11/2026; BDNS 945552). Faltan las bases específicas. Las del curso anterior: BOTHA 2025/120",
@@ -1182,13 +1195,26 @@
    "2025_120_02883",
    "2025/120"
   ],
-  "urls": []
+  "urls": [],
+  "estado": "ok",
+  "url": "https://www.araba.eus/botha/Boletines/2025/120/2025_120_02883_C.pdf",
+  "fecha": "2026-11-30",
+  "probadas": []
  },
  "prest-vitoria-bonificaciones-energia": {
   "titulo": "Ordenanzas fiscales 2026 de Vitoria-Gasteiz: IBI art. 17.8 (bonificación por energía solar) e impuesto de vehículos de tracción mecánica art. 4.5 (vehículos de bajas emisiones). El archivo se corta en la página 70 del PDF",
   "botha": [],
   "urls": [
    "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-11-30",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972",
+    "motivo": "es de otra convocatoria"
+   }
   ]
  }
 }
