@@ -2219,5 +2219,29 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "quien": "Claude",
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "",
+  "id": "organismo-fuera-euskadi",
+  "titulo": "Fichas de ayudas de otras comunidades: el organismo «fuera-euskadi» no está en la tabla maestra",
+  "detalle": "El recolector asigna organismoSugerido «fuera-euskadi» a las convocatorias de otras comunidades que entran por la BDNS, pero ese id no existe en cache/organismos.json (recolector/organismos.js), así que comprobar.js rechaza su ficha («organismo_id «fuera-euskadi» no existe en la tabla maestra») y usar «estado» cambiaría el convocante por «Gobierno de España». Qué hacer: añadir una entrada {id: \"fuera-euskadi\", nombre: \"Otras administraciones\", alias: []} o, mejor, permitir en comprobar.js e incorporar.js que la ficha conserve el organismo que trae la fuente (p. ej. «Diputación de Alicante», «Ayuntamiento de Calahorra»). Bloquea las fichas de las 94 ayudas con organismoId «fuera-euskadi»; ya redactadas y a la espera: bdns-922165 (Premio Enric Valor, Diputación de Alicante) y bdns-939239 (concurso de carteles de Calahorra).",
+  "fuente": "BDNS",
+  "seccion": "datos",
+  "prioridad": 30
+ },
+ {
+  "quien": "Claude",
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "",
+  "id": "comprobar-miles-espacio",
+  "titulo": "Comprobaciones: aceptar cifras con espacio de miles (EUR 70 000)",
+  "detalle": "numeros() de recolector/resumen.js no lee como número las cifras de las fuentes que separan los miles con espacio («EUR 70 000», «1 200 EUR»), habituales en los documentos de la Comisión Europea, así que «70.000 €» de la ficha se da por no encontrado. Tratar un espacio (normal o fino/no separable) seguido de exactamente 3 dígitos como separador de miles en las fuentes, igual que se hizo con la coma en comprobar-miles-coma. Afecta a ue-crea-media-2027-tvonline-1 (tabla de importes de 70.000 € a 2.000.000 € según presupuesto) y prest-ue-erasmus-jovenes-emprendedores (máximo de 1.200 € al mes), que se publicaron sin esas cifras; después hay que reabrirlas.",
+  "fuente": "Funding & Tenders Portal (Comisión Europea)",
+  "seccion": "datos",
+  "prioridad": 40
  }
 ]

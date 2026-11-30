@@ -108,24 +108,6 @@
   "caracteres": 6324
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "e61d14a439aa9363",
-  "titulo": "TV and online content Animation projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 78117
- },
- {
-  "id": "bdns-945434",
-  "h": "d19d7331868fdcbb",
-  "titulo": "DF, por el que se aprueban las bases reguladoras de ayudas al establecimiento de personas jóvenes agricultoras en explotaciones agrarias. Convocatoria",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-945434-13c1cc26.txt",
-  "caracteres": 180025
- },
- {
   "id": "ara-01362004",
   "h": "a2f6dd95e1dcce18",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -133,15 +115,6 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteres": 36508
- },
- {
-  "id": "ue-crea-media-2027-filmdist",
-  "h": "62d15429accf069b",
-  "titulo": "European Film Distribution",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-filmdist-9cdefc48.txt",
-  "caracteres": 75471
  },
  {
   "id": "bdns-945555",
@@ -178,24 +151,6 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteres": 4954
- },
- {
-  "id": "ue-cs-resist-ii-product-innovation-open-call",
-  "h": "57163d74aa914a7a",
-  "titulo": "Resist II product innovation OPEN CALL",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-cs-resist-ii-product-innovation-open-call-385d00a0.txt",
-  "caracteres": 5578
- },
- {
-  "id": "bdns-945436",
-  "h": "b80fd1529a80f2d3",
-  "titulo": "DF, por el que se establecen las bases reguladoras de la concesión de subvenciones para sustituciones de personas en explotaciones",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-945436-602d537b.txt",
-  "caracteres": 164417
  },
  {
   "id": "bdns-942548",
@@ -252,15 +207,6 @@
   "caracteres": 300000
  },
  {
-  "id": "eus-rehabilitacion-comunidad",
-  "h": "ca42d6c987b4843d",
-  "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Bizkaia",
-  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
-  "caracteres": 299999
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -268,15 +214,6 @@
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
   "caracteres": 34820
- },
- {
-  "id": "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
-  "h": "0f5c72b4e3a92c8d",
-  "titulo": "Ayudas para hacer frente a inversiones turísticas en cuadrillas",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-inversiones-turisticas-en-cuadrillas-2026-ca8487c9.txt",
-  "caracteres": 32251
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
@@ -333,15 +270,6 @@
   "caracteres": 366
  },
  {
-  "id": "bdns-942787",
-  "h": "f3d565444dc23520",
-  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
-  "organismoSugerido": "ayto-errenteria",
-  "organismoFuente": "Ayuntamiento de errenteria",
-  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteres": 147749
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -349,15 +277,6 @@
   "organismoFuente": "Diputación foral de Bizkaia",
   "archivo": "cache/fuentes/bdns-940546-b5f83570.txt",
   "caracteres": 174897
- },
- {
-  "id": "bdns-930748",
-  "h": "a835186473aed545",
-  "titulo": "Bases para la concesión de subvenciones a aquellas actividades",
-  "organismoSugerido": "ayto-amasa-villabona",
-  "organismoFuente": "Ayuntamiento de villabona",
-  "archivo": "cache/fuentes/bdns-930748-b8da1af5.txt",
-  "caracteres": 53420
  },
  {
   "id": "botha-2026-131-03265-c-pdf",
@@ -369,24 +288,6 @@
   "caracteres": 29159
  },
  {
-  "id": "prest-ue-cuerpo-europeo-solidaridad",
-  "h": "250a073c1ea6d793",
-  "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
-  "caracteres": 7281
- },
- {
-  "id": "prest-euskadi-ortoprotesica",
-  "h": "83f7018890065cba",
-  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
-  "caracteres": 300000
- },
- {
   "id": "prest-euskadi-gazteaval",
   "h": "969a269889630737",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
@@ -394,42 +295,6 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
   "caracteres": 93549
- },
- {
-  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
-  "h": "0487e451ae2112b2",
-  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
-  "caracteres": 13474
- },
- {
-  "id": "prest-euskadi-gazte-txartela",
-  "h": "bf12a86bedf252a8",
-  "titulo": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
-  "caracteres": 19295
- },
- {
-  "id": "prest-ue-erasmus-jovenes-emprendedores",
-  "h": "984a2ead4f3e5e35",
-  "titulo": "Erasmus para Jóvenes Emprendedores: estancia de 1 a 6 meses con un empresario de otro país",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
-  "caracteres": 101943
- },
- {
-  "id": "prest-gipuzkoa-mugi-colectivos",
-  "h": "e2ef5adc1125d622",
-  "titulo": "Tarjeta Mugi de colectivo",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
-  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
-  "caracteres": 21763
  },
  {
   "id": "prest-vitoria-bonificaciones-energia",
@@ -493,15 +358,6 @@
   "organismoFuente": "Diputación provincial de alacant/alicante",
   "archivo": "cache/fuentes/bdns-922165-f9e2e123.txt",
   "caracteres": 49349
- },
- {
-  "id": "mapfre-innovacion-social-2026",
-  "h": "81dc284d9b7589ec",
-  "titulo": "Tenth edition of the Fundación Mapfre Awards for Social Innovation",
-  "organismoSugerido": "fund-mapfre",
-  "organismoFuente": "Fundación MAPFRE",
-  "archivo": "cache/fuentes/mapfre-innovacion-social-2026-748796f9.txt",
-  "caracteres": 49652
  },
  {
   "id": "bdns-939239",
@@ -1107,15 +963,6 @@
   "caracteres": 275583
  },
  {
-  "id": "bdns-945164",
-  "h": "ba10e10aef962819",
-  "titulo": "Ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
-  "archivo": "cache/fuentes/bdns-945164-2c8d6e74.txt",
-  "caracteres": 189682
- },
- {
   "id": "bdns-945133",
   "h": "dd47fd061eea2504",
   "titulo": "Concurso del cartel anunciador de las Fiestas Mayores",
@@ -1152,15 +999,6 @@
   "caracteres": 34654
  },
  {
-  "id": "bdns-945346",
-  "h": "abf706d39fb98cf1",
-  "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
-  "organismoSugerido": "estado-icex",
-  "organismoFuente": "Icex españa exportación e inversiones, ep e.",
-  "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
-  "caracteres": 176675
- },
- {
   "id": "bdns-942276",
   "h": "eba21884655bfabe",
   "titulo": "Movilidad Global de la Universidad de Alicante y Becas Santander de Movilidad Internacional No Erasmus",
@@ -1195,42 +1033,6 @@
   "organismoFuente": "Universidad de sevilla",
   "archivo": "cache/fuentes/bdns-934121-1bdd2682.txt",
   "caracteres": 36778
- },
- {
-  "id": "bdns-939918",
-  "h": "e336a42dd76907d6",
-  "titulo": "Resolución de la Dirección General de Casa África por la que se convoca, mediante tramitación anticipada",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Consorcio casa áfrica",
-  "archivo": "cache/fuentes/bdns-939918-a3c71837.txt",
-  "caracteres": 82708
- },
- {
-  "id": "bdns-931220",
-  "h": "f5c3c91cf04e6c67",
-  "titulo": "Resolución del director general de Casa África por la que se convoca, mediante tramitación anticipada",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Consorcio casa áfrica",
-  "archivo": "cache/fuentes/bdns-931220-3e3f9476.txt",
-  "caracteres": 51217
- },
- {
-  "id": "bdns-938140",
-  "h": "bf7e6c58b7446496",
-  "titulo": "Resolución de la Dirección General de Casa África por la que se convoca, mediante tramitación anticipada",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Consorcio casa áfrica",
-  "archivo": "cache/fuentes/bdns-938140-61c8d363.txt",
-  "caracteres": 62097
- },
- {
-  "id": "extra-imserso-termalismo-2027",
-  "h": "84c9ba5c5ab77dd2",
-  "titulo": "Programa de Termalismo del Imserso (estancias en balnearios para personas pensionistas)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/extra-imserso-termalismo-2027-bbd105bc.txt",
-  "caracteres": 17956
  },
  {
   "id": "bdns-945271",
@@ -1321,15 +1123,6 @@
   "organismoFuente": "Universidad de salamanca",
   "archivo": "cache/fuentes/bdns-945476-6465453d.txt",
   "caracteres": 21295
- },
- {
-  "id": "bdns-945465",
-  "h": "790bb54c3b413261",
-  "titulo": "Subvenciones destinadas a entidades locales adscritas a los Planes de Emergencia Nuclear",
-  "organismoSugerido": "estado",
-  "organismoFuente": "D.g. de protección civil y emergencias",
-  "archivo": "cache/fuentes/bdns-945465-dc435264.txt",
-  "caracteres": 203515
  },
  {
   "id": "bdns-944950",
@@ -1627,50 +1420,5 @@
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/prest-estado-aval-ico-vivienda-e600d5fd.txt",
   "caracteres": 7073
- },
- {
-  "id": "prest-ss-cuidado-menores-cancer",
-  "h": "48919de01ecaca03",
-  "titulo": "Prestación por cuidado de menores con cáncer u otra enfermedad grave (CUME)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-ss-cuidado-menores-cancer-91d03970.txt",
-  "caracteres": 89458
- },
- {
-  "id": "prest-estado-fundae-formacion-bonificada",
-  "h": "836ece2b3c1b5c92",
-  "titulo": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
-  "caracteres": 782
- },
- {
-  "id": "cdti-linea-directa-innovacion",
-  "h": "b2f45e2b0aff4a97",
-  "titulo": "Línea Directa de Innovación (LIC) del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
-  "caracteres": 64458
- },
- {
-  "id": "cdti-proyectos-id",
-  "h": "783cf89c930e0aef",
-  "titulo": "Proyectos de I+D del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
-  "caracteres": 121048
- },
- {
-  "id": "cdti-infraestructuras-ensayo",
-  "h": "95152ca85fbeab63",
-  "titulo": "Línea de Ayuda a Infraestructuras de Ensayo y Experimentación (LIEE) del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-infraestructuras-ensayo-7852ddc5.txt",
-  "caracteres": 42983
  }
 ]
