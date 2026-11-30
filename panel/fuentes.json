@@ -634,6 +634,13 @@
    "hacer": "Comprobar si se anuncia en el BOE; si no, vigilar fundame.org cada marzo y publicar la convocatoria con su página oficial.",
    "quien": "Claude",
    "tarea": "fuente-fundame"
+  },
+  {
+   "nombre": "EIT Food y otras comunidades del EIT: convocatorias para startups y pymes",
+   "por": "Unas 7 convocatorias abiertas o próximas en EIT Food (30/11/2026), abiertas a startups, pymes y entidades de la UE, también de Euskadi; no llegan por el portal Funding & Tenders.",
+   "hacer": "Leer https://www.eitfood.eu/open-calls-overview y publicar las abiertas con su página oficial; después valorar EIT Manufacturing, Health e InnoEnergy.",
+   "quien": "Claude",
+   "tarea": "fuente-eit-food"
   }
  ]
 }
