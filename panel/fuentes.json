@@ -613,6 +613,13 @@
    "hacer": "Publicar las dos convocatorias de 2027 cuando abran, con su página oficial.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-ama"
+  },
+  {
+   "nombre": "Acción Cultural Española (AC/E): programa PICE de movilidad, visitantes y residencias",
+   "por": "Ayudas anuales (en tres fases) para que artistas y profesionales culturales de toda España, también de Euskadi, lleven su trabajo al extranjero o hagan residencias fuera; unas 3 líneas al año.",
+   "hacer": "Comprobar si se publica en la BDNS; si no, dar de alta el organismo y publicar cada línea del PICE con su fase abierta y sus bases.",
+   "quien": "Claude",
+   "tarea": "fuente-ace-pice"
   }
  ]
 }
