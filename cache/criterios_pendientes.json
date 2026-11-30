@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "id": "bdns-918655",
+  "h": "2f66b6c81d24a6f4",
+  "titulo": "Bonos de descuento para comprar en el comercio local",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-918655-c5a1a785.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890633",
+  "h": "5d688e6ac5bc0274",
+  "titulo": "Subvenciones para poner en euskera rótulos, imagen corporativa y webs de comercios",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-890633-5ce754ff.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890111",
+  "h": "ac8c7f926724a627",
+  "titulo": "Ayudas para crear o traspasar un negocio y alquilar el local",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890111-55bde52b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890271",
+  "h": "6eaa60152679a74e",
+  "titulo": "Bases específicas para Ayudas económicas destinadas a atender las necesidades derivadas de la salud",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-890271-10af014a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "badeec78035f971a",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "87c8ba3b3b032c48",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ }
+]
