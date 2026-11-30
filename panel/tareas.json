@@ -1660,7 +1660,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 89,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "Bases oficiales leídas: la Fundación Inocente convoca 2 ayudas al año para toda España (asistenciales a menores con cáncer, hasta 30.000 € por entidad sin ánimo de lucro, plazo 13/01-24/02/2026; investigación en cáncer infantil, hasta 90.000 € por proyecto, 26/01-06/03/2026), las dos cerradas hoy; la web fundacioninocente.org no se puede leer desde la sesión. Con 2 convocatorias al año basadas en PDF no compensa un lector: no he cambiado código ni se esperan ayudas nuevas ahora, y añado la tarea inocente-2027-vigilar para publicarlas en cache/ayudas_extra.json cuando abran (probablemente en enero de 2027)."
  },
  {
   "id": "fuente-fundacion-banco-santander",
@@ -2191,5 +2193,17 @@
   "quien": "Claude",
   "prioridad": 128,
   "estado": "pendiente"
+ },
+ {
+  "id": "inocente-2027-vigilar",
+  "titulo": "Publicar las convocatorias 2027 de la Fundación Inocente Inocente cuando abran (enero de 2027)",
+  "detalle": "En 2026 abrieron dos convocatorias de ámbito estatal: ayudas asistenciales a menores con cáncer y sus familias (entidades sin ánimo de lucro, hasta 30.000 €, plazo 13/01-24/02/2026, solicitud en https://www.fundacioninocente.org/convocatoria-de-ayudas) y proyectos de investigación en cáncer infantil (centros y hospitales, hasta 90.000 €, plazo 26/01-06/03/2026, por correo a proyectos@fundacioninocente.org). El tema cambia cada año según la Gala Inocente. A partir de mediados de enero de 2027, buscar las bases 2027 (fundacioninocente.org/uploads/convocatorias/…) y, si están abiertas, añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md.",
+  "fuente": "Fundación Inocente Inocente",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 129,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
  }
 ]
