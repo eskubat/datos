@@ -1684,7 +1684,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 91,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-30",
+  "nota": "La web oficial (fundacioncarasso.org y su página de convocatorias fondationcarasso.org/es/convocatorias/convocatorias/) no se puede leer desde la sesión: la petición de acceso al dominio no se aprueba en las pasadas automáticas. Por páginas de terceros (becas.com, recursosculturales.com) y búsqueda web, hoy no hay ninguna convocatoria abierta: Arte por venir 2025-26 cerró el 10/11/2025 sin edición 2026-27 publicada y Complemento Directo 2026-27 cerró el 07/09/2026; no se esperan ayudas nuevas por ahora. Hace falta permitir fondationcarasso.org (cuestión manual-fuente-fundacion-carasso) o retomarla hacia junio de 2027, cuando abra Complemento Directo."
  },
  {
   "id": "aecc-revisar-salida",
