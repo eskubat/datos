@@ -620,6 +620,20 @@
    "hacer": "Comprobar si se publica en la BDNS; si no, dar de alta el organismo y publicar cada línea del PICE con su fase abierta y sus bases.",
    "quien": "Claude",
    "tarea": "fuente-ace-pice"
+  },
+  {
+   "nombre": "Fundación Occident: Becas de Grado y Premios de Investigación Jesús Serra",
+   "por": "14 becas de matrícula al año para estudiantes que empiezan grado en España (primera generación y chicas STEM) y dos premios de investigación de 50.000 € para investigadores que trabajan en España, también en Euskadi.",
+   "hacer": "Comprobar en abril de 2027 que las becas llegan por el lector de fundaciones del BOE; vigilar los premios de investigación en su página cada primavera.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-occident"
+  },
+  {
+   "nombre": "Fundación Alfonso Martín Escudero (FUNDAME): becas de investigación en el extranjero",
+   "por": "30 becas posdoctorales al año (12-24 meses en el extranjero) para doctores de nacionalidad española, también de Euskadi; plazo de marzo a abril.",
+   "hacer": "Comprobar si se anuncia en el BOE; si no, vigilar fundame.org cada marzo y publicar la convocatoria con su página oficial.",
+   "quien": "Claude",
+   "tarea": "fuente-fundame"
   }
  ]
 }

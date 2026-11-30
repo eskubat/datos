@@ -2149,5 +2149,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-fundacion-occident",
+  "titulo": "Fuente nueva: Fundación Occident (becas y premios Jesús Serra)",
+  "detalle": "Convoca cada año: (1) Becas de Grado Jesús Serra (2.ª edición 2026: 14 becas que pagan la matrícula a estudiantes que empiezan grado en cualquier universidad de España, 7 para primera generación universitaria y 7 para chicas STEM; plazo hasta el 29/05/2026, cerrado; anunciadas en el BOE, sección V-C: BOE-B-2026-10841, bases en https://www.fundacionoccident.org/becas-jesus-serra); (2) Premios de Investigación Jesús Serra en nutrición, alimentación y salud (8.ª edición 2026: dos premios de 50.000 € para investigadores menores de 46 años que trabajan en España; plazo hasta el 28/04/2026, cerrado; https://www.fundacionoccident.org/premios-investigacion). El Premio Halpern de comunicación científica es por nominación y no sirve. Solo páginas y PDF, sin API. Hoy no hay nada abierto. Encontrada en la búsqueda general del Explorador (30/11). Qué hacer: alta del organismo; las becas de grado deberían llegar por el lector de fundaciones del BOE (empezó en octubre de 2026, así que la edición de abril aún no se ha visto: comprobarlo en abril de 2027); los premios de investigación vigilarlos en su página cada primavera y publicarlos con su página oficial mientras estén abiertos (marcados como privados).",
+  "fuente": "Fundación Occident",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 125,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundame",
+  "titulo": "Fuente nueva: Fundación Alfonso Martín Escudero (FUNDAME)",
+  "detalle": "Convoca cada año 30 becas de investigación posdoctoral en universidades y centros del extranjero (agricultura y ganadería, ciencias del mar, ciencias de la salud y tecnología de alimentos), de 12 a 24 meses, con 3.100 € de traslado y una mensualidad de 2.000 a 3.600 € según el país. Requisitos (bases 2025: https://anque.es/wp-content/uploads/2025/03/Bases-becas-FUNDAME-2025-F.pdf): nacionalidad española y doctorado por universidad española (o especialidad MIR, BIR, FIR…), sin requisito de residencia, así que sirve desde Euskadi. Plazo: de marzo a finales de abril (2025: 1/03-30/04; 2026 prorrogado hasta el 3/05/2026, cerrado; noticia de la UPV: https://www.upv.es/entidades/vinv/2026/03/16/becas-fundame-investigacion-en-universidades-y-centros-en-el-extranjero-2026). Convocatoria oficial: https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/ (no la he podido leer: el lector de páginas pide un permiso que nadie responde). No sé si se anuncia en el BOE. Solo páginas y PDF. Encontrada en la búsqueda general del Explorador (30/11). Qué hacer: alta del organismo, comprobar si llega por el lector de fundaciones del BOE y, si no, vigilar fundame.org cada marzo y publicar la convocatoria con su página oficial mientras esté abierta (marcada como privada).",
+  "fuente": "Fundación Alfonso Martín Escudero (FUNDAME)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 126,
+  "estado": "pendiente"
  }
 ]
