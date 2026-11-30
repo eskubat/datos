@@ -564,6 +564,13 @@
    "hacer": "Vigilar la edición 2027 y publicarla en cache/ayudas_extra.json cuando abra.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-ibercaja"
+  },
+  {
+   "nombre": "European Youth Foundation (Consejo de Europa): subvenciones a ONG juveniles",
+   "por": "Subvenciones a asociaciones juveniles para actividades y proyectos internacionales (hasta 60.000 €); dos plazos al año (1 de abril y 1 de octubre) y no llegan por el portal de la UE.",
+   "hacer": "Confirmar en las bases que las ONG de España son elegibles y publicar la convocatoria del 1/04/2027 en cache/ayudas_extra.json cuando salga.",
+   "quien": "Claude",
+   "tarea": "fuente-european-youth-foundation"
   }
  ]
 }
