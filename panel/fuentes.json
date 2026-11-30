@@ -564,6 +564,27 @@
    "hacer": "Confirmar en las bases que las ONG de España son elegibles y publicar la convocatoria del 1/04/2027 en cache/ayudas_extra.json cuando salga.",
    "quien": "Claude",
    "tarea": "fuente-european-youth-foundation"
+  },
+  {
+   "nombre": "Basque Team Fundazioa: becas a deportistas y ayudas a clubes de alto nivel",
+   "por": "Dos convocatorias anuales en el BOPV (becas de hasta 11.000 € a deportistas, técnicos y jueces, y hasta 45.000 € a clubes y federaciones) que hoy no recogemos.",
+   "hacer": "Comprobar por qué el lector del BOPV no las recogió y publicar las de 2027 cuando salgan (marzo-mayo).",
+   "quien": "Claude",
+   "tarea": "fuente-basque-team"
+  },
+  {
+   "nombre": "Fundación Solidaridad Carrefour: convocatoria de ayudas para la infancia",
+   "por": "Ayudas anuales de 30.000 € a entidades sociales para equipamiento destinado a menores con discapacidad o en riesgo social, en toda España.",
+   "hacer": "Publicar la edición 2027 en cache/ayudas_extra.json cuando abra (abril).",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-carrefour"
+  },
+  {
+   "nombre": "DKV Seguros: DKV Impacta y Desafío DKV",
+   "por": "Ayudas de 15.000 € a entidades sociales y startups con proyectos de innovación en salud, y un reto anual para startups, abiertos a toda España.",
+   "hacer": "Publicar DKV Impacta 2027 cuando abra (febrero-abril).",
+   "quien": "Claude",
+   "tarea": "fuente-dkv"
   }
  ]
 }
