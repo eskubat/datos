@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generado": "2026-11-30T18:13:19.371Z",
-  "total": 584,
+  "generado": "2026-11-30T18:49:56.792Z",
+  "total": 583,
   "porAmbito": {
     "euskadi": 86,
-    "territorio": 95,
+    "territorio": 94,
     "municipio": 257,
     "estado": 110,
-    "ue": 37
+    "ue": 36
   },
   "porEstado": {
     "abierta": 473,
-    "proxima": 61,
+    "proxima": 60,
     "sinfecha": 50
   },
   "previstas": 630,
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 62,
+      "segundos": 30,
       "erroresFicha": 0
     },
     "gipuzkoa": {
@@ -34,14 +34,14 @@
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 146,
-      "segundos": 18,
+      "segundos": 17,
       "erroresFicha": 0
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
-      "registros": 1343,
-      "segundos": 215,
+      "registros": 1345,
+      "segundos": 202,
       "erroresFicha": 0
     },
     "boletines": {
@@ -55,14 +55,14 @@
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 36,
+      "segundos": 31,
       "erroresFicha": 0
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 9,
+      "segundos": 10,
       "erroresFicha": 0
     },
     "ehu": {
@@ -76,28 +76,28 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 51,
       "erroresFicha": 0
     },
     "vitoria": {
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 20,
+      "segundos": 21,
       "erroresFicha": 0
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "sgae": {
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "mapfre": {
@@ -117,14 +117,14 @@
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 31,
+      "registros": 30,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1063,
-    "rotos": 1,
+    "comprobados": 1062,
+    "rotos": 2,
     "sustituidos": 0,
-    "quitados": 5
+    "quitados": 2
   }
 }
