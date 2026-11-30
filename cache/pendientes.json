@@ -99,15 +99,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-2",
-  "h": "2bb80164abe11ee5",
-  "titulo": "TV and online content Documentary projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteres": 6324
- },
- {
   "id": "ue-crea-media-2027-tvonline-1",
   "h": "e61d14a439aa9363",
   "titulo": "TV and online content Animation projects",
@@ -115,6 +106,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "caracteres": 78117
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-2",
+  "h": "2bb80164abe11ee5",
+  "titulo": "TV and online content Documentary projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteres": 6324
  },
  {
   "id": "ara-01362004",
@@ -342,15 +342,6 @@
   "caracteres": 7281
  },
  {
-  "id": "prest-euskadi-ortoprotesica",
-  "h": "83f7018890065cba",
-  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
-  "caracteres": 300000
- },
- {
   "id": "prest-euskadi-gazteaval",
   "h": "969a269889630737",
   "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
@@ -358,6 +349,15 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
   "caracteres": 93549
+ },
+ {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "83f7018890065cba",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteres": 300000
  },
  {
   "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
@@ -594,6 +594,15 @@
   "caracteres": 29733
  },
  {
+  "id": "bdns-941981",
+  "h": "80869c3cef89c98b",
+  "titulo": "Ayudas para los Planes de Producción y Comercialización, con posibilidad de anticipos a los mismos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de pesca",
+  "archivo": "cache/fuentes/bdns-941981-fc1516aa.txt",
+  "caracteres": 300000
+ },
+ {
   "id": "bdns-944730",
   "h": "fa07b2cd342fbfe6",
   "titulo": "Bases concurso de creación del logo del programa de prevención de conductas adictivas",
@@ -610,6 +619,15 @@
   "organismoFuente": "Ayuntamiento de zaragoza",
   "archivo": "cache/fuentes/bdns-944086-e3c3369e.txt",
   "caracteres": 44143
+ },
+ {
+  "id": "bdns-942928",
+  "h": "d87c406c52fe628f",
+  "titulo": "Resolución de 13 de noviembre de de la Secretaría de Estado de Cultura de convocatoria de subvenciones en régimen de concurrencia competitiva",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general del libro, del cómic y de la lectura",
+  "archivo": "cache/fuentes/bdns-942928-51a34b8e.txt",
+  "caracteres": 71108
  },
  {
   "id": "bdns-935647",
@@ -702,6 +720,15 @@
   "caracteres": 37442
  },
  {
+  "id": "bdns-921846",
+  "h": "c888f9feeadb398a",
+  "titulo": "Bases 32º certamen internacional juvenil de habaneras, torrevieja",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Patronato del certamen internacional de habaneras y polifonía",
+  "archivo": "cache/fuentes/bdns-921846-8b3891a8.txt",
+  "caracteres": 19078
+ },
+ {
   "id": "bdns-944937",
   "h": "a69b76287dbb3f4d",
   "titulo": "Prácticas becadas en el servicio de cultura de la universidad de alicante",
@@ -727,6 +754,15 @@
   "organismoFuente": "Ayuntamiento de cabra",
   "archivo": "cache/fuentes/bdns-939684-2ec5511e.txt",
   "caracteres": 33391
+ },
+ {
+  "id": "bdns-944743",
+  "h": "57f13517afca0dba",
+  "titulo": "Ayudas, en régimen de concurrencia competitiva, para la promoción del arte contemporáneo español",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de patrimonio cultural y bellas artes",
+  "archivo": "cache/fuentes/bdns-944743-b075222d.txt",
+  "caracteres": 99586
  },
  {
   "id": "bdns-940683",
@@ -990,6 +1026,24 @@
   "caracteres": 58104
  },
  {
+  "id": "bdns-944661",
+  "h": "1b5aaec1442148c0",
+  "titulo": "Ayudas para financiar trabajos de conservación o enriquecimiento de bienes inmuebles del Patrimonio Histórico Español",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de agenda urbana y arquitectura",
+  "archivo": "cache/fuentes/bdns-944661-aeb7c6b6.txt",
+  "caracteres": 24837
+ },
+ {
+  "id": "bdns-944854",
+  "h": "32b9706a834c9689",
+  "titulo": "Ayudas para la difusión, el fomento y la investigación de la arquitectura correspondientes",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de agenda urbana y arquitectura",
+  "archivo": "cache/fuentes/bdns-944854-f1439d70.txt",
+  "caracteres": 98208
+ },
+ {
   "id": "bdns-928057",
   "h": "95c5766ac304dc01",
   "titulo": "Xviii concurso de microrrelatos matemáticos de la universidad de alicante",
@@ -1063,12 +1117,12 @@
  },
  {
   "id": "bdns-945346",
-  "h": "abf706d39fb98cf1",
+  "h": "16dca90475c62038",
   "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
   "organismoSugerido": "estado-icex",
   "organismoFuente": "Icex españa exportación e inversiones, ep e.",
   "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
-  "caracteres": 176675
+  "caracteres": 88159
  },
  {
   "id": "bdns-942276",
@@ -1078,6 +1132,24 @@
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-942276-f994c5bf.txt",
   "caracteres": 103937
+ },
+ {
+  "id": "bdns-945164",
+  "h": "89d63fea25da3ac0",
+  "titulo": "Ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
+  "archivo": "cache/fuentes/bdns-945164-2c8d6e74.txt",
+  "caracteres": 97497
+ },
+ {
+  "id": "bdns-944671",
+  "h": "db597d5bc48db713",
+  "titulo": "Ayudas selectivas para la producción de largometrajes sobre proyecto",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
+  "archivo": "cache/fuentes/bdns-944671-10554ba6.txt",
+  "caracteres": 170126
  },
  {
   "id": "bdns-941760",

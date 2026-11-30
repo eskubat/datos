@@ -1,1 +1,146 @@
-[]
+[
+ {
+  "id": "bdns-890111",
+  "h": "ac8c7f926724a627",
+  "titulo": "Ayudas para crear o traspasar un negocio y alquilar el local",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890111-55bde52b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-941981",
+  "h": "20d01535fe714add",
+  "titulo": "Ayudas para los Planes de Producción y Comercialización, con posibilidad de anticipos a los mismos",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-941981-fc1516aa.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942928",
+  "h": "a9cd632efff81122",
+  "titulo": "Resolución de 13 de noviembre de de la Secretaría de Estado de Cultura de convocatoria de subvenciones en régimen de concurrencia competitiva",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-942928-51a34b8e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-921846",
+  "h": "c17d41e5899869ac",
+  "titulo": "Bases 32º certamen internacional juvenil de habaneras, torrevieja",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-921846-8b3891a8.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944743",
+  "h": "3fc9ec1ce929304f",
+  "titulo": "Ayudas, en régimen de concurrencia competitiva, para la promoción del arte contemporáneo español",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-944743-b075222d.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944661",
+  "h": "0fd485257e9b3f62",
+  "titulo": "Ayudas para financiar trabajos de conservación o enriquecimiento de bienes inmuebles del Patrimonio Histórico Español",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda",
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-944661-aeb7c6b6.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944854",
+  "h": "887dc9d816519806",
+  "titulo": "Ayudas para la difusión, el fomento y la investigación de la arquitectura correspondientes",
+  "para": [
+   "particular",
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/bdns-944854-f1439d70.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945346",
+  "h": "8d76e5062c241dd1",
+  "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945164",
+  "h": "30ed8f12acd35201",
+  "titulo": "Ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-945164-2c8d6e74.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944671",
+  "h": "dc867909b9638cd2",
+  "titulo": "Ayudas selectivas para la producción de largometrajes sobre proyecto",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-944671-10554ba6.txt",
+  "revisar": true
+ }
+]
