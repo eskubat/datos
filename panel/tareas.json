@@ -1640,7 +1640,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 84,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "No hay ninguna convocatoria de Rural Kutxa abierta: la búsqueda web solo muestra la Beka Bikain (ediciones de mayo de 2024, 2025 y 2026, según prensa y las bases en ruralkutxa.com), la beca sobresaliente 2024-2025 y becas de torneos deportivos (Vitoria-Gasteiz Cup, Donosti Cup), todas cerradas; ruralkutxa.com no se ha podido leer en la pasada (la sesión no tiene acceso). Son 1-2 convocatorias al año en primavera, así que no compensa un lector: no he cambiado código ni se esperan ayudas nuevas ahora, y añado la tarea rural-kutxa-2027-vigilar para publicarla en cache/ayudas_extra.json cuando abra en mayo de 2027."
  },
  {
   "id": "fuente-aecc",
@@ -1923,5 +1925,17 @@
   "quien": "Claude",
   "prioridad": 109,
   "estado": "pendiente"
+ },
+ {
+  "id": "rural-kutxa-2027-vigilar",
+  "titulo": "En mayo de 2027, publicar la Beka Bikain de Rural Kutxa",
+  "detalle": "Rural Kutxa (Caja Rural de Navarra) abre cada mayo la Beka Bikain para alumnado de FP (ediciones 2024, 2025 y 2026; bases en https://www.ruralkutxa.com/sites/default/files/2024-05/bases-beka-bikain.pdf) y a veces la beca sobresaliente. A partir del 1/5/2027, buscar las bases oficiales de 2027 en ruralkutxa.com y, si el plazo está abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md.",
+  "fuente": "Rural Kutxa",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 110,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 1/5/2027."
  }
 ]
