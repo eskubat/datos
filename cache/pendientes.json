@@ -333,15 +333,6 @@
   "caracteres": 29159
  },
  {
-  "id": "prest-euskadi-gazteaval",
-  "h": "969a269889630737",
-  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
-  "caracteres": 93549
- },
- {
   "id": "prest-ue-cuerpo-europeo-solidaridad",
   "h": "250a073c1ea6d793",
   "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
@@ -369,15 +360,6 @@
   "caracteres": 300000
  },
  {
-  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
-  "h": "0487e451ae2112b2",
-  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
-  "caracteres": 13474
- },
- {
   "id": "prest-euskadi-gazte-txartela",
   "h": "bf12a86bedf252a8",
   "titulo": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
@@ -385,6 +367,15 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
   "caracteres": 19295
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "0487e451ae2112b2",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "caracteres": 13474
  },
  {
   "id": "prest-gipuzkoa-mugi-colectivos",
@@ -403,6 +394,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
   "caracteres": 101943
+ },
+ {
+  "id": "prest-vitoria-bonificaciones-energia",
+  "h": "f840c12ce1efbf58",
+  "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
+  "archivo": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
+  "caracteres": 1708
  },
  {
   "id": "bdns-940076",
@@ -1179,51 +1179,6 @@
   "caracteres": 55043
  },
  {
-  "id": "bdns-941154",
-  "h": "16e70d48709baee2",
-  "titulo": "España crece-ICO AGRI crecimiento y expansión (MRR) (exenciones por categorías agrícola)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-941154-8d8a8138.txt",
-  "caracteres": 145627
- },
- {
-  "id": "bdns-941145",
-  "h": "91ead15a5cc54f49",
-  "titulo": "España crece-ICO crecimiento y expansión (MRR) (exenciones por categorías)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-941145-a9528ead.txt",
-  "caracteres": 145627
- },
- {
-  "id": "bdns-938087",
-  "h": "ca9338aeb407a46e",
-  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis pesca)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-938087-f6c4793c.txt",
-  "caracteres": 145627
- },
- {
-  "id": "bdns-938086",
-  "h": "63b0943701a8c4cb",
-  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis agrícola)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-938086-6b1d9ac7.txt",
-  "caracteres": 145627
- },
- {
-  "id": "bdns-938077",
-  "h": "dd0a5add3bef3592",
-  "titulo": "España crece - ICO crecimiento y expansión (MRR) (minimis general)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-938077-0bc4e52e.txt",
-  "caracteres": 145627
- },
- {
   "id": "bdns-923425",
   "h": "30ecedf208f34b56",
   "titulo": "Establecimiento del Centro Regional de Derecho Internacional Humanitario para las Américas",
@@ -1548,15 +1503,6 @@
   "caracteres": 7073
  },
  {
-  "id": "prest-estado-enisa-prestamo-participativo",
-  "h": "098f3f17c620f3d8",
-  "titulo": "Préstamos participativos de enisa para startups y pymes innovadoras",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-estado-enisa-prestamo-participativo-c08afaf6.txt",
-  "caracteres": 296303
- },
- {
   "id": "prest-ss-cuidado-menores-cancer",
   "h": "48919de01ecaca03",
   "titulo": "Prestación por cuidado de menores con cáncer u otra enfermedad grave (CUME)",
@@ -1564,15 +1510,6 @@
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/prest-ss-cuidado-menores-cancer-91d03970.txt",
   "caracteres": 89458
- },
- {
-  "id": "prest-estado-ico-empresas-emprendedores",
-  "h": "f23efe6ddc38d46a",
-  "titulo": "Préstamos ICO Empresas y Emprendedores para autónomos, empresas y comunidades de propietarios",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-estado-ico-empresas-emprendedores-89ce0097.txt",
-  "caracteres": 136656
  },
  {
   "id": "prest-estado-fundae-formacion-bonificada",
