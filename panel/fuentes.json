@@ -599,6 +599,20 @@
    "hacer": "Publicar la 2.ª convocatoria de becas cuando abra (previsiblemente en 2027) con su página oficial.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-telefonica"
+  },
+  {
+   "nombre": "Fundación Mutualidad (Abogacía): becas, ayudas y premios",
+   "por": "150 Becas Cátedra de 2.000 € al año para el Máster de Acceso a la Abogacía (mutualistas o no), ayudas al estudio para hijos de mutualistas y premios anuales a entidades y periodistas.",
+   "hacer": "Publicar los premios (abril de 2027) y las ayudas y becas (septiembre de 2027) cuando abran, con su página oficial.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-mutualidad"
+  },
+  {
+   "nombre": "Fundación A.M.A.: Premios Científicos y Premio Mutualista Solidario",
+   "por": "Premio de 25.000 € (y accésit de 12.500 €) a la investigación sanitaria y 60.000 € para proyectos sociales; solo para mutualistas de A.M.A. (profesionales sanitarios).",
+   "hacer": "Publicar las dos convocatorias de 2027 cuando abran, con su página oficial.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-ama"
   }
  ]
 }

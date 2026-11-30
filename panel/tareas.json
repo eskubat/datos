@@ -2083,5 +2083,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fuente-fundacion-mutualidad",
+  "titulo": "Fuente nueva: Fundación Mutualidad (Abogacía)",
+  "detalle": "Convoca cada año (septiembre-octubre) su red de ayudas y becas: 150 Becas Cátedra de 2.000 € para estudiantes del Máster de Acceso a la Abogacía y la Procura de toda España, mutualistas o no (nota media mínima de 7); ayudas al estudio para hijos de mutualistas (unas 2.000 ayudas de 400 a 800 €) y ayudas a la autonomía personal para mutualistas pensionistas (100 de 700 €). Además, premios anuales (abril-mayo): Observatorio del Ahorro, Compromiso con la Agenda 2030 (entidades), Escuela de Pensamiento (entidades de mayores) y Premios a la Excelencia Cátedra. La edición 2026 de ayudas cerró el 21/10/2026 y la de premios el 06/05/2026: hoy no hay nada abierto. Web oficial: https://www.fundacionmutualidad.org (solicitudes en el Portal Amigos, amigos.fundacionmutualidad.org); solo páginas, sin datos abiertos. Lo he confirmado con prensa jurídica (https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/fundacion-mutualidad-impulsa-su-ecosistema-de-abogacia-solidaria-con-una-nueva-edicion-de-su-red-de-ayudas-y-becas-2026-09-23/ y https://elderecho.com/fundacion-mutualidad-abre-la-convocatoria-de-sus-premios-2026); no he podido leer la web de la fundación en esta pasada. Encontrada en la búsqueda general del Explorador (30/11). Qué hacer: comprobar el catálogo en la web oficial, dar de alta el organismo y vigilar las convocatorias de 2027 (premios en abril, ayudas y becas en septiembre), publicándolas con su página oficial mientras estén abiertas.",
+  "fuente": "Fundación Mutualidad (Abogacía)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 120,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-ama",
+  "titulo": "Fuente nueva: Fundación A.M.A.",
+  "detalle": "Convoca cada año los Premios Científicos (XXII edición: premio de 25.000 € y accésit de 12.500 € a trabajos de investigación sanitaria; plazo hasta el 30/09/2026, cerrado) y el Premio Nacional Mutualista Solidario (XII edición resuelta el 27/02/2026: 60.000 € para nueve proyectos sociales o sanitarios presentados por mutualistas). Solo pueden participar mutualistas o asegurados de A.M.A. (profesionales sanitarios), también de Euskadi. Bases oficiales: https://www.amaseguros.com/documents/37837/132151/bases-xxii-premios-cinetificos.pdf; web de la fundación: https://www.amaseguros.com/fundacion-ama; solo páginas y PDF. Hoy no hay nada abierto. Encontrada en la búsqueda general del Explorador (30/11). Qué hacer: alta del organismo y vigilancia anual de las dos convocatorias, publicándolas con su página oficial mientras estén abiertas (marcadas como privadas y solo para mutualistas).",
+  "fuente": "Fundación A.M.A.",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 121,
+  "estado": "pendiente"
  }
 ]
