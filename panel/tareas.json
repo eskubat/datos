@@ -1616,9 +1616,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 82,
-  "estado": "pendiente",
-  "fecha": "2026-11-29",
-  "nota": "Añadida al plan de mejoras"
+  "estado": "bloqueada",
+  "fecha": "2026-11-30",
+  "nota": "El lector va bien: el recolector de hoy publicó 1 convocatoria abierta (Premios a la Innovación Social, X edición, plazo hasta el 01/12/2026) y las Ayudas Larramendi y los Premios Sociales no salen porque sus ediciones 2026 ya cerraron (abren hacia junio y abril). He corregido que la ayuda saliera como «Gobierno de España»: ahora las fundaciones de ámbito estatal (MAPFRE, SGAE, AECC, BBK…) toman su propio organismo y se marcan como privadas. No he podido leer fundacionmapfre.org desde la tarea (la lectura de páginas no se autoriza en las pasadas programadas), así que no he cambiado cache/mapfre.json ni añadido la página de los Premios Sociales: queda para la tarea mapfre-premios-sociales-2027."
  },
  {
   "id": "fuente-fundacion-princesa-girona",
@@ -1877,5 +1877,17 @@
   "quien": "Claude",
   "prioridad": 105,
   "estado": "pendiente"
+ },
+ {
+  "id": "mapfre-premios-sociales-2027",
+  "titulo": "Fundación MAPFRE: añadir la página de los Premios Sociales y comprobar el listado de convocatorias",
+  "detalle": "Seguimiento de mapfre-revisar-salida. Cuando se pueda leer fundacionmapfre.org (o desde una sesión con lectura web), comprobar que el listado https://www.fundacionmapfre.org/en/awards-aids/calls-for-applications/ existe y enlaza las convocatorias; añadir a cache/mapfre.json la página de los Premios Sociales (bases: https://www.fundacionmapfre.org/media/premios-ayudas/premios/premios-fundacion-mapfre/bases-convocatoria-premios-sociales-en.pdf; la edición 2026 abrió en abril) con su dirigido y resumen, y fijar título, dirigido y resumen de las Ayudas Larramendi (bases 2026: https://www.fundacionmapfre.org/media/premios-ayudas/investigacion-ignacio-larramendi/bases-larramendi-es-2026.pdf; abre hacia junio). Hacerlo antes de abril de 2027.",
+  "fuente": "Fundación MAPFRE",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 106,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
  }
 ]

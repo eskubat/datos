@@ -138,6 +138,16 @@ export function estatal(texto) {
   return e ? POR_ID[e[0]] : null;
 }
 
+// Fundación u obra social privada (tabla FUNDACIONES) cuyo alias aparece en el texto del convocante; null si no hay.
+// Lo usa index.js para las ayudas de ámbito estatal de fundaciones (MAPFRE, SGAE, AECC…), que si no quedarían como
+// «Gobierno de España» (tarea mapfre-revisar-salida).
+export function fundacion(texto) {
+  const t = norm(texto || '');
+  if (!t) return null;
+  const f = FUNDACIONES.find(([, , , , alias]) => alias.some((x) => new RegExp(`\\b${escRe(x)}\\b`).test(t)));
+  return f ? POR_ID[f[0]] : null;
+}
+
 // Asigna un registro de la tabla a partir del texto de la fuente y del ámbito de la ayuda.
 // Devuelve { id, revisar } — revisar = no se encontró el departamento/organismo exacto.
 export function resolver(texto, ambito = {}) {

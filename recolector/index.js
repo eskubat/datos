@@ -19,7 +19,7 @@ import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
 import { docsCopiados } from './textos.js';
-import { resolver, estatal, POR_ID, CATALOGO } from './organismos.js';
+import { resolver, estatal, fundacion, POR_ID, CATALOGO } from './organismos.js';
 import { aplicarTitulos } from './titulos.js';
 import { convocatoriasUE, ayudasDirectasUE } from './europa.js';
 import { esPosibleNoticia, cotejar, extras, separar } from './noticias.js';
@@ -582,6 +582,14 @@ async function main() {
     // Administración del Estado: «Gobierno de España - Ministerio de …» (el ministerio sale del nivel 2 de la BDNS)
     // Otras comunidades, entidades locales y otros convocantes abiertos a toda España o al País Vasco (bdns.js,
     // ámbito con «convocante»): el organismo es el propio convocante, no el Gobierno de España
+    // Fundaciones y obras sociales privadas de ámbito estatal (lectores mapfre, sgae, aecc, BOE fundaciones…): su propio
+    // registro de la tabla, marcado como privada, en vez de «Gobierno de España»
+    const fu = a.ambito && a.ambito.nivel === 'estado' ? fundacion(fuente) : null;
+    if (fu) {
+      Object.assign(a, { organismoFuente: fuente, organismoId: fu.id, organismo: fu.corto, organismoCompleto: fu.completo, organismoEu: fu.eu, organismoCompletoEu: fu.completoEu || fu.eu, privada: true });
+      delete a.revisarOrganismo; delete a.organismoDetalle; delete a.ministerio;
+      return;
+    }
     if (a.ambito && a.ambito.nivel === 'estado' && a.ambito.convocante) {
       const nom = fuente || a.ambito.convocante;
       const completo = a.ambito.convocante && norm(a.ambito.convocante) !== norm(nom) && !norm(nom).includes(norm(a.ambito.convocante)) ? `${a.ambito.convocante} - ${nom}` : nom;
