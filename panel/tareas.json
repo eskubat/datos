@@ -1903,5 +1903,25 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/07/2027."
+ },
+ {
+  "id": "fuente-fundacion-pfizer",
+  "titulo": "Fuente nueva: Fundación Pfizer",
+  "detalle": "Premios de Innovación Científica para Jóvenes Investigadores (XXVII edición 2026: 15.000 € en Investigación Básica y otros 15.000 € en Investigación Clínica), para investigadores de hasta 40 años en instituciones españolas, también de Euskadi. La edición 2026 cerró hacia el 10/04/2026 (dato de un resumen de https://www.corresponsables.com/actualidad/abierta-la-convocatoria-de-los-premios-de-innovacion-cientifica-de-la-fundacion-pfizer-para-jovenes-investigadores/; no lo he confirmado en la web oficial de la fundación). Hoy no hay nada abierto: una convocatoria al año, que suele abrir hacia febrero. Solo páginas, sin datos abiertos. Encontrada por búsqueda web (Explorador, 30/11/2026). Comprobar en la web oficial de la Fundación Pfizer las bases de la XXVIII edición (2027) y publicarla en cache/ayudas_extra.json cuando abra.",
+  "fuente": "Fundación Pfizer",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 108,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-ibercaja",
+  "titulo": "Fuente nueva: Fundación Ibercaja",
+  "detalle": "Convocatoria Ayuda a la Infancia de la Fundación Bancaria Ibercaja (2ª edición, 2026): hasta 20.000 € por proyecto de bienestar, educación e inclusión de niños vulnerables, para entidades sin ánimo de lucro de toda España con 2 años de antigüedad y cuenta en Ibercaja Banco; plazo del 22/01/2026 al 17/02/2026 (bases oficiales: https://www.fundacionibercaja.es/resources/activities/documents/1768999040-1768999039260.pdf). Hoy cerrada; previsiblemente vuelve en enero de 2027. Solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 30/11/2026). Vigilar la 3ª edición en fundacionibercaja.es, mirar si tiene otras convocatorias estatales (no solo de Aragón) y publicarla en cache/ayudas_extra.json cuando abra.",
+  "fuente": "Fundación Ibercaja",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 109,
+  "estado": "pendiente"
  }
 ]

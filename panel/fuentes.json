@@ -550,6 +550,20 @@
    "hacer": "Comprobar los plazos en las bases y publicar en cache/ayudas_extra.json las abiertas o próximas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-naturgy"
+  },
+  {
+   "nombre": "Fundación Pfizer: Premios de Innovación Científica para Jóvenes Investigadores",
+   "por": "Dos premios estatales de 15.000 € al año para investigadores jóvenes en biomedicina, también de Euskadi; salen una vez al año (hacia febrero).",
+   "hacer": "Comprobar las bases de la edición 2027 y publicarla en cache/ayudas_extra.json cuando abra.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-pfizer"
+  },
+  {
+   "nombre": "Fundación Ibercaja: convocatoria Ayuda a la Infancia",
+   "por": "Ayudas de hasta 20.000 € a entidades sociales de toda España para proyectos con infancia vulnerable (hay que tener cuenta en Ibercaja); sale una vez al año (enero-febrero).",
+   "hacer": "Vigilar la edición 2027 y publicarla en cache/ayudas_extra.json cuando abra.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-ibercaja"
   }
  ]
 }
