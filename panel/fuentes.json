@@ -543,6 +543,13 @@
    "hacer": "Vigilarlas en primavera y publicarlas en cache/ayudas_extra.json cuando salgan.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-orange"
+  },
+  {
+   "nombre": "Fundación Naturgy: premio social de la energía, Premio Naturgy-CSIC y Certamen Efigy",
+   "por": "Premios estatales para entidades sociales, investigadores y alumnado de ESO, Bachillerato y FP; salen una vez al año.",
+   "hacer": "Comprobar los plazos en las bases y publicar en cache/ayudas_extra.json las abiertas o próximas.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-naturgy"
   }
  ]
 }
