@@ -1204,10 +1204,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 10,
-  "estado": "bloqueada",
-  "nota": "Revisado (29/11): AECID (MAEC) y eLankidetza ya los leemos. Becas Fulbright 2027-2028 para funcionarios de ministerios (BOE-B-2026-32561 y BOE-B-2026-33137) cerraron en noviembre y no son para el público general. Becas de Excelencia Rafael del Pino: la próxima convocatoria abre el 11/01/2027 (https://frdelpino.es/en_gb/scholarship/convocatoria-becas-de-excelencia-rafael-del-pino/). Queda: becas Fulbright generales (https://fulbright.es/programas-y-becas/becas-para-espanoles) y voluntariado internacional. Pasada 29/11 (2): voluntariado internacional: el programa Juventud Vasca Cooperante del Gobierno Vasco ya lo tenemos (dos fichas, https://www.euskadi.eus/servicios/0127910). Las becas Fulbright generales siguen sin confirmar: en esta pasada no se han podido leer páginas web (solo búsqueda), así que no sé si la convocatoria 2027-2028 está abierta. Pasada 29/11 (3): sigue sin poder leerse fulbright.es (la lectura de páginas no está disponible en esta pasada, solo búsqueda); la búsqueda muestra la convocatoria U.S. Scholar Awards 2027 (https://fulbright.es/programas-y-becas/convocatorias/u-s-scholar-awards/2027/1973/), que es para académicos estadounidenses y no sirve. Queda confirmar las becas Fulbright generales para españoles. Pasada 29/11 (4): de nuevo sin lectura de páginas (WebFetch pide un permiso que nadie responde en esta tarea programada y la red del entorno no llega a fulbright.es); la búsqueda solo devuelve títulos y enlaces, sin texto, así que no puedo confirmar si las becas Fulbright generales 2027-2028 para españoles están abiertas. Queda solo eso. Pasada 29/11 (5): tampoco se pueden leer páginas con el lector delegado (WebFetch rechaza las URL por falta de permiso en la tarea programada) y la búsqueda solo da títulos. Lo dejo bloqueado para no repetir pasadas vacías. Queda solo confirmar las becas Fulbright generales para españoles 2027-2028 (https://fulbright.es/programas-y-becas/becas-para-espanoles).",
-  "fecha": "2026-11-29",
-  "cuestion": "¿Cómo confirmamos las becas Fulbright para españoles 2027-2028 si esta tarea no puede leer páginas? Propuesta: que la tarea de mejoras (Claude) lea https://fulbright.es/programas-y-becas/becas-para-espanoles y, si hay convocatoria abierta con plazo, la añada a cache/ayudas_extra.json; o dar permiso de lectura de páginas (WebFetch) a «Eskubat · buscar fuentes nuevas»."
+  "estado": "hecha",
+  "nota": "Revisado (29/11): AECID (MAEC) y eLankidetza ya los leemos. Becas Fulbright 2027-2028 para funcionarios de ministerios (BOE-B-2026-32561 y BOE-B-2026-33137) cerraron en noviembre y no son para el público general. Becas de Excelencia Rafael del Pino: la próxima convocatoria abre el 11/01/2027 (https://frdelpino.es/en_gb/scholarship/convocatoria-becas-de-excelencia-rafael-del-pino/). Queda: becas Fulbright generales (https://fulbright.es/programas-y-becas/becas-para-espanoles) y voluntariado internacional. Pasada 29/11 (2): voluntariado internacional: el programa Juventud Vasca Cooperante del Gobierno Vasco ya lo tenemos (dos fichas, https://www.euskadi.eus/servicios/0127910). Las becas Fulbright generales siguen sin confirmar: en esta pasada no se han podido leer páginas web (solo búsqueda), así que no sé si la convocatoria 2027-2028 está abierta. Pasada 29/11 (3): sigue sin poder leerse fulbright.es (la lectura de páginas no está disponible en esta pasada, solo búsqueda); la búsqueda muestra la convocatoria U.S. Scholar Awards 2027 (https://fulbright.es/programas-y-becas/convocatorias/u-s-scholar-awards/2027/1973/), que es para académicos estadounidenses y no sirve. Queda confirmar las becas Fulbright generales para españoles. Pasada 29/11 (4): de nuevo sin lectura de páginas (WebFetch pide un permiso que nadie responde en esta tarea programada y la red del entorno no llega a fulbright.es); la búsqueda solo devuelve títulos y enlaces, sin texto, así que no puedo confirmar si las becas Fulbright generales 2027-2028 para españoles están abiertas. Queda solo eso. Pasada 29/11 (5): tampoco se pueden leer páginas con el lector delegado (WebFetch rechaza las URL por falta de permiso en la tarea programada) y la búsqueda solo da títulos. Lo dejo bloqueado para no repetir pasadas vacías. Queda solo confirmar las becas Fulbright generales para españoles 2027-2028 (https://fulbright.es/programas-y-becas/becas-para-espanoles). Cerrada (30/11/2026, cuestión manual-fuente-explorar-estudiar-cooperar-fuera): el responsable decide que la tarea de mejoras confirme las becas Fulbright para españoles (tarea fulbright-espanoles-2027).",
+  "fecha": "2026-11-30"
  },
  {
   "id": "explorar-igualdad-migracion-social",
@@ -1241,10 +1240,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 13,
-  "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "Revisado: EVE Eguzki Hotz (autoconsumo y bomba de calor, hasta 2028) ya lo tenemos; el último MOVES III de Euskadi es el de 2025 (https://www.euskadi.eus/ayuda_subvencion/2025/programa-moves-iii-2025/web01-tramite/es/) y en 2026 lo sustituye el Programa Auto+ estatal, que tenemos (bdns-931088) pero marcado solo para autónomos y empresas: según La Moncloa (https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/paginas/2026/plan-auto-plus-requisitos.aspx) también es para particulares; conviene que Claude revise su campo «para» (no he podido leer la página en esta pasada). Las bonificaciones municipales del IBI y del impuesto de circulación son ordenanzas fiscales, no convocatorias: queda en «Para ti» si las recogemos.",
-  "cuestion": "¿Recogemos como prestaciones las bonificaciones fiscales municipales (IBI por placas solares, impuesto de circulación por coche eléctrico) de las capitales y municipios grandes? Propuesta: sí, una ficha por capital (Bilbao, Donostia, Vitoria-Gasteiz) con el porcentaje y cómo se pide, tomada de su ordenanza fiscal 2026."
+  "estado": "hecha",
+  "fecha": "2026-11-30",
+  "nota": "Revisado: EVE Eguzki Hotz (autoconsumo y bomba de calor, hasta 2028) ya lo tenemos; el último MOVES III de Euskadi es el de 2025 (https://www.euskadi.eus/ayuda_subvencion/2025/programa-moves-iii-2025/web01-tramite/es/) y en 2026 lo sustituye el Programa Auto+ estatal, que tenemos (bdns-931088) pero marcado solo para autónomos y empresas: según La Moncloa (https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/paginas/2026/plan-auto-plus-requisitos.aspx) también es para particulares; conviene que Claude revise su campo «para» (no he podido leer la página en esta pasada). Las bonificaciones municipales del IBI y del impuesto de circulación son ordenanzas fiscales, no convocatorias: queda en «Para ti» si las recogemos. Cerrada (30/11/2026, cuestión manual-fuente-explorar-energia-movilidad): el responsable decide recoger las bonificaciones fiscales municipales como prestaciones permanentes (tarea bonificaciones-fiscales-capitales); la revisión del campo «para» de Auto+ pasa a la tarea auto-plus-particulares."
  },
  {
   "id": "explorar-emprendimiento-local",
@@ -1254,10 +1252,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 14,
-  "estado": "bloqueada",
-  "nota": "Revisado (29/11): las ayudas de emprendimiento de la Diputación de Bizkaia (Áreas 1-3, https://www.bizkaia.eus/es/emprendimiento) llegan por la sede de Bizkaia, que ya leemos; las agencias comarcales ya están en potenciales. Queda: comprobar si BEAZ, Bizkaia Talent, BIC y Araba Emprende convocan algo propio (en esta pasada no se han podido leer páginas, solo búsqueda). Pasada 29/11 (2): por búsqueda, BEAZ y Bizkaia Talent aparecen como gestores de programas de la Diputación de Bizkaia (plan de 63 M€ de 2026, Áreas 1-3 y Talentek), que ya llegan por la sede de Bizkaia; no he visto convocatorias propias, pero sin poder leer sus webs no lo confirmo. Queda: BIC y Araba Emprende. Pasada 29/11 (4): sin lectura de páginas otra vez (solo títulos de búsqueda). Para Álava aparecen fichas de emprendimiento en la sede foral (https://egoitza.araba.eus/documents/d/egoitza/ficha-ea-2026-pdf) y el BOTHA, que llegan por la Diputación de Álava; no he visto convocatorias propias de BIC Bizkaia/Gipuzkoa/Araba ni de Araba Emprende, pero no lo puedo confirmar. Queda: BIC y Araba Emprende. Pasada 29/11 (5): tampoco se pueden leer páginas con el lector delegado (WebFetch rechaza las URL por falta de permiso en la tarea programada) y la búsqueda solo da títulos. Lo dejo bloqueado para no repetir pasadas vacías. Queda confirmar si BIC Bizkaia/Gipuzkoa/Araba y Araba Emprende convocan algo propio.",
-  "fecha": "2026-11-29",
-  "cuestion": "¿Cómo confirmamos si BIC Bizkaia, BIC Gipuzkoa, BIC Araba y Araba Emprende convocan ayudas propias (no las de las diputaciones, que ya leemos) si esta tarea no puede leer páginas? Propuesta: dar permiso de lectura de páginas (WebFetch) a «Eskubat · buscar fuentes nuevas» o darlo por cerrado, ya que por búsqueda solo aparecen programas que llegan por las sedes forales."
+  "estado": "pendiente",
+  "nota": "Reabierta (30/11/2026, cuestión manual-fuente-explorar-emprendimiento-local): el responsable da permiso de lectura de páginas a «buscar fuentes nuevas». Queda confirmar si BIC Bizkaia, BIC Gipuzkoa, BIC Araba y Araba Emprende convocan ayudas propias (no las de las diputaciones, que ya leemos). Si la lectura de páginas sigue fallando, volver a bloquearla diciendo qué falla. Nota anterior: Revisado (29/11): las ayudas de emprendimiento de la Diputación de Bizkaia (Áreas 1-3, https://www.bizkaia.eus/es/emprendimiento) llegan por la sede de Bizkaia, que ya leemos; las agencias comarcales ya están en potenciales. Queda: comprobar si BEAZ, Bizkaia Talent, BIC y Araba Emprende convocan algo propio (en esta pasada no se han podido leer páginas, solo búsqueda). Pasada 29/11 (2): por búsqueda, BEAZ y Bizkaia Talent aparecen como gestores de programas de la Diputación de Bizkaia (plan de 63 M€ de 2026, Áreas 1-3 y Talentek), que ya llegan por la sede de Bizkaia; no he visto convocatorias propias, pero sin poder leer sus webs no lo confirmo. Queda: BIC y Araba Emprende. Pasada 29/11 (4): sin lectura de páginas otra vez (solo títulos de búsqueda). Para Álava aparecen fichas de emprendimiento en la sede foral (https://egoitza.araba.eus/documents/d/egoitza/ficha-ea-2026-pdf) y el BOTHA, que llegan por la Diputación de Álava; no he visto convocatorias propias de BIC Bizkaia/Gipuzkoa/Araba ni de Araba Emprende, pero no lo puedo confirmar. Queda: BIC y Araba Emprende. Pasada 29/11 (5): tampoco se pueden leer páginas con el lector delegado (WebFetch rechaza las URL por falta de permiso en la tarea programada) y la búsqueda solo da títulos. Lo dejo bloqueado para no repetir pasadas vacías. Queda confirmar si BIC Bizkaia/Gipuzkoa/Araba y Araba Emprende convocan algo propio.",
+  "fecha": "2026-11-30"
  },
  {
   "id": "explorar-bonos-comercio",
@@ -1267,10 +1264,9 @@
   "seccion": "fuentes",
   "quien": "Explorador",
   "prioridad": 15,
-  "estado": "bloqueada",
-  "nota": "Revisado (29/11): ya tenemos bonos municipales de Getxo, Mungia, Sestao, Leioa y otros. Candidato: «Bizkaia Repara» de la Diputación de Bizkaia, 6.000 bonos de descuento para reparar en 90 comercios, canje desde el 4/11/2026 (https://www.bizkaia.eus/es/bizkaiarepara); no está en los datos, pero no he podido leer la página para confirmar plazo y cómo se consigue, así que no lo he añadido. No he encontrado una edición 2026 de Euskadi Bono Denda. Queda: confirmar Bizkaia Repara y bonos de Bilbao y Donostia. Pasada 29/11 (2): la Diputación confirmó en nota de prensa del 4/11/2026 el inicio del canje de Bizkaia Repara (https://www.bizkaia.eus/es/web/comunicacion/noticias/-/news/detailView/bizkaia-repara-inicia-el-canje-de-6000-bonos-de-descuento-en-90-comercios-de-bizkaia), pero sigo sin poder leer la página para confirmar plazo y cómo se consigue el bono. Bilbao: no he encontrado campaña de bonos de comercio 2026. Queda: Bizkaia Repara, Bilbao y Donostia. Pasada 29/11 (4): sigo sin poder leer páginas (solo títulos de búsqueda). Bizkaia Repara no está en publico/ayudas.json ni en cache/prestaciones.json; sin leer https://www.bizkaia.eus/es/bizkaiarepara no puedo dar plazo ni cómo se consigue el bono, así que no lo añado. Donostia: la búsqueda solo devuelve notas antiguas (2020-2021) de bonos de comercio, ninguna campaña 2026. Queda: Bizkaia Repara, Bilbao y Donostia. Pasada 29/11 (5): tampoco se pueden leer páginas con el lector delegado (WebFetch rechaza las URL por falta de permiso en la tarea programada) y la búsqueda solo da títulos. Lo dejo bloqueado para no repetir pasadas vacías. Queda confirmar Bizkaia Repara (https://www.bizkaia.eus/es/bizkaiarepara; canje iniciado el 4/11/2026, 6.000 bonos en 90 comercios) y si hay bonos 2026 en Bilbao y Donostia.",
-  "fecha": "2026-11-29",
-  "cuestion": "¿Añadimos «Bizkaia Repara» (Diputación de Bizkaia, 6.000 bonos de descuento para reparar en 90 comercios, canje desde el 4/11/2026, https://www.bizkaia.eus/es/bizkaiarepara) a cache/prestaciones.json? No lo he podido leer para dar plazo y cómo se consigue el bono. Propuesta: que la tarea de mejoras (Claude) lea la página y lo añada si sigue abierto, o dar permiso de lectura de páginas (WebFetch) a esta tarea."
+  "estado": "hecha",
+  "nota": "Revisado (29/11): ya tenemos bonos municipales de Getxo, Mungia, Sestao, Leioa y otros. Candidato: «Bizkaia Repara» de la Diputación de Bizkaia, 6.000 bonos de descuento para reparar en 90 comercios, canje desde el 4/11/2026 (https://www.bizkaia.eus/es/bizkaiarepara); no está en los datos, pero no he podido leer la página para confirmar plazo y cómo se consigue, así que no lo he añadido. No he encontrado una edición 2026 de Euskadi Bono Denda. Queda: confirmar Bizkaia Repara y bonos de Bilbao y Donostia. Pasada 29/11 (2): la Diputación confirmó en nota de prensa del 4/11/2026 el inicio del canje de Bizkaia Repara (https://www.bizkaia.eus/es/web/comunicacion/noticias/-/news/detailView/bizkaia-repara-inicia-el-canje-de-6000-bonos-de-descuento-en-90-comercios-de-bizkaia), pero sigo sin poder leer la página para confirmar plazo y cómo se consigue el bono. Bilbao: no he encontrado campaña de bonos de comercio 2026. Queda: Bizkaia Repara, Bilbao y Donostia. Pasada 29/11 (4): sigo sin poder leer páginas (solo títulos de búsqueda). Bizkaia Repara no está en publico/ayudas.json ni en cache/prestaciones.json; sin leer https://www.bizkaia.eus/es/bizkaiarepara no puedo dar plazo ni cómo se consigue el bono, así que no lo añado. Donostia: la búsqueda solo devuelve notas antiguas (2020-2021) de bonos de comercio, ninguna campaña 2026. Queda: Bizkaia Repara, Bilbao y Donostia. Pasada 29/11 (5): tampoco se pueden leer páginas con el lector delegado (WebFetch rechaza las URL por falta de permiso en la tarea programada) y la búsqueda solo da títulos. Lo dejo bloqueado para no repetir pasadas vacías. Queda confirmar Bizkaia Repara (https://www.bizkaia.eus/es/bizkaiarepara; canje iniciado el 4/11/2026, 6.000 bonos en 90 comercios) y si hay bonos 2026 en Bilbao y Donostia. Cerrada (30/11/2026, cuestión manual-fuente-explorar-bonos-comercio): el responsable decide que la tarea de mejoras lea la página de Bizkaia Repara y lo añada si sigue abierto (tarea bizkaia-repara). Bilbao y Donostia: sin campaña de bonos de comercio 2026 encontrada.",
+  "fecha": "2026-11-30"
  },
  {
   "id": "medir-espana-fuera-euskadi",
@@ -1376,9 +1372,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 66,
-  "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "El listado de trámites de la sede electrónica de las cámaras (sede.camara.es/sede/bilbao) no se puede leer desde la sesión (la petición de acceso al dominio no se aprueba); solo se leen fichas sueltas como la de MOB 2026, que cerró el 16/11/2026. Ninguna ayuda de las cámaras está hoy en publico/ayudas.json y no he encontrado ninguna abierta, así que no se esperan ayudas nuevas por ahora. Hace falta que el responsable permita sede.camara.es (cuestión manual-fuente-camaras-comercio) o retomarla cuando las cámaras abran los programas de 2027."
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Reabierta (30/11/2026, cuestión manual-fuente-camaras-comercio): el responsable confirma permitir sede.camara.es y retomar la tarea cuando abran los programas de 2027 (InnoCámaras, Xpande, TICCámaras, MOB). En cada pasada, comprobar primero si el listado de la sede abre y si hay algún programa 2027 abierto; si aún no hay ninguno, dejarla pendiente sin cambios y pasar a otra tarea. Nota anterior: El listado de trámites de la sede electrónica de las cámaras (sede.camara.es/sede/bilbao) no se puede leer desde la sesión (la petición de acceso al dominio no se aprueba); solo se leen fichas sueltas como la de MOB 2026, que cerró el 16/11/2026. Ninguna ayuda de las cámaras está hoy en publico/ayudas.json y no he encontrado ninguna abierta, así que no se esperan ayudas nuevas por ahora. Hace falta que el responsable permita sede.camara.es (cuestión manual-fuente-camaras-comercio) o retomarla cuando las cámaras abran los programas de 2027."
  },
  {
   "id": "fuente-fundacion-mutua",
@@ -1411,10 +1407,10 @@
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
   "prioridad": 69,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "seccion": "fuentes",
-  "fecha": "2026-11-29",
-  "nota": "En esta pasada no se pudo leer donostia.eus: desde la sesión la red no llega al dominio (403 del proxy) y la lectura web de las fichas de Tramites.nsf se quedó esperando un permiso que nadie aprobó (pasada automática). No se ha cambiado código; hoy entran 9 ayudas de Donostia y Fomento de San Sebastián por la BDNS. Para seguir hace falta que las pasadas automáticas puedan leer donostia.eus (ver cuestión en «Para ti»)."
+  "fecha": "2026-11-30",
+  "nota": "Reabierta (30/11/2026, cuestión manual-capitales-donostia): el responsable confirma activar la aprobación automática de «Eskubat · plan de mejoras» o permitir donostia.eus en la red del entorno. Leer el catálogo de trámites de donostia.eus, compararlo con las 9 ayudas de Donostia que entran por la BDNS y, si compensa, escribir un lector. Si en la pasada sigue sin abrirse, volver a bloquearla diciendo exactamente qué falla. Nota anterior: En esta pasada no se pudo leer donostia.eus: desde la sesión la red no llega al dominio (403 del proxy) y la lectura web de las fichas de Tramites.nsf se quedó esperando un permiso que nadie aprobó (pasada automática). No se ha cambiado código; hoy entran 9 ayudas de Donostia y Fomento de San Sebastián por la BDNS. Para seguir hace falta que las pasadas automáticas puedan leer donostia.eus (ver cuestión en «Para ti»)."
  },
  {
   "id": "capitales-bilbao",
@@ -1423,10 +1419,10 @@
   "fuente": "Ayuntamiento de Bilbao",
   "quien": "Claude",
   "prioridad": 69,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "seccion": "fuentes",
-  "fecha": "2026-11-29",
-  "nota": "No he podido leer ninguna página de Bilbao en la tarea programada: bilbao.eus, bilbaoeuskaraz.bilbao.eus y bilbaoekintza.eus no se abren (la lectura de páginas no tiene permiso en esta pasada y la red de la sesión no llega a bilbao.eus), y la búsqueda web no indexa su catálogo. Hoy tenemos 3 ayudas de Bilbao, todas por la BDNS. Hace falta que el responsable permita esos dominios (o la lectura de páginas en la tarea) para poder compararlas."
+  "fecha": "2026-11-30",
+  "nota": "Reabierta (30/11/2026, cuestión manual-capitales-bilbao): el responsable confirma permitir www.bilbao.eus, bilbaoekintza.eus y bilbaoeuskaraz.bilbao.eus. Comparar su catálogo con las 3 ayudas de Bilbao que entran por la BDNS y, si faltan varias, escribir un lector. Si en la pasada siguen sin abrirse, volver a bloquearla diciendo exactamente qué falla (red del entorno o permiso de lectura). Nota anterior: No he podido leer ninguna página de Bilbao en la tarea programada: bilbao.eus, bilbaoeuskaraz.bilbao.eus y bilbaoekintza.eus no se abren (la lectura de páginas no tiene permiso en esta pasada y la red de la sesión no llega a bilbao.eus), y la búsqueda web no indexa su catálogo. Hoy tenemos 3 ayudas de Bilbao, todas por la BDNS. Hace falta que el responsable permita esos dominios (o la lectura de páginas en la tarea) para poder compararlas."
  },
  {
   "id": "bdns-municipios-nombre-bdns",
@@ -2017,5 +2013,53 @@
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/05/2027."
+ },
+ {
+  "id": "bizkaia-repara",
+  "titulo": "Añadir Bizkaia Repara a las prestaciones si sigue abierto",
+  "detalle": "Decisión del responsable (30/11/2026, cuestión manual-fuente-explorar-bonos-comercio). Leer https://www.bizkaia.eus/es/bizkaiarepara (Diputación Foral de Bizkaia: 6.000 bonos de descuento para reparar en 90 comercios; canje desde el 4/11/2026, según la nota de prensa https://www.bizkaia.eus/es/web/comunicacion/noticias/-/news/detailView/bizkaia-repara-inicia-el-canje-de-6000-bonos-de-descuento-en-90-comercios-de-bizkaia). Si sigue abierto, añadirlo a cache/prestaciones.json con el formato de las entradas existentes (plazo y cómo se consigue el bono, solo lo que diga la página oficial). Si ya se agotaron los bonos o cerró, cerrar la tarea con esa nota.",
+  "fuente": "Diputación Foral de Bizkaia",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 3,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "fulbright-espanoles-2027",
+  "titulo": "Confirmar las becas Fulbright para españoles 2027-2028",
+  "detalle": "Decisión del responsable (30/11/2026, cuestión manual-fuente-explorar-estudiar-cooperar-fuera). Leer https://fulbright.es/programas-y-becas/becas-para-espanoles y, si hay convocatoria abierta con plazo para el público general (no las de funcionarios de ministerios, ya cerradas, ni las U.S. Scholar Awards, que son para estadounidenses), añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md. Si no hay ninguna abierta, cerrar la tarea con esa nota.",
+  "fuente": "Comisión Fulbright España",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 4,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "bonificaciones-fiscales-capitales",
+  "titulo": "Recoger las bonificaciones fiscales municipales de las capitales como prestaciones",
+  "detalle": "Decisión del responsable (30/11/2026, cuestión manual-fuente-explorar-energia-movilidad; criterio en docs/CATEGORIZACION.md, «Bonificaciones fiscales municipales»). Añadir a cache/prestaciones.json, como prestaciones permanentes, una ficha por capital (Bilbao, Donostia / San Sebastián y Vitoria-Gasteiz) con el porcentaje de bonificación del IBI por placas solares (autoconsumo) y del impuesto de circulación por coche eléctrico o de bajas emisiones, y cómo se pide, tomados de su ordenanza fiscal 2026 (p. ej. Donostia: https://www.donostia.eus/home.nsf/0/3E74050C8416C383C1258CCF00291EA6/$file/Zerga%20Arau%20Proposamena_Propuesta%20Ordenanzas%20Fiscales_2026.pdf). Solo lo que diga la ordenanza. Más adelante, municipios grandes.",
+  "fuente": "Ayuntamientos de las capitales",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 5,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "auto-plus-particulares",
+  "titulo": "Revisar si las ayudas Auto+ también son para particulares",
+  "detalle": "Pendiente del encargo explorar-energia-movilidad. Auto+ (bdns-931088) está publicada solo para autónomos y empresas, pero según La Moncloa (https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/paginas/2026/plan-auto-plus-requisitos.aspx) también es para particulares. Comprobarlo en la convocatoria oficial y, si es así, reabrir la ficha (node recolector/reabrir.js bdns-931088) con la versión «particular».",
+  "fuente": "Gobierno de España",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 6,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
  }
 ]
