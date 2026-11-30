@@ -1808,7 +1808,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 86,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-11-30",
+  "nota": "No he podido leer fundacionsepi.es ni sepi.es desde la pasada (la lectura web falla en las dos), así que no puedo confirmar ninguna convocatoria abierta; la última que veo republicada (UC3M) es la del ICO, 25 becas de 1.100 €/mes, que cerró el 6/9/2026, y la de Iniciación en la empresa 2026 también es de primavera. Cada convocatoria tiene su ficha en https://www.fundacionsepi.es/becas/convocatorias-nuevas/convocatoria/?id=<código> con las bases en web.fundacionsepi.es/becas/bases/, lo que serviría para un lector si el recolector llega a esa web. No he cambiado código ni se esperan ayudas nuevas ahora."
  },
  {
   "id": "fuente-fundacion-randstad",
