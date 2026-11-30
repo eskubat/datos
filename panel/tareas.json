@@ -2034,9 +2034,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 4,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "No hay ninguna beca Fulbright para españoles 2027-2028 abierta al público general: el Programa propio de Máster y Ph.D. (15/1-14/4/2026), los lectorados FLTA (10/9-14/10/2026) y las de Iberdrola, Florida Polytechnic y Extremadura ya cerraron, y las únicas abiertas son las de funcionarios y la de la Xunta de Galicia (hasta el 4/12/2026, solo para personas vinculadas a Galicia). No he añadido nada a cache/ayudas_extra.json; la web anuncia la próxima apertura del Programa propio y del máster con el Ministerio de Ciencia para enero de 2027 y la del CSIC para febrero, así que dejo una tarea para publicarlas entonces (0 ayudas nuevas ahora)."
  },
  {
   "id": "bonificaciones-fiscales-capitales",
@@ -2071,5 +2071,17 @@
   "quien": "Claude",
   "prioridad": 118,
   "estado": "pendiente"
+ },
+ {
+  "id": "fulbright-2028-publicar",
+  "titulo": "Publicar las becas Fulbright 2028-2029 de Máster y Ph.D. cuando abran (enero-febrero de 2027)",
+  "detalle": "Fulbright España anuncia para enero de 2027 la apertura del Programa propio (Ampliación de estudios: Máster & Ph.D., https://fulbright.es/programas-y-becas/convocatorias/programa-propio-ampliacion-de-estudios-master-ph-d/2027/1968/) y del Programa con el Ministerio de Ciencia, Innovación y Universidades (Máster, https://fulbright.es/programas-y-becas/convocatorias/programa-con-el-ministerio-de-ciencia-innovacion-y-universidades-master/2026/1967/), y para febrero de 2027 la del Programa con el CSIC (doctores). Cuando la página de cada convocatoria tenga fechas y bases, añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md (organismo Comisión Fulbright España, ámbito estado). No antes de enero de 2027.",
+  "fuente": "Comisión Fulbright España",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 119,
+  "estado": "pendiente",
+  "fecha": "2026-11-30",
+  "nota": "Añadida al plan de mejoras"
  }
 ]
