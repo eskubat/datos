@@ -117,6 +117,15 @@
   "caracteres": 6324
  },
  {
+  "id": "bdns-945434",
+  "h": "d19d7331868fdcbb",
+  "titulo": "DF, por el que se aprueban las bases reguladoras de ayudas al establecimiento de personas jóvenes agricultoras en explotaciones agrarias. Convocatoria",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-945434-13c1cc26.txt",
+  "caracteres": 180025
+ },
+ {
   "id": "ara-01362004",
   "h": "a2f6dd95e1dcce18",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -133,6 +142,24 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-filmdist-9cdefc48.txt",
   "caracteres": 75471
+ },
+ {
+  "id": "bdns-945555",
+  "h": "18a91f210a757e40",
+  "titulo": "Subvención para la realización de acciones educativas en los espacios verdes de los centros educativos. Curso escolar",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
+  "archivo": "cache/fuentes/bdns-945555-66199159.txt",
+  "caracteres": 92841
+ },
+ {
+  "id": "bdns-945552",
+  "h": "ebb6fe9ce3f2589d",
+  "titulo": "Subvención para la realización de acciones para la promoción de la movilidad activa y autónoma en los desplazamientos al colegio. Curso escolar",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
+  "archivo": "cache/fuentes/bdns-945552-0260b79d.txt",
+  "caracteres": 92931
  },
  {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
@@ -160,6 +187,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-cs-resist-ii-product-innovation-open-call-385d00a0.txt",
   "caracteres": 5578
+ },
+ {
+  "id": "bdns-945436",
+  "h": "b80fd1529a80f2d3",
+  "titulo": "DF, por el que se establecen las bases reguladoras de la concesión de subvenciones para sustituciones de personas en explotaciones",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-945436-602d537b.txt",
+  "caracteres": 164417
  },
  {
   "id": "bdns-942548",
@@ -342,15 +378,6 @@
   "caracteres": 7281
  },
  {
-  "id": "prest-euskadi-gazteaval",
-  "h": "969a269889630737",
-  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
-  "caracteres": 93549
- },
- {
   "id": "prest-euskadi-ortoprotesica",
   "h": "83f7018890065cba",
   "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
@@ -358,6 +385,15 @@
   "organismoFuente": "Gobierno Vasco",
   "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
   "caracteres": 300000
+ },
+ {
+  "id": "prest-euskadi-gazteaval",
+  "h": "969a269889630737",
+  "titulo": "Gazteaval: aval para comprar la primera vivienda (menores de 40 años)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-gazteaval-96e0079c.txt",
+  "caracteres": 93549
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -378,15 +414,6 @@
   "caracteres": 13474
  },
  {
-  "id": "prest-gipuzkoa-mugi-colectivos",
-  "h": "e2ef5adc1125d622",
-  "titulo": "Tarjeta Mugi de colectivo",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
-  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
-  "caracteres": 21763
- },
- {
   "id": "prest-ue-erasmus-jovenes-emprendedores",
   "h": "984a2ead4f3e5e35",
   "titulo": "Erasmus para Jóvenes Emprendedores: estancia de 1 a 6 meses con un empresario de otro país",
@@ -394,6 +421,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
   "caracteres": 101943
+ },
+ {
+  "id": "prest-gipuzkoa-mugi-colectivos",
+  "h": "e2ef5adc1125d622",
+  "titulo": "Tarjeta Mugi de colectivo",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
+  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
+  "caracteres": 21763
  },
  {
   "id": "prest-vitoria-bonificaciones-energia",
@@ -774,6 +810,15 @@
   "caracteres": 85628
  },
  {
+  "id": "bdns-945567",
+  "h": "657982dd948a3f89",
+  "titulo": "Contribución Voluntaria a cedeao",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-945567-2934e24c.txt",
+  "caracteres": 259292
+ },
+ {
   "id": "bdns-944754",
   "h": "52aee401fb10e91a",
   "titulo": "Proyectos fomento cultura: rompepuertas",
@@ -1008,6 +1053,15 @@
   "caracteres": 58104
  },
  {
+  "id": "bdns-921434",
+  "h": "91cd8ff47b334320",
+  "titulo": "Xxvii premios jorge juan de matemáticas de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-921434-2d521030.txt",
+  "caracteres": 31008
+ },
+ {
   "id": "bdns-928057",
   "h": "95c5766ac304dc01",
   "titulo": "Xviii concurso de microrrelatos matemáticos de la universidad de alicante",
@@ -1053,6 +1107,15 @@
   "caracteres": 275583
  },
  {
+  "id": "bdns-945164",
+  "h": "ba10e10aef962819",
+  "titulo": "Ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de la cinematografía y de las artes audiovisuales",
+  "archivo": "cache/fuentes/bdns-945164-2c8d6e74.txt",
+  "caracteres": 189682
+ },
+ {
   "id": "bdns-945133",
   "h": "dd47fd061eea2504",
   "titulo": "Concurso del cartel anunciador de las Fiestas Mayores",
@@ -1078,6 +1141,15 @@
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-941642-0298a7b8.txt",
   "caracteres": 40139
+ },
+ {
+  "id": "bdns-945461",
+  "h": "d6cde8fcb218c2bb",
+  "titulo": "Concurso de audiovisuales y derechos humanos de la plataforma interactua- universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-945461-e3312caa.txt",
+  "caracteres": 34654
  },
  {
   "id": "bdns-945346",
@@ -1206,6 +1278,15 @@
   "caracteres": 55043
  },
  {
+  "id": "bdns-945592",
+  "h": "e2b1866591335dc3",
+  "titulo": "Academia de Derechos Humanos. 2ª fase",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-945592-2de19446.txt",
+  "caracteres": 116652
+ },
+ {
   "id": "bdns-923425",
   "h": "30ecedf208f34b56",
   "titulo": "Establecimiento del Centro Regional de Derecho Internacional Humanitario para las Américas",
@@ -1231,6 +1312,24 @@
   "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
   "archivo": "cache/fuentes/bdns-936788-898a32bb.txt",
   "caracteres": 66431
+ },
+ {
+  "id": "bdns-945476",
+  "h": "3facaadb94f5cea6",
+  "titulo": "Resolución de 27/11/ del Rectorado de la Universidad de Salamanca",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de salamanca",
+  "archivo": "cache/fuentes/bdns-945476-6465453d.txt",
+  "caracteres": 21295
+ },
+ {
+  "id": "bdns-945465",
+  "h": "790bb54c3b413261",
+  "titulo": "Subvenciones destinadas a entidades locales adscritas a los Planes de Emergencia Nuclear",
+  "organismoSugerido": "estado",
+  "organismoFuente": "D.g. de protección civil y emergencias",
+  "archivo": "cache/fuentes/bdns-945465-dc435264.txt",
+  "caracteres": 203515
  },
  {
   "id": "bdns-944950",
@@ -1548,15 +1647,6 @@
   "caracteres": 782
  },
  {
-  "id": "cdti-proyectos-id",
-  "h": "783cf89c930e0aef",
-  "titulo": "Proyectos de I+D del CDTI",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "CDTI",
-  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
-  "caracteres": 121048
- },
- {
   "id": "cdti-linea-directa-innovacion",
   "h": "b2f45e2b0aff4a97",
   "titulo": "Línea Directa de Innovación (LIC) del CDTI",
@@ -1564,6 +1654,15 @@
   "organismoFuente": "CDTI",
   "archivo": "cache/fuentes/cdti-linea-directa-innovacion-42059053.txt",
   "caracteres": 64458
+ },
+ {
+  "id": "cdti-proyectos-id",
+  "h": "783cf89c930e0aef",
+  "titulo": "Proyectos de I+D del CDTI",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "CDTI",
+  "archivo": "cache/fuentes/cdti-proyectos-id-1046a7fa.txt",
+  "caracteres": 121048
  },
  {
   "id": "cdti-infraestructuras-ensayo",

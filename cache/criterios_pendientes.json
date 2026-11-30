@@ -1,1 +1,226 @@
-[]
+[
+ {
+  "id": "bdns-918655",
+  "h": "8a0cf7add95de366",
+  "titulo": "Bonos de descuento para comprar en el comercio local",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-918655-c5a1a785.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890633",
+  "h": "56ad1fc7c2bb5003",
+  "titulo": "Subvenciones para poner en euskera rótulos, imagen corporativa y webs de comercios",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-890633-5ce754ff.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890111",
+  "h": "ac8c7f926724a627",
+  "titulo": "Ayudas para crear o traspasar un negocio y alquilar el local",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890111-55bde52b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945567",
+  "h": "bc987c3334594698",
+  "titulo": "Contribución Voluntaria a cedeao",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-945567-2934e24c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-921434",
+  "h": "7d033a2712783ff1",
+  "titulo": "Xxvii premios jorge juan de matemáticas de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-921434-2d521030.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945164",
+  "h": "e13ca4c7941863cf",
+  "titulo": "Ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-945164-2c8d6e74.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945434",
+  "h": "6bd2f050709fc7d6",
+  "titulo": "DF, por el que se aprueban las bases reguladoras de ayudas al establecimiento de personas jóvenes agricultoras en explotaciones agrarias. Convocatoria",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "social",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-945434-13c1cc26.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945461",
+  "h": "f16bb820b77ca45f",
+  "titulo": "Concurso de audiovisuales y derechos humanos de la plataforma interactua- universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-945461-e3312caa.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945555",
+  "h": "f8ff8f891c954eb0",
+  "titulo": "Subvención para la realización de acciones educativas en los espacios verdes de los centros educativos. Curso escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945555-66199159.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945552",
+  "h": "07b692b937e06703",
+  "titulo": "Subvención para la realización de acciones para la promoción de la movilidad activa y autónoma en los desplazamientos al colegio. Curso escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945552-0260b79d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945436",
+  "h": "e5ec1473f69c634d",
+  "titulo": "DF, por el que se establecen las bases reguladoras de la concesión de subvenciones para sustituciones de personas en explotaciones",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-945436-602d537b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945592",
+  "h": "f151a8078eeb669a",
+  "titulo": "Academia de Derechos Humanos. 2ª fase",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-945592-2de19446.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945476",
+  "h": "8047091e045a51cb",
+  "titulo": "Resolución de 27/11/ del Rectorado de la Universidad de Salamanca",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "digitalizacion",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945476-6465453d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-945465",
+  "h": "340679a84cec3515",
+  "titulo": "Subvenciones destinadas a entidades locales adscritas a los Planes de Emergencia Nuclear",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-945465-dc435264.txt",
+  "revisar": false
+ }
+]
