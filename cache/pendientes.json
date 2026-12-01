@@ -1278,33 +1278,6 @@
   "caracteres": 36898
  },
  {
-  "id": "bdns-881660",
-  "h": "8e1cce914930221c",
-  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
-  "archivo": "cache/fuentes/bdns-881660-34539933.txt",
-  "caracteres": 299999
- },
- {
-  "id": "bdns-881649",
-  "h": "d52a3e3663082526",
-  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
-  "archivo": "cache/fuentes/bdns-881649-8f38e8ed.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-881647",
-  "h": "3e8ec49d164fa31b",
-  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
-  "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
-  "caracteres": 300000
- },
- {
   "id": "bdns-918921",
   "h": "3d4d1daa975fb018",
   "titulo": "Convocatoria de expresiones de interés correspondiente al de ayudas para las Infraestructuras Científicas y Técnicas Singulares en el marco",
@@ -1420,5 +1393,32 @@
   "organismoFuente": "Ayuntamiento de picassent",
   "archivo": "cache/fuentes/bdns-882579-809daf2a.txt",
   "caracteres": 726
+ },
+ {
+  "id": "bdns-881660",
+  "h": "8e1cce914930221c",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-881660-34539933.txt",
+  "caracteres": 299999
+ },
+ {
+  "id": "bdns-881649",
+  "h": "d52a3e3663082526",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-881649-8f38e8ed.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-881647",
+  "h": "3e8ec49d164fa31b",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
+  "caracteres": 300000
  }
 ]

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-12-01T07:03:54.703Z",
-  "total": 627,
+  "generado": "2026-12-01T07:15:46.712Z",
+  "total": 626,
   "porAmbito": {
     "municipio": 231,
     "estado": 193,
     "ue": 35,
-    "territorio": 90,
+    "territorio": 89,
     "euskadi": 78
   },
   "porEstado": {
-    "abierta": 521,
+    "abierta": 520,
     "proxima": 56,
     "sinfecha": 50
   },
@@ -33,7 +33,7 @@
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 26,
-      "segundos": 23,
+      "segundos": 19,
       "erroresFicha": 0,
       "leidos": 26,
       "nuevas": 7,
@@ -49,7 +49,7 @@
       "segundos": 19,
       "erroresFicha": 0,
       "leidos": 145,
-      "nuevas": 47,
+      "nuevas": 46,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 17,
@@ -59,14 +59,14 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1471,
-      "segundos": 186,
+      "segundos": 195,
       "erroresFicha": 0,
       "leidos": 1471,
       "nuevas": 391,
       "duplicadas": 6,
       "unidas": 6,
-      "descargas": 1511,
-      "bytes": 16677379
+      "descargas": 1398,
+      "bytes": 15832546
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
@@ -79,26 +79,26 @@
       "duplicadas": 108,
       "unidas": 105,
       "descargas": 7,
-      "bytes": 435945
+      "bytes": 667265
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 23,
+      "segundos": 19,
       "erroresFicha": 0,
       "leidos": 33,
       "nuevas": 27,
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 34,
-      "bytes": 7919761
+      "bytes": 7931300
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 0,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -118,13 +118,13 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197871
+      "bytes": 197863
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 5,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -150,7 +150,7 @@
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -183,7 +183,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 4,
-      "bytes": 664032
+      "bytes": 664031
     },
     "aecc": {
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
@@ -202,18 +202,18 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 29,
-      "segundos": 21,
+      "segundos": 20,
       "erroresFicha": 0,
       "leidos": 32,
       "nuevas": 29,
       "duplicadas": 3,
       "unidas": 0,
       "descargas": 16,
-      "bytes": 21679674
+      "bytes": 21332914
     }
   },
   "enlaces": {
-    "comprobados": 1194,
+    "comprobados": 1193,
     "rotos": 4,
     "sustituidos": 2,
     "quitados": 2
