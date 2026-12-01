@@ -1805,9 +1805,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 20,
-  "estado": "pendiente",
-  "fecha": "2026-11-29",
-  "nota": "Añadida al plan de mejoras"
+  "estado": "hecha",
+  "fecha": "2026-12-01",
+  "nota": "La sesión no llega a fundacionsgae.org (ni por la red ni con WebFetch), así que no se pudo ver la petición que hace la página. recolector/sgae.js ahora descubre todas las convocatorias sin JavaScript: lee el mapa del sitio de WordPress (sitemap_index.xml, wp-sitemap.xml o sitemap.xml) y, si no hay, la API REST (/wp-json/wp/v2/types y el listado de actividades), con 2-4 peticiones y hasta 20 convocatorias más (sin las de años anteriores); además, cache/sgae.json tiene «incluir» para que «Incentivos a la Creación Musical: estrenos de obras» no lo quite «estreno». La primera prueba real será el recolector de las 05:41: se esperan las convocatorias de la Fundación SGAE con plazo abierto (hoy 0)."
  },
  {
   "id": "fuente-fundacion-sepi",

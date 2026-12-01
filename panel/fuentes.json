@@ -304,8 +304,8 @@
   {
    "clave": "sgae",
    "que": "Ayudas, incentivos y premios de la Fundación SGAE para autores (viajes de promoción internacional, publicación de discos y libros, traducción teatral, creación musical, premios de teatro y guion…). Abiertas a toda España; en la mayoría hay que ser socio de la SGAE. Fundación privada: sus convocatorias se marcan como privadas.",
-   "como": "Lista de páginas en cache/sgae.json más las convocatorias que enlaza la sección «actividad» de fundacionsgae.org (máx. 15); el recolector lee cada una y publica solo las que tienen el plazo de solicitud abierto.",
-   "pendiente": "Primera prueba real en el recolector de las 05:41 (la sesión no llegó a fundacionsgae.org). Revisar en su salida qué páginas descubre el catálogo y si reconoce los plazos.",
+   "como": "Lista de páginas en cache/sgae.json, las convocatorias que enlaza la sección «actividad» de fundacionsgae.org (máx. 15) y las del mapa del sitio o la API REST de WordPress (máx. 20, porque el listado se carga por JavaScript); el recolector lee cada una y publica solo las que tienen el plazo de solicitud abierto.",
+   "pendiente": "Revisar en la salida del recolector de las 05:41 del 02/12/2026 qué convocatorias descubre el mapa del sitio o la API REST (lectura nueva de la tarea sgae-listado-js) y si reconoce los plazos.",
    "quien": "Claude (código)",
    "grupo": "Fundaciones y obras sociales",
    "filas": [
