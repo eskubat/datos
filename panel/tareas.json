@@ -2575,5 +2575,35 @@
   "estado": "pendiente",
   "fecha": "2026-12-01",
   "nota": "Añadida al cerrar municipios-grandes-sin-ayudas. No hacer antes de abril de 2027."
+ },
+ {
+  "id": "fuente-fundacion-cris",
+  "titulo": "Fuente nueva: Fundación CRIS contra el cáncer",
+  "detalle": "Programas anuales de investigación en cáncer abiertos a investigadores de centros de toda España (también Biocruces, Biogipuzkoa, CIC, UPV/EHU…): en 2026, CRIS Excellence Programme, Emerging Leader Programme, Translational Physician Programme y Out-Back Fellowship (unas 4-5 convocatorias al año). Bases oficiales en PDF en criscancer.org (p. ej. https://criscancer.org/programas/2026/Excelencia/Bases%20de%20la%20convocatoria/T%26C%20CRIS%20Excellence%20Programme%202026%20.pdf y https://criscancer.org/programas/2026/Lider%20Emergente/Bases%20de%20la%20Convocatoria/T%26C%20CRIS%20Emerging%20Leader%20Programme%202026%20.pdf); no he podido leer las páginas (solo búsqueda), así que no sé las fechas de 2027. Sin datos abiertos: solo PDF en criscancer.org/programas/<año>/. Encontrada por búsqueda web (Explorador, 01/12/2026). Vigilar desde enero-febrero de 2027 y publicar en cache/ayudas_extra.json las de 2027 con plazo abierto, igual que la AECC.",
+  "fuente": "Fundación CRIS contra el cáncer",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 104,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-rafael-del-pino",
+  "titulo": "Fuente nueva: Fundación Rafael del Pino (Becas de Excelencia)",
+  "detalle": "Becas de Excelencia Rafael del Pino para titulados españoles que cursen máster o doctorado en universidades de prestigio (hasta unos 50.000 €; abiertas a toda España). Según su página oficial (https://frdelpino.es/en_gb/scholarship/convocatoria-becas-de-excelencia-rafael-del-pino/, vista por el Explorador el 29/11/2026) la próxima convocatoria abre el 11/01/2027. El extracto sale en el BOCM (Comunidad de Madrid), no en el BOE, así que el lector de fundaciones del BOE no la recoge. Una convocatoria al año; sin datos abiertos. Encontrada al revisar becas para estudiar fuera (tarea explorar-estudiar-cooperar-fuera) y confirmada por búsqueda el 01/12/2026. Desde el 11/01/2027, comprobar las bases y añadirla a cache/ayudas_extra.json.",
+  "fuente": "Fundación Rafael del Pino",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 105,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-antonio-gala",
+  "titulo": "Fuente nueva: Fundación Antonio Gala (ayudas a la creación para jóvenes)",
+  "detalle": "Convocatoria internacional anual de ayudas a la creación para jóvenes creadores (18-25 años, literatura, artes plásticas, música…), con residencia en Córdoba durante el curso; abierta a cualquier país, también desde Euskadi. La de 2026/2027 (XXV) se publicó en enero de 2026 (bases oficiales: https://www.fundacionantoniogala.org/wp-content/uploads/2026/01/Bases-convocat-26-27-logos_pd.pdf); la de 2027/2028 saldrá previsiblemente en enero-febrero de 2027. No he podido leer las bases (solo búsqueda): confirmar plazo y requisitos. Una convocatoria al año, solo PDF en fundacionantoniogala.org. Encontrada por búsqueda web (Explorador, 01/12/2026). Añadirla a cache/ayudas_extra.json cuando abra.",
+  "fuente": "Fundación Antonio Gala",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 106,
+  "estado": "pendiente"
  }
 ]

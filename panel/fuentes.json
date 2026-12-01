@@ -701,6 +701,27 @@
    "hacer": "Desde febrero de 2027, añadir la 16.ª convocatoria a cache/ayudas_extra.json si se puede pedir desde Euskadi.",
    "quien": "Claude",
    "tarea": "repsol-fondo-emprendedores-2027-vigilar"
+  },
+  {
+   "nombre": "Fundación CRIS contra el cáncer: programas de investigación",
+   "por": "4-5 programas anuales (Excellence, Emerging Leader, Translational Physician, Out-Back) abiertos a investigadores de toda España; las de 2026 ya cerraron.",
+   "hacer": "Vigilar desde enero-febrero de 2027 y publicar en cache/ayudas_extra.json las que abran.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-cris"
+  },
+  {
+   "nombre": "Fundación Rafael del Pino: Becas de Excelencia",
+   "por": "Becas anuales de posgrado en el extranjero para titulados de toda España; la convocatoria 2027 abre el 11/01/2027 y su extracto sale en el BOCM, no en el BOE.",
+   "hacer": "Desde el 11/01/2027, añadirla a cache/ayudas_extra.json.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-rafael-del-pino"
+  },
+  {
+   "nombre": "Fundación Antonio Gala: ayudas a la creación para jóvenes",
+   "por": "Convocatoria internacional anual de residencias de creación para jóvenes de 18 a 25 años; la 2027/2028 saldrá hacia enero-febrero de 2027.",
+   "hacer": "Añadirla a cache/ayudas_extra.json cuando abra, tras comprobar las bases.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-antonio-gala"
   }
  ]
 }
