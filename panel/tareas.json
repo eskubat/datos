@@ -1408,10 +1408,10 @@
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
   "prioridad": 11,
-  "estado": "pendiente",
+  "estado": "en_curso",
   "seccion": "fuentes",
   "fecha": "2026-12-01",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): www.donostia.eus responde 200 y es legible, pero las direcciones antiguas de subvenciones redirigen a la portada; la portada solo enlaza «ayudas para aprender euskera». Falta encontrar la página del catálogo de subvenciones (por ejemplo, con otro sondeo de la sede o del buscador) y escribir el lector a partir de lo que devuelva Actions."
+  "nota": "Sondeos desde GitHub Actions del 1/12 (como EskubatBot): Tramites.nsf ya no sirve listados; el portal nuevo (Liferay) se lee en HTML. https://www.donostia.eus/sitemap.xml (citado en robots.txt) lista /es/catalogo-tramites (unos 270 trámites en tarjetas dtik-search-card, paginados con ?delta=60&start=N, cada uno en /es/tramites/<slug>) y las convocatorias anuales por área en /es/servicios/subvenciones/convocatoria-2026/<area> (acción social, cooperación, derechos humanos, diversidad cultural, Donostia Kultura, euskera, igualdad, juventud, participación, salud y medio ambiente), que dan el plazo como texto «Plazo de presentación de la solicitud: dd/mm/aaaa - dd/mm/aaaa»; las de 2026 ya están cerradas (euskera: 06/03-07/04/2026). Siguiente paso: sondear una ficha /es/tramites/<slug> de ayuda para ver si marca plazo abierto y escribir recolector/donostia.js (catálogo filtrado por ayudas con plazo abierto + páginas convocatoria-<año> del sitemap); hoy entran 9 de Donostia por la BDNS."
  },
  {
   "id": "capitales-bilbao",
