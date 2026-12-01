@@ -167,17 +167,6 @@
   "caracteresRevision": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-2",
-  "h": "2bb80164abe11ee5",
-  "titulo": "TV and online content Documentary projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteres": 6324,
-  "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteresRevision": 6324
- },
- {
   "id": "ue-crea-media-2027-tvonline-1",
   "h": "e61d14a439aa9363",
   "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
@@ -187,6 +176,17 @@
   "caracteres": 78117,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "caracteresRevision": 78117
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-2",
+  "h": "2bb80164abe11ee5",
+  "titulo": "TV and online content Documentary projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteres": 6324,
+  "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteresRevision": 6324
  },
  {
   "id": "ara-01362004",
@@ -266,54 +266,6 @@
   "caracteres": 44036,
   "archivoRevision": "cache/fuentes/bdns-944630-83c48dd7.txt",
   "caracteresRevision": 44036
- },
- {
-  "id": "eus-servicios-0048214",
-  "h": "b19b121eac25a98f",
-  "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Gipuzkoa",
-  "archivo": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteres": 171814,
-  "archivoRevision": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteresRevision": 171814
- },
- {
-  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "h": "83ef69465ae6b52e",
-  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es",
-  "h": "57f69799f1256ec7",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es-5f731486.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es-5f731486.txt",
-  "caracteresRevision": 138041,
-  "docsCambiados": 8,
-  "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es",
-  "h": "13d343fcb1118961",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
-  "caracteresRevision": 138041,
-  "docsCambiados": 6,
-  "docsSinCambios": 0
  },
  {
   "id": "eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza",
