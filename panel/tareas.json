@@ -2266,9 +2266,9 @@
  },
  {
   "quien": "Claude",
-  "estado": "pendiente",
-  "fecha": "2026-11-30",
-  "nota": "",
+  "estado": "hecha",
+  "fecha": "2026-12-01",
+  "nota": "En normalizaOrganismo (recolector/index.js) los convocantes de fuera de Euskadi que llegan en minúsculas de la BDNS salen ahora con mayúscula en cada palabra salvo partículas (de, del, la, i, d', l'…), siglas entre paréntesis en mayúsculas y el artículo final delante del topónimo («Ayuntamiento de El Viso del Alcor», «Ayuntamiento de L'Olleria», «Ayuntamiento de O Carballiño»); los nombres que ya traen mayúsculas no se tocan. El convocante tampoco se repite en organismoCompleto cuando es la misma entidad abreviada o con errata («Diputación prov. de …», Vandellòs). Afecta a las ~32 ayudas de fuera de Euskadi, no añade ayudas; se verá en el recolector de las 05:41.",
   "id": "organismo-fuera-euskadi-mayusculas",
   "titulo": "Convocantes de fuera de Euskadi: escribir bien su nombre (mayúsculas y artículo)",
   "detalle": "Las ayudas con organismo «fuera-euskadi» muestran el nombre tal cual viene de la BDNS, en minúsculas y con el artículo al final: «Ayuntamiento de calahorra», «Ayuntamiento de viso del alcor, el», «Ayuntamiento de olleria, l'», «Universitat de valència (estudi general)», «Diputación prov. de alicante - Diputación provincial de alacant/alicante». En normalizaOrganismo (recolector/index.js) poner en mayúscula la inicial de cada palabra del topónimo (salvo de, del, la, el, i, d'…), pasar el artículo final delante («Ayuntamiento de El Viso del Alcor», «Ayuntamiento de L'Olleria») y no repetir el convocante en organismoCompleto cuando es la misma entidad abreviada («Diputación prov. de …»).",

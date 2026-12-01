@@ -662,6 +662,51 @@ async function main() {
     const req = (a.requisitos || []).filter((l) => !ENLACE_TXT.test(l) && !/^¿[^?]*\?$/.test(l.trim()));
     a.requisitos = [...req, ...destino.requisitos.filter((l) => !req.includes(l))];
   };
+  // Convocantes de fuera de Euskadi (BDNS): llegan en minúsculas y con el artículo al final («Ayuntamiento de viso del
+  // alcor, el»). Mayúscula inicial en cada palabra salvo partículas (de, del, la, i, d'…), artículo delante del topónimo
+  // («Ayuntamiento de El Viso del Alcor», «Ayuntamiento de L'Olleria») y siglas entre paréntesis en mayúsculas. Solo se
+  // toca un nombre que no trae mayúsculas propias (después de la primera letra).
+  const PARTICULAS = new Set(['de', 'del', 'la', 'las', 'los', 'el', 'y', 'e', 'i', 'en', 'para', 'a', 'al', 'o', 'u', 'por', 'con', 'sin', 'sobre', 'da', 'do', 'das', 'dos', 'des', 'les', 'et']);
+  const mayIni = (w) => w.charAt(0).toUpperCase() + w.slice(1);
+  const capPalabra = (w, primera) => {
+    const m = /^([(¿"«]*)(.*?)([)"»,.;:]*)$/.exec(w);
+    let [, pre, cuerpo, post] = m;
+    if (!cuerpo) return w;
+    if (pre.includes('(') && post.includes(')') && /^\p{L}{2,5}$/u.test(cuerpo)) return pre + cuerpo.toUpperCase() + post;
+    if (!PARTICULAS.has(cuerpo) && /^(?:i{1,3}|iv|v|vi{0,3}|ix|x{1,3})$/.test(cuerpo)) return pre + cuerpo.toUpperCase() + post;
+    const partes = cuerpo.split(/([-/])/).map((t, i) => {
+      if (t === '-' || t === '/') return t;
+      const ap = /^([dli])['’](.+)$/.exec(t);
+      if (ap) return (primera && i === 0 ? ap[1].toUpperCase() : ap[1]) + "'" + mayIni(ap[2]);
+      if (!(primera && i === 0) && PARTICULAS.has(t)) return t;
+      return mayIni(t);
+    });
+    return pre + partes.join('') + post;
+  };
+  const capFrase = (t) => t.split(/\s+/).filter(Boolean).map((w, i) => capPalabra(w, i === 0)).join(' ');
+  const nombreConvocante = (s) => {
+    s = String(s || '').trim();
+    if (!s || /\p{Lu}/u.test(s.slice(1))) return s;
+    s = s.toLowerCase();
+    let art = '';
+    const ma = /^(.*\S),\s*(el|la|los|las|l['’]|lo|o|a|os|as|es|sa|ses|els)\s*$/.exec(s);
+    if (ma) { s = ma[1]; art = ma[2].replace('’', "'"); }
+    let out = capFrase(s);
+    if (art) {
+      const A = mayIni(art);
+      const sep = /'$/.test(A) ? '' : ' ';
+      const md = /^(.*?\sde\s)(.+)$/i.exec(out);
+      out = md ? md[1] + A + sep + mayIni(md[2]) : A + sep + mayIni(out);
+    }
+    return out;
+  };
+  // El convocante es la misma entidad que el organismo (abreviada o con una errata): no se repite en organismoCompleto
+  const mismaEntidad = (conv, nom) => {
+    const sa = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    const n = sa(nom);
+    const toks = sa(conv).split(/[^a-z0-9ñç]+/).filter((t) => t.length >= 4);
+    return toks.length > 0 && toks.filter((t) => n.includes(t)).length / toks.length >= 0.8;
+  };
   const normalizaOrganismo = (a) => {
     const fuente = organismoCorto(String(a.organismo || '').trim());
     // Administración del Estado: «Gobierno de España - Ministerio de …» (el ministerio sale del nivel 2 de la BDNS)
@@ -676,8 +721,9 @@ async function main() {
       return;
     }
     if (a.ambito && a.ambito.nivel === 'estado' && a.ambito.convocante) {
-      const nom = fuente || a.ambito.convocante;
-      const completo = a.ambito.convocante && norm(a.ambito.convocante) !== norm(nom) && !norm(nom).includes(norm(a.ambito.convocante)) ? `${a.ambito.convocante} - ${nom}` : nom;
+      const nom = nombreConvocante(fuente || a.ambito.convocante);
+      const conv = nombreConvocante(a.ambito.convocante);
+      const completo = conv && norm(conv) !== norm(nom) && !norm(nom).includes(norm(conv)) && !mismaEntidad(conv, nom) ? `${conv} - ${nom}` : nom;
       Object.assign(a, { organismoFuente: fuente, organismoId: 'fuera-euskadi', organismo: nom, organismoCompleto: completo, organismoEu: nom, organismoCompletoEu: completo });
       delete a.revisarOrganismo; delete a.organismoDetalle; delete a.ministerio; delete a.privada;
       return;
