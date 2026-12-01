@@ -1,24 +1,25 @@
 #!/bin/bash
-# Sondeo: números 046 y 047 de 2026 del BOTHA, cuyo sumario da HTTP 404 (tarea botha-sumarios-046-047-motivo)
-sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1
+# Sondeo: portada nueva del BOB (tarea bob-portada-rota): ¿dónde está ahora el enlace al último sumario?
 BOT='Mozilla/5.0 (compatible; EskubatBot/0.1; +https://github.com/eskubat/datos)'
-B=https://www.araba.eus/botha/Boletines/2026
-for N in 046 047; do
-  for F in 2026_${N}_S_C.pdf 2026_${N}_s_c.pdf 2026_${N}_S_E.pdf 2026_${N}_S.pdf 2026_${N}.pdf; do
-    curl -sS -o /dev/null --max-time 20 -A "$BOT" -w "$N $F code=%{http_code} size=%{size_download}\n" "$B/$N/$F"
+echo "== portada https://www.bizkaia.eus/es/bob"
+curl -sS -L --max-time 30 -A "$BOT" -o /tmp/p.html -w "code=%{http_code} size=%{size_download} final=%{url_effective}\n" https://www.bizkaia.eus/es/bob
+grep -o -i '[^"'"'"' ]*\(bao_bob\|sumario\|BOB-20\|\.pdf\)[^"'"'"' <]*' /tmp/p.html | sort -u | head -60
+echo "== enlaces de la portada"
+grep -o 'href="[^"]*"' /tmp/p.html | sort -u | grep -i 'bob\|bolet\|sumar\|aldizkari' | head -60
+echo "== fragmento con 2026"
+grep -o -i '.\{0,200\}BOB.\{0,200\}' /tmp/p.html | head -20
+echo "== sumarios 220-235 (meses 11 y 12, http y https)"
+for N in $(seq 220 235); do
+  for MM in 11 12; do
+    for P in http https; do
+      U="$P://www.bizkaia.eus/lehendakaritza/Bao_bob/Sumario/2026/$MM/BOB-2026a${N}s.pdf"
+      C=$(curl -sS -L -o /tmp/s.pdf --max-time 20 -A "$BOT" -w '%{http_code} %{size_download} %{url_effective}' "$U")
+      echo "$N $MM $P $C $(head -c 5 /tmp/s.pdf | tr -dc 'A-Za-z%-')"
+    done
   done
 done
-echo "== portada"
-curl -sS --max-time 30 -A "$BOT" https://www.araba.eus/botha/inicio/SGBO5001.aspx | grep -o 'href="[^"]*"' | grep -i 'bolet\|sumar\|aspx' | sort -u | head -40
-echo "== anuncios 01077-01157 en 046/047"
-for R in $(seq 1077 1157); do
-  R5=$(printf '%05d' $R)
-  for N in 046 047; do
-    C=$(curl -sS -o /tmp/a.pdf --max-time 20 -A "$BOT" -w '%{http_code}' "$B/$N/2026_${N}_${R5}_C.pdf")
-    if [ "$C" = "200" ] && [ "$(head -c 4 /tmp/a.pdf)" = "%PDF" ]; then
-      echo "## $N $R5: $(pdftotext -l 1 /tmp/a.pdf - 2>/dev/null | tr '\n' ' ' | tr -s ' ' | cut -c1-500)"
-      break
-    fi
-  done
-  sleep 0.3
+echo "== otras portadas"
+for U in https://www.bizkaia.eus/eu/bao https://www.bizkaia.eus/es/web/bob https://www.bizkaia.eus/es/boletin-oficial-de-bizkaia https://www.bizkaia.eus/lehendakaritza/Bao_bob/ https://www.bizkaia.eus/es/bob/ultimo; do
+  curl -sS -L --max-time 30 -A "$BOT" -o /tmp/o.html -w "$U code=%{http_code} size=%{size_download} final=%{url_effective}\n" "$U"
+  grep -o -i '[^"'"'"' ]*\(bao_bob\|Sumario\|BOB-2026\)[^"'"'"' <]*' /tmp/o.html | sort -u | head -10
 done
