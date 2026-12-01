@@ -14,11 +14,13 @@ sondea() {
   echo "-- fechas en el texto:"
   sed 's/<[^>]*>/ /g' /tmp/p.html | tr -s ' \t\n' ' ' | grep -o -i '.\{0,80\}\(plazo\|epea\|hasta el\|deadline\|[0-9]\{1,2\}/[0-9]\{1,2\}/202[67]\)[^.]\{0,80\}' | head -6
 }
-sondea capitales-donostia "https://www.donostia.eus/info/udalinfo/Tramites.nsf/vTramites?OpenView&Count=200"
-sondea capitales-donostia "https://www.donostia.eus/info/udalinfo/Tramites.nsf/vTramites?ReadViewEntries&Count=200"
-sondea capitales-donostia "https://www.donostia.eus/info/udalinfo/Tramites.nsf/vTramites/A43A39D383760902C1258BFC002CE123?OpenDocument"
-sondea capitales-donostia "https://www.donostia.eus/info/udalinfo/tramites.nsf/vTramites/A43A39D383760902C1258BFC002CE123"
-sondea capitales-donostia "https://www.donostia.eus/ataria/es/web/udala/tramiteak"
-sondea capitales-donostia "https://www.donostia.eus/ataria/es/tramites"
-sondea capitales-donostia "https://www.donostia.eus/ataria/es/search?q=subvenciones"
-sondea capitales-donostia "https://www.donostia.eus/info/udalinfo/Tramites.nsf/vwTramitesSubvenciones?OpenView"
+for U in https://www.donostia.eus/robots.txt https://www.donostia.eus/sitemap.xml "https://www.donostia.eus/sitemap.xml?p_l_id=&layoutUuid=&groupId=32289&privateLayout=false"; do
+  echo "=== [capitales-donostia] $U"
+  curl -sS -L --max-time 30 -A "$BOT" "$U" | head -c 4000; echo
+  curl -sS -L --max-time 30 -A "$BOT" "$U" | grep -o '<loc>[^<]*' | cut -c6- | grep -i "$KW\|tramit\|izapide" | head -60
+done
+sondea capitales-donostia https://www.donostia.eus/es/tramites
+sondea capitales-donostia https://www.donostia.eus/es/ayuntamiento/tramites
+sondea capitales-donostia https://www.donostia.eus/es/subvenciones
+sondea capitales-donostia https://www.donostia.eus/es/ayudas-y-subvenciones
+sondea capitales-donostia "https://www.donostia.eus/es/search?q=subvenciones"
