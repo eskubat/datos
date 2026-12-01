@@ -202,6 +202,24 @@
    ]
   },
   {
+   "clave": "donostia",
+   "que": "Ayudas, subvenciones y becas del Ayuntamiento de Donostia / San Sebastián en plazo, del catálogo de trámites y de las convocatorias anuales por área, que no lleguen ya por la BDNS o el BOG.",
+   "como": "Catálogo de trámites de donostia.eus (HTML, hasta 6 páginas de 60): se queda con los trámites de ayudas (slug ayuda-, subvencion-, beca-…, sin subsanación ni justificación) y lee su ficha («Cuándo solicitar» y estado m-ok). Además, las páginas convocatoria-<año>/<área> que lista el sitemap, con su «Plazo de presentación de la solicitud».",
+   "pendiente": "Primera prueba real en el recolector de las 05:41 (la red de la tarea no llega a donostia.eus). Los trámites «durante todo el año» no se publican; quedan en el registro.",
+   "quien": "Claude (código)",
+   "grupo": "Ayuntamientos de las capitales",
+   "filas": [
+    {
+     "nombre": "donostia.eus · catálogo de trámites",
+     "fuente": []
+    },
+    {
+     "nombre": "donostia.eus · convocatorias anuales de subvenciones (sitemap)",
+     "fuente": []
+    }
+   ]
+  },
+  {
    "clave": "europa",
    "que": "Convocatorias europeas abiertas y próximas.",
    "como": "Búsqueda pública (API SEDIA). El recolector publica solo las que puede pedir directamente una persona, una pyme, una asociación o un ayuntamiento vasco sin formar un consorcio: becas ERC y MSCA postdoctorales, premios, EIC Accelerator y las líneas de MEDIA para una sola productora. El resto sirve para cotejar las noticias.",
@@ -349,9 +367,9 @@
    "tarea": "bizkaia-sede"
   },
   {
-   "nombre": "Webs de Bilbao y Donostia",
-   "por": "Las dos capitales tienen catálogos propios; ahora solo entran por la BDNS y los boletines (Vitoria-Gasteiz ya se lee de su sede electrónica).",
-   "hacer": "Leer el catálogo de trámites de Donostia (WebFetch ya llega) y ver si bilbao.eus deja leer el suyo.",
+   "nombre": "Web de Bilbao",
+   "por": "Bilbao tiene catálogo propio; ahora solo entra por la BDNS y los boletines (Vitoria-Gasteiz y Donostia ya se leen de sus webs).",
+   "hacer": "Ver si bilbao.eus deja leer su catálogo de trámites y añadir lector si compensa.",
    "quien": "Claude",
    "tarea": "capitales"
   },

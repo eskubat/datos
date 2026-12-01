@@ -146,6 +146,12 @@
       "descargas": 10,
       "bytes": 3153616
     },
+    "donostia": {
+      "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
+      "ok": true,
+      "registros": 0,
+      "nota": "Lector nuevo: la primera lectura real será la del recolector de las 05:41."
+    },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,

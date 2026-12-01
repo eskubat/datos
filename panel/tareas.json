@@ -1408,10 +1408,10 @@
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
   "prioridad": 11,
-  "estado": "en_curso",
+  "estado": "hecha",
   "seccion": "fuentes",
   "fecha": "2026-12-01",
-  "nota": "Sondeos desde GitHub Actions del 1/12 (como EskubatBot): Tramites.nsf ya no sirve listados; el portal nuevo (Liferay) se lee en HTML. https://www.donostia.eus/sitemap.xml (citado en robots.txt) lista /es/catalogo-tramites (unos 270 trámites en tarjetas dtik-search-card, paginados con ?delta=60&start=N, cada uno en /es/tramites/<slug>) y las convocatorias anuales por área en /es/servicios/subvenciones/convocatoria-2026/<area> (acción social, cooperación, derechos humanos, diversidad cultural, Donostia Kultura, euskera, igualdad, juventud, participación, salud y medio ambiente), que dan el plazo como texto «Plazo de presentación de la solicitud: dd/mm/aaaa - dd/mm/aaaa»; las de 2026 ya están cerradas (euskera: 06/03-07/04/2026). Siguiente paso: sondear una ficha /es/tramites/<slug> de ayuda para ver si marca plazo abierto y escribir recolector/donostia.js (catálogo filtrado por ayudas con plazo abierto + páginas convocatoria-<año> del sitemap); hoy entran 9 de Donostia por la BDNS. Tercer sondeo (run 46630002057): el catálogo con ?delta=60&start=N enlaza cada trámite como href=\"/es/tramites/<slug>\" (los de ayudas empiezan por ayuda-, ayudas-economicas-, subvencion-; descartar los que acaban en -subsanacion o -justificacion…), y cada ficha trae «Cuándo solicitar dd/mm/aaaa - dd/mm/aaaa» o «Durante todo el año» y un bloque dtik-service-status__status con clase m-ok («En plazo») o m-nok («Fuera de plazo»). Con eso ya se puede escribir el lector siguiendo recolector/vitoria.js (solo m-ok con fecha de cierre)."
+  "nota": "Nuevo lector recolector/donostia.js (registrado en index.js, estado.json y fuentes): lee el catálogo de trámites de donostia.eus (hasta 6 páginas de 60), se queda con los trámites de ayudas (sin subsanación ni justificación) y publica los que su ficha marca «En plazo» (m-ok) con fecha de cierre en «Cuándo solicitar»; además lee las convocatorias anuales por área del sitemap (convocatoria-<año>/<área>) con plazo abierto. Hoy entran 9 de Donostia por la BDNS y se descartan las que ya están (parecido ≥ 0,6); en diciembre se esperan pocas nuevas (0-3), porque las convocatorias por área de 2026 están cerradas y la mayoría de fichas son «durante todo el año». La red de la sesión no llega a donostia.eus: la primera prueba real será el recolector de las 05:41."
  },
  {
   "id": "capitales-bilbao",

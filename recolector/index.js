@@ -11,6 +11,7 @@ import * as cdti from './cdti.js';
 import * as ehu from './ehu.js';
 import * as mondragon from './mondragon.js';
 import * as vitoria from './vitoria.js';
+import * as donostia from './donostia.js';
 import * as boefundaciones from './boefundaciones.js';
 import * as sgae from './sgae.js';
 import * as mapfre from './mapfre.js';
@@ -40,6 +41,7 @@ const FUENTES = [
   { clave: 'ehu', nombre: 'UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)', mod: ehu },
   { clave: 'mondragon', nombre: 'Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)', mod: mondragon },
   { clave: 'vitoria', nombre: 'Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)', mod: vitoria },
+  { clave: 'donostia', nombre: 'Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)', mod: donostia },
   { clave: 'boefundaciones', nombre: 'Fundaciones privadas en el BOE (sección V, solo con plazo abierto)', mod: boefundaciones },
   { clave: 'sgae', nombre: 'Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)', mod: sgae },
   { clave: 'mapfre', nombre: 'Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)', mod: mapfre },
@@ -512,6 +514,10 @@ async function main() {
     const nuevasVg = (resultados.vitoria || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.6));
     ayudas.push(...nuevasVg);
     log(`Vitoria-Gasteiz (sede): ${nuevasVg.length} nuevas de ${(resultados.vitoria || []).length}`);
+    // Web de Donostia (tarea capitales-donostia): mismos criterios que Vitoria-Gasteiz, para no repetir lo que ya llega por la BDNS o el BOG
+    const nuevasDss = (resultados.donostia || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.6));
+    ayudas.push(...nuevasDss);
+    log(`Donostia (web): ${nuevasDss.length} nuevas de ${(resultados.donostia || []).length}`);
     // Fundaciones privadas en el BOE (tarea fuente-boe-fundaciones): mismos criterios, para no repetir una beca que ya llegue por la BDNS o por cache/ayudas_extra.json
     const nuevasBoeF = (resultados.boefundaciones || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => parecido(claves(p.titulo), x.k) >= 0.8));
     ayudas.push(...nuevasBoeF);
