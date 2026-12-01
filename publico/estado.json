@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-12-01T04:04:24.442Z",
-  "total": 578,
+  "generado": "2026-12-01T04:48:16.866Z",
+  "total": 581,
   "porAmbito": {
     "municipio": 231,
-    "estado": 143,
+    "estado": 154,
     "ue": 36,
-    "territorio": 90,
+    "territorio": 82,
     "euskadi": 78
   },
   "porEstado": {
-    "abierta": 471,
+    "abierta": 474,
     "proxima": 57,
     "sinfecha": 50
   },
@@ -20,14 +20,14 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 117,
-      "segundos": 31,
+      "segundos": 39,
       "erroresFicha": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
-      "registros": 26,
-      "segundos": 18,
+      "registros": 0,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "araba": {
@@ -40,29 +40,29 @@
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
-      "registros": 1390,
-      "segundos": 211,
+      "registros": 1415,
+      "segundos": 210,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 163,
-      "segundos": 5,
+      "segundos": 6,
       "erroresFicha": 0
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 34,
+      "segundos": 22,
       "erroresFicha": 0
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 9,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "ehu": {
@@ -83,14 +83,14 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 23,
+      "segundos": 24,
       "erroresFicha": 0
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 5,
+      "segundos": 6,
       "erroresFicha": 0
     },
     "sgae": {
@@ -104,14 +104,14 @@
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "aecc": {
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 15,
+      "segundos": 0,
       "erroresFicha": 0
     },
     "europa": {
@@ -122,9 +122,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 1083,
-    "rotos": 1,
-    "sustituidos": 0,
-    "quitados": 1
+    "comprobados": 1108,
+    "rotos": 5,
+    "sustituidos": 1,
+    "quitados": 5
   }
 }

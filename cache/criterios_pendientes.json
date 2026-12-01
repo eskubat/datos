@@ -1,5 +1,138 @@
 [
  {
+  "id": "bdns-901010",
+  "h": "1635e083fb3310c9",
+  "titulo": "Concreción de las bases por las que se rige la concesión de subvenciones del servicio discrecional de taxi destinado a personas residentes",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-901010-629df443.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-887173",
+  "h": "69dd6c24201811a0",
+  "titulo": "Subvención para sufragar el gasto de alquiler de escenarios para su uso en las fiestas patronales de las localidades de arratzua-ubarrundia",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda",
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-887173-49b4b119.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-907873",
+  "h": "18bf71a5735f3e38",
+  "titulo": "202603801150 Dir_22.2. c ayudas apoyo socioeducativo A niños",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-907873-bddf053b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-907710",
+  "h": "edc065cc4c287457",
+  "titulo": "Concesión Subvención a grupo de recreación deportiva picassent corre",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-907710-cf3504ba.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-907512",
+  "h": "edabe18843f8a739",
+  "titulo": "202603801014 Dir_22.2. c ayudas individualizadas de emergencia social, necesidades básicas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-907512-c335f46d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-907398",
+  "h": "8e9fe607085ebde9",
+  "titulo": "Expediente 2767780P: convocatoria actividades extraescolares - viaje FIN de etapa",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-907398-b5b999c5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-905895",
+  "h": "6a95aef6fabbbbf5",
+  "titulo": "Convocatorias de ayudas de apoyo social contingencias para el año 2.026",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-905895-cbb458dd.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-905893",
+  "h": "85fba5d55b99cf7e",
+  "titulo": "Convocatorias de ayudas económicas para garantizar a los/as ciudadanos/as de alcuéscar el derecho de acceso de suminsitro de mínimos vitales",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-905893-1d4050e8.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-903495",
+  "h": "a760e2f752b47cbd",
+  "titulo": "Certamen “IX Premio Jóvenes Creadores Aragoneses”",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-903495-85d18ec6.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-903193",
+  "h": "80e51f9b3fed54b9",
+  "titulo": "Expediente 2766979C: subvenció PER al foment I ÚS del valenciÀ en LES activitats de LES associacions culturals I festives de picassent",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-903193-bc0d631d.txt",
+  "revisar": false
+ },
+ {
   "id": "bdns-915497",
   "h": "4f37640d82fca026",
   "titulo": "202609001126 Dir_22.2. a_Subvención a la entidad fesormu",
@@ -249,8 +382,22 @@
   "revisar": false
  },
  {
+  "id": "bdns-887140",
+  "h": "7d60b9d3bd761310",
+  "titulo": "Subvenciones para contratación de vehículos con conductor/a, de servicio público o empresa privada",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-887140-9fe334f5.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-887130",
-  "h": "d90dfcc98862329c",
+  "h": "66036010fdeff054",
   "titulo": "Subvenciones para la contratación de vehículos con conductor, de servicio público o empresa privada",
   "para": [
    "particular"
@@ -260,6 +407,19 @@
   ],
   "archivo": "cache/fuentes/bdns-887130-8d9c14f4.txt",
   "revisar": true
+ },
+ {
+  "id": "bdns-907995",
+  "h": "c2662449b88d66c0",
+  "titulo": "Premio histórico-literario castillo de matrera",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-907995-5b0acde4.txt",
+  "revisar": false
  },
  {
   "id": "bdns-909881",
@@ -370,6 +530,21 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/bdns-912720-fb2acf77.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-903160",
+  "h": "4f1dcbc586523c27",
+  "titulo": "Expediente 2704047X: convocatoria subvención becas de libros e. I",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
   "revisar": false
  },
  {

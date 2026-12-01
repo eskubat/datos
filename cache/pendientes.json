@@ -64,12 +64,12 @@
  },
  {
   "id": "bdns-887173",
-  "h": "aca38c8a9f9aac56",
+  "h": "e7a68ef0da2db280",
   "titulo": "Subvención para sufragar el gasto de alquiler de escenarios para su uso en las fiestas patronales de las localidades de arratzua-ubarrundia",
   "organismoSugerido": "ayto-arrazua-ubarrundia",
   "organismoFuente": "Ayuntamiento de arratzua-ubarrundia",
   "archivo": "cache/fuentes/bdns-887173-49b4b119.txt",
-  "caracteres": 10950
+  "caracteres": 23225
  },
  {
   "id": "eus-ayuda-subvencion-2026-isv-promocion",
@@ -100,21 +100,21 @@
  },
  {
   "id": "bdns-887140",
-  "h": "9add1393e8ee38ae",
+  "h": "997384cb4fe263af",
   "titulo": "Subvenciones para contratación de vehículos con conductor/a, de servicio público o empresa privada",
   "organismoSugerido": "ayto-arrazua-ubarrundia",
   "organismoFuente": "Ayuntamiento de arratzua-ubarrundia",
   "archivo": "cache/fuentes/bdns-887140-9fe334f5.txt",
-  "caracteres": 14703
+  "caracteres": 30722
  },
  {
   "id": "bdns-887130",
-  "h": "c1e4d93cf6444272",
+  "h": "1e7691707e521a60",
   "titulo": "Subvenciones para la contratación de vehículos con conductor, de servicio público o empresa privada",
   "organismoSugerido": "ayto-arrazua-ubarrundia",
   "organismoFuente": "Ayuntamiento de arratzua-ubarrundia",
   "archivo": "cache/fuentes/bdns-887130-8d9c14f4.txt",
-  "caracteres": 11990
+  "caracteres": 27359
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -126,15 +126,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-2",
-  "h": "2bb80164abe11ee5",
-  "titulo": "TV and online content Documentary projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteres": 6324
- },
- {
   "id": "ue-crea-media-2027-tvonline-1",
   "h": "e61d14a439aa9363",
   "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
@@ -142,6 +133,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "caracteres": 78117
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-2",
+  "h": "2bb80164abe11ee5",
+  "titulo": "TV and online content Documentary projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteres": 6324
  },
  {
   "id": "ara-01362004",
@@ -351,15 +351,6 @@
   "caracteres": 29159
  },
  {
-  "id": "prest-ue-erasmus-jovenes-emprendedores",
-  "h": "984a2ead4f3e5e35",
-  "titulo": "Programa Erasmus para Jóvenes Emprendedores: estancias con empresarios de otro país",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
-  "caracteres": 101943
- },
- {
   "id": "prest-gipuzkoa-mugi-colectivos",
   "h": "fbdd51b31bc31be1",
   "titulo": "Tarjeta Mugi de colectivo",
@@ -367,6 +358,15 @@
   "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
   "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
   "caracteres": 23600
+ },
+ {
+  "id": "prest-ue-erasmus-jovenes-emprendedores",
+  "h": "984a2ead4f3e5e35",
+  "titulo": "Programa Erasmus para Jóvenes Emprendedores: estancias con empresarios de otro país",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
+  "caracteres": 101943
  },
  {
   "id": "prest-vitoria-bonificaciones-energia",
@@ -468,6 +468,15 @@
   "caracteres": 17225
  },
  {
+  "id": "bdns-901010",
+  "h": "63eb7b6e3d2a13a7",
+  "titulo": "Concreción de las bases por las que se rige la concesión de subvenciones del servicio discrecional de taxi destinado a personas residentes",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de san rafael del río",
+  "archivo": "cache/fuentes/bdns-901010-629df443.txt",
+  "caracteres": 14594
+ },
+ {
   "id": "bdns-918648",
   "h": "b51da62ff8d82e44",
   "titulo": "Convocatoria de ayudas para personal técnico y de gestión de I+D+i",
@@ -565,6 +574,87 @@
   "organismoFuente": "Universitat de valència (estudi general)",
   "archivo": "cache/fuentes/bdns-928329-7af18078.txt",
   "caracteres": 275348
+ },
+ {
+  "id": "bdns-907873",
+  "h": "6f2daedb5dd5f26b",
+  "titulo": "202603801150 Dir_22.2. c ayudas apoyo socioeducativo A niños",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-907873-bddf053b.txt",
+  "caracteres": 19689
+ },
+ {
+  "id": "bdns-907710",
+  "h": "38534ec6201ff902",
+  "titulo": "Concesión Subvención a grupo de recreación deportiva picassent corre",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-907710-cf3504ba.txt",
+  "caracteres": 9404
+ },
+ {
+  "id": "bdns-907512",
+  "h": "c6768c76788dd3ff",
+  "titulo": "202603801014 Dir_22.2. c ayudas individualizadas de emergencia social, necesidades básicas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-907512-c335f46d.txt",
+  "caracteres": 19689
+ },
+ {
+  "id": "bdns-907398",
+  "h": "b8dcfef405e39bde",
+  "titulo": "Expediente 2767780P: convocatoria actividades extraescolares - viaje FIN de etapa",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-907398-b5b999c5.txt",
+  "caracteres": 99385
+ },
+ {
+  "id": "bdns-905895",
+  "h": "0df2d7a82f7752eb",
+  "titulo": "Convocatorias de ayudas de apoyo social contingencias para el año 2.026",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de alcuéscar",
+  "archivo": "cache/fuentes/bdns-905895-cbb458dd.txt",
+  "caracteres": 48952
+ },
+ {
+  "id": "bdns-905893",
+  "h": "a68f8cc5835499de",
+  "titulo": "Convocatorias de ayudas económicas para garantizar a los/as ciudadanos/as de alcuéscar el derecho de acceso de suminsitro de mínimos vitales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de alcuéscar",
+  "archivo": "cache/fuentes/bdns-905893-1d4050e8.txt",
+  "caracteres": 56988
+ },
+ {
+  "id": "bdns-903495",
+  "h": "3b703120e1381fe2",
+  "titulo": "Certamen “IX Premio Jóvenes Creadores Aragoneses”",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Instituto aragonés de la juventud (iaj)",
+  "archivo": "cache/fuentes/bdns-903495-85d18ec6.txt",
+  "caracteres": 36884
+ },
+ {
+  "id": "bdns-903193",
+  "h": "da14f7699281ba5e",
+  "titulo": "Expediente 2766979C: subvenció PER al foment I ÚS del valenciÀ en LES activitats de LES associacions culturals I festives de picassent",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-903193-bc0d631d.txt",
+  "caracteres": 163835
+ },
+ {
+  "id": "bdns-918365",
+  "h": "67d32620f6cbcdb2",
+  "titulo": "Subv. congreso internacional climatología ull",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería de transición ecológica y energía",
+  "archivo": "cache/fuentes/bdns-918365-92feaff9.txt",
+  "caracteres": 13666
  },
  {
   "id": "bdns-915497",
@@ -738,15 +828,6 @@
   "caracteres": 19689
  },
  {
-  "id": "bdns-918365",
-  "h": "67d32620f6cbcdb2",
-  "titulo": "Subv. congreso internacional climatología ull",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería de transición ecológica y energía",
-  "archivo": "cache/fuentes/bdns-918365-92feaff9.txt",
-  "caracteres": 13666
- },
- {
   "id": "bdns-938125",
   "h": "6b24a7ed6301e24a",
   "titulo": "Premio \" juan valera \" novela",
@@ -772,6 +853,15 @@
   "organismoFuente": "Consejería de empleo, empresa y trabajo autónomo",
   "archivo": "cache/fuentes/bdns-932953-b347e514.txt",
   "caracteres": 58104
+ },
+ {
+  "id": "bdns-907995",
+  "h": "3ff17b2216fcd44b",
+  "titulo": "Premio histórico-literario castillo de matrera",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de villamartín",
+  "archivo": "cache/fuentes/bdns-907995-5b0acde4.txt",
+  "caracteres": 179517
  },
  {
   "id": "bdns-921434",
@@ -927,6 +1017,24 @@
   "caracteres": 36898
  },
  {
+  "id": "bdns-903160",
+  "h": "a4a95100d7e4ac69",
+  "titulo": "Expediente 2704047X: convocatoria subvención becas de libros e. I",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
+  "caracteres": 72195
+ },
+ {
+  "id": "bdns-918921",
+  "h": "3d4d1daa975fb018",
+  "titulo": "Convocatoria de expresiones de interés correspondiente al de ayudas para las Infraestructuras Científicas y Técnicas Singulares en el marco",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de investigación",
+  "archivo": "cache/fuentes/bdns-918921-d3698767.txt",
+  "caracteres": 168913
+ },
+ {
   "id": "bdns-917399",
   "h": "7551d5fb0d54c5b6",
   "titulo": "Ayuda compensatoria a empresas armadoras de buques pesqueros por el incremento de costes del combustible provocados por la escalada de su precio",
@@ -952,14 +1060,5 @@
   "organismoFuente": "Ayuntamiento de zaragoza",
   "archivo": "cache/fuentes/bdns-909227-37d66b94.txt",
   "caracteres": 46153
- },
- {
-  "id": "bdns-918921",
-  "h": "3d4d1daa975fb018",
-  "titulo": "Convocatoria de expresiones de interés correspondiente al de ayudas para las Infraestructuras Científicas y Técnicas Singulares en el marco",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de investigación",
-  "archivo": "cache/fuentes/bdns-918921-d3698767.txt",
-  "caracteres": 168913
  }
 ]
