@@ -11,28 +11,6 @@
   "caracteresRevision": 71718
  },
  {
-  "id": "ue-horizon-eit-2026-prize-wip-leadership",
-  "h": "15aa8d5b5b10edef",
-  "titulo": "Women Leadership Category",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-horizon-eit-2026-prize-wip-leadership-00ee7b4c.txt",
-  "caracteres": 12241,
-  "archivoRevision": "cache/fuentes/ue-horizon-eit-2026-prize-wip-leadership-00ee7b4c.txt",
-  "caracteresRevision": 12241
- },
- {
-  "id": "ue-horizon-eic-2026-prize-wip-risinginnovators",
-  "h": "40b562d93f954fa5",
-  "titulo": "Rising Innovators category",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-horizon-eic-2026-prize-wip-risinginnovators-94da8641.txt",
-  "caracteres": 12248,
-  "archivoRevision": "cache/fuentes/ue-horizon-eic-2026-prize-wip-risinginnovators-94da8641.txt",
-  "caracteresRevision": 12248
- },
- {
   "id": "bdns-944124",
   "h": "eb11b96431e9f018",
   "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 717/",
@@ -110,6 +88,17 @@
   "caracteresRevision": 202761,
   "docsCambiados": 7,
   "docsSinCambios": 0
+ },
+ {
+  "id": "extra-amaltea-2nd-open-call",
+  "h": "ece6717d26bcb055",
+  "titulo": "Amaltea 2nd Open Call - Call for SMEs & Start-ups: Innovative Solutions for Sustainable Construction",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/extra-amaltea-2nd-open-call-d469d47d.txt",
+  "caracteres": 143496,
+  "archivoRevision": "cache/fuentes/extra-amaltea-2nd-open-call-d469d47d.txt",
+  "caracteresRevision": 143496
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -213,6 +202,54 @@
   "caracteresRevision": 44036
  },
  {
+  "id": "eus-servicios-0048214",
+  "h": "b19b121eac25a98f",
+  "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Delegación Territorial de Vivienda - Gipuzkoa",
+  "archivo": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
+  "caracteres": 171814,
+  "archivoRevision": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
+  "caracteresRevision": 171814
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
+  "h": "83ef69465ae6b52e",
+  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es",
+  "h": "57f69799f1256ec7",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es-5f731486.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2025-hezibi-empresa-weblan00-content-es-5f731486.txt",
+  "caracteresRevision": 138041,
+  "docsCambiados": 8,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es",
+  "h": "13d343fcb1118961",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
+  "caracteresRevision": 138041,
+  "docsCambiados": 6,
+  "docsSinCambios": 0
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -244,6 +281,17 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
+ },
+ {
+  "id": "bdns-945775",
+  "h": "df07e9d670a61a45",
+  "titulo": "Subvenciones dirigidas a la organización de festejos y eventos de interés cultural en el municipio",
+  "organismoSugerido": "ayto-getxo",
+  "organismoFuente": "Ayuntamiento de getxo",
+  "archivo": "cache/fuentes/bdns-945775-6aac9a97.txt",
+  "caracteres": 222095,
+  "archivoRevision": "cache/fuentes/bdns-945775-6aac9a97.txt",
+  "caracteresRevision": 222095
  },
  {
   "id": "bdns-945337",
@@ -290,6 +338,19 @@
   "caracteresRevision": 366
  },
  {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749,
+  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
+  "caracteresRevision": 1357,
+  "docsCambiados": 0,
+  "docsSinCambios": 9
+ },
+ {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -334,6 +395,19 @@
   "caracteresRevision": 18966
  },
  {
+  "id": "bdns-945465",
+  "h": "4e6da050b94c0906",
+  "titulo": "Subvenciones destinadas a entidades locales adscritas a los Planes de Emergencia Nuclear",
+  "organismoSugerido": "estado",
+  "organismoFuente": "D.g. de protección civil y emergencias",
+  "archivo": "cache/fuentes/bdns-945465-dc435264.txt",
+  "caracteres": 212569,
+  "archivoRevision": "cache/revision/bdns-945465-dc435264.txt",
+  "caracteresRevision": 9476,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
+ },
+ {
   "id": "bdns-940683",
   "h": "b3470e4f2229b6d8",
   "titulo": "Concurso de agrupaciones carnavalescas c. a. c. - cabra",
@@ -345,6 +419,19 @@
   "caracteresRevision": 64549
  },
  {
+  "id": "bdns-945340",
+  "h": "fb8dfa6903745fdb",
+  "titulo": "Subvenciones, en régimen de concurrencia competitiva, para la promoción de la lectura y las letras españolas",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general del libro, del cómic y de la lectura",
+  "archivo": "cache/fuentes/bdns-945340-01cabe3e.txt",
+  "caracteres": 168953,
+  "archivoRevision": "cache/revision/bdns-945340-01cabe3e.txt",
+  "caracteresRevision": 4813,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
+ },
+ {
   "id": "bdns-928655",
   "h": "5455cf0a558a1b25",
   "titulo": "Bases del concurso de carteles de la “lxvii fiesta de la lamprea”: categoría libre",
@@ -354,6 +441,69 @@
   "caracteres": 33071,
   "archivoRevision": "cache/fuentes/bdns-928655-dae49dd5.txt",
   "caracteresRevision": 33071
+ },
+ {
+  "id": "bdns-945988",
+  "h": "6af39f8152598b76",
+  "titulo": "IV Concurso de Fotografía Luces de Otoño",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cieza",
+  "archivo": "cache/fuentes/bdns-945988-2d9e57ea.txt",
+  "caracteres": 18649,
+  "archivoRevision": "cache/fuentes/bdns-945988-2d9e57ea.txt",
+  "caracteresRevision": 18649
+ },
+ {
+  "id": "bdns-945737",
+  "h": "722618b65e261096",
+  "titulo": "Unicef - contribución voluntaria - clt 3",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-945737-bfe61705.txt",
+  "caracteres": 144166,
+  "archivoRevision": "cache/revision/bdns-945737-bfe61705.txt",
+  "caracteresRevision": 8488,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-945733",
+  "h": "722618b65e261096",
+  "titulo": "Unrwa - contribución voluntaria - clt 3",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-945733-9573dfea.txt",
+  "caracteres": 144166,
+  "archivoRevision": "cache/revision/bdns-945733-9573dfea.txt",
+  "caracteresRevision": 8488,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-945727",
+  "h": "722618b65e261096",
+  "titulo": "Pma - contribución voluntaria - clt 3",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-945727-fac3199f.txt",
+  "caracteres": 144166,
+  "archivoRevision": "cache/revision/bdns-945727-fac3199f.txt",
+  "caracteresRevision": 8488,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-945722",
+  "h": "722618b65e261096",
+  "titulo": "Fnuap - contribución voluntaria - clt 3",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-945722-c42e04b1.txt",
+  "caracteres": 144166,
+  "archivoRevision": "cache/revision/bdns-945722-c42e04b1.txt",
+  "caracteresRevision": 8488,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-944330",
@@ -703,6 +853,17 @@
   "caracteresRevision": 11265
  },
  {
+  "id": "bdns-945801",
+  "h": "5a6943adaa16f5ee",
+  "titulo": "Ii edición del concurso de educación financiera universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-945801-85a0078c.txt",
+  "caracteres": 40668,
+  "archivoRevision": "cache/fuentes/bdns-945801-85a0078c.txt",
+  "caracteresRevision": 40668
+ },
+ {
   "id": "bdns-944857",
   "h": "ea1399c02687540d",
   "titulo": "Subvenciones comunidades asturianas con reconocimiento de asturianía",
@@ -769,6 +930,19 @@
   "caracteresRevision": 40978
  },
  {
+  "id": "bdns-945346",
+  "h": "7c32f72bd195a78b",
+  "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
+  "organismoSugerido": "estado-icex",
+  "organismoFuente": "Icex españa exportación e inversiones, ep e.",
+  "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
+  "caracteres": 185047,
+  "archivoRevision": "cache/revision/bdns-945346-53deba1d.txt",
+  "caracteresRevision": 8807,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
+ },
+ {
   "id": "bdns-884152",
   "h": "05cf524b9314f607",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
@@ -778,6 +952,17 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
+ },
+ {
+  "id": "bdns-945906",
+  "h": "df8c2444dff9854e",
+  "titulo": "Fases locales de las olimpiadas del saber universidad de alicante, ayudas para las fases nacionales y/o estatales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-945906-acb08562.txt",
+  "caracteres": 43512,
+  "archivoRevision": "cache/fuentes/bdns-945906-acb08562.txt",
+  "caracteresRevision": 43512
  },
  {
   "id": "bdns-886334",
@@ -894,6 +1079,52 @@
   "caracteresRevision": 204391,
   "docsCambiados": 2,
   "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-945940",
+  "h": "07392637bf5fb08d",
+  "titulo": "II Edición Premio Cátedra powerco-UV de la Universitat de València al mejor TFG y TFM sobre investigación, desarrollo",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat de valència (estudi general)",
+  "archivo": "cache/fuentes/bdns-945940-aabbc784.txt",
+  "caracteres": 276796,
+  "archivoRevision": "cache/revision/bdns-945940-aabbc784.txt",
+  "caracteresRevision": 141301,
+  "docsCambiados": 10,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-945929",
+  "h": "580073770d4f84ad",
+  "titulo": "Becas dirigidas a deportistas y entrenadores montijanos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de montijo",
+  "archivo": "cache/fuentes/bdns-945929-fdac69fb.txt",
+  "caracteres": 5286,
+  "archivoRevision": "cache/fuentes/bdns-945929-fdac69fb.txt",
+  "caracteresRevision": 5286
+ },
+ {
+  "id": "bdns-945749",
+  "h": "bea269a0cbee9403",
+  "titulo": "Concurso de belenes y de la muestra de villancicos. navidad",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de puente genil",
+  "archivo": "cache/fuentes/bdns-945749-ecef9196.txt",
+  "caracteres": 26259,
+  "archivoRevision": "cache/fuentes/bdns-945749-ecef9196.txt",
+  "caracteresRevision": 26259
+ },
+ {
+  "id": "bdns-945741",
+  "h": "fbf1bb1a18cbfc80",
+  "titulo": "Premios Nacionales eTwinning dirigidos a profesorado de enseñanzas oficiales no universitarias",
+  "organismoSugerido": "estado-educacion",
+  "organismoFuente": "Dirección general de evaluación y cooperación territorial",
+  "archivo": "cache/fuentes/bdns-945741-2254e8a8.txt",
+  "caracteres": 155448,
+  "archivoRevision": "cache/fuentes/bdns-945741-2254e8a8.txt",
+  "caracteresRevision": 155448
  },
  {
   "id": "bdns-934088",
