@@ -20,3 +20,7 @@ Se descartan las subvenciones que no puede solicitar cualquiera (nominativas, di
 ## Acceso a euskadi.eus
 
 Los servidores de euskadi.eus y Open Data Euskadi devuelven "no encontrado" a los clientes que se identifican como robot, también en los archivos de datos abiertos. Mientras Open Data Euskadi responde a nuestra solicitud de acceso, el recolector usa la cabecera de un navegador estándar solo para esos servidores, con un volumen bajo (unas pocas descargas al día). El resto de fuentes se consultan identificándose como `EskubatBot`.
+
+## Registro por fuente
+
+En cada pasada, `publico/estado.json` guarda por fuente `leidos`, `nuevas` (fichas publicadas con esa fuente como origen), `duplicadas` (ya estaban por otra fuente), `unidas` (se suman como fuente a otra ficha), `descargas`, `bytes` y `segundos`. Las mismas cifras se acumulan en `cache/historial_fuentes.json` (una línea por fuente y día, 400 días) para la revisión mensual.

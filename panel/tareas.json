@@ -2356,9 +2356,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 6,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "El recolector ahora guarda en publico/estado.json, por fuente, leidos, nuevas, duplicadas, unidas, descargas, bytes y segundos (también la UE), y añade cada pasada a cache/historial_fuentes.json (una línea por fuente y día, la última del día manda; las descargas de fichas y documentos van en «_fichas»). Los anuncios de boletín unidos por título quedan también en fuentes[] de su ficha, sin cambiar su texto ni su huella. No cambia ninguna ayuda: las primeras cifras saldrán en la próxima pasada del recolector."
  },
  {
   "id": "sondeo-tareas-bloqueadas",

@@ -1,4 +1,4 @@
 {
- "fecha": "2026-11-30",
- "nota": "Tras el recolector de hoy (06:28 UTC, 674 ayudas) todas las fuentes van bien y sin errores de ficha; dan 0 con motivo UPV/EHU, Mondragon, SGAE y BOE fundaciones (sin plazos abiertos), pero la AECC leyó 16 convocatorias y no reconoció el plazo en 14 (el lector solo entendía fechas en letra tras «plazo»): he añadido a recolector/aecc.js fechas en número junto a plazo/cierre/fecha límite y una muestra del texto en el registro para ver la redacción en el próximo recolector."
+ "fecha": "2026-12-01",
+ "nota": "Tras el recolector de hoy (06:05 UTC, 623 ayudas) todas las fuentes van bien: la AECC ya da 3 convocatorias con plazo (antes 0) y el CDTI sigue con sus 3 instrumentos tras el arreglo de «Invalid code point»; dan 0 con motivo UPV/EHU, Mondragon, SGAE y BOE fundaciones, y lo único nuevo son 8 errores de ficha en euskadi.eus (117 registros, igual que en la pasada anterior), fuente que no se tocó ayer, así que se vigila en la próxima comprobación."
 }

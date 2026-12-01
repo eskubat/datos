@@ -72,6 +72,29 @@ async function enriquecer(ayudas) {
 const log = (m) => console.log(new Date().toISOString().slice(11, 19), m);
 const hoy = new Date().toISOString().slice(0, 10);
 
+// Descargas y bytes por fuente (tarea registro-por-fuente, 1/12/2026): todas las peticiones con fetch se apuntan a
+// la fuente que se está leyendo en ese momento (las fuentes se leen una detrás de otra). Lo que se descarga después
+// (fichas, documentos, enlaces) va a «_fichas». Los bytes se cuentan al leer el cuerpo con text, arrayBuffer o json
+// (no cuentan las lecturas parciales con body.getReader de la comprobación de enlaces).
+const trafico = {};
+let fuenteActual = '_otras';
+{
+  const fetchOriginal = globalThis.fetch;
+  globalThis.fetch = async (...args) => {
+    const t = (trafico[fuenteActual] = trafico[fuenteActual] || { descargas: 0, bytes: 0 });
+    t.descargas++;
+    const r = await fetchOriginal(...args);
+    try {
+      const text = r.text.bind(r), buf = r.arrayBuffer.bind(r);
+      r.text = async () => { const v = await text(); t.bytes += Buffer.byteLength(v); return v; };
+      r.arrayBuffer = async () => { const v = await buf(); t.bytes += v.byteLength; return v; };
+      r.json = async () => JSON.parse(await r.text());
+    } catch {}
+    return r;
+  };
+}
+const hoyMadrid = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' });
+
 // Secciones «### Título: url» del texto anterior de una ayuda, salvo la ficha y los extractos (se rehacen solos)
 function seccionesPrevias(a) {
   let t = '';
@@ -114,6 +137,7 @@ const codigoBopv = (u) => {
   return m ? m[1] + '0' + m[3] : '';
 };
 
+let unidasUnir = 0;
 function unir(eus, bd) {
   const usados = new Set();
   const kE = eus.map((x) => claves(x.titulo));
@@ -144,6 +168,7 @@ function unir(eus, bd) {
       e.para = [...new Set([...(e.para || []), ...(b.para || [])])];
       e.fuentes.push(...b.fuentes);
       usados.add(b.id);
+      unidasUnir++;
     }
   }
   if (porEnlace) log(`BDNS: ${porEnlace} convocatorias unidas a la de euskadi.eus o la sede foral por la misma página oficial o el mismo BOPV`);
@@ -336,12 +361,39 @@ function tituloSinEdicion(t) {
   return s ? s.charAt(0).toUpperCase() + s.slice(1) : t;
 }
 
+const cuentaPorOrigen = (lista) => lista.reduce((m, a) => { m[a.origen] = (m[a.origen] || 0) + 1; return m; }, {});
+// Lo que aporta cada fuente en esta pasada (tarea registro-por-fuente): leidos (registros que trae), nuevas (fichas
+// publicadas con esa fuente como origen), duplicadas (registros que no entran porque ya estaban por otra fuente),
+// unidas (registros que se suman como fuente a una ficha de otra), descargas, bytes y segundos. Se guarda en
+// estado.json y en cache/historial_fuentes.json (una línea por fuente y día: la última pasada del día manda).
+function registroPorFuente(estadoFuentes, { leidosPor, entraronPor, unidasPor, publicadasPor }) {
+  const fecha = hoyMadrid();
+  const lineas = [];
+  for (const [k, e] of Object.entries(estadoFuentes)) {
+    const leidos = leidosPor[k] != null ? leidosPor[k] : e.registros || 0;
+    const t = trafico[k] || { descargas: 0, bytes: 0 };
+    Object.assign(e, { leidos, nuevas: publicadasPor[k] || 0, duplicadas: Math.max(0, leidos - (entraronPor[k] || 0)), unidas: unidasPor[k] || 0, descargas: t.descargas, bytes: t.bytes });
+    lineas.push({ fecha, fuente: k, ok: !!e.ok, leidos: e.leidos, nuevas: e.nuevas, duplicadas: e.duplicadas, unidas: e.unidas, descargas: e.descargas, bytes: e.bytes, segundos: e.segundos || 0 });
+  }
+  for (const k of ['_fichas', '_otras']) if (trafico[k]) lineas.push({ fecha, fuente: k, descargas: trafico[k].descargas, bytes: trafico[k].bytes });
+  const archivo = path.join('cache', 'historial_fuentes.json');
+  let hist = [];
+  try { hist = JSON.parse(fs.readFileSync(archivo, 'utf8')); } catch {}
+  if (!Array.isArray(hist)) hist = [];
+  const limite = new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10);
+  const nuevasClaves = new Set(lineas.map((l) => l.fecha + '|' + l.fuente));
+  hist = hist.filter((l) => l.fecha >= limite && !nuevasClaves.has(l.fecha + '|' + l.fuente)).concat(lineas);
+  fs.writeFileSync(archivo, '[\n' + hist.map((l) => ' ' + JSON.stringify(l)).join(',\n') + '\n]\n');
+  log(`Registro por fuente: ${lineas.filter((l) => l.leidos != null).map((l) => `${l.fuente} ${l.leidos}→${l.nuevas} (dup ${l.duplicadas}, unidas ${l.unidas}, ${l.descargas} descargas, ${Math.round(l.bytes / 1024)} KB)`).join(' · ')}`);
+}
+
 async function main() {
   const previo = leerPrevio();
   const resultados = {};
   const estadoFuentes = {};
   for (const f of FUENTES) {
     const t0 = Date.now();
+    fuenteActual = f.clave;
     try {
       const items = await f.mod.recoger(log);
       resultados[f.clave] = items;
@@ -361,6 +413,9 @@ async function main() {
     }
   }
 
+  fuenteActual = '_fichas';
+  const leidosPor = Object.fromEntries(Object.entries(resultados).map(([k, v]) => [k, v.length]));
+  const unidasPor = {};
   for (const k in resultados) for (const a of resultados[k]) a.origen = a.origen || k;
   let ayudas = unir([...(resultados.euskadi || []), ...(resultados.gipuzkoa || []), ...(resultados.araba || [])], resultados.bdns || []);
   // Boletines: solo lo que no tenemos ya (mismo código BDNS o mismo título en el mismo ámbito)
@@ -407,7 +462,14 @@ async function main() {
       }
       ayudas.push(b);
     }
-    for (const [a, b] of porTitulo) fechaDelBoletin(a, b);
+    // El anuncio unido por título queda también como fuente de esa ficha (no cambia su texto ni su huella)
+    for (const [a, b] of porTitulo) {
+      fechaDelBoletin(a, b);
+      const f = b.fuentes && b.fuentes[0];
+      a.fuentes = a.fuentes || [];
+      if (f && !a.fuentes.some((x) => x.url === f.url)) a.fuentes.push({ nombre: f.nombre, url: f.url });
+    }
+    unidasPor.boletines = unidos + porTitulo.length;
     log(`Boletines: ${(resultados.boletines || []).length - dup} ayudas nuevas (${dup} ya estaban por otras fuentes, ${unidos} unidas por el número de la BDNS; ${conFecha} de la BDNS toman la fecha de publicación del boletín)`);
   }
   // Convocatorias de la BDNS que siguen sin fecha de publicación (su anuncio en el BOB es anterior a los 45 días de
@@ -471,17 +533,27 @@ async function main() {
   try { ayudas.push(...extras(log)); } catch (e) { log(`Extras: ${e.message}`); }
   for (const a of ayudas) if (esPosibleNoticia(a)) a.posibleNoticia = true;
   let europa = [];
+  const t0Ue = Date.now();
+  fuenteActual = 'europa';
   try { europa = await convocatoriasUE(log); } catch (e) { log(`UE: ${e.message}`); }
+  fuenteActual = '_fichas';
+  const segundosUe = Math.round((Date.now() - t0Ue) / 1000);
+  let leidosUe = 0;
   if (!europa.length) { try { europa = JSON.parse(fs.readFileSync(path.join('cache', 'europa.json'), 'utf8')); } catch {} }
   // Convocatorias europeas que se piden sin consorcio: solo las que no están ya (por noticias o en cache/ayudas_extra.json)
   try {
     const urls = ayudas.map((a) => a.url || '');
-    const nuevas = ayudasDirectasUE(europa, log).filter((u) => { const top = u._texto.match(/Identificador: (\S+)/)[1].toLowerCase(); return !urls.some((x) => x === u.url || x.toLowerCase().includes('/' + top)); });
+    const directas = ayudasDirectasUE(europa, log);
+    leidosUe = directas.length;
+    const nuevas = directas.filter((u) => { const top = u._texto.match(/Identificador: (\S+)/)[1].toLowerCase(); return !urls.some((x) => x === u.url || x.toLowerCase().includes('/' + top)); });
     for (const u of nuevas) if (esPosibleNoticia(u)) u.posibleNoticia = true;
     ayudas.push(...nuevas);
     log(`UE: ${nuevas.length} convocatorias directas nuevas en la lista`);
-    estadoFuentes.europa = { nombre: 'Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio', ok: europa.length > 0, registros: nuevas.length, erroresFicha: 0 };
+    estadoFuentes.europa = { nombre: 'Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio', ok: europa.length > 0, registros: nuevas.length, segundos: segundosUe, erroresFicha: 0 };
   } catch (e) { log(`UE directas: ${e.message}`); estadoFuentes.europa = { nombre: 'Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio', ok: false, error: String(e.message || e), registros: 0 }; }
+  unidasPor.bdns = unidasUnir;
+  leidosPor.europa = leidosUe;
+  const entraronPor = cuentaPorOrigen(ayudas);
   { // Duplicados exactos (misma ayuda registrada dos veces)
     const vistos = new Set();
     ayudas = ayudas.filter((a) => { const k = norm(a.titulo) + '|' + a.ambito.nombre + '|' + (a.fin || ''); if (vistos.has(k)) return false; vistos.add(k); return true; });
@@ -978,6 +1050,7 @@ async function main() {
   try { detectarParecidas(ayudas, log); } catch (e) { log(`Parecidas: ${e.message}`); }
   const porAmbito = ayudas.reduce((m, a) => { m[a.ambito.nivel] = (m[a.ambito.nivel] || 0) + 1; return m; }, {});
   const porEstado = ayudas.reduce((m, a) => { m[a.estado] = (m[a.estado] || 0) + 1; return m; }, {});
+  try { registroPorFuente(estadoFuentes, { leidosPor, entraronPor, unidasPor, publicadasPor: cuentaPorOrigen(ayudas) }); } catch (e) { log(`Registro por fuente: ${e.message}`); }
   const meta = { version: 1, generado: new Date().toISOString(), total: ayudas.length, porAmbito, porEstado, previstas: previstas.length, fuentes: estadoFuentes, enlaces: enlacesInfo };
 
   fs.mkdirSync(SALIDA, { recursive: true });
