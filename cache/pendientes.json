@@ -126,15 +126,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "e61d14a439aa9363",
-  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 78117
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -142,6 +133,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
   "caracteres": 6324
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "e61d14a439aa9363",
+  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteres": 78117
  },
  {
   "id": "ara-01362004",
@@ -238,7 +238,7 @@
   "h": "13d343fcb1118961",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
   "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Vasco de Empleo",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
   "caracteres": 300000
  },
@@ -576,168 +576,6 @@
   "caracteres": 275348
  },
  {
-  "id": "bdns-890304",
-  "h": "f46650f9e5b90146",
-  "titulo": "Reafianzamiento programa de avales para PYMES MRR Reglamento (UE) 651/ SA.112149",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890304-7ac220a8.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-890300",
-  "h": "00d5251ec31e6299",
-  "titulo": "Reafianzamiento programa de avales para PYMES Reglamento (UE) 651/ SA.112149",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890300-cc75049b.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-890292",
-  "h": "a5b683491da0fd2b",
-  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) /2831 de minimis, General",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890292-d711092d.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-890291",
-  "h": "8d9c20fcfa4ecdd4",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) /2831 de minimis, General",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890291-1e86ac5f.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-890285",
-  "h": "20990c5106807879",
-  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) 717/ de minimis Pesca y acuicultura",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890285-3dc5948a.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-890282",
-  "h": "0a39c0ede584e643",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 717/ de minimis Pesca y acuicultura",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890282-ebf82a6b.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-890279",
-  "h": "d38ac9f5b2c7456c",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890279-889f1605.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-890274",
-  "h": "375dc56669f52c7f",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890274-43adf9a0.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-888686",
-  "h": "fea7d0e95f074807",
-  "titulo": "Ayudas sociales de primera necesidad",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de alcázares, los",
-  "archivo": "cache/fuentes/bdns-888686-63809ce8.txt",
-  "caracteres": 58339
- },
- {
-  "id": "bdns-888328",
-  "h": "6a715274887b7544",
-  "titulo": "Subvenciones estatales-anuales (gastos de seguridad) a partidos político",
-  "organismoSugerido": "estado",
-  "organismoFuente": "D.g. de política interior",
-  "archivo": "cache/fuentes/bdns-888328-f59badb3.txt",
-  "caracteres": 136114
- },
- {
-  "id": "bdns-888316",
-  "h": "c69210355ca3299e",
-  "titulo": "Subvenciones estatales-anuales (Financiación Ordinaria) a partidos políticos",
-  "organismoSugerido": "estado",
-  "organismoFuente": "D.g. de política interior",
-  "archivo": "cache/fuentes/bdns-888316-5acd51ca.txt",
-  "caracteres": 136114
- },
- {
-  "id": "bdns-886810",
-  "h": "163ed8f8855779a8",
-  "titulo": "Subvenciones al transporte aéreo para familias numerosas",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de aviación civil",
-  "archivo": "cache/fuentes/bdns-886810-7bd1fab8.txt",
-  "caracteres": 52066
- },
- {
-  "id": "bdns-884952",
-  "h": "263202d06740c63e",
-  "titulo": "Subvenciones de ayudas puntuales para personas en situación de urgencia social",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
-  "archivo": "cache/fuentes/bdns-884952-d19398ce.txt",
-  "caracteres": 16579
- },
- {
-  "id": "bdns-884888",
-  "h": "0cd581b16fc2e6e6",
-  "titulo": "Subvenciones para la realización de actividades de entidades de ámbito social y asistencial",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
-  "archivo": "cache/fuentes/bdns-884888-9c94b448.txt",
-  "caracteres": 15608
- },
- {
-  "id": "bdns-884823",
-  "h": "82646a3620259728",
-  "titulo": "Subvenciones servicios funerarios",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
-  "archivo": "cache/fuentes/bdns-884823-1493c675.txt",
-  "caracteres": 13805
- },
- {
-  "id": "bdns-883432",
-  "h": "139f3155abc75c85",
-  "titulo": "Programa de Nuevas vocaciones profesionales",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Departament de la presidència",
-  "archivo": "cache/fuentes/bdns-883432-0195bb2e.txt",
-  "caracteres": 300000
- },
- {
-  "id": "bdns-882970",
-  "h": "73ba4e470e02ef84",
-  "titulo": "Real Decreto 3/, de 10 de enero, por el que se establecen las normas especiales para la concesión de ayudas previas a la jubilación ordinaria",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de trabajo",
-  "archivo": "cache/fuentes/bdns-882970-56a85656.txt",
-  "caracteres": 44246
- },
- {
-  "id": "bdns-882964",
-  "h": "0ee0df992f116415",
-  "titulo": "Real Decreto 908/, de 22 de noviembre,",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de trabajo",
-  "archivo": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
-  "caracteres": 28240
- },
- {
   "id": "bdns-918365",
   "h": "67d32620f6cbcdb2",
   "titulo": "Subv. congreso internacional climatología ull",
@@ -1026,6 +864,168 @@
   "caracteres": 84672
  },
  {
+  "id": "bdns-890304",
+  "h": "f46650f9e5b90146",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR Reglamento (UE) 651/ SA.112149",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890304-7ac220a8.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890300",
+  "h": "00d5251ec31e6299",
+  "titulo": "Reafianzamiento programa de avales para PYMES Reglamento (UE) 651/ SA.112149",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890300-cc75049b.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890292",
+  "h": "a5b683491da0fd2b",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) /2831 de minimis, General",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890292-d711092d.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890291",
+  "h": "8d9c20fcfa4ecdd4",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) /2831 de minimis, General",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890291-1e86ac5f.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890285",
+  "h": "20990c5106807879",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) 717/ de minimis Pesca y acuicultura",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890285-3dc5948a.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890282",
+  "h": "0a39c0ede584e643",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 717/ de minimis Pesca y acuicultura",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890282-ebf82a6b.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890279",
+  "h": "d38ac9f5b2c7456c",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890279-889f1605.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890274",
+  "h": "375dc56669f52c7f",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890274-43adf9a0.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-888686",
+  "h": "fea7d0e95f074807",
+  "titulo": "Ayudas sociales de primera necesidad",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de alcázares, los",
+  "archivo": "cache/fuentes/bdns-888686-63809ce8.txt",
+  "caracteres": 58339
+ },
+ {
+  "id": "bdns-888328",
+  "h": "6a715274887b7544",
+  "titulo": "Subvenciones estatales-anuales (gastos de seguridad) a partidos político",
+  "organismoSugerido": "estado",
+  "organismoFuente": "D.g. de política interior",
+  "archivo": "cache/fuentes/bdns-888328-f59badb3.txt",
+  "caracteres": 136114
+ },
+ {
+  "id": "bdns-888316",
+  "h": "c69210355ca3299e",
+  "titulo": "Subvenciones estatales-anuales (Financiación Ordinaria) a partidos políticos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "D.g. de política interior",
+  "archivo": "cache/fuentes/bdns-888316-5acd51ca.txt",
+  "caracteres": 136114
+ },
+ {
+  "id": "bdns-886810",
+  "h": "163ed8f8855779a8",
+  "titulo": "Subvenciones al transporte aéreo para familias numerosas",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de aviación civil",
+  "archivo": "cache/fuentes/bdns-886810-7bd1fab8.txt",
+  "caracteres": 52066
+ },
+ {
+  "id": "bdns-884952",
+  "h": "263202d06740c63e",
+  "titulo": "Subvenciones de ayudas puntuales para personas en situación de urgencia social",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
+  "archivo": "cache/fuentes/bdns-884952-d19398ce.txt",
+  "caracteres": 16579
+ },
+ {
+  "id": "bdns-884888",
+  "h": "0cd581b16fc2e6e6",
+  "titulo": "Subvenciones para la realización de actividades de entidades de ámbito social y asistencial",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
+  "archivo": "cache/fuentes/bdns-884888-9c94b448.txt",
+  "caracteres": 15608
+ },
+ {
+  "id": "bdns-884823",
+  "h": "82646a3620259728",
+  "titulo": "Subvenciones servicios funerarios",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
+  "archivo": "cache/fuentes/bdns-884823-1493c675.txt",
+  "caracteres": 13805
+ },
+ {
+  "id": "bdns-883432",
+  "h": "139f3155abc75c85",
+  "titulo": "Programa de Nuevas vocaciones profesionales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Departament de la presidència",
+  "archivo": "cache/fuentes/bdns-883432-0195bb2e.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-882970",
+  "h": "73ba4e470e02ef84",
+  "titulo": "Real Decreto 3/, de 10 de enero, por el que se establecen las normas especiales para la concesión de ayudas previas a la jubilación ordinaria",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de trabajo",
+  "archivo": "cache/fuentes/bdns-882970-56a85656.txt",
+  "caracteres": 44246
+ },
+ {
+  "id": "bdns-882964",
+  "h": "0ee0df992f116415",
+  "titulo": "Real Decreto 908/, de 22 de noviembre,",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de trabajo",
+  "archivo": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
+  "caracteres": 28240
+ },
+ {
   "id": "bdns-938125",
   "h": "6b24a7ed6301e24a",
   "titulo": "Premio \" juan valera \" novela",
@@ -1278,31 +1278,31 @@
   "caracteres": 36898
  },
  {
-  "id": "bdns-890447",
-  "h": "d09237ffed2e2569",
-  "titulo": "Aportación grupos municipales exercicio",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de ripollet",
-  "archivo": "cache/fuentes/bdns-890447-ec2ff528.txt",
-  "caracteres": 28694
+  "id": "bdns-881660",
+  "h": "8e1cce914930221c",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-881660-34539933.txt",
+  "caracteres": 299999
  },
  {
-  "id": "bdns-884437",
-  "h": "748bb50b574ddd06",
-  "titulo": "Programas ayudas sociales puente genil",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de puente genil",
-  "archivo": "cache/fuentes/bdns-884437-bf6a601e.txt",
-  "caracteres": 64183
+  "id": "bdns-881649",
+  "h": "d52a3e3663082526",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-881649-8f38e8ed.txt",
+  "caracteres": 300000
  },
  {
-  "id": "bdns-882579",
-  "h": "6ea2ab9eee36dfa6",
-  "titulo": "Expediente 2659690P: asignación grupos políticos municipales",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-882579-809daf2a.txt",
-  "caracteres": 726
+  "id": "bdns-881647",
+  "h": "3e8ec49d164fa31b",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
+  "caracteres": 300000
  },
  {
   "id": "bdns-918921",
@@ -1393,5 +1393,32 @@
   "organismoFuente": "Consejería presidencia",
   "archivo": "cache/fuentes/bdns-891850-b34fcb86.txt",
   "caracteres": 223506
+ },
+ {
+  "id": "bdns-890447",
+  "h": "d09237ffed2e2569",
+  "titulo": "Aportación grupos municipales exercicio",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de ripollet",
+  "archivo": "cache/fuentes/bdns-890447-ec2ff528.txt",
+  "caracteres": 28694
+ },
+ {
+  "id": "bdns-884437",
+  "h": "748bb50b574ddd06",
+  "titulo": "Programas ayudas sociales puente genil",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de puente genil",
+  "archivo": "cache/fuentes/bdns-884437-bf6a601e.txt",
+  "caracteres": 64183
+ },
+ {
+  "id": "bdns-882579",
+  "h": "6ea2ab9eee36dfa6",
+  "titulo": "Expediente 2659690P: asignación grupos políticos municipales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-882579-809daf2a.txt",
+  "caracteres": 726
  }
 ]

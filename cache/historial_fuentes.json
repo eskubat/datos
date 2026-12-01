@@ -1,0 +1,18 @@
+[
+ {"fecha":"2026-12-01","fuente":"euskadi","ok":true,"leidos":117,"nuevas":64,"duplicadas":0,"unidas":0,"descargas":121,"bytes":13472995,"segundos":29},
+ {"fecha":"2026-12-01","fuente":"gipuzkoa","ok":true,"leidos":26,"nuevas":7,"duplicadas":0,"unidas":0,"descargas":57,"bytes":9799562,"segundos":20},
+ {"fecha":"2026-12-01","fuente":"araba","ok":true,"leidos":145,"nuevas":47,"duplicadas":0,"unidas":0,"descargas":17,"bytes":434155,"segundos":19},
+ {"fecha":"2026-12-01","fuente":"bdns","ok":true,"leidos":1471,"nuevas":391,"duplicadas":6,"unidas":6,"descargas":1537,"bytes":16677379,"segundos":224},
+ {"fecha":"2026-12-01","fuente":"boletines","ok":true,"leidos":163,"nuevas":36,"duplicadas":108,"unidas":105,"descargas":7,"bytes":434373,"segundos":5},
+ {"fecha":"2026-12-01","fuente":"prestaciones","ok":true,"leidos":33,"nuevas":27,"duplicadas":1,"unidas":0,"descargas":34,"bytes":7923653,"segundos":20},
+ {"fecha":"2026-12-01","fuente":"cdti","ok":true,"leidos":3,"nuevas":2,"duplicadas":1,"unidas":0,"descargas":3,"bytes":1226249,"segundos":1},
+ {"fecha":"2026-12-01","fuente":"ehu","ok":true,"leidos":0,"nuevas":0,"duplicadas":0,"unidas":0,"descargas":2,"bytes":196874,"segundos":1},
+ {"fecha":"2026-12-01","fuente":"mondragon","ok":true,"leidos":0,"nuevas":0,"duplicadas":0,"unidas":0,"descargas":3,"bytes":195999,"segundos":1},
+ {"fecha":"2026-12-01","fuente":"vitoria","ok":true,"leidos":4,"nuevas":2,"duplicadas":2,"unidas":0,"descargas":10,"bytes":3153616,"segundos":21},
+ {"fecha":"2026-12-01","fuente":"boefundaciones","ok":true,"leidos":0,"nuevas":0,"duplicadas":0,"unidas":0,"descargas":2,"bytes":392750,"segundos":2},
+ {"fecha":"2026-12-01","fuente":"sgae","ok":true,"leidos":0,"nuevas":0,"duplicadas":0,"unidas":0,"descargas":6,"bytes":427207,"segundos":2},
+ {"fecha":"2026-12-01","fuente":"mapfre","ok":true,"leidos":1,"nuevas":1,"duplicadas":0,"unidas":0,"descargas":4,"bytes":664023,"segundos":1},
+ {"fecha":"2026-12-01","fuente":"aecc","ok":true,"leidos":3,"nuevas":3,"duplicadas":0,"unidas":0,"descargas":18,"bytes":860612,"segundos":9},
+ {"fecha":"2026-12-01","fuente":"europa","ok":true,"leidos":33,"nuevas":30,"duplicadas":3,"unidas":0,"descargas":16,"bytes":21085151,"segundos":17},
+ {"fecha":"2026-12-01","fuente":"_fichas","descargas":1296,"bytes":16127829}
+]
