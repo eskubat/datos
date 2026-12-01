@@ -4,7 +4,7 @@
 // locales y otros convocantes cuyo ámbito («regiones») es toda España o incluye el País Vasco (docs/CATEGORIZACION.md, «Alcance»).
 import fs from 'node:fs';
 import path from 'node:path';
-import { pedir, norm, frase, iso, enParalelo, temasDe, paraDeTexto, TERRS, MUNI_IDX } from './comun.js';
+import { pedir, norm, frase, iso, enParalelo, temasDe, paraDeTexto, TERRS, MUNI_IDX, caracter } from './comun.js';
 
 const BASES = ['https://www.infosubvenciones.es/bdnstrans/api', 'https://www.pap.hacienda.gob.es/bdnstrans/api'];
 const DIAS_ATRAS = 120;
@@ -149,7 +149,7 @@ export function limpiaTitulo(t) {
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ', aacute: 'á', eacute: 'é', iacute: 'í', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', Aacute: 'Á', Eacute: 'É', Iacute: 'Í', Oacute: 'Ó', Uacute: 'Ú', Ntilde: 'Ñ', uuml: 'ü', ordm: 'º', ordf: 'ª', euro: '€' };
 function htmlATexto(h) {
   return String(h || '').replace(/<br\s*\/?>/gi, '\n').replace(/<\/(p|li|div|h\d|tr)>/gi, '\n').replace(/<li[^>]*>/gi, '- ').replace(/<[^>]+>/g, '')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&([a-zA-Z]+);/g, (m, n) => ENT[n] ?? m)
+    .replace(/&#(\d+);/g, (_, n) => caracter(+n)).replace(/&([a-zA-Z]+);/g, (m, n) => ENT[n] ?? m)
     .split('\n').map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n');
 }
 const SECCIONES = [

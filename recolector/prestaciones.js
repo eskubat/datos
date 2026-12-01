@@ -5,7 +5,8 @@
 // Las que ya llegan por otra fuente (p. ej. IMV y RGI desde euskadi.eus) no se repiten aquí.
 import fs from 'node:fs';
 import path from 'node:path';
-import { pedir, texto, enParalelo, temasDe, paraDeTexto } from './comun.js';
+import { pedir, texto, decodificar, enParalelo, temasDe, paraDeTexto } from './comun.js';
+import { textoPdf } from './enlaces.js';
 
 const LISTA = path.join('cache', 'prestaciones.json');
 
@@ -18,7 +19,12 @@ export async function recoger(log = console.log) {
     let pagina = '';
     try {
       // euskadi.eus bloquea a los robots: allí se entra como navegador (ver README)
-      pagina = texto(await pedir(x.url, { navegador: /euskadi\.(eus|net)/.test(x.url), tries: 2 })).slice(0, 8000);
+      // Algunas «páginas» son PDF (tramitePDF de egoitza.gipuzkoa.eus, BOPV, directrices): se leen con pdftotext
+      // en vez de decodificarlas como HTML (antes salía «Invalid code point» y la ficha quedaba sin texto).
+      const buf = await pedir(x.url, { navegador: /euskadi\.(eus|net)/.test(x.url), tries: 2, crudo: true });
+      pagina = (buf.slice(0, 4).toString() === '%PDF'
+        ? textoPdf(buf)
+        : texto(decodificar(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength)))).slice(0, 8000);
       leidas++;
     } catch (e) { log(`Prestaciones: no se pudo leer ${x.url} (${e.message}); se publica con los datos de la lista`); }
     const nivel = (x.ambito && x.ambito.nivel) || 'euskadi';

@@ -2344,9 +2344,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 4,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "El fallo venía de pedir(): descargaba los PDF como si fueran HTML y decodificar() convertía bytes 0xF5-0xF7 en códigos mayores que 0x10FFFF. Ahora decodificar() y las entidades &#N; (comun.js y bdns.js) sustituyen los códigos inválidos en vez de abortar, y prestaciones.js baja los PDF en bruto y los lee con pdftotext (textoPdf de enlaces.js). Se esperan «CDTI: … 3 fichas leídas», 4 páginas más leídas en prestaciones y ninguna línea «Invalid code point»; la red de la sesión no llega a cdti.es, así que la primera prueba real será el recolector de mañana a las 05:41."
  },
  {
   "id": "registro-por-fuente",

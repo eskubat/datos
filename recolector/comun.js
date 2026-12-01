@@ -35,6 +35,10 @@ export function iso(v) {
   return null;
 }
 
+// String.fromCodePoint aborta con «Invalid code point» si el número no es un carácter válido (mayor que 0x10FFFF,
+// p. ej. una entidad &#NNNNNNN; rota o un PDF con bytes 0xF5-0xF7); en ese caso se pone el carácter de sustitución.
+export const caracter = (n) => (Number.isInteger(n) && n >= 0 && n <= 0x10ffff ? String.fromCodePoint(n) : '\uFFFD');
+
 // Decodifica HTML que mezcla UTF-8 y Latin-1 (euskadi.eus lo hace).
 export function decodificar(buf) {
   const b = new Uint8Array(buf);
@@ -46,9 +50,13 @@ export function decodificar(buf) {
     if ((c & 0xe0) === 0xc0) n = 1; else if ((c & 0xf0) === 0xe0) n = 2; else if ((c & 0xf8) === 0xf0) n = 3;
     let ok = n > 0 && i + n < b.length + 0;
     for (let k = 1; ok && k <= n; k++) ok = i + k < b.length && (b[i + k] & 0xc0) === 0x80;
+    let cp = 0;
     if (ok) {
-      let cp = c & (0x3f >> n);
+      cp = c & (0x3f >> n);
       for (let k = 1; k <= n; k++) cp = (cp << 6) | (b[i + k] & 0x3f);
+      ok = cp <= 0x10ffff; // 0xF5-0xF7 forman números fuera de Unicode: se leen como Latin-1
+    }
+    if (ok) {
       out += String.fromCodePoint(cp);
       i += n;
     } else {
@@ -61,8 +69,8 @@ export function decodificar(buf) {
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', euro: '€', ordm: 'º', ordf: 'ª', laquo: '«', raquo: '»', ndash: '–', mdash: '—', hellip: '…', iexcl: '¡', iquest: '¿' };
 export function entidades(s) {
   return String(s || '')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
-    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (_, n) => caracter(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => caracter(parseInt(n, 16)))
     .replace(/&([a-z]+);/gi, (m, n) => {
       if (ENT[n] != null) return ENT[n];
       const acc = n.match(/^([a-z])(acute|grave|uml|circ|tilde|cedil)$/i);
@@ -92,7 +100,8 @@ export function texto(html) {
 export const UA_BOT = 'Mozilla/5.0 (compatible; EskubatBot/0.1; +https://github.com/eskubat/datos)';
 export const UA_NAVEGADOR = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 
-export async function pedir(url, { json = false, tries = 3, timeout = 30000, navegador = false } = {}) {
+// `crudo`: devuelve los bytes (Buffer) sin decodificar, p. ej. para leer un PDF con pdftotext.
+export async function pedir(url, { json = false, tries = 3, timeout = 30000, navegador = false, crudo = false } = {}) {
   let last;
   for (let i = 0; i < tries; i++) {
     const ctrl = new AbortController();
@@ -106,6 +115,7 @@ export async function pedir(url, { json = false, tries = 3, timeout = 30000, nav
       if (r.status === 429 || r.status >= 500) { last = new Error(`HTTP ${r.status}`); await sleep(1500 * (i + 1)); continue; }
       if (!r.ok) throw new Error(`HTTP ${r.status} en ${url}`);
       if (json) { const t = decodificar(await r.arrayBuffer()).trim(); return JSON.parse(t.replace(/^[\w$.]+\(\s*/, '').replace(/\)\s*;?\s*$/, '')); }
+      if (crudo) return Buffer.from(await r.arrayBuffer());
       return decodificar(await r.arrayBuffer());
     } catch (e) {
       clearTimeout(t);

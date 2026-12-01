@@ -57,6 +57,9 @@ const ES_DOCX = /\.docx(\?|$)|-docx(\?|$)/i;
 // Texto del PDF sin cabeceras de página de los boletines y, en normas largas, sin la exposición de motivos
 const CABECERA = /^\d+\s*\/\s*\d+$|^p[aá]g(ina)?\.? ?\d+|^BOLET[IÍ]N OFICIAL|^EHAA|^N\.?º\s*\d+$|^\d{4}\/\d+\s*\(\d+\/\d+\)$|^(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo),? \d+ de \w+ de \d{4}$|^\w+ \d{4}ko \w+ \d+/i;
 const DISPOSITIVA = /\n(DISPONGO|DISPONE|ACUERDO|ACUERDA|ACUERDAN|RESUELVO|RESUELVE|HE RESUELTO|SE RESUELVE|SE ACUERDA|DECRETO|DECRETA|ORDENO)\s*:?\s*(?=\n)/;
+// Texto limpio de un PDF descargado (Buffer), para las fuentes que bajan PDF con pedir(…, {crudo: true}).
+export const textoPdf = (buf) => limpiaPdf(pdfATexto(buf));
+
 const limpiaPdf = (t) => {
   let x = t.replace(/\f/g, '\n').split('\n').map((l) => l.replace(/\s+/g, ' ').trim()).filter((l) => l && !CABECERA.test(l)).join('\n');
   const art = x.search(/\n(Art[ií]culo 1\.?|Artículo primero)[ .–-]/);
