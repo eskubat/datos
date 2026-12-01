@@ -532,10 +532,10 @@
   "fuente": "Agencias de desarrollo comarcal",
   "quien": "Claude",
   "prioridad": 17,
-  "estado": "pendiente",
+  "estado": "en_curso",
   "seccion": "fuentes",
   "fecha": "2026-12-01",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): dirulaguntzak.oarsoaldea.eus responde 200 y se ve todo el catálogo: tabla /eu/laguntzak/taula (y /es/laguntzak/taula/aurten), fichas /eu/node/<n> con título y «*epea AAAA/MM/DD», organismo y fecha. Casi todo son ayudas de SPRI, Gobierno Vasco, ICEX o ICO que ya tenemos por otras fuentes: comparar antes de añadir lector."
+  "nota": "Medición (sondeo de GitHub Actions del 1/12, run 46706154711): la tabla /es/laguntzak/taula/aurten (una sola página, ~250 filas repetidas por sector) trae solo 10 ayudas municipales o comarcales; el resto son de SPRI, Gobierno Vasco, DFG, Lanbide, ICO, ENISA o Elkargi, que ya llegan por otras fuentes o son préstamos. De las municipales abiertas ya tenemos las 3 de Lezo (rótulos, web y dominio .eus, por la BDNS); faltan 5: ABIATU (apoyo a personas emprendedoras) y BERRABIATU (transmisión de negocios, /es/node/1121) y PYME DIGITAL (/es/node/1130) de Oarsoaldea, el fomento del pequeño comercio de Oiartzun (/es/node/1267, hasta el 31/12) y el fomento del euskera en comercios de Pasaia (/es/node/818, varios plazos); Errenteria «mundo laboral» y el euskera de Oiartzun ya cerraron. Como se renuevan cada año, la siguiente pasada escribirá un lector (filas «AYUNTAMIENTO / COMARCA» con plazo, sin préstamos) tras leer las fichas node/<n> con un sondeo; no ha cabido en esta."
  },
  {
   "id": "pcv-vigencia",
