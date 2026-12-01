@@ -360,15 +360,6 @@
   "caracteres": 101943
  },
  {
-  "id": "prest-gipuzkoa-mugi-colectivos",
-  "h": "fbdd51b31bc31be1",
-  "titulo": "Tarjeta Mugi de colectivo",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
-  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
-  "caracteres": 23600
- },
- {
   "id": "prest-vitoria-bonificaciones-energia",
   "h": "e66797a656b07605",
   "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
@@ -376,6 +367,15 @@
   "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
   "archivo": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
   "caracteres": 200111
+ },
+ {
+  "id": "prest-gipuzkoa-mugi-colectivos",
+  "h": "fbdd51b31bc31be1",
+  "titulo": "Tarjeta Mugi de colectivo",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
+  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
+  "caracteres": 23600
  },
  {
   "id": "bdns-939239",
