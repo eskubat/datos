@@ -77,6 +77,72 @@
   "caracteresRevision": 300000
  },
  {
+  "id": "oarso-1127",
+  "h": "339073535cddfb26",
+  "titulo": "Abiatu - Apoyo a Personas Emprendedoras",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
+  "archivo": "cache/fuentes/oarso-1127-c0044a8b.txt",
+  "caracteres": 1083,
+  "archivoRevision": "cache/fuentes/oarso-1127-c0044a8b.txt",
+  "caracteresRevision": 1083
+ },
+ {
+  "id": "oarso-1121",
+  "h": "73530bba41c04048",
+  "titulo": "Berrabiatu - Transmisión de Negocios",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
+  "archivo": "cache/fuentes/oarso-1121-62b17cda.txt",
+  "caracteres": 1445,
+  "archivoRevision": "cache/fuentes/oarso-1121-62b17cda.txt",
+  "caracteresRevision": 1445
+ },
+ {
+  "id": "oarso-1130",
+  "h": "4915d4699f135bc7",
+  "titulo": "Pyme digital (Aceleración de Procesos de Transformación Digital)",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
+  "archivo": "cache/fuentes/oarso-1130-9095da10.txt",
+  "caracteres": 1287,
+  "archivoRevision": "cache/fuentes/oarso-1130-9095da10.txt",
+  "caracteresRevision": 1287
+ },
+ {
+  "id": "oarso-1223",
+  "h": "637f06e7ae0261fa",
+  "titulo": "Subvenciones para poner páginas web en euskera",
+  "organismoSugerido": "ayto-lezo",
+  "organismoFuente": "Ayuntamiento de Lezo",
+  "archivo": "cache/fuentes/oarso-1223-7bb9dc7b.txt",
+  "caracteres": 1723,
+  "archivoRevision": "cache/fuentes/oarso-1223-7bb9dc7b.txt",
+  "caracteresRevision": 1723
+ },
+ {
+  "id": "oarso-818",
+  "h": "654a46ef54a5439a",
+  "titulo": "Subvenciones para el fomento del euskera en empresas y establecimientos comerciales (planes de euskera, rotulación",
+  "organismoSugerido": "ayto-pasaia",
+  "organismoFuente": "Ayuntamiento de Pasaia",
+  "archivo": "cache/fuentes/oarso-818-bbc77675.txt",
+  "caracteres": 2709,
+  "archivoRevision": "cache/fuentes/oarso-818-bbc77675.txt",
+  "caracteresRevision": 2709
+ },
+ {
+  "id": "oarso-1267",
+  "h": "caad8df3c0671bcd",
+  "titulo": "Subvenciones para el fomento del pequeño comercio",
+  "organismoSugerido": "ayto-oiartzun",
+  "organismoFuente": "Ayuntamiento de Oiartzun",
+  "archivo": "cache/fuentes/oarso-1267-999b2aa7.txt",
+  "caracteres": 3257,
+  "archivoRevision": "cache/fuentes/oarso-1267-999b2aa7.txt",
+  "caracteresRevision": 3257
+ },
+ {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
   "h": "48d33c5a11f774e7",
   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
