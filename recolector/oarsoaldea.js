@@ -94,7 +94,8 @@ export async function recoger(log = console.log) {
       ambito,
       inicio: null, fin: f.fin,
       resumen: '', dirigido: '', cuantia: '', presupuesto: null,
-      para: paraDeTexto(base).length ? paraDeTexto(base) : ['empresa', 'autonomo'],
+      // Las fichas citan al ayuntamiento como convocante: no son ayudas para entidades públicas
+      para: (() => { const p = paraDeTexto(base).filter((x) => x !== 'ayuntamiento'); return p.length ? p : ['empresa', 'autonomo']; })(),
       temas: temasDe(base),
       url: f.url,
       fuentes: [{ nombre: 'dirulaguntzak.oarsoaldea.eus', url: f.url }],

@@ -532,10 +532,10 @@
   "fuente": "Agencias de desarrollo comarcal",
   "quien": "Claude",
   "prioridad": 17,
-  "estado": "en_curso",
+  "estado": "hecha",
   "seccion": "fuentes",
   "fecha": "2026-12-01",
-  "nota": "Medición (sondeo de GitHub Actions del 1/12, run 46706154711): la tabla /es/laguntzak/taula/aurten (una sola página, ~250 filas repetidas por sector) trae solo 10 ayudas municipales o comarcales; el resto son de SPRI, Gobierno Vasco, DFG, Lanbide, ICO, ENISA o Elkargi, que ya llegan por otras fuentes o son préstamos. De las municipales abiertas ya tenemos las 3 de Lezo (rótulos, web y dominio .eus, por la BDNS); faltan 5: ABIATU (apoyo a personas emprendedoras) y BERRABIATU (transmisión de negocios, /es/node/1121) y PYME DIGITAL (/es/node/1130) de Oarsoaldea, el fomento del pequeño comercio de Oiartzun (/es/node/1267, hasta el 31/12) y el fomento del euskera en comercios de Pasaia (/es/node/818, varios plazos); Errenteria «mundo laboral» y el euskera de Oiartzun ya cerraron. Como se renuevan cada año, la siguiente pasada escribirá un lector (filas «AYUNTAMIENTO / COMARCA» con plazo, sin préstamos) tras leer las fichas node/<n> con un sondeo; no ha cabido en esta."
+  "nota": "Lector nuevo recolector/oarsoaldea.js: lee la tabla de dirulaguntzak.oarsoaldea.eus y toma solo las filas «AYUNTAMIENTO / COMARCA» con cierre futuro (sin préstamos), con la ficha /es/node/<n> de cada una; registrado en index.js, estado.json y fuentes.json. Probado en GitHub Actions (sondeo 46717087717): 13 filas municipales o comarcales, 8 abiertas; las 3 de Lezo ya llegan por la BDNS, así que se esperan 5 ayudas nuevas (ABIATU, BERRABIATU y Pyme digital de Oarsoaldea, pequeño comercio de Oiartzun y euskera en comercios de Pasaia). Las de la agencia van con ámbito Gipuzkoa hasta que haya ámbito comarcal (tarea ambito-comarcal)."
  },
  {
   "id": "pcv-vigencia",
@@ -2605,5 +2605,17 @@
   "quien": "Claude",
   "prioridad": 106,
   "estado": "pendiente"
+ },
+ {
+  "id": "ambito-comarcal",
+  "titulo": "Ámbito comarcal para las ayudas de agencias de desarrollo (Oarsoaldea…)",
+  "detalle": "Las ayudas de Oarsoaldea (recolector/oarsoaldea.js) solo pueden pedirlas empresas de Errenteria, Lezo, Oiartzun y Pasaia, pero se publican con ámbito territorio Gipuzkoa (llevan ambito.comarca y ambito.municipios). Ver cómo filtra la app por ámbito y, si se puede sin cambiar la categorización, publicar estas ayudas para esos municipios (p. ej. nivel «comarca» con su lista de municipios, o una ficha por municipio). Servirá también para Debegesa, Inguralde, Behargintza… Si el cambio afecta a la app, preguntar antes al responsable.",
+  "fuente": "Agencias de desarrollo comarcal",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 107,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida al plan de mejoras"
  }
 ]
