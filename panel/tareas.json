@@ -2332,9 +2332,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 3,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Las abiertas conocidas (230) se pedían en cada pasada y solo quedaban unas 20 plazas para las 1.203 sin revisar. Ahora recolector/bdns.js pide cada abierta conocida como mucho una vez al día y en las demás pasadas usa su ficha guardada (nuevo cache/bdns_antiguas_fichas.json, solo de las abiertas); el cupo de 250 va a las no revisadas, primero las de Euskadi. No se esperan ayudas nuevas de inmediato, pero «sin revisar aún» debería bajar en pocas pasadas y aflorar antiguas abiertas como Auto+ particulares (bdns-922783); la primera prueba real será el recolector de las 05:41, porque la sesión no llega a la BDNS."
  },
  {
   "id": "pdf-invalid-code-point",

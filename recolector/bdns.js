@@ -15,9 +15,13 @@ const MAX_PAGINAS = 120;
 // publicada en mayo y abierta hasta el 23/11). El histórico semanal (historico.js) guarda en cache/bdns_anio.json las
 // convocatorias de Euskadi del último año; aquí se pide la ficha de las anteriores a DIAS_ATRAS y se quedan las que
 // tienen el plazo abierto. cache/bdns_antiguas.json recuerda lo visto para no repetir peticiones: las cerradas con fecha
-// no se vuelven a pedir y las que no traen fecha se repasan cada DIAS_REPASO días. Como mucho MAX_ANTIGUAS fichas nuevas al día.
+// no se vuelven a pedir y las que no traen fecha se repasan cada DIAS_REPASO días. Como mucho MAX_ANTIGUAS fichas por pasada.
+// Tarea bdns-antiguas-cupo (1/12): las abiertas conocidas se piden como mucho una vez al día (campo visto); en las demás
+// pasadas del día se usa su ficha guardada en cache/bdns_antiguas_fichas.json y el cupo entero va a las no revisadas,
+// primero las de Euskadi.
 const CACHE_AÑO = path.join('cache', 'bdns_anio.json');
 const CACHE_ANTIGUAS = path.join('cache', 'bdns_antiguas.json');
+const CACHE_FICHAS_ANTIGUAS = path.join('cache', 'bdns_antiguas_fichas.json');
 const MAX_ANTIGUAS = 250;
 const DIAS_REPASO = 30;
 // Ids de /regiones de la BDNS (comprobado el 28/11/2026): 1 = «ES - ESPAÑA», 13 = «ES21 - PAIS VASCO», 14-16 = Araba,
@@ -230,11 +234,14 @@ async function antiguasAbiertas(yaEnIndice, desde, log) {
   try { año = JSON.parse(fs.readFileSync(CACHE_AÑO, 'utf8')); } catch { log('BDNS antiguas abiertas: aún no hay cache/bdns_anio.json (lo crea el histórico semanal)'); return []; }
   let vistas = {};
   try { vistas = JSON.parse(fs.readFileSync(CACHE_ANTIGUAS, 'utf8')); } catch {}
+  let fichas = {};
+  try { fichas = JSON.parse(fs.readFileSync(CACHE_FICHAS_ANTIGUAS, 'utf8')); } catch {}
   const hoy = new Date().toISOString().slice(0, 10);
   const limite = desde.toISOString().slice(0, 10);
   const repaso = new Date(Date.now() - DIAS_REPASO * 864e5).toISOString().slice(0, 10);
   const candidatas = [];
   const sinPedir = [];
+  const deHoy = []; // abiertas ya pedidas hoy: se usa la ficha guardada
   for (const it of año.convocatorias || []) {
     const num = String(it.numeroConvocatoria || '');
     if (!num || yaEnIndice.has(num) || (iso(it.fechaRecepcion) || '') >= limite) continue;
@@ -246,10 +253,14 @@ async function antiguasAbiertas(yaEnIndice, desde, log) {
     const v = vistas[num];
     if (v && v.fin && v.fin < hoy) continue; // cerrada: no se vuelve a pedir
     if (v && !v.fin && !v.abierta && v.visto >= repaso) continue; // sin fecha y no abierta: se repasa más adelante
-    if (v) candidatas.push({ it, amb, num }); else sinPedir.push({ it, amb, num });
+    if (v && v.abierta && v.visto === hoy && fichas[num]) deHoy.push({ it, amb, num });
+    else if (v) candidatas.push({ it, amb, num }); else sinPedir.push({ it, amb, num });
   }
-  // Primero las abiertas conocidas (se piden cada día para tener la ficha al día) y luego las nuevas, las más recientes antes
-  const lote = [...candidatas, ...sinPedir.slice(0, Math.max(0, MAX_ANTIGUAS - candidatas.length))];
+  // Primero las abiertas conocidas que aún no se han pedido hoy (una vez al día para tener la ficha al día) y luego las
+  // nuevas: primero las de Euskadi y, dentro de cada grupo, en el orden del histórico (las más recientes antes)
+  const deEuskadi = sinPedir.filter((c) => c.amb.nivel !== 'estado');
+  const deFuera = sinPedir.filter((c) => c.amb.nivel === 'estado');
+  const lote = [...candidatas, ...[...deEuskadi, ...deFuera].slice(0, Math.max(0, MAX_ANTIGUAS - candidatas.length))];
   const det = await enParalelo(lote, 3, ({ num }) => api(`/convocatorias?vpd=GE&numConv=${num}`));
   const out = [];
   lote.forEach((c, k) => {
@@ -259,10 +270,19 @@ async function antiguasAbiertas(yaEnIndice, desde, log) {
     const abiertaFuente = d.abierto === true || d.abierto === 'true' || d.abierto === 'S';
     const abierta = fin ? fin >= hoy : abiertaFuente;
     vistas[c.num] = { fin: fin || null, abierta, visto: hoy };
-    if (abierta) out.push({ it: c.it, amb: c.amb, d: det[k] });
+    if (abierta) { out.push({ it: c.it, amb: c.amb, d: det[k] }); fichas[c.num] = det[k]; }
+    else delete fichas[c.num];
   });
-  try { fs.mkdirSync('cache', { recursive: true }); fs.writeFileSync(CACHE_ANTIGUAS, JSON.stringify(vistas)); } catch {}
-  log(`BDNS antiguas abiertas: ${lote.length} fichas pedidas (${sinPedir.length} sin revisar aún), ${out.length} siguen abiertas`);
+  for (const c of deHoy) out.push({ it: c.it, amb: c.amb, d: fichas[c.num] });
+  // Solo se guardan las fichas de las que siguen abiertas
+  for (const num of Object.keys(fichas)) { const v = vistas[num]; if (!v || !v.abierta || (v.fin && v.fin < hoy)) delete fichas[num]; }
+  try {
+    fs.mkdirSync('cache', { recursive: true });
+    fs.writeFileSync(CACHE_ANTIGUAS, JSON.stringify(vistas));
+    fs.writeFileSync(CACHE_FICHAS_ANTIGUAS, JSON.stringify(fichas));
+  } catch {}
+  const pedidasNuevas = lote.length - candidatas.length;
+  log(`BDNS antiguas abiertas: ${lote.length} fichas pedidas (${candidatas.length} conocidas y ${pedidasNuevas} sin revisar; ${sinPedir.length - pedidasNuevas} sin revisar aún, ${deEuskadi.length} de ellas de Euskadi antes del lote), ${deHoy.length} abiertas ya pedidas hoy con su ficha guardada, ${out.length} siguen abiertas`);
   return out;
 }
 
