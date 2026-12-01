@@ -2452,9 +2452,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 22,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Revisé la lista «Novedades en convocatorias» (488 entradas; solo se pueden leer la primera página y el RSS de las 20 últimas, porque la red de la sesión no llega a ehu.eus y la paginación no se deja leer con WebFetch) y consulté además Ikermugikortasuna 2027, FECYT 2026 y Gipuzkoa Fellows. Las abiertas que podemos publicar ya las teníamos (Faros de Innovación, Juan de la Cierva, Ramón y Cajal, Ikertalent y las de la AECC); el resto están cerradas (Ikermugikortasuna cerró el 30/11, FECYT, FPU, FPI, Fellows Gipuzkoa en abril) o son contratos y convocatorias para centros de la Red Vasca de Ciencia, que no se publican. No hice cambios ni lector nuevo: 0 ayudas nuevas; las próximas (Becas Leonardo en enero) ya tienen su tarea en el plan."
  },
  {
   "id": "fundacion-bbva-leonardo-2027-vigilar",
