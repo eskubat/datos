@@ -126,15 +126,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "e61d14a439aa9363",
-  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 78117
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -142,6 +133,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
   "caracteres": 6324
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "e61d14a439aa9363",
+  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteres": 78117
  },
  {
   "id": "ara-01362004",
@@ -432,15 +432,6 @@
   "caracteres": 300000
  },
  {
-  "id": "aecc-proyectos-generales-2026",
-  "h": "a99acbe48e6b237f",
-  "titulo": "Proyectos Generales AECC",
-  "organismoSugerido": "fund-aecc",
-  "organismoFuente": "Asociación Española Contra el Cáncer",
-  "archivo": "cache/fuentes/aecc-proyectos-generales-2026-b262949b.txt",
-  "caracteres": 231396
- },
- {
   "id": "aecc-proyectos-estrategicos-aecc-2026",
   "h": "630925db9116b31a",
   "titulo": "Proyectos Estratégicos AECC",
@@ -448,6 +439,15 @@
   "organismoFuente": "Asociación Española Contra el Cáncer",
   "archivo": "cache/fuentes/aecc-proyectos-estrategicos-aecc-2026-dc2ba060.txt",
   "caracteres": 229499
+ },
+ {
+  "id": "aecc-proyectos-generales-2026",
+  "h": "a99acbe48e6b237f",
+  "titulo": "Proyectos Generales AECC",
+  "organismoSugerido": "fund-aecc",
+  "organismoFuente": "Asociación Española Contra el Cáncer",
+  "archivo": "cache/fuentes/aecc-proyectos-generales-2026-b262949b.txt",
+  "caracteres": 231396
  },
  {
   "id": "bdns-935647",
@@ -576,76 +576,49 @@
   "caracteres": 275348
  },
  {
-  "id": "bdns-907873",
-  "h": "6f2daedb5dd5f26b",
-  "titulo": "202603801150 Dir_22.2. c ayudas apoyo socioeducativo A niños",
+  "id": "bdns-899465",
+  "h": "970ce7d815447db6",
+  "titulo": "Visocan - ayudas alquiler",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-907873-bddf053b.txt",
-  "caracteres": 19689
+  "organismoFuente": "Instituto canario de la vivienda",
+  "archivo": "cache/fuentes/bdns-899465-8a653331.txt",
+  "caracteres": 13442
  },
  {
-  "id": "bdns-907710",
-  "h": "38534ec6201ff902",
-  "titulo": "Concesión Subvención a grupo de recreación deportiva picassent corre",
+  "id": "bdns-898120",
+  "h": "7ac0b879bca6f324",
+  "titulo": "0276 de 13 de febrero de de la Alcaldía (Ayuntamiento Navas del Rey)",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-907710-cf3504ba.txt",
-  "caracteres": 9404
+  "organismoFuente": "Ayuntamiento de navas del rey",
+  "archivo": "cache/fuentes/bdns-898120-e3f90ae5.txt",
+  "caracteres": 2903
  },
  {
-  "id": "bdns-907512",
-  "h": "c6768c76788dd3ff",
-  "titulo": "202603801014 Dir_22.2. c ayudas individualizadas de emergencia social, necesidades básicas",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-907512-c335f46d.txt",
-  "caracteres": 19689
- },
- {
-  "id": "bdns-907398",
-  "h": "b8dcfef405e39bde",
-  "titulo": "Expediente 2767780P: convocatoria actividades extraescolares - viaje FIN de etapa",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-907398-b5b999c5.txt",
-  "caracteres": 99385
- },
- {
-  "id": "bdns-905895",
-  "h": "0df2d7a82f7752eb",
-  "titulo": "Convocatorias de ayudas de apoyo social contingencias para el año 2.026",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de alcuéscar",
-  "archivo": "cache/fuentes/bdns-905895-cbb458dd.txt",
-  "caracteres": 48952
- },
- {
-  "id": "bdns-905893",
-  "h": "a68f8cc5835499de",
-  "titulo": "Convocatorias de ayudas económicas para garantizar a los/as ciudadanos/as de alcuéscar el derecho de acceso de suminsitro de mínimos vitales",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de alcuéscar",
-  "archivo": "cache/fuentes/bdns-905893-1d4050e8.txt",
-  "caracteres": 56988
- },
- {
-  "id": "bdns-903495",
-  "h": "3b703120e1381fe2",
-  "titulo": "Certamen “IX Premio Jóvenes Creadores Aragoneses”",
+  "id": "bdns-895375",
+  "h": "575c1dfe8962eba4",
+  "titulo": "Ayudas a jóvenes voluntarios que participan en proyectos de cooperación internacional para el desarrollo",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Instituto aragonés de la juventud (iaj)",
-  "archivo": "cache/fuentes/bdns-903495-85d18ec6.txt",
-  "caracteres": 36884
+  "archivo": "cache/fuentes/bdns-895375-2a6eb15d.txt",
+  "caracteres": 40766
  },
  {
-  "id": "bdns-903193",
-  "h": "da14f7699281ba5e",
-  "titulo": "Expediente 2766979C: subvenció PER al foment I ÚS del valenciÀ en LES activitats de LES associacions culturals I festives de picassent",
+  "id": "bdns-890941",
+  "h": "ec9110725067bd87",
+  "titulo": "Ayudas Acción Social Causa Sobrevenida",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-903193-bc0d631d.txt",
-  "caracteres": 163835
+  "organismoFuente": "Universitat politècnica de valència",
+  "archivo": "cache/fuentes/bdns-890941-2bf8d61b.txt",
+  "caracteres": 29237
+ },
+ {
+  "id": "bdns-890874",
+  "h": "6e39e2ab8437cfb8",
+  "titulo": "Subvenciones para la bonificación de paquetes turísticos con destino en melilla",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería de economía",
+  "archivo": "cache/fuentes/bdns-890874-a87ef2e2.txt",
+  "caracteres": 84672
  },
  {
   "id": "bdns-918365",
@@ -826,6 +799,78 @@
   "organismoFuente": "Ayuntamiento de murcia",
   "archivo": "cache/fuentes/bdns-908771-29f87f2a.txt",
   "caracteres": 19689
+ },
+ {
+  "id": "bdns-907873",
+  "h": "6f2daedb5dd5f26b",
+  "titulo": "202603801150 Dir_22.2. c ayudas apoyo socioeducativo A niños",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-907873-bddf053b.txt",
+  "caracteres": 19689
+ },
+ {
+  "id": "bdns-907710",
+  "h": "38534ec6201ff902",
+  "titulo": "Concesión Subvención a grupo de recreación deportiva picassent corre",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-907710-cf3504ba.txt",
+  "caracteres": 9404
+ },
+ {
+  "id": "bdns-907512",
+  "h": "c6768c76788dd3ff",
+  "titulo": "202603801014 Dir_22.2. c ayudas individualizadas de emergencia social, necesidades básicas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-907512-c335f46d.txt",
+  "caracteres": 19689
+ },
+ {
+  "id": "bdns-907398",
+  "h": "b8dcfef405e39bde",
+  "titulo": "Expediente 2767780P: convocatoria actividades extraescolares - viaje FIN de etapa",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-907398-b5b999c5.txt",
+  "caracteres": 99385
+ },
+ {
+  "id": "bdns-905895",
+  "h": "0df2d7a82f7752eb",
+  "titulo": "Convocatorias de ayudas de apoyo social contingencias para el año 2.026",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de alcuéscar",
+  "archivo": "cache/fuentes/bdns-905895-cbb458dd.txt",
+  "caracteres": 48952
+ },
+ {
+  "id": "bdns-905893",
+  "h": "a68f8cc5835499de",
+  "titulo": "Convocatorias de ayudas económicas para garantizar a los/as ciudadanos/as de alcuéscar el derecho de acceso de suminsitro de mínimos vitales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de alcuéscar",
+  "archivo": "cache/fuentes/bdns-905893-1d4050e8.txt",
+  "caracteres": 56988
+ },
+ {
+  "id": "bdns-903495",
+  "h": "3b703120e1381fe2",
+  "titulo": "Certamen “IX Premio Jóvenes Creadores Aragoneses”",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Instituto aragonés de la juventud (iaj)",
+  "archivo": "cache/fuentes/bdns-903495-85d18ec6.txt",
+  "caracteres": 36884
+ },
+ {
+  "id": "bdns-903193",
+  "h": "da14f7699281ba5e",
+  "titulo": "Expediente 2766979C: subvenció PER al foment I ÚS del valenciÀ en LES activitats de LES associacions culturals I festives de picassent",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-903193-bc0d631d.txt",
+  "caracteres": 163835
  },
  {
   "id": "bdns-938125",
@@ -1017,13 +1062,49 @@
   "caracteres": 36898
  },
  {
-  "id": "bdns-903160",
-  "h": "a4a95100d7e4ac69",
-  "titulo": "Expediente 2704047X: convocatoria subvención becas de libros e. I",
+  "id": "bdns-898121",
+  "h": "a92a0d38e5e8f849",
+  "titulo": "Fondo de Impacto Social – Participación en Fondos de Inversión (Art. 12.1. A) Real Decreto-ley 4/, de 26 de junio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de inclusión",
+  "archivo": "cache/fuentes/bdns-898121-4114359c.txt",
+  "caracteres": 39494
+ },
+ {
+  "id": "bdns-898069",
+  "h": "5eb1e35d7d773300",
+  "titulo": "Fondo de Impacto Social – Asistencia técnica (Art. 12.1. D) Real Decreto-ley 4/, de 26 de junio,",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de inclusión",
+  "archivo": "cache/fuentes/bdns-898069-84ae36d2.txt",
+  "caracteres": 39494
+ },
+ {
+  "id": "bdns-893084",
+  "h": "74b4696ac68ec082",
+  "titulo": "Línea de ayuda a infraestructuras de ensayo y experimentación (liee)",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-893084-b41e63f7.txt",
+  "caracteres": 299999
+ },
+ {
+  "id": "bdns-892780",
+  "h": "89150e66f84f030b",
+  "titulo": "Becas Erasmus",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
-  "caracteres": 72195
+  "organismoFuente": "Ayuntamiento de santo tomé",
+  "archivo": "cache/fuentes/bdns-892780-a04d5da6.txt",
+  "caracteres": 120189
+ },
+ {
+  "id": "bdns-891850",
+  "h": "596ed0f64aaad58c",
+  "titulo": "Subvención legal para financiar la prestación del servicio de asistencia jurídica gratuita durante el al Colegio de Procuradores",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería presidencia",
+  "archivo": "cache/fuentes/bdns-891850-b34fcb86.txt",
+  "caracteres": 223506
  },
  {
   "id": "bdns-918921",
@@ -1060,5 +1141,14 @@
   "organismoFuente": "Ayuntamiento de zaragoza",
   "archivo": "cache/fuentes/bdns-909227-37d66b94.txt",
   "caracteres": 46153
+ },
+ {
+  "id": "bdns-903160",
+  "h": "a4a95100d7e4ac69",
+  "titulo": "Expediente 2704047X: convocatoria subvención becas de libros e. I",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
+  "caracteres": 72195
  }
 ]

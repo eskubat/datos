@@ -1,17 +1,134 @@
 [
  {
-  "id": "bdns-903160",
-  "h": "4f1dcbc586523c27",
-  "titulo": "Expediente 2704047X: convocatoria subvención becas de libros e. I",
+  "id": "bdns-899465",
+  "h": "3a3b9f2263d19a6a",
+  "titulo": "Visocan - ayudas alquiler",
   "para": [
    "particular"
   ],
   "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-899465-8a653331.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-898120",
+  "h": "bf2b33624f2ae2d6",
+  "titulo": "0276 de 13 de febrero de de la Alcaldía (Ayuntamiento Navas del Rey)",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-898120-e3f90ae5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-895375",
+  "h": "3ffa734f56707e13",
+  "titulo": "Ayudas a jóvenes voluntarios que participan en proyectos de cooperación internacional para el desarrollo",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
    "cultura",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-895375-2a6eb15d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890941",
+  "h": "c27715034609d7e6",
+  "titulo": "Ayudas Acción Social Causa Sobrevenida",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-890941-2bf8d61b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890874",
+  "h": "b9530d46e6a9014a",
+  "titulo": "Subvenciones para la bonificación de paquetes turísticos con destino en melilla",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890874-a87ef2e2.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-898121",
+  "h": "887006e74fe77e51",
+  "titulo": "Fondo de Impacto Social – Participación en Fondos de Inversión (Art. 12.1. A) Real Decreto-ley 4/, de 26 de junio",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-898121-4114359c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-898069",
+  "h": "878001cbf3dfa9d2",
+  "titulo": "Fondo de Impacto Social – Asistencia técnica (Art. 12.1. D) Real Decreto-ley 4/, de 26 de junio,",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-898069-84ae36d2.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-893084",
+  "h": "1e4fc80b5ec481e4",
+  "titulo": "Línea de ayuda a infraestructuras de ensayo y experimentación (liee)",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-893084-b41e63f7.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-892780",
+  "h": "292f67c7b7667fbd",
+  "titulo": "Becas Erasmus",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
    "estudios",
    "educacion"
   ],
-  "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
+  "archivo": "cache/fuentes/bdns-892780-a04d5da6.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-891850",
+  "h": "cb05f8322fe5fdc6",
+  "titulo": "Subvención legal para financiar la prestación del servicio de asistencia jurídica gratuita durante el al Colegio de Procuradores",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-891850-b34fcb86.txt",
   "revisar": false
  },
  {
@@ -54,6 +171,21 @@
    "emprendimiento"
   ],
   "archivo": "cache/fuentes/bdns-909227-37d66b94.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-903160",
+  "h": "4f1dcbc586523c27",
+  "titulo": "Expediente 2704047X: convocatoria subvención becas de libros e. I",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
   "revisar": false
  }
 ]

@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generado": "2026-12-01T04:48:16.866Z",
-  "total": 581,
+  "generado": "2026-12-01T05:04:35.209Z",
+  "total": 590,
   "porAmbito": {
     "municipio": 231,
-    "estado": 154,
-    "ue": 36,
-    "territorio": 82,
+    "estado": 163,
+    "ue": 35,
+    "territorio": 83,
     "euskadi": 78
   },
   "porEstado": {
-    "abierta": 474,
-    "proxima": 57,
+    "abierta": 484,
+    "proxima": 56,
     "sinfecha": 50
   },
   "previstas": 636,
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 117,
-      "segundos": 39,
+      "segundos": 31,
       "erroresFicha": 0
     },
     "gipuzkoa": {
@@ -40,15 +40,15 @@
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
-      "registros": 1415,
-      "segundos": 210,
+      "registros": 1436,
+      "segundos": 214,
       "erroresFicha": 0
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 163,
-      "segundos": 6,
+      "segundos": 5,
       "erroresFicha": 0
     },
     "prestaciones": {
@@ -76,14 +76,14 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "vitoria": {
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 24,
+      "segundos": 22,
       "erroresFicha": 0
     },
     "boefundaciones": {
@@ -104,27 +104,27 @@
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "aecc": {
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 0,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 30,
+      "registros": 29,
       "erroresFicha": 0
     }
   },
   "enlaces": {
-    "comprobados": 1108,
-    "rotos": 5,
-    "sustituidos": 1,
-    "quitados": 5
+    "comprobados": 1137,
+    "rotos": 3,
+    "sustituidos": 2,
+    "quitados": 1
   }
 }
