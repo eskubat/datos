@@ -901,6 +901,18 @@ async function main() {
     });
     log(`Descartadas por el documento de la convocatoria (convenio o nominativa): ${fuera.length}${fuera.length ? ' · ' + fuera.slice(0, 40).join(', ') : ''}`);
   }
+  // Convocantes de fuera de Euskadi que exigen empadronamiento, residencia, domicilio o sede en su municipio o comunidad
+  // (tarea bdns-fuera-locales-directas, 1/12; docs/CATEGORIZACION.md, «Alcance»)
+  {
+    const fuera = [];
+    ayudas = ayudas.filter((a) => {
+      if (!(a.ambito && a.ambito.nivel === 'estado' && a.ambito.convocante)) return true;
+      const m = bdns.residenciaFuera([docs[a.id] || '', a._texto || ''].join('\n'), a.titulo);
+      if (m) fuera.push(`${a.id} («${m.replace(/\s+/g, ' ').slice(0, 80)}»)`);
+      return !m;
+    });
+    log(`Descartadas por exigir residencia o sede fuera de Euskadi: ${fuera.length}${fuera.length ? ' · ' + fuera.slice(0, 40).join(', ') : ''}`);
+  }
   const fuentes = {};
   const DIR_F = path.join('cache', 'fuentes');
   fs.mkdirSync(DIR_F, { recursive: true });

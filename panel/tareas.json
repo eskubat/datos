@@ -2488,8 +2488,8 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 7,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Pedida por el responsable el 1/12/2026 al ver ayudas de Puente Genil en la app."
+  "nota": "De las 80 ayudas publicadas de convocantes de fuera de Euskadi, 32 de las 56 con ficha guardada son de concesión directa (sin contar 2 concursos, que se quedan) y otras 6 exigen residir o estar empadronado en su municipio o comunidad (Picassent, Alcuéscar, Los Alcázares, San Rafael del Río, Aragón…). recolector/bdns.js descarta ahora las de fuera con tipoConvocatoria «Concesión directa» salvo premios y concursos, recolector/index.js quita las que exigen residencia, domicilio o sede fuera del País Vasco (mirando la documentación descargada, con excepciones para casos concretos y terceros) y la ficha de la BDNS de todas las de fuera se guarda en cache/bdns_antiguas_fichas.json. Se espera que tras el recolector de las 05:41 queden unas 35-40 de fuera de Euskadi (hoy 80); el log dirá cuántas cayeron por cada motivo."
  }
 ]

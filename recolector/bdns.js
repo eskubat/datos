@@ -275,7 +275,9 @@ async function antiguasAbiertas(yaEnIndice, desde, log) {
   });
   for (const c of deHoy) out.push({ it: c.it, amb: c.amb, d: fichas[c.num] });
   // Solo se guardan las fichas de las que siguen abiertas
-  for (const num of Object.keys(fichas)) { const v = vistas[num]; if (!v || !v.abierta || (v.fin && v.fin < hoy)) delete fichas[num]; }
+  // (las de fuera de Euskadi recientes, sin vista, se guardan mientras su ficha diga que siguen abiertas: ver recoger)
+  const abiertaSegunFicha = (f) => { const x = primeraFicha(f); const fin = iso(x.fechaFinSolicitud); return fin ? fin >= hoy : (x.abierto === true || x.abierto === 'true' || x.abierto === 'S'); };
+  for (const num of Object.keys(fichas)) { const v = vistas[num]; if (v ? (!v.abierta || (v.fin && v.fin < hoy)) : !abiertaSegunFicha(fichas[num])) delete fichas[num]; }
   try {
     fs.mkdirSync('cache', { recursive: true });
     fs.writeFileSync(CACHE_ANTIGUAS, JSON.stringify(vistas));
@@ -326,13 +328,20 @@ export async function recoger(log) {
   // territorios, o «XXXX - TODO EL MUNDO». Basta con que una de las regiones lo sea (convocatorias con varias regiones).
   const estatalOk = (d) => (d.regiones || []).some((r) => /^ES\s*-|^ES2(1\d?)?\s*-|^XXXX\s*-/i.test(String(r.descripcion || r || '').trim()));
   let fueraEstado = 0;
-  return indice.map(({ it, amb }, k) => {
+  const fichasFuera = {};
+  const directasFuera = [];
+  const salida = indice.map(({ it, amb }, k) => {
     let d = det[k] || {};
     if (Array.isArray(d)) d = d[0] || {};
     if (d.content && Array.isArray(d.content)) d = d.content[0] || {};
     // Estatales: solo las que se pueden pedir desde Euskadi (región «ES - España» o País Vasco)
     if (amb.nivel === 'estado' && !estatalOk(d)) { fueraEstado++; return null; }
     const num = String(it.numeroConvocatoria);
+    // Convocantes de fuera de Euskadi: se guarda su ficha (tipo y regiones) y se quitan las de concesión directa
+    if (amb.convocante) {
+      if (d && d.id != null) fichasFuera[num] = d;
+      if (directaFuera(d, it.descripcion || d.descripcion)) { directasFuera.push('bdns-' + num); return null; }
+    }
     const titulo = limpiaTitulo(it.descripcion || d.descripcion || '');
     const benef = lista(d.tiposBeneficiarios);
     const finalidad = txt(d.descripcionFinalidad);
@@ -396,4 +405,49 @@ export async function recoger(log) {
       errorFicha: det[k] && det[k].error ? det[k].error : undefined,
     };
   }).filter(Boolean);
+  log(`BDNS: ${directasFuera.length} de convocantes de fuera de Euskadi descartadas por ser de concesión directa${directasFuera.length ? ' · ' + directasFuera.slice(0, 40).join(', ') : ''}`);
+  // Ficha de la BDNS de todas las de fuera de Euskadi (también las recientes) en cache/bdns_antiguas_fichas.json
+  try {
+    let fichas = {};
+    try { fichas = JSON.parse(fs.readFileSync(CACHE_FICHAS_ANTIGUAS, 'utf8')); } catch {}
+    Object.assign(fichas, fichasFuera);
+    fs.mkdirSync('cache', { recursive: true });
+    fs.writeFileSync(CACHE_FICHAS_ANTIGUAS, JSON.stringify(fichas));
+  } catch {}
+  return salida;
+}
+
+// ---------- Convocantes de fuera de Euskadi (tarea bdns-fuera-locales-directas, 1/12) ----------
+// La BDNS pone a menudo «ES - ESPAÑA» en ayudas locales (Puente Genil, Picassent, Los Alcázares…), así que el filtro de
+// regiones deja pasar ayudas que solo pueden pedir sus vecinos. Se descartan las que exigen empadronamiento, residencia,
+// domicilio, sede o nacimiento en un municipio, provincia o comunidad distinta del País Vasco (docs/CATEGORIZACION.md,
+// «Alcance»), y las de concesión directa (campo tipoConvocatoria de la BDNS) salvo premios y concursos.
+const LUGAR_OK = /^(?:espa[nñ]a|el estado|el territorio (?:nacional|espa[nñ]ol|del estado)|territorio (?:nacional|espa[nñ]ol)|la uni[oó]n europea|un estado|cualquier|alg[uú]n|euskadi|el pa[ií]s vasco|la comunidad aut[oó]noma (?:del pa[ií]s vasco|de euskadi)|pa[ií]s vasco|araba|[aá]lava|bizkaia|vizcaya|gipuzkoa|guipúzcoa|el extranjero|el espacio econ[oó]mico)/i;
+const RESIDENCIA = /\b(?:empadronad[oa]s?|empadronamiento|residentes?|residir|resida[n]?|residencia (?:legal |efectiva )?|domiciliad[oa]s?|domicilio (?:fiscal |social )?|sede (?:social )?|nacid[oa]s?)(?:\s+(?:legal(?:mente)?|efectiva(?:mente)?|habitual(?:mente)?|y|e))*\s+(?:en|dentro de)\s+(?:alguno de los municipios de |cualquiera de los municipios de )?([^.;:\n]{3,70})/gi;
+const LUGAR_LOCAL = /^(?:el|la|los|las|este|esta|dicho|dicha|nuestr[oa])\s+(?:municipio|t[eé]rmino municipal|localidad|ciudad|villa|concejo|comunidad aut[oó]noma|regi[oó]n|provincia|isla|comarca|[aá]mbito territorial del (?:municipio|ayuntamiento))/i;
+// Instituciones con nombre propio que no son un lugar («residentes en Cruz Roja», Puente Genil, bdns-884437)
+const NO_LUGAR = /^(?:la )?(?:cruz roja|c[aá]ritas|centros?|residencias?|albergues?|pisos?|viviendas?|recursos?|instituciones?)\b/i;
+const PREMIO = /premi|concurs|certamen|sari\b|lehiaketa/i;
+// Concesión directa (instrumental o canónica) de un convocante de fuera: no se puede pedir, salvo premios y concursos
+export const directaFuera = (d, titulo) => /^\s*concesi[oó]n directa/i.test(String((d && d.tipoConvocatoria) || '')) && !PREMIO.test(titulo || '');
+// En premios y concursos solo se mira el principio (a veces la BDNS lleva adjunto otro plan municipal, Olvera, bdns-940059)
+export function residenciaFuera(texto, titulo = '') {
+  const t = PREMIO.test(titulo) ? String(texto || '').slice(0, 4000) : String(texto || '');
+  for (const m of t.matchAll(RESIDENCIA)) {
+    const lugar = m[1].trim();
+    if (LUGAR_OK.test(lugar) || NO_LUGAR.test(lugar)) continue;
+    // Requisito de una sola categoría o modalidad (premio local dentro de un concurso abierto): no cuenta
+    const antes = t.slice(Math.max(0, m.index - 200), m.index);
+    if (/categor[ií]a|modalidad|acc[eé]sit|premio (?:local|especial)/i.test(antes)) continue;
+    // Residencia de un tercero («familiar residente en Melilla», bdns-890874), no del solicitante
+    if (/(?:familiar(?:es)?|parientes?|fallecid[oa]s?|hu[eé]sped(?:es)?|\bdel|\bal|\bun|\buna)\s*$/i.test(antes)) continue;
+    if (LUGAR_LOCAL.test(lugar) && !/pa[ií]s vasco|euskadi/i.test(lugar)) return m[0].slice(0, 120);
+    // Nombre propio de un lugar («en Puente Genil», «en la Región de Murcia», «en Aragón»)
+    const p = lugar.replace(/^(?:el|la|los|las)\s+/i, '').replace(/^(?:municipio|ciudad|villa|provincia|comunidad aut[oó]noma|regi[oó]n|isla|comarca)\s+(?:de|del)\s+/i, '');
+    // Salvo excepciones de un caso concreto («con exclusión de los residentes en Melilla», «para los residentes en
+    // Baleares…», «los beneficiarios residentes en…»: Melilla, bdns-890874)
+    if (/(?:exclusi[oó]n de|excepto|salvo|para|beneficiari[oa]s|que ya)\s+(?:los|las|l[oa]s personas)?\s*$/i.test(antes)) continue;
+    if (/^[A-ZÁÉÍÓÚÑ][a-záéíóúñü'·-]+/.test(p) && !LUGAR_OK.test(p)) return m[0].slice(0, 120);
+  }
+  return '';
 }
