@@ -532,10 +532,10 @@
   "fuente": "Agencias de desarrollo comarcal",
   "quien": "Claude",
   "prioridad": 17,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "seccion": "fuentes",
-  "fecha": "2026-11-17",
-  "nota": "No he podido leer dirulaguntzak.oarsoaldea.eus: la red de la sesión rechaza el dominio y la petición de permiso de WebFetch caduca sin respuesta, así que no veo el HTML de las páginas erakunde/<n> y escribir el lector a ciegas sería inventar su estructura. No hay cambios en el código ni ayudas nuevas; queda pendiente de que se permita el dominio (tarea «Permitir dirulaguntzak.oarsoaldea.eus»)."
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): dirulaguntzak.oarsoaldea.eus responde 200 y se ve todo el catálogo: tabla /eu/laguntzak/taula (y /es/laguntzak/taula/aurten), fichas /eu/node/<n> con título y «*epea AAAA/MM/DD», organismo y fecha. Casi todo son ayudas de SPRI, Gobierno Vasco, ICEX o ICO que ya tenemos por otras fuentes: comparar antes de añadir lector."
  },
  {
   "id": "pcv-vigencia",
@@ -1301,9 +1301,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 67,
-  "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "La web oficial (becas.fundaciononce.es) no se pudo leer en esta pasada programada: la lectura web pide un permiso para ese sitio que nadie concede de madrugada, y la red de la sesión no llega a él. Según becas.com, las becas Oportunidad al Talento 2026-27 de FP (07/07-28/09/2026) y de máster (07/07-10/10/2026) ya cerraron y cada año se publican en el portal ayudasybecas.fundaciononce.es con una página nueva por año (…/becas-de-formación-profesional-2026), así que no sirve una lista fija como la de la UPV/EHU; las becas Por Talento Digital (hasta 31/12/2026) y las prácticas ONCE-Crue (hasta 30/11/2026) figuran abiertas pero sin confirmar en la fuente oficial. No se ha cambiado código ni añadido ayudas; hay que reintentarla en una pasada con alguien delante (para conceder el acceso a becas.fundaciononce.es y ayudasybecas.fundaciononce.es)."
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): becas.fundaciononce.es responde 200 y es legible: Becas Excelencia, Oposiciones, Prácticas ONCE-Crue, Investiga, Radia, Talento Digital, con fechas «Convocatoria abierta hasta el …». Las que se ven están cerradas (octubre-noviembre de 2026); comprobar cuáles siguen abiertas."
  },
  {
   "id": "upv-ehu-2027-comprobar",
@@ -1386,8 +1386,8 @@
   "quien": "Claude",
   "prioridad": 68,
   "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "La web oficial (fundacionmutua.es) y las bases 2026 en idipaz.es no se pudieron leer en esta pasada programada: la lectura web pide un permiso para esos sitios que nadie concede sin alguien delante, y la red de la sesión no llega a ellos (403 del proxy). Sin ver las páginas no se puede escribir un lector fiable (direcciones y redacción del plazo), así que no se ha cambiado código ni añadido ayudas; hoy no consta ninguna convocatoria abierta (la de investigación médica 2027 debería salir en diciembre). Reintentarla en una pasada con alguien delante que conceda el acceso a www.fundacionmutua.es e idipaz.es."
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): fundacionmutua.es responde HTTP 403 con el desafío de Cloudflare («Just a moment...») también desde Actions."
  },
  {
   "id": "fuente-fundacion-mapfre",
@@ -1408,10 +1408,10 @@
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
   "prioridad": 11,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "seccion": "fuentes",
-  "fecha": "2026-11-30",
-  "nota": "Sigue sin poder leerse (30/11/2026, 13:40): desde la shell de la sesión el proxy responde 403 «no rule or network setting allows this host» para www.donostia.eus, y la lectura web (WebFetch) de https://www.donostia.eus/ falla con «The permission request for this URL was not answered in time», o sea, la aprobación automática no cubre este dominio. No se ha cambiado código; Donostia sigue entrando solo por la BDNS (9 ayudas). Hace falta añadir donostia.eus a los dominios permitidos de la red del entorno (ver cuestión manual-capitales-donostia). · Revisión mensual (1/12): se intentará con el flujo Sondeo (tarea sondeo-tareas-bloqueadas)."
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): www.donostia.eus responde 200 y es legible, pero las direcciones antiguas de subvenciones redirigen a la portada; la portada solo enlaza «ayudas para aprender euskera». Falta encontrar la página del catálogo de subvenciones (por ejemplo, con otro sondeo de la sede o del buscador) y escribir el lector a partir de lo que devuelva Actions."
  },
  {
   "id": "capitales-bilbao",
@@ -1422,8 +1422,8 @@
   "prioridad": 10,
   "estado": "bloqueada",
   "seccion": "fuentes",
-  "fecha": "2026-11-30",
-  "nota": "Sigue sin poder leerse (30/11/2026, pasada de las 14:30): la red de la sesión no llega a www.bilbao.eus, bilbaoekintza.eus ni bilbaoeuskaraz.bilbao.eus (la conexión ni se establece), y la lectura de páginas (WebFetch) de esos cuatro enlaces, catálogo cid=1279127419260 incluido, falla porque la petición de permiso para el dominio no se responde en una tarea programada. No he cambiado nada; seguimos con las 3 ayudas de Bilbao que entran por la BDNS. Para avanzar hace falta que esos dominios estén permitidos de antemano en la lectura de páginas de la tarea programada (no basta con aprobarlos en el chat), o hacerla en una sesión con alguien delante. · Revisión mensual (1/12): se intentará con el flujo Sondeo (tarea sondeo-tareas-bloqueadas). Bilbao tiene 4 ayudas publicadas frente a 244 líneas en el histórico."
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): www.bilbao.eus sigue respondiendo HTTP 403 también desde Actions (portada y dos páginas de ayudas). En cambio bilbaoekintza.eus/ayudas-y-convocatorias responde 200 y es legible, así que la parte de Bilbao Ekintza se puede hacer por esa vía."
  },
  {
   "id": "bdns-municipios-nombre-bdns",
@@ -1481,9 +1481,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 65,
-  "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "No he podido leer ninguna página de los cuatro centros: desde la tarea programada la red de la sesión no llega a tabakalera.eus, azkunazentroa.eus, bilbaoarte.eus ni artium.eus, y la lectura de páginas (WebFetch) quedó sin permiso. Sin ver las convocatorias no puedo comprobar plazos ni escribir el lector, así que no he cambiado código y no se esperan ayudas nuevas por ahora; se puede retomar en una pasada con lectura de páginas (o permitiendo esas webs en la red de las tareas programadas)."
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): tabakalera.eus, azkunazentroa.eus y artium.eus responden 200 (bilbaoarte.eus/web redirige a una imagen). Tabakalera enlaza dos convocatorias 2027: /es/convocatoria-2deo-serieak-2027 y /es/convocatoria-audiogile-berriak-2027. Falta un sondeo de esas fichas y de las páginas de convocatorias de los otros tres centros."
  },
  {
   "id": "fuente-fundacion-sgae",
@@ -1553,9 +1553,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 69,
-  "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "No se ha podido leer fundacionendesa.org desde la tarea: la red de la sesión no llega (403 del proxy) y WebFetch no obtiene permiso en las pasadas sin nadie delante, así que no se puede ver cómo están hechas las páginas para escribir un lector fiable. La única convocatoria abierta (Emprendimiento Verde, hasta el 18/12/2026) ya está en cache/ayudas_extra.json; la siguiente (Biodiversidad) suele abrir en septiembre. Se puede desbloquear lanzándola con «Ejecutar ahora» con alguien delante que apruebe la lectura de fundacionendesa.org."
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): fundacionendesa.org responde 200 y la portada enlaza la «II convocatoria de ayudas a proyectos de emprendimiento verde» (/es/formacion-empleo/…). Falta leer esa ficha (plazo, requisitos) con otro sondeo."
  },
  {
   "id": "fuente-fundacion-banco-sabadell",
@@ -1566,8 +1566,8 @@
   "quien": "Claude",
   "prioridad": 70,
   "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "No se puede leer fundacionbancosabadell.com desde la tarea (la red de la sesión da 403 y no hay lectura de páginas), así que no se puede ver cómo están hechas sus páginas para escribir un lector fiable; hoy no tiene ninguna convocatoria abierta. Los cuatro premios (biomédica, ciencias e ingeniería, economía, talento) se anuncian en la sección V-B del BOE (BOE-B-2026-3037 a 3040) y los recogerá el lector de fundaciones del BOE cuando salgan en febrero; quedan fuera la Convocatoria de Proyectos (julio-septiembre) y las 15 Ayudas a la Investigación, para las que he añadido la tarea sabadell-proyectos-2027-vigilar."
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): www.fundacionbancosabadell.com no responde desde Actions (código 000: la conexión no se establece en 30 s)."
  },
  {
   "id": "fuente-interreg",
@@ -1589,9 +1589,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 74,
-  "estado": "bloqueada",
-  "fecha": "2026-11-30",
-  "nota": "euroregio.eu no se puede leer desde la tarea (el proxy de la sesión rechaza la conexión y WebFetch no tiene permiso), así que no he podido ver qué convocatorias hay abiertas ni la estructura de sus páginas o de /wp-json. La búsqueda web solo da noticias de ediciones pasadas (ciudadanía 2024, premio Bio-Salud 2026) sin ninguna abierta hoy confirmada. No he cambiado código ni datos; se puede retomar si se permite euroregio.eu en la red de la tarea o escribiendo el lector para que lo pruebe el recolector de GitHub Actions."
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): euroregio.eu responde 200 y enlaza /convocatories-euroregionals/ajuts-i-subvencions#convocatories-obertes; falta leer esa página con otro sondeo."
  },
  {
   "id": "fuente-eroski-solidaria",
@@ -1685,9 +1685,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 72,
-  "estado": "bloqueada",
-  "fecha": "2026-11-30",
-  "nota": "La web oficial (fundacioncarasso.org y su página de convocatorias fondationcarasso.org/es/convocatorias/convocatorias/) no se puede leer desde la sesión: la petición de acceso al dominio no se aprueba en las pasadas automáticas. Por páginas de terceros (becas.com, recursosculturales.com) y búsqueda web, hoy no hay ninguna convocatoria abierta: Arte por venir 2025-26 cerró el 10/11/2025 sin edición 2026-27 publicada y Complemento Directo 2026-27 cerró el 07/09/2026; no se esperan ayudas nuevas por ahora. Hace falta permitir fondationcarasso.org (cuestión manual-fuente-fundacion-carasso) o retomarla hacia junio de 2027, cuando abra Complemento Directo."
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): fondationcarasso.org/es/convocatorias/ responde 200 con la lista de convocatorias (Arte por venir 2026, Complemento directo 2026-2027, Sustentta 2026, NOTAR V…). La lista no dice cuáles están abiertas: falta un sondeo de cada ficha."
  },
  {
   "id": "aecc-revisar-salida",
@@ -1781,9 +1781,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 64,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "fecha": "2026-12-01",
-  "nota": "Ni bilbaomuseoa.eus ni guggenheim-bilbao.eus se pueden leer desde la sesión (el proxy rechaza los dos dominios) y una búsqueda web no muestra ninguna convocatoria abierta de los dos museos: las cinco de 2026 están cerradas y las próximas se esperan hacia marzo-junio de 2027 (las ayudas BBK de investigación, hacia octubre). No he cambiado código ni se esperan ayudas nuevas por ahora; hace falta que el responsable permita esos dos dominios (cuestión manual-fuente-museos-bilbao) y retomarla en marzo de 2027."
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): bilbaomuseoa.eus y guggenheim-bilbao.eus responden 200 y son legibles. El Basque Artist Program cerró el 26/06/2026 y la página de empleo del Bellas Artes no enlaza convocatorias, así que hoy no hay nada abierto que añadir."
  },
  {
   "id": "fuente-bizkaialde",
@@ -1793,9 +1793,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 66,
-  "estado": "bloqueada",
+  "estado": "pendiente",
   "fecha": "2026-12-01",
-  "nota": "No se pueden leer bizkaialde.eus ni el anuncio del BOB de 05/08/2026 desde la sesión (la petición de acceso no se aprueba y la red no llega), así que no he podido confirmar el plazo de la convocatoria 2026/2027; por el calendario de 2025 (22/09-16/10) lo más probable es que ya esté cerrada. Ninguna ficha de Bizkaialde está en publico/ayudas.json y no se esperan ayudas nuevas por ahora; he añadido la tarea bizkaialde-2027-vigilar para publicar la de 2027/2028 cuando abra (agosto-septiembre de 2027), y hará falta permitir bizkaialde.eus."
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): bizkaialde.eus responde 200 y es legible. La última convocatoria enlazada es la 2025-2026 (ANUNCIOCONVOCATORIAAYUDASBIZKAIALDE2025-26O2026.pdf) y no aparece la 2026-2027; véase también bizkaialde-2027-vigilar."
  },
  {
   "id": "sgae-listado-js",
@@ -1818,8 +1818,8 @@
   "quien": "Claude",
   "prioridad": 71,
   "estado": "bloqueada",
-  "fecha": "2026-11-30",
-  "nota": "No he podido leer fundacionsepi.es ni sepi.es desde la pasada (la lectura web falla en las dos), así que no puedo confirmar ninguna convocatoria abierta; la última que veo republicada (UC3M) es la del ICO, 25 becas de 1.100 €/mes, que cerró el 6/9/2026, y la de Iniciación en la empresa 2026 también es de primavera. Cada convocatoria tiene su ficha en https://www.fundacionsepi.es/becas/convocatorias-nuevas/convocatoria/?id=<código> con las bases en web.fundacionsepi.es/becas/bases/, lo que serviría para un lector si el recolector llega a esa web. No he cambiado código ni se esperan ayudas nuevas ahora."
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): www.fundacionsepi.es no responde desde Actions (código 000: la conexión no se establece en 30 s)."
  },
  {
   "id": "fuente-fundacion-randstad",
@@ -2036,8 +2036,8 @@
   "quien": "Claude",
   "prioridad": 19,
   "estado": "bloqueada",
-  "fecha": "2026-11-30",
-  "nota": "No he podido leer la página oficial (bizkaia.eus/es/bizkaiarepara) ni la nota de prensa del 4/11/2026: en esta ejecución programada el acceso web a bizkaia.eus quedó pendiente de permiso sin respuesta, y la búsqueda web solo devuelve los títulos, sin fechas ni si quedan bonos. No he añadido nada a cache/prestaciones.json para no inventar datos; se puede reintentar en una pasada con acceso a bizkaia.eus (o en «Ejecutar ahora» con alguien delante para aprobar el acceso). Reintento con el responsable delante (30/11/2026): bizkaia.eus sirve un CAPTCHA antibots tanto en https://www.bizkaia.eus/es/bizkaiarepara como en la nota de prensa, así que tampoco se puede leer aprobando el acceso. Hace falta copiar el texto desde un navegador o encontrar otra fuente oficial."
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): bizkaia.eus/es/bizkaiarepara responde 200 pero con la página de desafío anti-robots (TSPD), igual que en bob-portada-rota: no se puede leer."
  },
  {
   "id": "fulbright-espanoles-2027",
@@ -2191,9 +2191,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 73,
-  "estado": "bloqueada",
-  "fecha": "2026-11-30",
-  "nota": "No he podido leer el catálogo de EIT Food: desde la sesión no se aprueba el acceso a eitfood.eu (ni con la lectura de páginas ni desde la red de la sesión), y sin leer cada ficha no se pueden confirmar plazos, si España puede participar ni si hace falta consorcio. No he cambiado código ni añadido ayudas. Hace falta que el responsable permita eitfood.eu (cuestión manual-fuente-eit-food); varias convocatorias cierran pronto (7/12/2026, 5/01 y 15-27/01/2027), así que conviene retomarla en cuanto se permita. Lectura con el responsable delante (30/11/2026): https://www.eitfood.eu/open-calls se lee bien y lista 6 convocatorias abiertas que cierran entre el 7/12/2026 y el 27/01/2027: Venture Studio Founders (7/12/2026, sin financiación), EWA 2027-2028 (5/01/2027), Catalyse NEB 2027 (15/01/2027, start-ups), Proof of Concept & Technology Validation (18/01/2027, start-ups biotech), Agri-Food Biotech Member State Engagement (22/01/2027) y Seedbed Venture Catalyst (27/01/2027, start-ups). Las páginas no aclaran si pueden pedirlas entidades de España, si hace falta consorcio ni los importes (están en PDF y docx enlazados), así que no se ha añadido ninguna."
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): eitfood.eu/open-calls-overview responde 200 con las convocatorias y su «Deadline»: Venture Studio Founders (7/12/2026), EWA 2027-2028 (5/1/2027), Catalyse NEB 2027 (15/1/2027), Proof of Concept (18/1/2027) y otras sin fecha en el listado."
  },
  {
   "id": "fuente-caixabank-dualiza",
@@ -2368,9 +2368,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 5,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "He escrito scripts/probe.sh para descargar como EskubatBot las páginas de catálogo de las 15 tareas y lo he lanzado en GitHub Actions. Diez webs se leen bien y esas tareas vuelven a «pendiente» con lo que se ve (Donostia, Oarsoaldea, Bizkaialde, museos, centros de arte, ONCE, Endesa, Carasso, EIT Food, Eurorregión); siguen bloqueadas Bilbao (403; Bilbao Ekintza sí se lee), Bizkaia Repara (desafío anti-robots), Fundación Mutua (Cloudflare), Sabadell y SEPI (sin conexión). Ayudas nuevas: ninguna en esta pasada; EIT Food tiene 4 convocatorias abiertas con plazo."
  },
  {
   "id": "historico-noviembre-sin-aparecer",
