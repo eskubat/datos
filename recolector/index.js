@@ -16,6 +16,7 @@ import * as boefundaciones from './boefundaciones.js';
 import * as sgae from './sgae.js';
 import * as mapfre from './mapfre.js';
 import * as aecc from './aecc.js';
+import * as oarsoaldea from './oarsoaldea.js';
 import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { vistaRevision, huellasDocs, leerRevisados, guardarRevisados, DIR_REVISION } from './revision.js';
@@ -46,6 +47,7 @@ const FUENTES = [
   { clave: 'boefundaciones', nombre: 'Fundaciones privadas en el BOE (sección V, solo con plazo abierto)', mod: boefundaciones },
   { clave: 'sgae', nombre: 'Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)', mod: sgae },
   { clave: 'mapfre', nombre: 'Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)', mod: mapfre },
+  { clave: 'oarsoaldea', nombre: 'Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)', mod: oarsoaldea },
   { clave: 'aecc', nombre: 'AECC: ayudas a la investigación en cáncer (solo con plazo abierto)', mod: aecc },
 ];
 
@@ -519,6 +521,10 @@ async function main() {
     const nuevasDss = (resultados.donostia || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => x.amb === p.ambito.nombre && parecido(claves(p.titulo), x.k) >= 0.6));
     ayudas.push(...nuevasDss);
     log(`Donostia (web): ${nuevasDss.length} nuevas de ${(resultados.donostia || []).length}`);
+    // Catálogo de Oarsoaldea (tarea oarsoaldea-catalogo): mismos criterios que las capitales, para no repetir lo que ya llega por la BDNS o el BOG
+    const nuevasOarso = (resultados.oarsoaldea || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => (x.amb === p.ambito.nombre || p.ambito.municipios?.includes(x.amb)) && parecido(claves(p.titulo), x.k) >= 0.6));
+    ayudas.push(...nuevasOarso);
+    log(`Oarsoaldea: ${nuevasOarso.length} nuevas de ${(resultados.oarsoaldea || []).length}`);
     // Fundaciones privadas en el BOE (tarea fuente-boe-fundaciones): mismos criterios, para no repetir una beca que ya llegue por la BDNS o por cache/ayudas_extra.json
     const nuevasBoeF = (resultados.boefundaciones || []).filter((p) => !urls.has(p.url) && !kAy.some((x) => parecido(claves(p.titulo), x.k) >= 0.8));
     ayudas.push(...nuevasBoeF);

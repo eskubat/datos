@@ -342,6 +342,20 @@
      "fuente": []
     }
    ]
+  },
+  {
+   "clave": "oarsoaldea",
+   "que": "Ayudas de Oarsoaldea (agencia de desarrollo comarcal) y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia para personas emprendedoras, comercios y empresas (ABIATU, BERRABIATU, Pyme digital, fomento del pequeño comercio y del euskera…), que no siempre llegan por la BDNS.",
+   "como": "Tabla única /es/laguntzak/taula/aurten de dirulaguntzak.oarsoaldea.eus: el recolector toma solo las filas «AYUNTAMIENTO / COMARCA» con fecha de cierre futura, descarta préstamos y avales y lee la ficha /es/node/<n> de cada una (máx. 20), como EskubatBot.",
+   "pendiente": "Primera prueba real en el recolector de las 05:41 (la sesión no llegó a oarsoaldea.eus; estructura tomada del sondeo de GitHub Actions). Revisar en su salida la línea «Oarsoaldea: N filas…». Las ayudas de la agencia van con ámbito Gipuzkoa hasta que la app tenga ámbito comarcal.",
+   "quien": "Claude (código)",
+   "grupo": "Agencias de desarrollo comarcal",
+   "filas": [
+    {
+     "nombre": "dirulaguntzak.oarsoaldea.eus · tabla de ayudas del año",
+     "fuente": []
+    }
+   ]
   }
  ],
  "potenciales": [
@@ -374,7 +388,7 @@
    "tarea": "capitales"
   },
   {
-   "nombre": "Agencias de desarrollo comarcal (Behargintza, Inguralde, Debegesa…)",
+   "nombre": "Agencias de desarrollo comarcal (Behargintza, Inguralde, Debegesa…; Oarsoaldea ya se lee)",
    "por": "Ayudas al empleo y al comercio local; parte llega por la BDNS.",
    "hacer": "Medir qué falta comparando con la BDNS.",
    "quien": "Claude",
