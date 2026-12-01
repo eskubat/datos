@@ -2404,9 +2404,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 13,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Nuevo recolector/revision.js: para cada ficha de la cola se escribe cache/revision/<id>.txt con los documentos nuevos o cambiados desde su última revisión primero, los que no han cambiado en una línea («sin cambios desde AAAA-MM-DD») y las leyes consolidadas del BOE recortadas a 4.000 caracteres con aviso; pendientes.json gana archivoRevision y caracteresRevision, y docs/RESUMIR.md manda leer ese archivo (el «archivo» completo sigue valiendo para huellas y comprobaciones, así que ninguna ficha vuelve a la cola). Las huellas por documento se guardan en cache/docs_revisados.json al incorporar cada ficha y, de entrada, para todas las fichas vigentes. Con la cola de hoy (121 fichas, 14,0 M caracteres) solo el recorte de 17 leyes deja 12,1 M; cuando una ficha vuelve por un único documento cambiado, la simulación da 4,3 M (unos 35.000 por ficha en vez de 116.000). El recolector de las 05:41 lo registra en la línea «Vista para la revisión»."
  },
  {
   "id": "euskera-fichas-sin-eu",

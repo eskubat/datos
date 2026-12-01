@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { validar, aplicar, huella, huellaEstable, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { comprobarTitulo, aplicarTitulos } from './titulos.js';
 import { textosClaude } from './textos.js';
+import { huellasDocs, leerRevisados, guardarRevisados } from './revision.js';
 
 const leer = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const pendientes = leer('cache/pendientes.json', []);
@@ -26,6 +27,14 @@ for (const r of nuevos) {
   ok++;
 }
 fs.writeFileSync('cache/resumenes.json', JSON.stringify(cache));
+// Documentos que ha visto la revisión de cada ficha (recolector/revision.js): si la ficha vuelve a la cola, solo
+// se le dan enteros los que cambien
+if (hechos.size) {
+  const rev = leerRevisados();
+  const hoy = new Date().toISOString().slice(0, 10);
+  for (const id of hechos) { try { rev[id] = { fecha: hoy, d: huellasDocs(fs.readFileSync(porId.get(id).archivo, 'utf8')) }; } catch {} }
+  guardarRevisados(rev);
+}
 // Solo salen de la cola las ayudas cuya ficha se ha incorporado en esta pasada. Las reabiertas (reabrir.js) y las
 // retenidas con ocultarHastaFicha tienen ya una ficha con la misma huella que su entrada en pendientes, así que
 // comparar huellas las sacaría de la cola sin haberlas rehecho.

@@ -18,6 +18,7 @@ import * as mapfre from './mapfre.js';
 import * as aecc from './aecc.js';
 import { claveLinea } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
+import { vistaRevision, huellasDocs, leerRevisados, guardarRevisados, DIR_REVISION } from './revision.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
 import { docsCopiados } from './textos.js';
 import { resolver, estatal, fundacion, POR_ID, CATALOGO } from './organismos.js';
@@ -1000,6 +1001,37 @@ async function main() {
     .map((a) => ({ id: a.id, h: huella(fuentes[a.id]), titulo: a.titulo, organismoSugerido: a.organismoId, organismoFuente: a.organismoFuente || '', archivo: path.join(DIR_F, nombreF(a.id)), caracteres: fuentes[a.id].length }));
   // Tabla maestra de organismos para la tarea de categorización
   fs.writeFileSync(path.join('cache', 'organismos.json'), JSON.stringify(CATALOGO.map(({ id, completo, alias }) => ({ id, nombre: completo, alias })), null, 1));
+  // Vista para la revisión (recolector/revision.js): documentos cambiados primero, los ya revisados en una línea y
+  // leyes consolidadas del BOE recortadas. El «archivo» completo no cambia (huellas y comprobaciones).
+  try {
+    const revisados = leerRevisados();
+    let cambioReg = false;
+    // Registro inicial de las fichas que siguen valiendo para su texto actual y aún no lo tienen
+    const enCola = new Set(pendientes.map((p) => p.id));
+    for (const a of ayudas) {
+      if (enCola.has(a.id) || revisados[a.id] || !fuentes[a.id] || !cacheRes[a.id]) continue;
+      if (fichaVigente(cacheRes[a.id], a.id, fuentes[a.id])) { revisados[a.id] = { fecha: cacheRes[a.id].fecha || '', d: huellasDocs(fuentes[a.id]) }; cambioReg = true; }
+    }
+    const ids = new Set(ayudas.map((a) => a.id));
+    for (const id of Object.keys(revisados)) if (!ids.has(id)) { delete revisados[id]; cambioReg = true; }
+    if (cambioReg) guardarRevisados(revisados);
+    fs.mkdirSync(DIR_REVISION, { recursive: true });
+    const vivosR = new Set();
+    let antes = 0, despues = 0, conVista = 0;
+    for (const p of pendientes) {
+      const v = vistaRevision(fuentes[p.id], revisados[p.id]);
+      antes += p.caracteres;
+      if (v.sinCambios || v.leyes) {
+        const f = path.join(DIR_REVISION, path.basename(p.archivo));
+        fs.writeFileSync(f, v.texto);
+        vivosR.add(path.basename(f));
+        p.archivoRevision = f; p.caracteresRevision = v.texto.length; p.docsCambiados = v.cambiados; p.docsSinCambios = v.sinCambios;
+        despues += v.texto.length; conVista++;
+      } else { p.archivoRevision = p.archivo; p.caracteresRevision = p.caracteres; despues += p.caracteres; }
+    }
+    for (const f of fs.readdirSync(DIR_REVISION)) if (!vivosR.has(f)) fs.rmSync(path.join(DIR_REVISION, f));
+    log(`Vista para la revisión: ${conVista}/${pendientes.length} fichas recortadas · caracteres de la cola ${antes} → ${despues} (${pendientes.length ? Math.round(antes / pendientes.length) : 0} → ${pendientes.length ? Math.round(despues / pendientes.length) : 0} por ficha) · registro de documentos revisados: ${Object.keys(revisados).length}`);
+  } catch (e) { log(`Vista para la revisión: ${e.message}`); }
   fs.writeFileSync(path.join('cache', 'pendientes.json'), JSON.stringify(pendientes, null, 1));
   log(`Pendientes de resumen: ${pendientes.length}`);
   // Huella sin orden («ho», tarea fuentes-orden-documentos-estable) para las fichas que valen para su texto actual:
