@@ -30,6 +30,14 @@ const fechaOk = (d, m) => Number(m) >= 1 && Number(m) <= 12 && Number(d) >= 1 &&
 export function plazoNumerico(t) {
   let inicio = null; let fin = null;
   const v = String(t || '').toLowerCase();
+  // Bloque de cierre de las fichas de contraelcancer.es (visto en el registro del 30/11/2026):
+  // «10/12/2026 Hora de cierre: 03:00 pm Estado: Abierta». La fecha va justo antes de «Hora de cierre».
+  for (const m of v.matchAll(new RegExp(`${NUM}\\s*hora de cierre`, 'g'))) {
+    if (!fechaOk(m[1], m[2])) continue;
+    const ff = isoNum(m[1], m[2], m[3]);
+    if (!fin || ff > fin) fin = ff;
+  }
+  if (fin) return { inicio, fin };
   const clave = /plazo|cierre|fecha l[ií]mite|presentaci[oó]n de solicitudes|solicitudes/g;
   for (const m of v.matchAll(clave)) {
     const tramo = v.slice(m.index, m.index + 200);
@@ -108,7 +116,7 @@ export async function recoger(log = console.log) {
     const titulo = x.titulo || tituloDePagina(html) || x.enlace;
     if (!titulo) { log(`AECC: ${x.url} sin título; no se publica`); return; }
     if (excluir && x.descubierta && excluir.test(titulo)) { log(`AECC: ${x.id} («${titulo}») no es una convocatoria; no se publica`); return; }
-    if (/plazo (de (solicitud|presentaci[oó]n) )?(cerrado|finalizado)|convocatoria cerrada/i.test(pagina)) { log(`AECC: ${x.id} cerrada según la página`); return; }
+    if (/plazo (de (solicitud|presentaci[oó]n) )?(cerrado|finalizado)|convocatoria cerrada|hora de cierre:?\s*[\d:]+\s*(?:[ap]\.?\s?m\.?)?\s*estado:?\s*cerrada/i.test(pagina)) { log(`AECC: ${x.id} cerrada según la página`); return; }
     let { inicio, fin } = plazo(pagina, hoy);
     if (!fin) ({ inicio, fin } = plazoNumerico(pagina));
     if (!fin) { const mu = muestraPlazo(pagina); log(`AECC: ${x.id} («${titulo}») sin plazo de solicitud reconocible; no se publica${mu ? ` · texto: «${mu}»` : ' · la página no menciona plazo ni fechas'}`); return; }
