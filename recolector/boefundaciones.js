@@ -5,7 +5,7 @@
 // en JSON, como EskubatBot) de los últimos DIAS días, y se queda con los anuncios de la sección V cuyo emisor o título
 // es una fundación y cuyo título habla de becas, premios, ayudas o convocatorias. De cada uno se lee el anuncio (HTML)
 // y SOLO se publica si tiene un plazo de solicitud claro y abierto (mismo reconocimiento de plazo que la UPV/EHU).
-// Caché: cache/boe_fundaciones/<AAAAMMDD>.json guarda los anuncios candidatos de cada sumario ya leído (un sumario
+// Caché: cache/boe_fundaciones_v2/<AAAAMMDD>.json guarda los anuncios candidatos de cada sumario ya leído (un sumario
 // pasado no cambia), así cada día solo se descarga el sumario nuevo; los de más de DIAS días se borran.
 // Si un sumario o un anuncio no se puede leer, se salta: el fallo no afecta a las demás fuentes.
 import fs from 'node:fs';
@@ -14,7 +14,8 @@ import { pedir, texto, enParalelo, temasDe, paraDeTexto } from './comun.js';
 import { plazo } from './ehu.js';
 
 const DIAS = 60;
-const CACHE = path.join('cache', 'boe_fundaciones');
+// v2 (1/12/2026): los sumarios guardados antes no traían los anuncios de V-C (ver itemsDe); se vuelven a leer una vez
+const CACHE = path.join('cache', 'boe_fundaciones_v2');
 const SECCIONES = /^5[BC]$/;
 // «Fundación»/«Fundazioa», no «fundacional» (salía el movimiento asociativo y fundacional del Instituto de las Mujeres)
 const ES_FUNDACION = /fundaci[oó]n(?:es)?(?![a-záéíóú])|fundazio/i;
@@ -35,6 +36,22 @@ function hoyMadrid() {
 const lista = (x) => (Array.isArray(x) ? x : x ? [x] : []);
 const capital = (s) => String(s || '').toLowerCase().replace(/(^|[\s«"(\-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(De|Del|La|Las|Los|Y|E|Para|En|El)\b/g, (m) => m.toLowerCase());
 
+// Anuncios de un departamento estén donde estén: en el JSON suelen ir en dep.item o dep.epigrafe[].item, pero la
+// muestra del 1/12/2026 dio en V-C «1 departamentos, 0 epígrafes, 0 anuncios» (van bajo otra clave), así que se
+// recorre el departamento entero y se toma todo objeto con identificador y título, con el nombre del epígrafe si lo hay.
+function itemsDe(dep) {
+  const out = [];
+  const visita = (n, epi, clave) => {
+    if (Array.isArray(n)) { for (const x of n) visita(x, epi, clave); return; }
+    if (!n || typeof n !== 'object') return;
+    if (n.identificador && n.titulo) { out.push([epi, n]); return; }
+    const e = clave === 'epigrafe' && n.nombre ? n.nombre : epi;
+    for (const [k, v] of Object.entries(n)) if (v && typeof v === 'object') visita(v, e, k);
+  };
+  for (const [k, v] of Object.entries(dep || {})) if (v && typeof v === 'object') visita(v, '', k);
+  return out;
+}
+
 // Recorre el sumario (seccion > departamento > epigrafe > item, con objetos o listas según el día) y saca los anuncios de la sección V
 function anuncios(sumario) {
   const out = [];
@@ -43,12 +60,10 @@ function anuncios(sumario) {
     if (!SECCIONES.test(String(s.codigo || ''))) continue;
     for (const dep of lista(s.departamento)) {
       const emisor = dep.nombre || '';
-      const items = [...lista(dep.item)];
-      for (const e of lista(dep.epigrafe)) items.push(...lista(e.item));
-      for (const it of items) {
+      for (const [epi, it] of itemsDe(dep)) {
         const titulo = String(it.titulo || '').trim();
         if (!it.identificador || !titulo) continue;
-        if (!(ES_FUNDACION.test(emisor) || ES_FUNDACION.test(titulo))) continue;
+        if (!(ES_FUNDACION.test(emisor) || ES_FUNDACION.test(epi) || ES_FUNDACION.test(titulo))) continue;
         if (!ES_CONVOCATORIA.test(titulo) || NO.test(titulo)) continue;
         const pdf = typeof it.url_pdf === 'object' ? it.url_pdf?.texto : it.url_pdf;
         out.push({ id: it.identificador, titulo, emisor, seccion: s.codigo, html: it.url_html || `https://www.boe.es/diario_boe/txt.php?id=${it.identificador}`, pdf: pdf || '' });
@@ -65,15 +80,16 @@ function muestra(sumario) {
   const lineas = [];
   for (const d of lista(sumario?.data?.sumario?.diario)) for (const s of lista(d.seccion)) {
     if (!SECCIONES.test(String(s.codigo || ''))) continue;
-    let deps = 0; let epis = 0; const ej = [];
+    let deps = 0; let epis = 0; const ej = []; const claves = new Set();
     for (const dep of lista(s.departamento)) {
       deps++;
-      for (const it of lista(dep.item)) ej.push([dep.nombre || '', '', it.titulo || '']);
-      for (const e of lista(dep.epigrafe)) { epis++; for (const it of lista(e.item)) ej.push([dep.nombre || '', e.nombre || '', it.titulo || '']); }
+      epis += lista(dep.epigrafe).length;
+      for (const k of Object.keys(dep || {})) claves.add(k);
+      for (const [epi, it] of itemsDe(dep)) ej.push([dep.nombre || '', epi, it.titulo || '']);
     }
     const fund = ej.filter((x) => ES_FUNDACION.test(x.join(' ')));
     const ejemplos = [...fund, ...ej.filter((x) => !fund.includes(x))].slice(0, 4).map((x) => x.map((y) => String(y).slice(0, 90)).join(' › '));
-    lineas.push(`sección ${s.codigo}: ${deps} departamentos, ${epis} epígrafes, ${ej.length} anuncios (${fund.length} nombran una fundación); ejemplos: ${ejemplos.join(' | ') || 'ninguno'}`);
+    lineas.push(`sección ${s.codigo}: ${deps} departamentos, ${epis} epígrafes, ${ej.length} anuncios (${fund.length} nombran una fundación); claves del departamento: ${[...claves].join(', ') || 'ninguna'}; ejemplos: ${ejemplos.join(' | ') || 'ninguno'}`);
   }
   return lineas;
 }
