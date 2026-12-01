@@ -77,28 +77,6 @@
   "caracteresRevision": 119640
  },
  {
-  "id": "bdns-887173",
-  "h": "e7a68ef0da2db280",
-  "titulo": "Subvención para sufragar el gasto de alquiler de escenarios para su uso en las fiestas patronales de las localidades de arratzua-ubarrundia",
-  "organismoSugerido": "ayto-arrazua-ubarrundia",
-  "organismoFuente": "Ayuntamiento de arratzua-ubarrundia",
-  "archivo": "cache/fuentes/bdns-887173-49b4b119.txt",
-  "caracteres": 23225,
-  "archivoRevision": "cache/fuentes/bdns-887173-49b4b119.txt",
-  "caracteresRevision": 23225
- },
- {
-  "id": "eus-ayuda-subvencion-2026-isv-promocion",
-  "h": "1612eb18db18fbda",
-  "titulo": "ISV Promoción - Ayudas a la promoción y comunicación en terceros países del programa de la Intervención Sectorial Vitivinícola",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-promocion-1b13101e.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-isv-promocion-1b13101e.txt",
-  "caracteresRevision": 300000
- },
- {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -119,28 +97,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-897355-04ebc981.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "bdns-887140",
-  "h": "997384cb4fe263af",
-  "titulo": "Subvenciones para contratación de vehículos con conductor/a, de servicio público o empresa privada",
-  "organismoSugerido": "ayto-arrazua-ubarrundia",
-  "organismoFuente": "Ayuntamiento de arratzua-ubarrundia",
-  "archivo": "cache/fuentes/bdns-887140-9fe334f5.txt",
-  "caracteres": 30722,
-  "archivoRevision": "cache/fuentes/bdns-887140-9fe334f5.txt",
-  "caracteresRevision": 30722
- },
- {
-  "id": "bdns-887130",
-  "h": "1e7691707e521a60",
-  "titulo": "Subvenciones para la contratación de vehículos con conductor, de servicio público o empresa privada",
-  "organismoSugerido": "ayto-arrazua-ubarrundia",
-  "organismoFuente": "Ayuntamiento de arratzua-ubarrundia",
-  "archivo": "cache/fuentes/bdns-887130-8d9c14f4.txt",
-  "caracteres": 27359,
-  "archivoRevision": "cache/fuentes/bdns-887130-8d9c14f4.txt",
-  "caracteresRevision": 27359
  },
  {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
@@ -165,17 +121,6 @@
   "caracteres": 6320,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
   "caracteresRevision": 6320
- },
- {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "e61d14a439aa9363",
-  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 78117,
-  "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteresRevision": 78117
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -268,30 +213,6 @@
   "caracteresRevision": 44036
  },
  {
-  "id": "eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza",
-  "h": "804669b06fd0aa51",
-  "titulo": "FEADER, Fondo Europeo Agrícola y de Desarrollo Rural, en el marco de la Política Agraria Común de la UE",
-  "organismoSugerido": "gv-lehendakaritza",
-  "organismoFuente": "Lehendakaritza",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
-  "caracteresRevision": 141530,
-  "docsCambiados": 7,
-  "docsSinCambios": 0
- },
- {
-  "id": "ara-01122002",
-  "h": "9bd5ede1bc03e47e",
-  "titulo": "Ayudas forestales",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01122002-f280766c.txt",
-  "caracteres": 57121,
-  "archivoRevision": "cache/fuentes/ara-01122002-f280766c.txt",
-  "caracteresRevision": 57121
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -369,17 +290,6 @@
   "caracteresRevision": 366
  },
  {
-  "id": "bdns-942787",
-  "h": "f3d565444dc23520",
-  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
-  "organismoSugerido": "ayto-errenteria",
-  "organismoFuente": "Ayuntamiento de errenteria",
-  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteres": 147749,
-  "archivoRevision": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteresRevision": 147749
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -402,28 +312,6 @@
   "caracteresRevision": 29159
  },
  {
-  "id": "prest-gipuzkoa-mugi-colectivos",
-  "h": "fbdd51b31bc31be1",
-  "titulo": "Tarjeta Mugi de colectivo",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
-  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
-  "caracteres": 23600,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
-  "caracteresRevision": 23600
- },
- {
-  "id": "prest-ue-erasmus-jovenes-emprendedores",
-  "h": "984a2ead4f3e5e35",
-  "titulo": "Programa Erasmus para Jóvenes Emprendedores: estancias con empresarios de otro país",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
-  "caracteres": 101943,
-  "archivoRevision": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
-  "caracteresRevision": 101943
- },
- {
   "id": "prest-vitoria-bonificaciones-energia",
   "h": "e66797a656b07605",
   "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
@@ -435,94 +323,6 @@
   "caracteresRevision": 200111
  },
  {
-  "id": "bdns-939239",
-  "h": "9ba9002cae99250a",
-  "titulo": "Bases del ii concurso de diseño del cartel de las jornadas gastronómicas de la verdura",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de calahorra",
-  "archivo": "cache/fuentes/bdns-939239-85b70ade.txt",
-  "caracteres": 15943,
-  "archivoRevision": "cache/fuentes/bdns-939239-85b70ade.txt",
-  "caracteresRevision": 15943
- },
- {
-  "id": "bdns-918644",
-  "h": "b0b510fcaa418815",
-  "titulo": "Convocatoria de las ayudas Juan de la Cierva",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de investigación",
-  "archivo": "cache/fuentes/bdns-918644-c298d45a.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-918644-c298d45a.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-932745",
-  "h": "a54de9dad87f78d7",
-  "titulo": "Lxxix Certamen Nacional de Bandas de Música \"Ciudad de Cullera\"",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cullera",
-  "archivo": "cache/fuentes/bdns-932745-612c0750.txt",
-  "caracteres": 49096,
-  "archivoRevision": "cache/fuentes/bdns-932745-612c0750.txt",
-  "caracteresRevision": 49096
- },
- {
-  "id": "bdns-944738",
-  "h": "74c2d38383590d56",
-  "titulo": "Convocatoria para la concesión del v premi verdaguer de recerca",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de folgueroles",
-  "archivo": "cache/fuentes/bdns-944738-e064a516.txt",
-  "caracteres": 21254,
-  "archivoRevision": "cache/fuentes/bdns-944738-e064a516.txt",
-  "caracteresRevision": 21254
- },
- {
-  "id": "bdns-938071",
-  "h": "60396753c1c2b7b6",
-  "titulo": "Decreto de alcaldía de 26 de octubre de del Ayuntamiento de Foios,",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de foios",
-  "archivo": "cache/fuentes/bdns-938071-063acf68.txt",
-  "caracteres": 27758,
-  "archivoRevision": "cache/fuentes/bdns-938071-063acf68.txt",
-  "caracteresRevision": 27758
- },
- {
-  "id": "bdns-918641",
-  "h": "06c14ae99d8b1ef8",
-  "titulo": "Convocatoria de las ayudas Ramón y Cajal",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de investigación",
-  "archivo": "cache/fuentes/bdns-918641-95ce27f6.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-918641-95ce27f6.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "aecc-proyectos-generales-2026",
-  "h": "a99acbe48e6b237f",
-  "titulo": "Proyectos Generales AECC",
-  "organismoSugerido": "fund-aecc",
-  "organismoFuente": "Asociación Española Contra el Cáncer",
-  "archivo": "cache/fuentes/aecc-proyectos-generales-2026-b262949b.txt",
-  "caracteres": 231396,
-  "archivoRevision": "cache/fuentes/aecc-proyectos-generales-2026-b262949b.txt",
-  "caracteresRevision": 231396
- },
- {
-  "id": "aecc-proyectos-estrategicos-aecc-2026",
-  "h": "630925db9116b31a",
-  "titulo": "Proyectos Estratégicos AECC",
-  "organismoSugerido": "fund-aecc",
-  "organismoFuente": "Asociación Española Contra el Cáncer",
-  "archivo": "cache/fuentes/aecc-proyectos-estrategicos-aecc-2026-dc2ba060.txt",
-  "caracteres": 229499,
-  "archivoRevision": "cache/fuentes/aecc-proyectos-estrategicos-aecc-2026-dc2ba060.txt",
-  "caracteresRevision": 229499
- },
- {
   "id": "bdns-935647",
   "h": "8531ba3127f64ced",
   "titulo": "Bases del concurso para la elección del cartel del carnaval",
@@ -532,85 +332,6 @@
   "caracteres": 18966,
   "archivoRevision": "cache/fuentes/bdns-935647-129182b2.txt",
   "caracteresRevision": 18966
- },
- {
-  "id": "bdns-932894",
-  "h": "4222f6e9838ca659",
-  "titulo": "Vigésimo tercer concurso de música festera \"Francesc Cerdà\". Modalidad Marcha Mora",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de olleria, l'",
-  "archivo": "cache/fuentes/bdns-932894-4f4a4226.txt",
-  "caracteres": 17225,
-  "archivoRevision": "cache/fuentes/bdns-932894-4f4a4226.txt",
-  "caracteresRevision": 17225
- },
- {
-  "id": "bdns-918648",
-  "h": "b51da62ff8d82e44",
-  "titulo": "Convocatoria de ayudas para personal técnico y de gestión de I+D+i",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de investigación",
-  "archivo": "cache/fuentes/bdns-918648-2dcca9bc.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-918648-2dcca9bc.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-932807",
-  "h": "9b1ff63e1b2e773c",
-  "titulo": "II Edición Convocatoria IAtecUV del programa de incubación de proyectos empresariales de carácter innovador vinculados al sector",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat de valència (estudi general)",
-  "archivo": "cache/fuentes/bdns-932807-9d75d351.txt",
-  "caracteres": 263528,
-  "archivoRevision": "cache/revision/bdns-932807-9d75d351.txt",
-  "caracteresRevision": 165352,
-  "docsCambiados": 11,
-  "docsSinCambios": 0
- },
- {
-  "id": "extra-fund-endesa-emprendimiento-verde-2026",
-  "h": "200398036163f874",
-  "titulo": "II Convocatoria de ayudas a proyectos de Emprendimiento Verde (Fundación Endesa)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Fundación Endesa",
-  "archivo": "cache/fuentes/extra-fund-endesa-emprendimiento-verde-2026-29267eb3.txt",
-  "caracteres": 110147,
-  "archivoRevision": "cache/fuentes/extra-fund-endesa-emprendimiento-verde-2026-29267eb3.txt",
-  "caracteresRevision": 110147
- },
- {
-  "id": "bdns-921846",
-  "h": "c888f9feeadb398a",
-  "titulo": "Bases 32º certamen internacional juvenil de habaneras, torrevieja",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Patronato del certamen internacional de habaneras y polifonía",
-  "archivo": "cache/fuentes/bdns-921846-8b3891a8.txt",
-  "caracteres": 19078,
-  "archivoRevision": "cache/fuentes/bdns-921846-8b3891a8.txt",
-  "caracteresRevision": 19078
- },
- {
-  "id": "bdns-941291",
-  "h": "c0a6b76fc04179b6",
-  "titulo": "Xxv certamen de teatro aficionado ana mª vidal. brunete",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de brunete",
-  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
-  "caracteres": 22616,
-  "archivoRevision": "cache/fuentes/bdns-941291-648a2b7b.txt",
-  "caracteresRevision": 22616
- },
- {
-  "id": "bdns-939684",
-  "h": "554d1dc1ae0b823f",
-  "titulo": "Concurso de carteles para el carnaval",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cabra",
-  "archivo": "cache/fuentes/bdns-939684-2ec5511e.txt",
-  "caracteres": 33391,
-  "archivoRevision": "cache/fuentes/bdns-939684-2ec5511e.txt",
-  "caracteresRevision": 33391
  },
  {
   "id": "bdns-940683",

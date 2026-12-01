@@ -943,7 +943,8 @@
   "titulo": "Convocatoria de subvenciones para la rehabilitación de fachadas, cubiertas y supresión de barreras arquitectónicas en edificios de uso residencial colectivo de Iurreta (Decretos de Alcaldía 1045/26, de 9 de noviembre, y 1090/26, de 19 de noviembre de 2026)",
   "botha": [],
   "urls": [
-   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1563908"
+   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1563908",
+   "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx"
   ],
   "estado": "fallo",
   "fecha": "2026-12-01",
@@ -991,7 +992,8 @@
   "titulo": "Convocatoria de subvenciones para la instalación y reforma de pozos sépticos en viviendas, ejercicio 2026, del Ayuntamiento de Iurreta (Decretos 1044/26 y 1087/26; BDNS 945337). El PDF de la BDNS es una imagen escaneada sin texto",
   "botha": [],
   "urls": [
-   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564734"
+   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564734",
+   "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx"
   ],
   "estado": "fallo",
   "fecha": "2026-12-01",
@@ -1007,7 +1009,8 @@
   "titulo": "Convocatoria de subvención para la limpieza de pozos sépticos o depuradoras análogas en viviendas, ejercicio 2026, del Ayuntamiento de Iurreta (Decretos 1043/26 y 1086/26; BDNS 945307). El PDF de la BDNS es una imagen escaneada sin texto",
   "botha": [],
   "urls": [
-   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564590"
+   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564590",
+   "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx"
   ],
   "estado": "fallo",
   "fecha": "2026-12-01",
@@ -1209,5 +1212,10 @@
     "motivo": "es de otra convocatoria"
    }
   ]
+ },
+ "bdns-935647": {
+  "titulo": "Bases del concurso del cartel anunciador del Carnaval 2027 del Ayuntamiento de Navalmoral de la Mata (Cáceres), aprobadas por la Junta de Gobierno Local el 13 de octubre de 2026 (expediente 6277/2026; BDNS 935647). El archivo solo trae el certificado del acuerdo; falta el anexo con las bases (participantes, premios y requisitos)",
+  "botha": [],
+  "urls": []
  }
 }

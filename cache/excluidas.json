@@ -428,5 +428,55 @@
   "parecidaA": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
   "motivo": "Misma convocatoria de transporte a centros educativos de Vitoria-Gasteiz que la ficha de la sede electrónica vg-…-2509532.",
   "fecha": "2026-11-29"
+ },
+ "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud": {
+  "parecidaA": "bdns-890370",
+  "motivo": "La misma convocatoria del Ayuntamiento de Donostia / San Sebastián (subvenciones para actividades puntuales de normalización del euskera: jornadas, seminarios, entregas de premios) llegada por dos fuentes: el catálogo de trámites de donostia.eus y la BDNS.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-890370": {
+  "parecidaA": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
+  "motivo": "La misma convocatoria del Ayuntamiento de Donostia / San Sebastián (subvenciones para actividades puntuales de normalización del euskera: jornadas, seminarios, entregas de premios) llegada por dos fuentes: el catálogo de trámites de donostia.eus y la BDNS.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-915158": {
+  "parecidaA": "bdns-915163",
+  "motivo": "Dos convocatorias del Ministerio de Agricultura (Real Decreto 388/2021) con la misma página oficial, mismas fechas y mismos solicitantes (autónomos y pymes) para subvencionar avales de SAECA en el sector agroalimentario y pesquero; una lo dice en el título y la otra no.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-915163": {
+  "parecidaA": "bdns-915158",
+  "motivo": "Dos convocatorias del Ministerio de Agricultura (Real Decreto 388/2021) con la misma página oficial, mismas fechas y mismos solicitantes (autónomos y pymes) para subvencionar avales de SAECA en el sector agroalimentario y pesquero; una lo dice en el título y la otra no.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-890300": {
+  "parecidaA": "bdns-890304",
+  "motivo": "Dos líneas del reafianzamiento de avales a pymes de 2026 (Reglamento 651/2014, SA.112149) que solo se diferencian en que una se financia con fondos MRR.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-890304": {
+  "parecidaA": "bdns-890300",
+  "motivo": "Dos líneas del reafianzamiento de avales a pymes de 2026 (Reglamento 651/2014, SA.112149) que solo se diferencian en que una se financia con fondos MRR.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-890291": {
+  "parecidaA": "bdns-890292",
+  "motivo": "Dos líneas de minimis general del reafianzamiento de avales a pymes de 2026 que solo se diferencian en que una se financia con fondos MRR.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-890292": {
+  "parecidaA": "bdns-890291",
+  "motivo": "Dos líneas de minimis general del reafianzamiento de avales a pymes de 2026 que solo se diferencian en que una se financia con fondos MRR.",
+  "fecha": "2026-12-01"
+ },
+ "bdns-884152": {
+  "parecidaA": "bdns-915710",
+  "motivo": "Dos convocatorias de la Universitat Politècnica de València de movilidad Erasmus+ BIP en la Alianza ENHANCE (proyectos 2025 y 2026), con el mismo título y fines distintos (abril de 2027 y marzo de 2028).",
+  "fecha": "2026-12-01"
+ },
+ "bdns-915710": {
+  "parecidaA": "bdns-884152",
+  "motivo": "Dos convocatorias de la Universitat Politècnica de València de movilidad Erasmus+ BIP en la Alianza ENHANCE (proyectos 2025 y 2026), con el mismo título y fines distintos (abril de 2027 y marzo de 2028).",
+  "fecha": "2026-12-01"
  }
 }
