@@ -2392,9 +2392,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 12,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Leídos los dos planes que la tarea citaba: el anexo PES 2026 de Ciencia, Universidades e Innovación (68 líneas, 21 con convocatoria pública) y el PES 2026-2029 de Lanbide (32 de concurrencia de 58). Comparadas con ayudas.json e historico.json, faltan en Ciencia Egonlabur, Basque Visiting Fellowship, Premio Euskadi de Investigación y cuatro líneas para agentes de la RVCTI, y en Lanbide la reducción de parcialidad no deseada, orientación y centros de empleo 2026-2027, prácticas no laborales de certificados y los proyectos de arraigo; el resto (becas universitarias, Ikasiker, predoc/posdoc, congresos, 50+, Lehen Aukera, relevo, Ikerlan, conciliación, discapacidad, inserción, empleo local, compromiso de contratación) ya está. No cambia el código ni añade ayudas ahora; quedan tres tareas nuevas (dos con las líneas que faltan y una con los demás departamentos)."
  },
  {
   "id": "recortar-textos-revision",
@@ -2503,5 +2503,41 @@
   "estado": "pendiente",
   "fecha": "2026-12-01",
   "nota": "Añadida al revisar las convocatorias de noviembre que el histórico daba por no aparecidas (1/12/2026)."
+ },
+ {
+  "id": "pes-ciencia-lineas-faltan",
+  "titulo": "Ciencia, Universidades e Innovación: buscar las convocatorias del plan de subvenciones 2026 que no tenemos",
+  "detalle": "Según el anexo PES-2026-DPZUB-Anexo-CAS_09.pdf (https://www.euskadi.eus/contenidos/plan_departamental/zub_plan_estra_26/es_def/adjuntos/PES-2026-DPZUB-Anexo-CAS_09.pdf) hay líneas con convocatoria pública que no aparecen ni en ayudas.json ni en historico.json: para personas, Egonlabur (estancias del personal investigador predoctoral, 465.000 €), Basque Visiting Fellowship (22.464 €) y Premio Euskadi de Investigación (42.000 €); para agentes de la RVCTI, difusión social del conocimiento científico (800.000 €), equipamiento científico (4 M€), proyectos de investigación básica y aplicada y grupos de investigación del sistema universitario. Buscar en el BOPV y en euskadi.eus si se convocaron en 2025-2026 y por qué no entraron (fuente, filtro o descarte), y si tienen plazo abierto añadirlas a cache/ayudas_extra.json según docs/RESUMIR.md. Si no entraron por un filtro del recolector, proponer el arreglo como tarea aparte.",
+  "fuente": "Gobierno Vasco",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 98,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida desde la tarea planes-estrategicos-subvenciones."
+ },
+ {
+  "id": "pes-lanbide-lineas-faltan",
+  "titulo": "Lanbide: buscar las convocatorias del plan de subvenciones 2026-2029 que no tenemos",
+  "detalle": "Según https://www.lanbide.euskadi.eus/contenidos/informacion/lan_buscadorayudas/es_def/adjuntos/Plan-estrategico-de-Subvenciones-2026-2029_.pdf hay líneas de concurrencia que no aparecen ni en ayudas.json ni en historico.json: Programa de fomento de reducción de parcialidad en la contratación no deseada (empresas, 1,5 M€), Acciones de orientación para el empleo 2026-2027 (4 M€), Centros de empleo 2026-2027 (900.000 €), Prácticas no laborales en acciones formativas de certificados de profesionalidad (800.000 €), Acciones formativas derivadas del estudio sobre catálogo de especialidades, Estudios y diagnósticos supraempresariales, Inversión e innovación para entidades de formación, y los dos proyectos integrales de regularización por arraigo. Buscar en el BOPV y en lanbide.euskadi.eus si ya se han convocado, por qué no entraron y, si tienen plazo abierto, añadirlas a cache/ayudas_extra.json según docs/RESUMIR.md.",
+  "fuente": "Lanbide",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 99,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida desde la tarea planes-estrategicos-subvenciones."
+ },
+ {
+  "id": "pes-resto-departamentos",
+  "titulo": "Comparar los planes de subvenciones 2026 de los demás departamentos del Gobierno Vasco con lo que tenemos",
+  "detalle": "Repetir la comparación de planes-estrategicos-subvenciones con el resto de planes publicados en euskadi.eus: Educación (PES-2026-DPE-Anexo-Educacion_ES.pdf), Alimentación y Desarrollo Rural 2026-2028, Economía y Hacienda (orden del PES 2025-2028), URA (PES-URA-Firm-Cast.pdf), PES-2026-TABLA.pdf, 2026-PES.pdf y los de Industria, Bienestar, Cultura, Vivienda, Salud y Seguridad que se encuentren en https://www.euskadi.eus/gobierno-vasco/-/plan-estrategico-de-subvenciones/. Solo líneas de concurrencia (sin nominativas ni directas); comparar con ayudas.json e historico.json por título y crear una tarea por departamento con las líneas que falten. Hacer dos o tres planes por pasada.",
+  "fuente": "Gobierno Vasco",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 100,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida desde la tarea planes-estrategicos-subvenciones."
  }
 ]
