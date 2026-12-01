@@ -351,15 +351,6 @@
   "caracteres": 29159
  },
  {
-  "id": "prest-gipuzkoa-mugi-colectivos",
-  "h": "fbdd51b31bc31be1",
-  "titulo": "Tarjeta Mugi de colectivo",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
-  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
-  "caracteres": 23600
- },
- {
   "id": "prest-ue-erasmus-jovenes-emprendedores",
   "h": "984a2ead4f3e5e35",
   "titulo": "Programa Erasmus para Jóvenes Emprendedores: estancias con empresarios de otro país",
@@ -367,6 +358,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
   "caracteres": 101943
+ },
+ {
+  "id": "prest-gipuzkoa-mugi-colectivos",
+  "h": "fbdd51b31bc31be1",
+  "titulo": "Tarjeta Mugi de colectivo",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
+  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
+  "caracteres": 23600
  },
  {
   "id": "prest-vitoria-bonificaciones-energia",
@@ -432,15 +432,6 @@
   "caracteres": 300000
  },
  {
-  "id": "aecc-proyectos-generales-2026",
-  "h": "a99acbe48e6b237f",
-  "titulo": "Proyectos Generales AECC",
-  "organismoSugerido": "fund-aecc",
-  "organismoFuente": "Asociación Española Contra el Cáncer",
-  "archivo": "cache/fuentes/aecc-proyectos-generales-2026-b262949b.txt",
-  "caracteres": 231396
- },
- {
   "id": "aecc-proyectos-estrategicos-aecc-2026",
   "h": "630925db9116b31a",
   "titulo": "Proyectos Estratégicos AECC",
@@ -448,6 +439,15 @@
   "organismoFuente": "Asociación Española Contra el Cáncer",
   "archivo": "cache/fuentes/aecc-proyectos-estrategicos-aecc-2026-dc2ba060.txt",
   "caracteres": 229499
+ },
+ {
+  "id": "aecc-proyectos-generales-2026",
+  "h": "a99acbe48e6b237f",
+  "titulo": "Proyectos Generales AECC",
+  "organismoSugerido": "fund-aecc",
+  "organismoFuente": "Asociación Española Contra el Cáncer",
+  "archivo": "cache/fuentes/aecc-proyectos-generales-2026-b262949b.txt",
+  "caracteres": 231396
  },
  {
   "id": "bdns-935647",
@@ -466,15 +466,6 @@
   "organismoFuente": "Ayuntamiento de olleria, l'",
   "archivo": "cache/fuentes/bdns-932894-4f4a4226.txt",
   "caracteres": 17225
- },
- {
-  "id": "bdns-901010",
-  "h": "63eb7b6e3d2a13a7",
-  "titulo": "Concreción de las bases por las que se rige la concesión de subvenciones del servicio discrecional de taxi destinado a personas residentes",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de san rafael del río",
-  "archivo": "cache/fuentes/bdns-901010-629df443.txt",
-  "caracteres": 14594
  },
  {
   "id": "bdns-918648",
@@ -549,15 +540,6 @@
   "caracteres": 33071
  },
  {
-  "id": "bdns-940059",
-  "h": "2e42fae3506f52aa",
-  "titulo": "Gymkhana Juvenil: La ruta de los Reyes Magos",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de olvera",
-  "archivo": "cache/fuentes/bdns-940059-83c8d4bc.txt",
-  "caracteres": 196910
- },
- {
   "id": "bdns-944330",
   "h": "14a9acf04a357d5d",
   "titulo": "I concurso de escultura artesanal y contemporánea \"fusión rural\"",
@@ -576,141 +558,6 @@
   "caracteres": 275348
  },
  {
-  "id": "bdns-918365",
-  "h": "67d32620f6cbcdb2",
-  "titulo": "Subv. congreso internacional climatología ull",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería de transición ecológica y energía",
-  "archivo": "cache/fuentes/bdns-918365-92feaff9.txt",
-  "caracteres": 13666
- },
- {
-  "id": "bdns-915497",
-  "h": "b344ce575250cdbd",
-  "titulo": "202609001126 Dir_22.2. a_Subvención a la entidad fesormu",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-915497-7326490d.txt",
-  "caracteres": 122654
- },
- {
-  "id": "bdns-915492",
-  "h": "09e89c93b38948d3",
-  "titulo": "202609001124 Dir_22.2. a_Subvención a la entidad famdif",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-915492-5fb48cd2.txt",
-  "caracteres": 125050
- },
- {
-  "id": "bdns-915490",
-  "h": "73b00a82f108a704",
-  "titulo": "202609001114 Dir_22.2. a_Subvención a la entidad AECC",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-915490-97df20d9.txt",
-  "caracteres": 124200
- },
- {
-  "id": "bdns-915489",
-  "h": "03b1d06477304c53",
-  "titulo": "202609001130 Dir_22.2. a_Subvención a la entidad hemofilia",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-915489-7489f70f.txt",
-  "caracteres": 124788
- },
- {
-  "id": "bdns-915488",
-  "h": "8fb2a621769ece2a",
-  "titulo": "202609001115 Dir_22.2. a_Subvención a la entidad ON OFF parkinson",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-915488-49bb376d.txt",
-  "caracteres": 123381
- },
- {
-  "id": "bdns-913958",
-  "h": "64d6224ce28e14f5",
-  "titulo": "Ayudas para el fomento de la natalidad del municipio de Pancorbo (Burgos)",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de pancorbo",
-  "archivo": "cache/fuentes/bdns-913958-688131bf.txt",
-  "caracteres": 480
- },
- {
-  "id": "bdns-913818",
-  "h": "b2388d721cdfc013",
-  "titulo": "202603801142 Dir_22.2. c_ayudas alojamientos compartidos personas mayores",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-913818-6e0a18ed.txt",
-  "caracteres": 94095
- },
- {
-  "id": "bdns-913611",
-  "h": "be750868e7aee6af",
-  "titulo": "202603801015 Dir_22.2. a) Subvención destinada a colectivos de especial vulnerabilidad cepaim",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-913611-00dc3ed8.txt",
-  "caracteres": 94095
- },
- {
-  "id": "bdns-913607",
-  "h": "862a82f2b31fcfd1",
-  "titulo": "202609001117 Dir_22.2. a_Subvención a la entidad aspaym",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-913607-5a69b61f.txt",
-  "caracteres": 126308
- },
- {
-  "id": "bdns-913592",
-  "h": "f0fe1a5397461f0a",
-  "titulo": "202602605041 Dir_22.2. c)_Colaboración en actividades extraordinarias de la Agrupación Sardinera de Murcia por 175 aniversario Entierro de la Sardina",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-913592-5a1480eb.txt",
-  "caracteres": 19379
- },
- {
-  "id": "bdns-913591",
-  "h": "cbcf9ecf26e38ed5",
-  "titulo": "202602605008 Dir_22.2. a)_Colaboración en actividades Agrupación Sardinera de Murcia",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-913591-ad0af55c.txt",
-  "caracteres": 19860
- },
- {
-  "id": "bdns-912260",
-  "h": "fc668aa9682e124b",
-  "titulo": "202604907003 Aportación Municipal a la del Tranvía de Murcia",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-912260-27165166.txt",
-  "caracteres": 15060
- },
- {
-  "id": "bdns-911884",
-  "h": "64e0bd91e4cd39b7",
-  "titulo": "202602605038 Dir_22.2. c_Conv_Colaboración en las actividades extraordinarias de la Federación de Peñas Huertanas de la Región de Murcia",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-911884-cc8ae4f9.txt",
-  "caracteres": 8512
- },
- {
-  "id": "bdns-911843",
-  "h": "69a04f3232d8207a",
-  "titulo": "202602605003 Dir_22.2. a_Conv_Colaboración en las actividades de la Federación de Peñas Huertanas de la Región de Murcia durante todo el año",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-911843-a5963984.txt",
-  "caracteres": 9786
- },
- {
   "id": "bdns-911379",
   "h": "59807c9557916550",
   "titulo": "Expediente 2835865C: XLII premis picassent Cristòfor Aguado i Medina: Narrativa, Poesía",
@@ -718,96 +565,6 @@
   "organismoFuente": "Ayuntamiento de picassent",
   "archivo": "cache/fuentes/bdns-911379-14f9782d.txt",
   "caracteres": 26523
- },
- {
-  "id": "bdns-910891",
-  "h": "2b04bebd0620d76e",
-  "titulo": "202602605005 Dir_22.2. a_Conv_Colaboración en las actividades del Real y Muy Ilustre Cabildo Superior de Cofradías de Murcia durante todo el año",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-910891-98241b30.txt",
-  "caracteres": 18460
- },
- {
-  "id": "bdns-908916",
-  "h": "81df32ad064aa8a3",
-  "titulo": "202603801148 Dir_22.2. c_ayudas económicas de emergencia social atención primaria",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-908916-309876fb.txt",
-  "caracteres": 19689
- },
- {
-  "id": "bdns-908909",
-  "h": "b7771bb219220953",
-  "titulo": "202603801149 Dir_22.2. c_ayudas económicas de emergencia social. familia con niños",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-908909-527717c1.txt",
-  "caracteres": 19689
- },
- {
-  "id": "bdns-908771",
-  "h": "834b625dd12a7eaa",
-  "titulo": "202603801151 Dir_22.2. c_ayudas apoyo socioeducativo para alimentación y tiempo libre",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-908771-29f87f2a.txt",
-  "caracteres": 19689
- },
- {
-  "id": "bdns-907873",
-  "h": "6f2daedb5dd5f26b",
-  "titulo": "202603801150 Dir_22.2. c ayudas apoyo socioeducativo A niños",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-907873-bddf053b.txt",
-  "caracteres": 19689
- },
- {
-  "id": "bdns-907710",
-  "h": "38534ec6201ff902",
-  "titulo": "Concesión Subvención a grupo de recreación deportiva picassent corre",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-907710-cf3504ba.txt",
-  "caracteres": 9404
- },
- {
-  "id": "bdns-907512",
-  "h": "c6768c76788dd3ff",
-  "titulo": "202603801014 Dir_22.2. c ayudas individualizadas de emergencia social, necesidades básicas",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-907512-c335f46d.txt",
-  "caracteres": 19689
- },
- {
-  "id": "bdns-907398",
-  "h": "b8dcfef405e39bde",
-  "titulo": "Expediente 2767780P: convocatoria actividades extraescolares - viaje FIN de etapa",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-907398-b5b999c5.txt",
-  "caracteres": 99385
- },
- {
-  "id": "bdns-905895",
-  "h": "0df2d7a82f7752eb",
-  "titulo": "Convocatorias de ayudas de apoyo social contingencias para el año 2.026",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de alcuéscar",
-  "archivo": "cache/fuentes/bdns-905895-cbb458dd.txt",
-  "caracteres": 48952
- },
- {
-  "id": "bdns-905893",
-  "h": "a68f8cc5835499de",
-  "titulo": "Convocatorias de ayudas económicas para garantizar a los/as ciudadanos/as de alcuéscar el derecho de acceso de suminsitro de mínimos vitales",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de alcuéscar",
-  "archivo": "cache/fuentes/bdns-905893-1d4050e8.txt",
-  "caracteres": 56988
  },
  {
   "id": "bdns-903495",
@@ -826,24 +583,6 @@
   "organismoFuente": "Ayuntamiento de picassent",
   "archivo": "cache/fuentes/bdns-903193-bc0d631d.txt",
   "caracteres": 163835
- },
- {
-  "id": "bdns-899465",
-  "h": "970ce7d815447db6",
-  "titulo": "Visocan - ayudas alquiler",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Instituto canario de la vivienda",
-  "archivo": "cache/fuentes/bdns-899465-8a653331.txt",
-  "caracteres": 13442
- },
- {
-  "id": "bdns-895375",
-  "h": "575c1dfe8962eba4",
-  "titulo": "Ayudas a jóvenes voluntarios que participan en proyectos de cooperación internacional para el desarrollo",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Instituto aragonés de la juventud (iaj)",
-  "archivo": "cache/fuentes/bdns-895375-2a6eb15d.txt",
-  "caracteres": 40766
  },
  {
   "id": "bdns-890941",
@@ -936,15 +675,6 @@
   "caracteres": 300000
  },
  {
-  "id": "bdns-888686",
-  "h": "fea7d0e95f074807",
-  "titulo": "Ayudas sociales de primera necesidad",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de alcázares, los",
-  "archivo": "cache/fuentes/bdns-888686-63809ce8.txt",
-  "caracteres": 58339
- },
- {
   "id": "bdns-888328",
   "h": "6a715274887b7544",
   "titulo": "Subvenciones estatales-anuales (gastos de seguridad) a partidos político",
@@ -999,15 +729,6 @@
   "caracteres": 13805
  },
  {
-  "id": "bdns-883432",
-  "h": "139f3155abc75c85",
-  "titulo": "Programa de Nuevas vocaciones profesionales",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Departament de la presidència",
-  "archivo": "cache/fuentes/bdns-883432-0195bb2e.txt",
-  "caracteres": 300000
- },
- {
   "id": "bdns-882970",
   "h": "73ba4e470e02ef84",
   "titulo": "Real Decreto 3/, de 10 de enero, por el que se establecen las normas especiales para la concesión de ayudas previas a la jubilación ordinaria",
@@ -1024,6 +745,15 @@
   "organismoFuente": "Dirección general de trabajo",
   "archivo": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
   "caracteres": 28240
+ },
+ {
+  "id": "extra-auto-plus-linea1-2026",
+  "h": "4c802c96073bc476",
+  "titulo": "Orden por la que se efectúa la convocatoria correspondiente al de la del Programa Auto+",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
+  "caracteres": 1110
  },
  {
   "id": "bdns-938125",
@@ -1242,15 +972,6 @@
   "caracteres": 300000
  },
  {
-  "id": "bdns-912720",
-  "h": "e1e568bbaf25953b",
-  "titulo": "202604907002 transporte pedanias de murcia continuidad 2025_2027",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de murcia",
-  "archivo": "cache/fuentes/bdns-912720-fb2acf77.txt",
-  "caracteres": 103631
- },
- {
   "id": "bdns-934088",
   "h": "cfaba406d471a5c5",
   "titulo": "Premio Valores Humanos del Ayuntamiento de Villanubla, Edición",
@@ -1296,15 +1017,6 @@
   "caracteres": 300000
  },
  {
-  "id": "bdns-911835",
-  "h": "cb852357f99c9784",
-  "titulo": "Compensación al concesionario del contrato de “Transporte público colectivo del municipio de Teruel”",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de teruel",
-  "archivo": "cache/fuentes/bdns-911835-549d8b4e.txt",
-  "caracteres": 300000
- },
- {
   "id": "bdns-909227",
   "h": "84f1e5ee89732eda",
   "titulo": "Programa volveremos",
@@ -1312,15 +1024,6 @@
   "organismoFuente": "Ayuntamiento de zaragoza",
   "archivo": "cache/fuentes/bdns-909227-37d66b94.txt",
   "caracteres": 46153
- },
- {
-  "id": "bdns-903160",
-  "h": "a4a95100d7e4ac69",
-  "titulo": "Expediente 2704047X: convocatoria subvención becas de libros e. I",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
-  "caracteres": 72195
  },
  {
   "id": "bdns-898121",
@@ -1350,51 +1053,6 @@
   "caracteres": 299999
  },
  {
-  "id": "bdns-892780",
-  "h": "89150e66f84f030b",
-  "titulo": "Becas Erasmus",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de santo tomé",
-  "archivo": "cache/fuentes/bdns-892780-a04d5da6.txt",
-  "caracteres": 120189
- },
- {
-  "id": "bdns-891850",
-  "h": "596ed0f64aaad58c",
-  "titulo": "Subvención legal para financiar la prestación del servicio de asistencia jurídica gratuita durante el al Colegio de Procuradores",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería presidencia",
-  "archivo": "cache/fuentes/bdns-891850-b34fcb86.txt",
-  "caracteres": 223506
- },
- {
-  "id": "bdns-890447",
-  "h": "d09237ffed2e2569",
-  "titulo": "Aportación grupos municipales exercicio",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de ripollet",
-  "archivo": "cache/fuentes/bdns-890447-ec2ff528.txt",
-  "caracteres": 28694
- },
- {
-  "id": "bdns-884437",
-  "h": "748bb50b574ddd06",
-  "titulo": "Programas ayudas sociales puente genil",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de puente genil",
-  "archivo": "cache/fuentes/bdns-884437-bf6a601e.txt",
-  "caracteres": 64183
- },
- {
-  "id": "bdns-882579",
-  "h": "6ea2ab9eee36dfa6",
-  "titulo": "Expediente 2659690P: asignación grupos políticos municipales",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-882579-809daf2a.txt",
-  "caracteres": 726
- },
- {
   "id": "bdns-881660",
   "h": "8e1cce914930221c",
   "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
@@ -1420,5 +1078,14 @@
   "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
   "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteres": 300000
+ },
+ {
+  "id": "prest-estado-fundae-formacion-bonificada",
+  "h": "c5f93fcf283dd0e9",
+  "titulo": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
+  "caracteres": 8783
  }
 ]
