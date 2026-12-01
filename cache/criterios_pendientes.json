@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "id": "bdns-918644",
+  "h": "0e82549e2e5ac529",
+  "titulo": "Convocatoria de las ayudas Juan de la Cierva",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-918644-c298d45a.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-918641",
+  "h": "5bcd2392599c9810",
+  "titulo": "Convocatoria de las ayudas Ramón y Cajal",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-918641-95ce27f6.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-918648",
+  "h": "63b6f939ee33b13c",
+  "titulo": "Convocatoria de ayudas para personal técnico y de gestión de I+D+i",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-918648-2dcca9bc.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-918921",
+  "h": "c667b823408daeea",
+  "titulo": "Convocatoria de expresiones de interés correspondiente al de ayudas para las Infraestructuras Científicas y Técnicas Singulares en el marco",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-918921-d3698767.txt",
+  "revisar": false
+ }
+]

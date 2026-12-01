@@ -99,15 +99,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "e61d14a439aa9363",
-  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 78117
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -115,6 +106,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
   "caracteres": 6324
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "e61d14a439aa9363",
+  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteres": 78117
  },
  {
   "id": "ara-01362004",
@@ -324,15 +324,6 @@
   "caracteres": 29159
  },
  {
-  "id": "prest-gipuzkoa-mugi-colectivos",
-  "h": "fbdd51b31bc31be1",
-  "titulo": "Tarjeta Mugi de colectivo",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
-  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
-  "caracteres": 23600
- },
- {
   "id": "prest-ue-erasmus-jovenes-emprendedores",
   "h": "984a2ead4f3e5e35",
   "titulo": "Programa Erasmus para Jóvenes Emprendedores: estancias con empresarios de otro país",
@@ -340,6 +331,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
   "caracteres": 101943
+ },
+ {
+  "id": "prest-gipuzkoa-mugi-colectivos",
+  "h": "fbdd51b31bc31be1",
+  "titulo": "Tarjeta Mugi de colectivo",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Autoridad Territorial del Transporte de Gipuzkoa (Mugi)",
+  "archivo": "cache/fuentes/prest-gipuzkoa-mugi-colectivos-1f457bd7.txt",
+  "caracteres": 23600
  },
  {
   "id": "prest-vitoria-bonificaciones-energia",
@@ -358,6 +358,15 @@
   "organismoFuente": "Ayuntamiento de calahorra",
   "archivo": "cache/fuentes/bdns-939239-85b70ade.txt",
   "caracteres": 15943
+ },
+ {
+  "id": "bdns-918644",
+  "h": "b0b510fcaa418815",
+  "titulo": "Convocatoria de las ayudas Juan de la Cierva",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de investigación",
+  "archivo": "cache/fuentes/bdns-918644-c298d45a.txt",
+  "caracteres": 300000
  },
  {
   "id": "bdns-932745",
@@ -385,6 +394,15 @@
   "organismoFuente": "Ayuntamiento de foios",
   "archivo": "cache/fuentes/bdns-938071-063acf68.txt",
   "caracteres": 27758
+ },
+ {
+  "id": "bdns-918641",
+  "h": "06c14ae99d8b1ef8",
+  "titulo": "Convocatoria de las ayudas Ramón y Cajal",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de investigación",
+  "archivo": "cache/fuentes/bdns-918641-95ce27f6.txt",
+  "caracteres": 300000
  },
  {
   "id": "aecc-proyectos-generales-2026",
@@ -421,6 +439,15 @@
   "organismoFuente": "Ayuntamiento de olleria, l'",
   "archivo": "cache/fuentes/bdns-932894-4f4a4226.txt",
   "caracteres": 17225
+ },
+ {
+  "id": "bdns-918648",
+  "h": "b51da62ff8d82e44",
+  "titulo": "Convocatoria de ayudas para personal técnico y de gestión de I+D+i",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de investigación",
+  "archivo": "cache/fuentes/bdns-918648-2dcca9bc.txt",
+  "caracteres": 300000
  },
  {
   "id": "bdns-932807",
@@ -619,5 +646,14 @@
   "organismoFuente": "Ayuntamiento de burjassot",
   "archivo": "cache/fuentes/bdns-929151-60980f88.txt",
   "caracteres": 36898
+ },
+ {
+  "id": "bdns-918921",
+  "h": "3d4d1daa975fb018",
+  "titulo": "Convocatoria de expresiones de interés correspondiente al de ayudas para las Infraestructuras Científicas y Técnicas Singulares en el marco",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de investigación",
+  "archivo": "cache/fuentes/bdns-918921-d3698767.txt",
+  "caracteres": 168913
  }
 ]
