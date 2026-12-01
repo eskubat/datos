@@ -14,10 +14,14 @@ sondea() {
   echo "-- fechas en el texto:"
   sed 's/<[^>]*>/ /g' /tmp/p.html | tr -s ' \t\n' ' ' | grep -o -i '.\{0,80\}\(plazo\|epea\|hasta el\|deadline\|[0-9]\{1,2\}/[0-9]\{1,2\}/202[67]\)[^.]\{0,80\}' | head -6
 }
-for U in https://www.donostia.eus/es/catalogo-tramites https://www.donostia.eus/es/servicios/subvenciones/convocatoria-2026/euskara https://www.donostia.eus/es/servicios/ayudas-municipales; do
+U="https://www.donostia.eus/es/catalogo-tramites?delta=60&start=1"
+echo "=== [capitales-donostia] $U"
+curl -sS -L --max-time 30 -A "$BOT" -o /tmp/c.html -w "code=%{http_code} size=%{size_download}\n" "$U"
+echo "-- primera tarjeta:"; grep -o 'class="dtik-search-card mb-1".\{0,2500\}' /tmp/c.html | head -1 | tr -s ' \n'
+echo "-- tramites de ayudas:"; grep -o 'href="/es/tramites/[^"#]*"' /tmp/c.html | sort -u | grep -i 'ayud\|subven\|beca\|premio\|bono' | head -40
+for U in https://www.donostia.eus/es/tramites/ayuda-subvencion-rehabilitacion-de-viviendas-y-edificios-residenciales https://www.donostia.eus/es/tramites/subvencion-a-entidades-sin-animo-de-lucro-3-justificacion; do
   echo "=== [capitales-donostia] $U"
   curl -sS -L --max-time 30 -A "$BOT" -o /tmp/p.html -w "code=%{http_code} size=%{size_download}\n" "$U"
-  echo "-- enlaces:"; grep -o -i '<a [^>]*href="[^"]*"[^>]*>[^<]\{0,120\}' /tmp/p.html | sed 's/<a [^>]*href="\([^"]*\)"[^>]*>\s*/\1 | /' | grep -v 'update_language\|^#' | sort -u | grep -i "$KW\|tramit\|subven\|plazo" | head -50
-  echo "-- texto:"; sed 's/<script[^>]*>.*<\/script>//g; s/<[^>]*>/ /g' /tmp/p.html | tr -s ' \t\n' ' ' | grep -o -i '.\{0,200\}\(plazo\|solicitud\|abierto\|cerrado\)[^|]\{0,200\}' | head -15 | cut -c1-400
-  echo "-- clases:"; grep -o 'class="[^"]*\(tramit\|card\|estado\|plazo\|item\)[^"]*"' /tmp/p.html | sort | uniq -c | sort -rn | head -15
+  sed 's/<script[^>]*>.*<\/script>//g; s/<[^>]*>/ /g' /tmp/p.html | tr -s ' \t\n' ' ' | grep -o -i '.\{0,150\}\(plazo\|abierto\|cerrado\|fuera de\|disponible\)[^|]\{0,150\}' | head -8 | cut -c1-300
+  grep -o 'class="[^"]*\(estado\|plazo\|status\|badge\|m-disabled\)[^"]*"[^>]*>[^<]\{0,80\}' /tmp/p.html | head -8
 done
