@@ -2440,9 +2440,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 16,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Revisadas en web y BOG las convocatorias 2026 de Errenteria (Madalenas, deporte escolar, beca Koldo Mitxelena…), Zumaia (juventud, asociaciones culturales) y el plan estratégico de Ermua: todas llevan número BDNS (876704, 886780, 925556, 896709, 892499) y se pidieron entre febrero y octubre, así que no falta lector: tienen 0 porque ahora no hay ninguna abierta (la última, Koldo Mitxelena, cerró el 31/10). De Zarautz, Pasaia, Abanto-Zierbena, Ondarroa, Lekeitio y Markina-Xemein no aparece ninguna convocatoria abierta. Sin cambios en el código ni ayudas nuevas; se añade una tarea para comprobar en primavera de 2027 que entran por la BDNS."
  },
  {
   "id": "fuente-ehu-convocatorias-investigacion",
@@ -2563,5 +2563,17 @@
   "seccion": "fuentes",
   "fecha": "2026-12-01",
   "nota": "Añadida al cerrar cuantia-no-especificada."
+ },
+ {
+  "id": "municipios-grandes-primavera-2027",
+  "titulo": "Comprobar en abril-mayo de 2027 que entran las convocatorias municipales de Errenteria, Zumaia, Ermua, Zarautz, Pasaia, Ondarroa, Lekeitio y Markina-Xemein",
+  "detalle": "El 1/12/2026 tenían 0 ayudas porque sus convocatorias anuales (con número BDNS) se piden de febrero a octubre. En abril-mayo de 2027 comprobar en publico/ayudas.json que aparecen las de 2027; si una con número BDNS no entra, mirar por qué la descarta recolector/bdns.js. Ondarroa, Lekeitio y Markina-Xemein no tienen nada ni en el histórico: buscar en sus webs y en el BOB si convocan y por dónde publican.",
+  "fuente": "Municipios",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 103,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida al cerrar municipios-grandes-sin-ayudas. No hacer antes de abril de 2027."
  }
 ]
