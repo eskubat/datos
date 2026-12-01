@@ -1,5 +1,60 @@
 [
  {
+  "id": "bdns-943839",
+  "h": "9645170aeb09eef2",
+  "titulo": "Subvenciones a centros vascos del exterior para cursos de euskera",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/bdns-943839-f4132ebb.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-887173",
+  "h": "8b27c9e710d6edc1",
+  "titulo": "Subvención para sufragar el gasto de alquiler de escenarios para su uso en las fiestas patronales de las localidades de arratzua-ubarrundia",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda",
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-887173-49b4b119.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-942867",
+  "h": "87093398407940f3",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-942867-b8c1ff89.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "badeec78035f971a",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-918365",
   "h": "d0ce1248df4c26a8",
   "titulo": "Subv. congreso internacional climatología ull",
@@ -10,6 +65,33 @@
    "energia"
   ],
   "archivo": "cache/fuentes/bdns-918365-92feaff9.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-887140",
+  "h": "faae9fe4e4c5709d",
+  "titulo": "Subvenciones para contratación de vehículos con conductor/a, de servicio público o empresa privada",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-887140-9fe334f5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-887130",
+  "h": "58cd97384898cba5",
+  "titulo": "Subvenciones para la contratación de vehículos con conductor, de servicio público o empresa privada",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-887130-8d9c14f4.txt",
   "revisar": false
  }
 ]
