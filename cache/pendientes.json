@@ -126,15 +126,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-2",
-  "h": "2bb80164abe11ee5",
-  "titulo": "TV and online content Documentary projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteres": 6324
- },
- {
   "id": "ue-crea-media-2027-tvonline-1",
   "h": "e61d14a439aa9363",
   "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
@@ -142,6 +133,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
   "caracteres": 78117
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-2",
+  "h": "2bb80164abe11ee5",
+  "titulo": "TV and online content Documentary projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteres": 6324
  },
  {
   "id": "ara-01362004",
@@ -432,15 +432,6 @@
   "caracteres": 300000
  },
  {
-  "id": "aecc-proyectos-estrategicos-aecc-2026",
-  "h": "630925db9116b31a",
-  "titulo": "Proyectos Estratégicos AECC",
-  "organismoSugerido": "fund-aecc",
-  "organismoFuente": "Asociación Española Contra el Cáncer",
-  "archivo": "cache/fuentes/aecc-proyectos-estrategicos-aecc-2026-dc2ba060.txt",
-  "caracteres": 229499
- },
- {
   "id": "aecc-proyectos-generales-2026",
   "h": "a99acbe48e6b237f",
   "titulo": "Proyectos Generales AECC",
@@ -448,6 +439,15 @@
   "organismoFuente": "Asociación Española Contra el Cáncer",
   "archivo": "cache/fuentes/aecc-proyectos-generales-2026-b262949b.txt",
   "caracteres": 231396
+ },
+ {
+  "id": "aecc-proyectos-estrategicos-aecc-2026",
+  "h": "630925db9116b31a",
+  "titulo": "Proyectos Estratégicos AECC",
+  "organismoSugerido": "fund-aecc",
+  "organismoFuente": "Asociación Española Contra el Cáncer",
+  "archivo": "cache/fuentes/aecc-proyectos-estrategicos-aecc-2026-dc2ba060.txt",
+  "caracteres": 229499
  },
  {
   "id": "bdns-935647",
@@ -576,49 +576,166 @@
   "caracteres": 275348
  },
  {
-  "id": "bdns-899465",
-  "h": "970ce7d815447db6",
-  "titulo": "Visocan - ayudas alquiler",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Instituto canario de la vivienda",
-  "archivo": "cache/fuentes/bdns-899465-8a653331.txt",
-  "caracteres": 13442
+  "id": "bdns-890304",
+  "h": "f46650f9e5b90146",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR Reglamento (UE) 651/ SA.112149",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890304-7ac220a8.txt",
+  "caracteres": 300000
  },
  {
-  "id": "bdns-898120",
-  "h": "7ac0b879bca6f324",
-  "titulo": "0276 de 13 de febrero de de la Alcaldía (Ayuntamiento Navas del Rey)",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de navas del rey",
-  "archivo": "cache/fuentes/bdns-898120-e3f90ae5.txt",
-  "caracteres": 2903
+  "id": "bdns-890300",
+  "h": "00d5251ec31e6299",
+  "titulo": "Reafianzamiento programa de avales para PYMES Reglamento (UE) 651/ SA.112149",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890300-cc75049b.txt",
+  "caracteres": 300000
  },
  {
-  "id": "bdns-895375",
-  "h": "575c1dfe8962eba4",
-  "titulo": "Ayudas a jóvenes voluntarios que participan en proyectos de cooperación internacional para el desarrollo",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Instituto aragonés de la juventud (iaj)",
-  "archivo": "cache/fuentes/bdns-895375-2a6eb15d.txt",
-  "caracteres": 40766
+  "id": "bdns-890292",
+  "h": "a5b683491da0fd2b",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) /2831 de minimis, General",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890292-d711092d.txt",
+  "caracteres": 300000
  },
  {
-  "id": "bdns-890941",
-  "h": "ec9110725067bd87",
-  "titulo": "Ayudas Acción Social Causa Sobrevenida",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat politècnica de valència",
-  "archivo": "cache/fuentes/bdns-890941-2bf8d61b.txt",
-  "caracteres": 29237
+  "id": "bdns-890291",
+  "h": "8d9c20fcfa4ecdd4",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) /2831 de minimis, General",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890291-1e86ac5f.txt",
+  "caracteres": 300000
  },
  {
-  "id": "bdns-890874",
-  "h": "6e39e2ab8437cfb8",
-  "titulo": "Subvenciones para la bonificación de paquetes turísticos con destino en melilla",
+  "id": "bdns-890285",
+  "h": "20990c5106807879",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) 717/ de minimis Pesca y acuicultura",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890285-3dc5948a.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890282",
+  "h": "0a39c0ede584e643",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 717/ de minimis Pesca y acuicultura",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890282-ebf82a6b.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890279",
+  "h": "d38ac9f5b2c7456c",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890279-889f1605.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-890274",
+  "h": "375dc56669f52c7f",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
+  "archivo": "cache/fuentes/bdns-890274-43adf9a0.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-888686",
+  "h": "fea7d0e95f074807",
+  "titulo": "Ayudas sociales de primera necesidad",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería de economía",
-  "archivo": "cache/fuentes/bdns-890874-a87ef2e2.txt",
-  "caracteres": 84672
+  "organismoFuente": "Ayuntamiento de alcázares, los",
+  "archivo": "cache/fuentes/bdns-888686-63809ce8.txt",
+  "caracteres": 58339
+ },
+ {
+  "id": "bdns-888328",
+  "h": "6a715274887b7544",
+  "titulo": "Subvenciones estatales-anuales (gastos de seguridad) a partidos político",
+  "organismoSugerido": "estado",
+  "organismoFuente": "D.g. de política interior",
+  "archivo": "cache/fuentes/bdns-888328-f59badb3.txt",
+  "caracteres": 136114
+ },
+ {
+  "id": "bdns-888316",
+  "h": "c69210355ca3299e",
+  "titulo": "Subvenciones estatales-anuales (Financiación Ordinaria) a partidos políticos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "D.g. de política interior",
+  "archivo": "cache/fuentes/bdns-888316-5acd51ca.txt",
+  "caracteres": 136114
+ },
+ {
+  "id": "bdns-886810",
+  "h": "163ed8f8855779a8",
+  "titulo": "Subvenciones al transporte aéreo para familias numerosas",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de aviación civil",
+  "archivo": "cache/fuentes/bdns-886810-7bd1fab8.txt",
+  "caracteres": 52066
+ },
+ {
+  "id": "bdns-884952",
+  "h": "263202d06740c63e",
+  "titulo": "Subvenciones de ayudas puntuales para personas en situación de urgencia social",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
+  "archivo": "cache/fuentes/bdns-884952-d19398ce.txt",
+  "caracteres": 16579
+ },
+ {
+  "id": "bdns-884888",
+  "h": "0cd581b16fc2e6e6",
+  "titulo": "Subvenciones para la realización de actividades de entidades de ámbito social y asistencial",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
+  "archivo": "cache/fuentes/bdns-884888-9c94b448.txt",
+  "caracteres": 15608
+ },
+ {
+  "id": "bdns-884823",
+  "h": "82646a3620259728",
+  "titulo": "Subvenciones servicios funerarios",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
+  "archivo": "cache/fuentes/bdns-884823-1493c675.txt",
+  "caracteres": 13805
+ },
+ {
+  "id": "bdns-883432",
+  "h": "139f3155abc75c85",
+  "titulo": "Programa de Nuevas vocaciones profesionales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Departament de la presidència",
+  "archivo": "cache/fuentes/bdns-883432-0195bb2e.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-882970",
+  "h": "73ba4e470e02ef84",
+  "titulo": "Real Decreto 3/, de 10 de enero, por el que se establecen las normas especiales para la concesión de ayudas previas a la jubilación ordinaria",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de trabajo",
+  "archivo": "cache/fuentes/bdns-882970-56a85656.txt",
+  "caracteres": 44246
+ },
+ {
+  "id": "bdns-882964",
+  "h": "0ee0df992f116415",
+  "titulo": "Real Decreto 908/, de 22 de noviembre,",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de trabajo",
+  "archivo": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
+  "caracteres": 28240
  },
  {
   "id": "bdns-918365",
@@ -873,6 +990,42 @@
   "caracteres": 163835
  },
  {
+  "id": "bdns-899465",
+  "h": "970ce7d815447db6",
+  "titulo": "Visocan - ayudas alquiler",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Instituto canario de la vivienda",
+  "archivo": "cache/fuentes/bdns-899465-8a653331.txt",
+  "caracteres": 13442
+ },
+ {
+  "id": "bdns-895375",
+  "h": "575c1dfe8962eba4",
+  "titulo": "Ayudas a jóvenes voluntarios que participan en proyectos de cooperación internacional para el desarrollo",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Instituto aragonés de la juventud (iaj)",
+  "archivo": "cache/fuentes/bdns-895375-2a6eb15d.txt",
+  "caracteres": 40766
+ },
+ {
+  "id": "bdns-890941",
+  "h": "ec9110725067bd87",
+  "titulo": "Ayudas Acción Social Causa Sobrevenida",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat politècnica de valència",
+  "archivo": "cache/fuentes/bdns-890941-2bf8d61b.txt",
+  "caracteres": 29237
+ },
+ {
+  "id": "bdns-890874",
+  "h": "6e39e2ab8437cfb8",
+  "titulo": "Subvenciones para la bonificación de paquetes turísticos con destino en melilla",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería de economía",
+  "archivo": "cache/fuentes/bdns-890874-a87ef2e2.txt",
+  "caracteres": 84672
+ },
+ {
   "id": "bdns-938125",
   "h": "6b24a7ed6301e24a",
   "titulo": "Premio \" juan valera \" novela",
@@ -916,6 +1069,15 @@
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-921434-2d521030.txt",
   "caracteres": 31008
+ },
+ {
+  "id": "bdns-888786",
+  "h": "91930a1980e69f51",
+  "titulo": "Ayudas a la movilidad erasmus + ka131 prácticas para estudiantes de doctorado de la universidad de alicante",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-888786-6fab0933.txt",
+  "caracteres": 59488
  },
  {
   "id": "bdns-909881",
@@ -981,6 +1143,24 @@
   "caracteres": 40978
  },
  {
+  "id": "bdns-884152",
+  "h": "05cf524b9314f607",
+  "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat politècnica de valència",
+  "archivo": "cache/fuentes/bdns-884152-109c5cbf.txt",
+  "caracteres": 19179
+ },
+ {
+  "id": "bdns-886334",
+  "h": "545ab2df0cd78fd6",
+  "titulo": "Subvenciones a los seguros agrícolas, ganaderos y forestales comprendidos en el 47º Plan de Seguros Agrarios Combinados",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Entidad estatal de seguros agrarios - enesa",
+  "archivo": "cache/fuentes/bdns-886334-a2955b0c.txt",
+  "caracteres": 206524
+ },
+ {
   "id": "bdns-913078",
   "h": "295b9609b073829e",
   "titulo": "Entregas Dinerarias sin contraprestación destinadas a la rehabilitación residencia-ejercicios",
@@ -997,6 +1177,33 @@
   "organismoFuente": "Universitat politècnica de valència",
   "archivo": "cache/fuentes/bdns-915710-e2667027.txt",
   "caracteres": 27977
+ },
+ {
+  "id": "bdns-883338",
+  "h": "2c81cb47538c6017",
+  "titulo": "Línea de financiación “ico crecimiento\" - minimis agricultura",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-883338-f9d992d9.txt",
+  "caracteres": 126619
+ },
+ {
+  "id": "bdns-883323",
+  "h": "41961f2d449f0b20",
+  "titulo": "Línea de financiación “ico crecimiento\" - minimis pesca",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-883323-8d8f75f7.txt",
+  "caracteres": 126619
+ },
+ {
+  "id": "bdns-883316",
+  "h": "7999a1087574e522",
+  "titulo": "Línea de financiación “ico crecimiento” - minimis general",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de crédito oficial",
+  "archivo": "cache/fuentes/bdns-883316-4773dad6.txt",
+  "caracteres": 126619
  },
  {
   "id": "bdns-915204",
@@ -1024,6 +1231,15 @@
   "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
   "archivo": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteres": 67489
+ },
+ {
+  "id": "bdns-888922",
+  "h": "72a5c368c60eeb4b",
+  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por los productores agrarios arts 24 a 27 Real Decreto Ley 20/",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-888922-fd71b40c.txt",
+  "caracteres": 300000
  },
  {
   "id": "bdns-912720",
@@ -1062,49 +1278,31 @@
   "caracteres": 36898
  },
  {
-  "id": "bdns-898121",
-  "h": "a92a0d38e5e8f849",
-  "titulo": "Fondo de Impacto Social – Participación en Fondos de Inversión (Art. 12.1. A) Real Decreto-ley 4/, de 26 de junio",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de inclusión",
-  "archivo": "cache/fuentes/bdns-898121-4114359c.txt",
-  "caracteres": 39494
- },
- {
-  "id": "bdns-898069",
-  "h": "5eb1e35d7d773300",
-  "titulo": "Fondo de Impacto Social – Asistencia técnica (Art. 12.1. D) Real Decreto-ley 4/, de 26 de junio,",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de inclusión",
-  "archivo": "cache/fuentes/bdns-898069-84ae36d2.txt",
-  "caracteres": 39494
- },
- {
-  "id": "bdns-893084",
-  "h": "74b4696ac68ec082",
-  "titulo": "Línea de ayuda a infraestructuras de ensayo y experimentación (liee)",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
-  "archivo": "cache/fuentes/bdns-893084-b41e63f7.txt",
-  "caracteres": 299999
- },
- {
-  "id": "bdns-892780",
-  "h": "89150e66f84f030b",
-  "titulo": "Becas Erasmus",
+  "id": "bdns-890447",
+  "h": "d09237ffed2e2569",
+  "titulo": "Aportación grupos municipales exercicio",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de santo tomé",
-  "archivo": "cache/fuentes/bdns-892780-a04d5da6.txt",
-  "caracteres": 120189
+  "organismoFuente": "Ayuntamiento de ripollet",
+  "archivo": "cache/fuentes/bdns-890447-ec2ff528.txt",
+  "caracteres": 28694
  },
  {
-  "id": "bdns-891850",
-  "h": "596ed0f64aaad58c",
-  "titulo": "Subvención legal para financiar la prestación del servicio de asistencia jurídica gratuita durante el al Colegio de Procuradores",
+  "id": "bdns-884437",
+  "h": "748bb50b574ddd06",
+  "titulo": "Programas ayudas sociales puente genil",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería presidencia",
-  "archivo": "cache/fuentes/bdns-891850-b34fcb86.txt",
-  "caracteres": 223506
+  "organismoFuente": "Ayuntamiento de puente genil",
+  "archivo": "cache/fuentes/bdns-884437-bf6a601e.txt",
+  "caracteres": 64183
+ },
+ {
+  "id": "bdns-882579",
+  "h": "6ea2ab9eee36dfa6",
+  "titulo": "Expediente 2659690P: asignación grupos políticos municipales",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-882579-809daf2a.txt",
+  "caracteres": 726
  },
  {
   "id": "bdns-918921",
@@ -1150,5 +1348,50 @@
   "organismoFuente": "Ayuntamiento de picassent",
   "archivo": "cache/fuentes/bdns-903160-10c48c70.txt",
   "caracteres": 72195
+ },
+ {
+  "id": "bdns-898121",
+  "h": "a92a0d38e5e8f849",
+  "titulo": "Fondo de Impacto Social – Participación en Fondos de Inversión (Art. 12.1. A) Real Decreto-ley 4/, de 26 de junio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de inclusión",
+  "archivo": "cache/fuentes/bdns-898121-4114359c.txt",
+  "caracteres": 39494
+ },
+ {
+  "id": "bdns-898069",
+  "h": "5eb1e35d7d773300",
+  "titulo": "Fondo de Impacto Social – Asistencia técnica (Art. 12.1. D) Real Decreto-ley 4/, de 26 de junio,",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de inclusión",
+  "archivo": "cache/fuentes/bdns-898069-84ae36d2.txt",
+  "caracteres": 39494
+ },
+ {
+  "id": "bdns-893084",
+  "h": "74b4696ac68ec082",
+  "titulo": "Línea de ayuda a infraestructuras de ensayo y experimentación (liee)",
+  "organismoSugerido": "estado-cdti",
+  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
+  "archivo": "cache/fuentes/bdns-893084-b41e63f7.txt",
+  "caracteres": 299999
+ },
+ {
+  "id": "bdns-892780",
+  "h": "89150e66f84f030b",
+  "titulo": "Becas Erasmus",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de santo tomé",
+  "archivo": "cache/fuentes/bdns-892780-a04d5da6.txt",
+  "caracteres": 120189
+ },
+ {
+  "id": "bdns-891850",
+  "h": "596ed0f64aaad58c",
+  "titulo": "Subvención legal para financiar la prestación del servicio de asistencia jurídica gratuita durante el al Colegio de Procuradores",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Consejería presidencia",
+  "archivo": "cache/fuentes/bdns-891850-b34fcb86.txt",
+  "caracteres": 223506
  }
 ]

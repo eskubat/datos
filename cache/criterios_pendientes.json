@@ -1,1 +1,377 @@
-[]
+[
+ {
+  "id": "bdns-890304",
+  "h": "abb665ab1f61a916",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR Reglamento (UE) 651/ SA.112149",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890304-7ac220a8.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890300",
+  "h": "5660d817ba440c95",
+  "titulo": "Reafianzamiento programa de avales para PYMES Reglamento (UE) 651/ SA.112149",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890300-cc75049b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890292",
+  "h": "5356966f25ce00c5",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) /2831 de minimis, General",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890292-d711092d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890291",
+  "h": "db4f2ec28aca8c60",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) /2831 de minimis, General",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890291-1e86ac5f.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890285",
+  "h": "c131e462db301751",
+  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) 717/ de minimis Pesca y acuicultura",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-890285-3dc5948a.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890282",
+  "h": "84c87c75ab1be659",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 717/ de minimis Pesca y acuicultura",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-890282-ebf82a6b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890279",
+  "h": "cc697596a7453af9",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-890279-889f1605.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890274",
+  "h": "96ab8fda8319f406",
+  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-890274-43adf9a0.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-888686",
+  "h": "23f099d212bccea7",
+  "titulo": "Ayudas sociales de primera necesidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-888686-63809ce8.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-888328",
+  "h": "a5b53b596dde0388",
+  "titulo": "Subvenciones estatales-anuales (gastos de seguridad) a partidos político",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-888328-f59badb3.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-888316",
+  "h": "9e0c09bd8113ff88",
+  "titulo": "Subvenciones estatales-anuales (Financiación Ordinaria) a partidos políticos",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-888316-5acd51ca.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-886810",
+  "h": "fc2cdd4affe00348",
+  "titulo": "Subvenciones al transporte aéreo para familias numerosas",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/bdns-886810-7bd1fab8.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-884952",
+  "h": "95fd3d675f9eca0b",
+  "titulo": "Subvenciones de ayudas puntuales para personas en situación de urgencia social",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-884952-d19398ce.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-884888",
+  "h": "a59091b8e6d938f9",
+  "titulo": "Subvenciones para la realización de actividades de entidades de ámbito social y asistencial",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-884888-9c94b448.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-884823",
+  "h": "2bc7f0e8149b31b1",
+  "titulo": "Subvenciones servicios funerarios",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-884823-1493c675.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-883432",
+  "h": "30518018304a65f0",
+  "titulo": "Programa de Nuevas vocaciones profesionales",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-883432-0195bb2e.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-882970",
+  "h": "7ea3af982a2edc94",
+  "titulo": "Real Decreto 3/, de 10 de enero, por el que se establecen las normas especiales para la concesión de ayudas previas a la jubilación ordinaria",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-882970-56a85656.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-882964",
+  "h": "a3be570a1936fe0a",
+  "titulo": "Real Decreto 908/, de 22 de noviembre,",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-888786",
+  "h": "29e5687ce486f6c9",
+  "titulo": "Ayudas a la movilidad erasmus + ka131 prácticas para estudiantes de doctorado de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-888786-6fab0933.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-884152",
+  "h": "4af3e9f2baad4a1f",
+  "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-884152-109c5cbf.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-886334",
+  "h": "0a9f9fa27a11882b",
+  "titulo": "Subvenciones a los seguros agrícolas, ganaderos y forestales comprendidos en el 47º Plan de Seguros Agrarios Combinados",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-886334-a2955b0c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-883338",
+  "h": "f4da3e35bc04172f",
+  "titulo": "Línea de financiación “ico crecimiento\" - minimis agricultura",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-883338-f9d992d9.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-883323",
+  "h": "be7bd45962f4df1a",
+  "titulo": "Línea de financiación “ico crecimiento\" - minimis pesca",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-883323-8d8f75f7.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-883316",
+  "h": "522a4116fcd61189",
+  "titulo": "Línea de financiación “ico crecimiento” - minimis general",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-883316-4773dad6.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-888922",
+  "h": "4079868c62547e32",
+  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por los productores agrarios arts 24 a 27 Real Decreto Ley 20/",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-888922-fd71b40c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-890447",
+  "h": "a0019bfecbb854e8",
+  "titulo": "Aportación grupos municipales exercicio",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-890447-ec2ff528.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-884437",
+  "h": "ede48f3cb8467586",
+  "titulo": "Programas ayudas sociales puente genil",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-884437-bf6a601e.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-882579",
+  "h": "2e04a159e8596462",
+  "titulo": "Expediente 2659690P: asignación grupos políticos municipales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-882579-809daf2a.txt",
+  "revisar": false
+ }
+]

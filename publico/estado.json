@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-12-01T05:04:35.209Z",
-  "total": 590,
+  "generado": "2026-12-01T06:05:47.486Z",
+  "total": 623,
   "porAmbito": {
     "municipio": 231,
-    "estado": 163,
+    "estado": 190,
     "ue": 35,
-    "territorio": 83,
+    "territorio": 89,
     "euskadi": 78
   },
   "porEstado": {
-    "abierta": 484,
+    "abierta": 517,
     "proxima": 56,
     "sinfecha": 50
   },
@@ -20,14 +20,14 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 117,
-      "segundos": 31,
-      "erroresFicha": 0
+      "segundos": 72,
+      "erroresFicha": 8
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
-      "registros": 0,
-      "segundos": 2,
+      "registros": 26,
+      "segundos": 27,
       "erroresFicha": 0
     },
     "araba": {
@@ -40,8 +40,8 @@
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
-      "registros": 1436,
-      "segundos": 214,
+      "registros": 1467,
+      "segundos": 207,
       "erroresFicha": 0
     },
     "boletines": {
@@ -55,7 +55,7 @@
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 22,
+      "segundos": 21,
       "erroresFicha": 0
     },
     "cdti": {
@@ -69,14 +69,14 @@
       "nombre": "UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 3,
       "erroresFicha": 0
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 3,
       "erroresFicha": 0
     },
     "vitoria": {
@@ -111,7 +111,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 3,
       "erroresFicha": 0
     },
     "europa": {
@@ -122,9 +122,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 1137,
+    "comprobados": 1187,
     "rotos": 3,
-    "sustituidos": 2,
-    "quitados": 1
+    "sustituidos": 1,
+    "quitados": 2
   }
 }
