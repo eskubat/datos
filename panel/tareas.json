@@ -2428,9 +2428,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 15,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "De las 35 fichas con «No especificado» (33 en la cuantía), las 20 municipales de la BDNS solo dan, como mucho, el presupuesto total o la partida (p. ej. 142.000 € en Sestao, 70.660 € en Balmaseda, 4.000 € en Derio), que según docs/CATEGORIZACION.md se descarta, así que «No especificado en la convocatoria» es correcto; 14 de ellas ya estaban en cache/docs_pedidos.json. A las que tenían la documentación casi vacía les he añadido en cache/docs_extra.json las bases de INPhINIT Incoming y Retaining, la convocatoria BDNS 893323 (urgencia social de Leioa) y la página de la 2.ª convocatoria de Amaltea, para que el recolector de las 05:41 las baje y la tarea de fichas las rehaga con su importe; las dos MSCA quedan en una tarea aparte (la web del Funding & Tenders Portal no se pudo leer desde esta sesión). Se esperan unas 4 fichas con cuantía corregida, ninguna ayuda nueva."
  },
  {
   "id": "municipios-grandes-sin-ayudas",
@@ -2551,5 +2551,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-01",
   "nota": "Añadida desde la tarea euskera-fichas-sin-eu."
+ },
+ {
+  "id": "msca-extra-texto-topic",
+  "titulo": "Convocatorias europeas añadidas a mano (extra-msca-pf-2027, extra-msca-citizens-2027): bajar el texto del topic del Funding & Tenders Portal",
+  "detalle": "Las fichas extra-msca-* entran por cache/ayudas_extra.json y su archivo solo tiene el resumen (unos 700 caracteres), porque la página del topic del Funding & Tenders Portal se carga por JavaScript. Por eso su cuantía sale «No especificado» aunque el portal da los costes unitarios (PF) o la contribución por proyecto (Citizens). Hacer que el lector de europa (recolector/europa.js) baje también la ficha del topic de las extra-* con URL topic-details, igual que hace con las ue-*, y comprobar después que la tarea de fichas rellena la cuantía.",
+  "fuente": "Funding & Tenders Portal",
+  "quien": "Claude",
+  "prioridad": 102,
+  "estado": "pendiente",
+  "seccion": "fuentes",
+  "fecha": "2026-12-01",
+  "nota": "Añadida al cerrar cuantia-no-especificada."
  }
 ]
