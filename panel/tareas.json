@@ -2126,8 +2126,8 @@
   "quien": "Claude",
   "prioridad": 23,
   "estado": "pendiente",
-  "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "fecha": "2026-12-02",
+  "nota": "Pasada 02/12 (00:36-01:00), sin tiempo para acabarla: no hay texto consolidado de las ordenanzas fiscales 2026 aprobadas en donostia.eus (la búsqueda solo da la propuesta 2026, que WebFetch devuelve como portada, y el consolidado de 2025: https://donostia.eus/home.nsf/0/3D56E54FB6559208C1258B630029BAAE/$file/zerga%20arauak%202025.pdf). Pistas para la siguiente: el acuerdo del pleno del 25/09/2025 (https://www.donostia.eus/secretaria/asuntospleno.nsf/vListadoId/DA5D494990F3A1CEC1258D07003B95BF/$file/ac20250925-35.zd_sin.pdf) y las fichas de trámite «Hobariak eta salbuespenak OHZ» e «Hobariak ibilgailuen zergan» de donostia.eus (hay que llegar a ellas por WebSearch). Sigue pendiente; no se ha añadido nada."
  },
  {
   "id": "bonificaciones-fiscales-bilbao",
