@@ -2159,9 +2159,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 7,
-  "estado": "pendiente",
-  "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras · Revisión mensual (1/12): bdns-922783 sigue fuera; el registro dice «250 fichas pedidas (1203 sin revisar aún), 230 siguen abiertas». Depende de bdns-antiguas-cupo."
+  "estado": "hecha",
+  "fecha": "2026-12-01",
+  "nota": "Tras el cambio de cupo, cache/bdns_antiguas.json ya tiene 399 antiguas abiertas (antes 230) y las sin revisar bajan de 1.203 a 863 (312 de Euskadi), así que la cola estatal no frena a las de Euskadi. Auto+ Línea 1 (bdns-922783) sí se revisó el 30/11, pero su ficha de la BDNS no trae fecha de fin ni la marca como abierta, y el lector la aparta 30 días; según el extracto del BOE del 4/8/2026 el plazo sigue abierto hasta el 31/12/2026, así que se añade a cache/ayudas_extra.json (para particulares). Se espera 1 ayuda nueva en el próximo recolector."
  },
  {
   "id": "fuente-fundacion-occident",
