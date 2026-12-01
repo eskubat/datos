@@ -2479,5 +2479,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-01",
   "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "bdns-fuera-locales-directas",
+  "titulo": "No publicar ayudas de fuera de Euskadi que son de concesión directa o solo para vecinos de otro sitio",
+  "detalle": "Qué: de las 80 ayudas publicadas de convocantes de fuera de Euskadi (organismoId fuera-euskadi), 34 figuran en la BDNS como «Concesión directa» (31 instrumental, 3 canónica) y bastantes exigen estar empadronado o tener la sede en su municipio o comunidad (Puente Genil, Los Alcázares, emergencia social de Murcia, Picassent, Alcuéscar, Vandellòs, Zaragoza, Aragón…). Entran porque el filtro de recolector/bdns.js solo mira las regiones de la BDNS, y muchos ayuntamientos ponen «ES - ESPAÑA» aunque la ayuda sea local; y porque RUIDO solo detecta la concesión directa en el título, no en el campo tipoConvocatoria. Cambios: (1) descartar las de fuera de Euskadi cuyo tipoConvocatoria empiece por «Concesión directa», salvo premios o concursos con convocatoria pública abierta a toda España; (2) descartar las de fuera de Euskadi cuyo texto exija empadronamiento, residencia, nacimiento, domicilio o sede en un municipio o comunidad distinta del País Vasco (requisito general, no de una sola modalidad o categoría); (3) guardar la ficha de la BDNS (tipo y regiones) también de las 24 de fuera que hoy no la tienen en cache/bdns_antiguas_fichas.json. Por qué: Eskubat muestra a gente de Euskadi ayudas que no puede pedir (regla «Alcance» de docs/CATEGORIZACION.md, 28/11/2026).",
+  "fuente": "BDNS",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 7,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Pedida por el responsable el 1/12/2026 al ver ayudas de Puente Genil en la app."
  }
 ]
