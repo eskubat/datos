@@ -946,8 +946,8 @@
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1563908"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 4,
+  "fecha": "2026-12-01",
+  "intentos": 5,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1563908",
@@ -962,12 +962,12 @@
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/06/25/II-3809_cas.pdf"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 4,
+  "fecha": "2026-12-01",
+  "intentos": 5,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/06/25/II-3809_cas.pdf",
-    "motivo": "no es PDF (text/html, 45614 bytes)"
+    "motivo": "no es PDF (text/html, 50930 bytes)"
    }
   ]
  },
@@ -978,12 +978,12 @@
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/11/06/I-1149_cas.pdf"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 4,
+  "fecha": "2026-12-01",
+  "intentos": 5,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/11/06/I-1149_cas.pdf",
-    "motivo": "no es PDF (text/html, 46646 bytes)"
+    "motivo": "no es PDF (text/html, 44274 bytes)"
    }
   ]
  },
@@ -994,8 +994,8 @@
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564734"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 3,
+  "fecha": "2026-12-01",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564734",
@@ -1010,8 +1010,8 @@
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564590"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 3,
+  "fecha": "2026-12-01",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564590",
@@ -1023,23 +1023,16 @@
   "titulo": "Decreto Foral 40/2026, de 3 de noviembre, de la Diputación Foral de Álava, que aprueba las bases de las ayudas forestales (plan «Ayudas forestales 2027»)",
   "botha": [],
   "urls": [],
-  "estado": "fallo",
-  "fecha": "2026-11-30",
+  "estado": "ok",
+  "fecha": "2026-12-01",
   "intentos": 3,
   "probadas": [
    {
     "url": "https://www.araba.eus/botha/Boletines/2026/129/2026_129_03170_C.pdf",
     "motivo": "red: fetch failed"
-   },
-   {
-    "url": "https://www.araba.eus/botha/Boletines/2026/069/2026_069_01766_C.pdf",
-    "motivo": "red: fetch failed"
-   },
-   {
-    "url": "https://www.araba.eus/botha/Boletines/2026/034/2026_034_00748_C.pdf",
-    "motivo": "red: fetch failed"
    }
-  ]
+  ],
+  "url": "https://www.araba.eus/botha/Boletines/2026/069/2026_069_01766_C.pdf"
  },
  "bob-bob-2026a219-ii-6013-": {
   "titulo": "Bases reguladoras específicas de subvenciones para la emancipación de personas jóvenes de Santurtzi (convocatoria 2026, BOB 13/11/2026, II-6013)",
@@ -1048,8 +1041,8 @@
    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/941207"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 2,
+  "fecha": "2026-12-01",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/941207",
@@ -1057,7 +1050,7 @@
    },
    {
     "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/BOB-2026a219.pdf",
-    "motivo": "no es PDF (text/html, 42410 bytes)"
+    "motivo": "no es PDF (text/html, 44790 bytes)"
    }
   ]
  },
@@ -1133,8 +1126,8 @@
    "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362004"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 2,
+  "fecha": "2026-12-01",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362003",
@@ -1176,8 +1169,8 @@
   ],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 1,
+  "fecha": "2026-12-01",
+  "intentos": 2,
   "probadas": [
    {
     "url": "https://www.araba.eus/botha/Boletines/2025/120/2025_120_02870_C.pdf",
@@ -1208,8 +1201,8 @@
    "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972"
   ],
   "estado": "fallo",
-  "fecha": "2026-11-30",
-  "intentos": 1,
+  "fecha": "2026-12-01",
+  "intentos": 2,
   "probadas": [
    {
     "url": "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972",
