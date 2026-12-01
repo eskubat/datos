@@ -14,13 +14,10 @@ sondea() {
   echo "-- fechas en el texto:"
   sed 's/<[^>]*>/ /g' /tmp/p.html | tr -s ' \t\n' ' ' | grep -o -i '.\{0,80\}\(plazo\|epea\|hasta el\|deadline\|[0-9]\{1,2\}/[0-9]\{1,2\}/202[67]\)[^.]\{0,80\}' | head -6
 }
-for U in https://www.donostia.eus/robots.txt https://www.donostia.eus/sitemap.xml "https://www.donostia.eus/sitemap.xml?p_l_id=&layoutUuid=&groupId=32289&privateLayout=false"; do
+for U in https://www.donostia.eus/es/catalogo-tramites https://www.donostia.eus/es/servicios/subvenciones/convocatoria-2026/euskara https://www.donostia.eus/es/servicios/ayudas-municipales; do
   echo "=== [capitales-donostia] $U"
-  curl -sS -L --max-time 30 -A "$BOT" "$U" | head -c 4000; echo
-  curl -sS -L --max-time 30 -A "$BOT" "$U" | grep -o '<loc>[^<]*' | cut -c6- | grep -i "$KW\|tramit\|izapide" | head -60
+  curl -sS -L --max-time 30 -A "$BOT" -o /tmp/p.html -w "code=%{http_code} size=%{size_download}\n" "$U"
+  echo "-- enlaces:"; grep -o -i '<a [^>]*href="[^"]*"[^>]*>[^<]\{0,120\}' /tmp/p.html | sed 's/<a [^>]*href="\([^"]*\)"[^>]*>\s*/\1 | /' | grep -v 'update_language\|^#' | sort -u | grep -i "$KW\|tramit\|subven\|plazo" | head -50
+  echo "-- texto:"; sed 's/<script[^>]*>.*<\/script>//g; s/<[^>]*>/ /g' /tmp/p.html | tr -s ' \t\n' ' ' | grep -o -i '.\{0,200\}\(plazo\|solicitud\|abierto\|cerrado\)[^|]\{0,200\}' | head -15 | cut -c1-400
+  echo "-- clases:"; grep -o 'class="[^"]*\(tramit\|card\|estado\|plazo\|item\)[^"]*"' /tmp/p.html | sort | uniq -c | sort -rn | head -15
 done
-sondea capitales-donostia https://www.donostia.eus/es/tramites
-sondea capitales-donostia https://www.donostia.eus/es/ayuntamiento/tramites
-sondea capitales-donostia https://www.donostia.eus/es/subvenciones
-sondea capitales-donostia https://www.donostia.eus/es/ayudas-y-subvenciones
-sondea capitales-donostia "https://www.donostia.eus/es/search?q=subvenciones"
