@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-12-01T03:48:43.798Z",
-  "total": 547,
+  "generado": "2026-12-01T04:04:24.442Z",
+  "total": 578,
   "porAmbito": {
     "municipio": 231,
-    "estado": 113,
+    "estado": 143,
     "ue": 36,
-    "territorio": 89,
+    "territorio": 90,
     "euskadi": 78
   },
   "porEstado": {
-    "abierta": 440,
+    "abierta": 471,
     "proxima": 57,
     "sinfecha": 50
   },
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 117,
-      "segundos": 29,
+      "segundos": 31,
       "erroresFicha": 0
     },
     "gipuzkoa": {
@@ -40,8 +40,8 @@
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
-      "registros": 1334,
-      "segundos": 191,
+      "registros": 1390,
+      "segundos": 211,
       "erroresFicha": 0
     },
     "boletines": {
@@ -55,28 +55,28 @@
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 35,
+      "segundos": 34,
       "erroresFicha": 0
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 10,
+      "segundos": 9,
       "erroresFicha": 0
     },
     "ehu": {
       "nombre": "UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 5,
+      "segundos": 2,
       "erroresFicha": 0
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 3,
+      "segundos": 1,
       "erroresFicha": 0
     },
     "vitoria": {
@@ -111,7 +111,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 15,
       "erroresFicha": 0
     },
     "europa": {
@@ -122,7 +122,7 @@
     }
   },
   "enlaces": {
-    "comprobados": 1013,
+    "comprobados": 1083,
     "rotos": 1,
     "sustituidos": 0,
     "quitados": 1

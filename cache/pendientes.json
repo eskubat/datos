@@ -109,12 +109,12 @@
  },
  {
   "id": "bdns-887130",
-  "h": "ceba11dc74411954",
+  "h": "c1e4d93cf6444272",
   "titulo": "Subvenciones para la contratación de vehículos con conductor, de servicio público o empresa privada",
   "organismoSugerido": "ayto-arrazua-ubarrundia",
   "organismoFuente": "Ayuntamiento de arratzua-ubarrundia",
   "archivo": "cache/fuentes/bdns-887130-8d9c14f4.txt",
-  "caracteres": 8091
+  "caracteres": 11990
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -126,15 +126,6 @@
   "caracteres": 6320
  },
  {
-  "id": "ue-crea-media-2027-tvonline-1",
-  "h": "e61d14a439aa9363",
-  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
-  "caracteres": 78117
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -142,6 +133,15 @@
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
   "caracteres": 6324
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "e61d14a439aa9363",
+  "titulo": "Ayudas para producir series de animación, ficción y documental para televisión e internet",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteres": 78117
  },
  {
   "id": "ara-01362004",
@@ -567,6 +567,177 @@
   "caracteres": 275348
  },
  {
+  "id": "bdns-915497",
+  "h": "b344ce575250cdbd",
+  "titulo": "202609001126 Dir_22.2. a_Subvención a la entidad fesormu",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-915497-7326490d.txt",
+  "caracteres": 122654
+ },
+ {
+  "id": "bdns-915492",
+  "h": "09e89c93b38948d3",
+  "titulo": "202609001124 Dir_22.2. a_Subvención a la entidad famdif",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-915492-5fb48cd2.txt",
+  "caracteres": 125050
+ },
+ {
+  "id": "bdns-915490",
+  "h": "73b00a82f108a704",
+  "titulo": "202609001114 Dir_22.2. a_Subvención a la entidad AECC",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-915490-97df20d9.txt",
+  "caracteres": 124200
+ },
+ {
+  "id": "bdns-915489",
+  "h": "03b1d06477304c53",
+  "titulo": "202609001130 Dir_22.2. a_Subvención a la entidad hemofilia",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-915489-7489f70f.txt",
+  "caracteres": 124788
+ },
+ {
+  "id": "bdns-915488",
+  "h": "8fb2a621769ece2a",
+  "titulo": "202609001115 Dir_22.2. a_Subvención a la entidad ON OFF parkinson",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-915488-49bb376d.txt",
+  "caracteres": 123381
+ },
+ {
+  "id": "bdns-913958",
+  "h": "64d6224ce28e14f5",
+  "titulo": "Ayudas para el fomento de la natalidad del municipio de Pancorbo (Burgos)",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de pancorbo",
+  "archivo": "cache/fuentes/bdns-913958-688131bf.txt",
+  "caracteres": 480
+ },
+ {
+  "id": "bdns-913818",
+  "h": "b2388d721cdfc013",
+  "titulo": "202603801142 Dir_22.2. c_ayudas alojamientos compartidos personas mayores",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-913818-6e0a18ed.txt",
+  "caracteres": 94095
+ },
+ {
+  "id": "bdns-913611",
+  "h": "be750868e7aee6af",
+  "titulo": "202603801015 Dir_22.2. a) Subvención destinada a colectivos de especial vulnerabilidad cepaim",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-913611-00dc3ed8.txt",
+  "caracteres": 94095
+ },
+ {
+  "id": "bdns-913607",
+  "h": "862a82f2b31fcfd1",
+  "titulo": "202609001117 Dir_22.2. a_Subvención a la entidad aspaym",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-913607-5a69b61f.txt",
+  "caracteres": 126308
+ },
+ {
+  "id": "bdns-913592",
+  "h": "f0fe1a5397461f0a",
+  "titulo": "202602605041 Dir_22.2. c)_Colaboración en actividades extraordinarias de la Agrupación Sardinera de Murcia por 175 aniversario Entierro de la Sardina",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-913592-5a1480eb.txt",
+  "caracteres": 19379
+ },
+ {
+  "id": "bdns-913591",
+  "h": "cbcf9ecf26e38ed5",
+  "titulo": "202602605008 Dir_22.2. a)_Colaboración en actividades Agrupación Sardinera de Murcia",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-913591-ad0af55c.txt",
+  "caracteres": 19860
+ },
+ {
+  "id": "bdns-912260",
+  "h": "fc668aa9682e124b",
+  "titulo": "202604907003 Aportación Municipal a la del Tranvía de Murcia",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-912260-27165166.txt",
+  "caracteres": 15060
+ },
+ {
+  "id": "bdns-911884",
+  "h": "64e0bd91e4cd39b7",
+  "titulo": "202602605038 Dir_22.2. c_Conv_Colaboración en las actividades extraordinarias de la Federación de Peñas Huertanas de la Región de Murcia",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-911884-cc8ae4f9.txt",
+  "caracteres": 8512
+ },
+ {
+  "id": "bdns-911843",
+  "h": "69a04f3232d8207a",
+  "titulo": "202602605003 Dir_22.2. a_Conv_Colaboración en las actividades de la Federación de Peñas Huertanas de la Región de Murcia durante todo el año",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-911843-a5963984.txt",
+  "caracteres": 9786
+ },
+ {
+  "id": "bdns-911379",
+  "h": "59807c9557916550",
+  "titulo": "Expediente 2835865C: XLII premis picassent Cristòfor Aguado i Medina: Narrativa, Poesía",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de picassent",
+  "archivo": "cache/fuentes/bdns-911379-14f9782d.txt",
+  "caracteres": 26523
+ },
+ {
+  "id": "bdns-910891",
+  "h": "2b04bebd0620d76e",
+  "titulo": "202602605005 Dir_22.2. a_Conv_Colaboración en las actividades del Real y Muy Ilustre Cabildo Superior de Cofradías de Murcia durante todo el año",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-910891-98241b30.txt",
+  "caracteres": 18460
+ },
+ {
+  "id": "bdns-908916",
+  "h": "81df32ad064aa8a3",
+  "titulo": "202603801148 Dir_22.2. c_ayudas económicas de emergencia social atención primaria",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-908916-309876fb.txt",
+  "caracteres": 19689
+ },
+ {
+  "id": "bdns-908909",
+  "h": "b7771bb219220953",
+  "titulo": "202603801149 Dir_22.2. c_ayudas económicas de emergencia social. familia con niños",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-908909-527717c1.txt",
+  "caracteres": 19689
+ },
+ {
+  "id": "bdns-908771",
+  "h": "834b625dd12a7eaa",
+  "titulo": "202603801151 Dir_22.2. c_ayudas apoyo socioeducativo para alimentación y tiempo libre",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-908771-29f87f2a.txt",
+  "caracteres": 19689
+ },
+ {
   "id": "bdns-918365",
   "h": "67d32620f6cbcdb2",
   "titulo": "Subv. congreso internacional climatología ull",
@@ -610,6 +781,15 @@
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-921434-2d521030.txt",
   "caracteres": 31008
+ },
+ {
+  "id": "bdns-909881",
+  "h": "564213752248b517",
+  "titulo": "Vii concurso nacional de teatro aficionado \"raúl ferrández\"",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Instituto municipal de cultura joaquín chapaprieta torregrosa",
+  "archivo": "cache/fuentes/bdns-909881-a79a91d7.txt",
+  "caracteres": 11265
  },
  {
   "id": "bdns-944857",
@@ -657,6 +837,69 @@
   "caracteres": 29491
  },
  {
+  "id": "bdns-911713",
+  "h": "d551ee8f45809cdf",
+  "titulo": "Programa erasmus+ prácticas. estancias hasta el 31/07/",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat politècnica de valència",
+  "archivo": "cache/fuentes/bdns-911713-4f3742e1.txt",
+  "caracteres": 40978
+ },
+ {
+  "id": "bdns-913078",
+  "h": "295b9609b073829e",
+  "titulo": "Entregas Dinerarias sin contraprestación destinadas a la rehabilitación residencia-ejercicios",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Sociedad municipal zaragoza vivienda",
+  "archivo": "cache/fuentes/bdns-913078-6480cd9e.txt",
+  "caracteres": 88129
+ },
+ {
+  "id": "bdns-915710",
+  "h": "d4c4fad6fea4ae23",
+  "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat politècnica de valència",
+  "archivo": "cache/fuentes/bdns-915710-e2667027.txt",
+  "caracteres": 27977
+ },
+ {
+  "id": "bdns-915204",
+  "h": "b8e281518720cd17",
+  "titulo": "Subvenciones del artículo 6 del Real Decreto-ley 4/, de 15 de marzo",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
+  "archivo": "cache/fuentes/bdns-915204-03c4e12d.txt",
+  "caracteres": 177942
+ },
+ {
+  "id": "bdns-915163",
+  "h": "1b6ace2423f63450",
+  "titulo": "Subvenciones previstas en el real decreto 388/, de 1 de junio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
+  "archivo": "cache/fuentes/bdns-915163-1829be93.txt",
+  "caracteres": 61114
+ },
+ {
+  "id": "bdns-915158",
+  "h": "da0ac8b856309ca5",
+  "titulo": "Subvenciones previstas en el real decreto 388/, de 1 de junio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
+  "archivo": "cache/fuentes/bdns-915158-2828c633.txt",
+  "caracteres": 67489
+ },
+ {
+  "id": "bdns-912720",
+  "h": "e1e568bbaf25953b",
+  "titulo": "202604907002 transporte pedanias de murcia continuidad 2025_2027",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de murcia",
+  "archivo": "cache/fuentes/bdns-912720-fb2acf77.txt",
+  "caracteres": 103631
+ },
+ {
   "id": "bdns-934088",
   "h": "cfaba406d471a5c5",
   "titulo": "Premio Valores Humanos del Ayuntamiento de Villanubla, Edición",
@@ -682,6 +925,33 @@
   "organismoFuente": "Ayuntamiento de burjassot",
   "archivo": "cache/fuentes/bdns-929151-60980f88.txt",
   "caracteres": 36898
+ },
+ {
+  "id": "bdns-917399",
+  "h": "7551d5fb0d54c5b6",
+  "titulo": "Ayuda compensatoria a empresas armadoras de buques pesqueros por el incremento de costes del combustible provocados por la escalada de su precio",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de pesca",
+  "archivo": "cache/fuentes/bdns-917399-fa62648a.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-911835",
+  "h": "cb852357f99c9784",
+  "titulo": "Compensación al concesionario del contrato de “Transporte público colectivo del municipio de Teruel”",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de teruel",
+  "archivo": "cache/fuentes/bdns-911835-549d8b4e.txt",
+  "caracteres": 300000
+ },
+ {
+  "id": "bdns-909227",
+  "h": "84f1e5ee89732eda",
+  "titulo": "Programa volveremos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de zaragoza",
+  "archivo": "cache/fuentes/bdns-909227-37d66b94.txt",
+  "caracteres": 46153
  },
  {
   "id": "bdns-918921",
