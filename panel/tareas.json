@@ -2416,9 +2416,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 14,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Las fichas sin euskera no son fichas publicadas a medias: hoy son 122 (las 69 de la revisión mensual más las que trajo el recolector), todas sin ficha de Claude (119 en la cola de cache/pendientes.json, 79 de ellas estatales, y 3 apartadas en cache/excluidas.json como repetidas), y las 468 que la app muestra tienen título y todas sus versiones en euskera, porque comprobar.js ya rechaza una ficha sin versiones_eu. No hace falta cambiar código: entran en euskera según la tarea de fichas vacía la cola (10-28 por pasada, una pasada al día hacia las 18:00); se añade la tarea ritmo-cola-fichas para medir ese ritmo."
  },
  {
   "id": "cuantia-no-especificada",
@@ -2539,5 +2539,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-01",
   "nota": "Añadida desde la tarea planes-estrategicos-subvenciones."
+ },
+ {
+  "id": "ritmo-cola-fichas",
+  "titulo": "Medir el ritmo de la cola de fichas y proponer cómo vaciarla",
+  "detalle": "Qué: cache/pendientes.json tiene 119 fichas sin hacer (79 estatales, 11 de Euskadi, 9 de territorio, 15 municipales, 7 de la UE) y la tarea programada de fichas solo ha hecho commit una vez al día (hacia las 18:00, 10-28 fichas por pasada), mientras el recolector añade decenas al día. Con cache/historial_cola.json y el git log de cache/resumenes.json, medir cuántas entran y salen por día y cuántos días tarda una ficha de Euskadi en publicarse; si la cola crece, proponer al responsable (cuestión en «Para ti») más pasadas al día o más fichas por pasada. Por qué: una ayuda sin ficha no se ve en la app (ni en castellano ni en euskera).",
+  "fuente": "Fichas",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 101,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida desde la tarea euskera-fichas-sin-eu."
  }
 ]
