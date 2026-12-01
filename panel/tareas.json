@@ -125,7 +125,7 @@
   "detalle": "Ahora solo se lee la primera página. Se hará cuando Open Data Euskadi dé acceso, para no forzar sus servidores.",
   "fuente": "Gobierno Vasco",
   "quien": "Claude",
-  "prioridad": 12,
+  "prioridad": 76,
   "estado": "bloqueada",
   "nota": "Espera al acceso de Open Data Euskadi (tarea tuya).",
   "seccion": "fuentes"
@@ -138,7 +138,8 @@
   "quien": "Tú",
   "prioridad": 2,
   "estado": "pendiente",
-  "seccion": "fuentes"
+  "seccion": "fuentes",
+  "nota": " · Revisión mensual (1/12): sigue sin presentarse y bloquea euskadi-paginas. Además, el README promete «unas pocas descargas al día» a euskadi.eus, pero el recolector se lanzó 322 veces del 14/11 al 1/12 (ver la cuestión sobre las pasadas por push)."
  },
  {
   "id": "araba-peticion",
@@ -388,9 +389,9 @@
   "prioridad": 2,
   "fuente": "Tarea de resúmenes (16/11)",
   "quien": "Claude",
-  "estado": "bloqueada",
-  "fecha": "2026-11-16",
-  "nota": "El registro del recolector de las 10:06 UTC dice «0 fichas con contenido (142 sin contenido)»: ni la página trae «var data» con el trámite ni el POST al portlet devuelve un JSON útil, y la red de esta sesión no llega a egoitza.araba.eus para ver dónde carga la ficha sus datos ({{resultado.…}} se rellena en el navegador). He añadido un diagnóstico al lector: guarda la página y la respuesta del portlet del primer trámite sin contenido en cache/araba_muestra_pagina.txt y cache/araba_muestra_portlet.txt (con las URL de datos que aparecen en el HTML) y lo resume en el registro; el push lanza el recolector ahora, así que la tarea araba-sede-contenido-3 podrá leer la muestra y arreglar la lectura de las ~110 ayudas ara-… pendientes."
+  "estado": "hecha",
+  "fecha": "2026-12-01",
+  "nota": "Cerrada en la revisión mensual (1/12/2026): el problema ya no se da. cache/araba_fichas.json tiene 145 fichas y el registro de la pasada programada del 30/11 dice «Araba/Álava (sede): 146 fichas con contenido (0 nuevas, 0 sin contenido)»."
  },
  {
   "id": "ue-acexterior-caducadas",
@@ -530,7 +531,7 @@
   "detalle": "dirulaguntzak.oarsoaldea.eus publica una tabla por convocante (erakunde/<n>) con el plazo de cada ayuda, incluidas las de los ayuntamientos de Errenteria, Pasaia, Lezo y Oiartzun que no llegan por la BDNS (p. ej. fomento del euskera en comercios de Pasaia). Lector con caché que recoja solo las municipales y comarcales abiertas, descarte préstamos y enlace la página oficial. Revisar también si Debegesa, Inguralde, Behargintza y otras agencias tienen catálogos parecidos (hace falta que la sesión pueda leer sus webs).",
   "fuente": "Agencias de desarrollo comarcal",
   "quien": "Claude",
-  "prioridad": 25,
+  "prioridad": 17,
   "estado": "bloqueada",
   "seccion": "fuentes",
   "fecha": "2026-11-17",
@@ -625,7 +626,7 @@
   "titulo": "Descargar las bases de las convocatorias de la Fundación «la Caixa»",
   "detalle": "Los PDF de bases de lacaixafoundation.org (p. ej. doctoral-inphinit-incoming-2027-rules-participation-pdf, doctoral-inphinit-retaining-2027-rules-participation-pdf y postgraduate-fellowships-abroad-2027-rules-participation-pdf) no se descargan: el recolector solo guarda el extracto de cache/ayudas_extra.json y las fichas quedan sin cuantía ni requisitos completos. Propuesta: revisar en recolector/enlaces.js la descarga de lacaixafoundation.org/documents/d/… (cabeceras de navegador o seguir la redirección al PDF) o usar las páginas en castellano de fundacionlacaixa.org.",
   "seccion": "fuentes",
-  "prioridad": 31,
+  "prioridad": 77,
   "fuente": "Plan de mejoras (17/11)",
   "quien": "Claude",
   "estado": "bloqueada",
@@ -1167,7 +1168,7 @@
   "fuente": "Revisión de fichas",
   "seccion": "revision",
   "quien": "Claude",
-  "prioridad": 57,
+  "prioridad": 25,
   "estado": "pendiente",
   "fecha": "2026-11-28",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/1/2027."
@@ -1299,7 +1300,7 @@
   "fuente": "Fundación ONCE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 61,
+  "prioridad": 67,
   "estado": "bloqueada",
   "fecha": "2026-11-29",
   "nota": "La web oficial (becas.fundaciononce.es) no se pudo leer en esta pasada programada: la lectura web pide un permiso para ese sitio que nadie concede de madrugada, y la red de la sesión no llega a él. Según becas.com, las becas Oportunidad al Talento 2026-27 de FP (07/07-28/09/2026) y de máster (07/07-10/10/2026) ya cerraron y cada año se publican en el portal ayudasybecas.fundaciononce.es con una página nueva por año (…/becas-de-formación-profesional-2026), así que no sirve una lista fija como la de la UPV/EHU; las becas Por Talento Digital (hasta 31/12/2026) y las prácticas ONCE-Crue (hasta 30/11/2026) figuran abiertas pero sin confirmar en la fuente oficial. No se ha cambiado código ni añadido ayudas; hay que reintentarla en una pasada con alguien delante (para conceder el acceso a becas.fundaciononce.es y ayudasybecas.fundaciononce.es)."
@@ -1311,7 +1312,7 @@
   "fuente": "UPV/EHU",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 62,
+  "prioridad": 61,
   "estado": "pendiente",
   "fecha": "2026-11-28",
   "nota": "Añadida al plan de mejoras"
@@ -1323,7 +1324,7 @@
   "fuente": "Universidad de Deusto",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 60,
+  "prioridad": 78,
   "estado": "bloqueada",
   "fecha": "2026-11-29",
   "nota": "En el recolector del 29/11 (05:53 UTC) deusto.es respondió HTTP 403 a las 7 páginas de becas pedidas como EskubatBot, así que la fuente dio 0 registros. No se puede arreglar sin identificarse como navegador (solo permitido para euskadi.eus), por lo que he retirado el lector (recolector/deusto.js y cache/deusto.json; las URL quedan en el historial de git) y la fuente vuelve a «potenciales». Hace falta otra vía de acceso: pedir a Deusto permiso para EskubatBot o dar de alta sus becas a mano en cache/ayudas_extra.json."
@@ -1359,7 +1360,7 @@
   "fuente": "Tarea spri",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 65,
+  "prioridad": 51,
   "estado": "pendiente",
   "fecha": "2026-11-28",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/02/2027."
@@ -1371,7 +1372,7 @@
   "fuente": "Cámaras de Comercio vascas",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 66,
+  "prioridad": 53,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Reabierta (30/11/2026, cuestión manual-fuente-camaras-comercio): el responsable confirma permitir sede.camara.es y retomar la tarea cuando abran los programas de 2027 (InnoCámaras, Xpande, TICCámaras, MOB). En cada pasada, comprobar primero si el listado de la sede abre y si hay algún programa 2027 abierto; si aún no hay ninguno, dejarla pendiente sin cambios y pasar a otra tarea. Nota anterior: El listado de trámites de la sede electrónica de las cámaras (sede.camara.es/sede/bilbao) no se puede leer desde la sesión (la petición de acceso al dominio no se aprueba); solo se leen fichas sueltas como la de MOB 2026, que cerró el 16/11/2026. Ninguna ayuda de las cámaras está hoy en publico/ayudas.json y no he encontrado ninguna abierta, así que no se esperan ayudas nuevas por ahora. Hace falta que el responsable permita sede.camara.es (cuestión manual-fuente-camaras-comercio) o retomarla cuando las cámaras abran los programas de 2027."
@@ -1383,7 +1384,7 @@
   "fuente": "Fundación Mutua Madrileña",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 67,
+  "prioridad": 68,
   "estado": "bloqueada",
   "fecha": "2026-11-29",
   "nota": "La web oficial (fundacionmutua.es) y las bases 2026 en idipaz.es no se pudieron leer en esta pasada programada: la lectura web pide un permiso para esos sitios que nadie concede sin alguien delante, y la red de la sesión no llega a ellos (403 del proxy). Sin ver las páginas no se puede escribir un lector fiable (direcciones y redacción del plazo), así que no se ha cambiado código ni añadido ayudas; hoy no consta ninguna convocatoria abierta (la de investigación médica 2027 debería salir en diciembre). Reintentarla en una pasada con alguien delante que conceda el acceso a www.fundacionmutua.es e idipaz.es."
@@ -1406,11 +1407,11 @@
   "detalle": "WebFetch ya llega a donostia.eus. Buscar su catálogo de trámites o de subvenciones con plazo abierto, compararlo con publico/ayudas.json (hoy entran 8 de Donostia por la BDNS) y, si compensa, escribir un lector como recolector/vitoria.js.",
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "quien": "Claude",
-  "prioridad": 69,
+  "prioridad": 11,
   "estado": "bloqueada",
   "seccion": "fuentes",
   "fecha": "2026-11-30",
-  "nota": "Sigue sin poder leerse (30/11/2026, 13:40): desde la shell de la sesión el proxy responde 403 «no rule or network setting allows this host» para www.donostia.eus, y la lectura web (WebFetch) de https://www.donostia.eus/ falla con «The permission request for this URL was not answered in time», o sea, la aprobación automática no cubre este dominio. No se ha cambiado código; Donostia sigue entrando solo por la BDNS (9 ayudas). Hace falta añadir donostia.eus a los dominios permitidos de la red del entorno (ver cuestión manual-capitales-donostia)."
+  "nota": "Sigue sin poder leerse (30/11/2026, 13:40): desde la shell de la sesión el proxy responde 403 «no rule or network setting allows this host» para www.donostia.eus, y la lectura web (WebFetch) de https://www.donostia.eus/ falla con «The permission request for this URL was not answered in time», o sea, la aprobación automática no cubre este dominio. No se ha cambiado código; Donostia sigue entrando solo por la BDNS (9 ayudas). Hace falta añadir donostia.eus a los dominios permitidos de la red del entorno (ver cuestión manual-capitales-donostia). · Revisión mensual (1/12): se intentará con el flujo Sondeo (tarea sondeo-tareas-bloqueadas)."
  },
  {
   "id": "capitales-bilbao",
@@ -1418,11 +1419,11 @@
   "detalle": "bilbao.eus no deja leer su catálogo de trámites («Ayudas económicas y Subvenciones», cid=1279127419260) ni con WebFetch. Probar otra página (Bilbao Ekintza, bilbaoeuskaraz.bilbao.eus/es/subvenciones) o pedir al responsable que permita el dominio; comparar con las 3 que entran por la BDNS.",
   "fuente": "Ayuntamiento de Bilbao",
   "quien": "Claude",
-  "prioridad": 69,
+  "prioridad": 10,
   "estado": "bloqueada",
   "seccion": "fuentes",
   "fecha": "2026-11-30",
-  "nota": "Sigue sin poder leerse (30/11/2026, pasada de las 14:30): la red de la sesión no llega a www.bilbao.eus, bilbaoekintza.eus ni bilbaoeuskaraz.bilbao.eus (la conexión ni se establece), y la lectura de páginas (WebFetch) de esos cuatro enlaces, catálogo cid=1279127419260 incluido, falla porque la petición de permiso para el dominio no se responde en una tarea programada. No he cambiado nada; seguimos con las 3 ayudas de Bilbao que entran por la BDNS. Para avanzar hace falta que esos dominios estén permitidos de antemano en la lectura de páginas de la tarea programada (no basta con aprobarlos en el chat), o hacerla en una sesión con alguien delante."
+  "nota": "Sigue sin poder leerse (30/11/2026, pasada de las 14:30): la red de la sesión no llega a www.bilbao.eus, bilbaoekintza.eus ni bilbaoeuskaraz.bilbao.eus (la conexión ni se establece), y la lectura de páginas (WebFetch) de esos cuatro enlaces, catálogo cid=1279127419260 incluido, falla porque la petición de permiso para el dominio no se responde en una tarea programada. No he cambiado nada; seguimos con las 3 ayudas de Bilbao que entran por la BDNS. Para avanzar hace falta que esos dominios estén permitidos de antemano en la lectura de páginas de la tarea programada (no basta con aprobarlos en el chat), o hacerla en una sesión con alguien delante. · Revisión mensual (1/12): se intentará con el flujo Sondeo (tarea sondeo-tareas-bloqueadas). Bilbao tiene 4 ayudas publicadas frente a 244 líneas en el histórico."
  },
  {
   "id": "bdns-municipios-nombre-bdns",
@@ -1444,9 +1445,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 71,
-  "estado": "bloqueada",
-  "fecha": "2026-11-29",
-  "nota": "Depende del lector de Deusto, retirado en la comprobación del 29/11 porque deusto.es responde 403 a EskubatBot (ver fuente-deusto)."
+  "estado": "hecha",
+  "fecha": "2026-12-01",
+  "nota": "Cerrada por obsoleta en la revisión mensual (1/12/2026): depende del lector de Deusto, retirado el 29/11 porque deusto.es responde 403 al EskubatBot también desde GitHub Actions. Si se recupera la fuente (fuente-deusto), se volverá a crear."
  },
  {
   "id": "mondragon-revisar-salida",
@@ -1479,7 +1480,7 @@
   "fuente": "Tabakalera, Azkuna Zentroa, BilbaoArte y Artium",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 64,
+  "prioridad": 65,
   "estado": "bloqueada",
   "fecha": "2026-11-29",
   "nota": "No he podido leer ninguna página de los cuatro centros: desde la tarea programada la red de la sesión no llega a tabakalera.eus, azkunazentroa.eus, bilbaoarte.eus ni artium.eus, y la lectura de páginas (WebFetch) quedó sin permiso. Sin ver las convocatorias no puedo comprobar plazos ni escribir el lector, así que no he cambiado código y no se esperan ayudas nuevas por ahora; se puede retomar en una pasada con lectura de páginas (o permitiendo esas webs en la red de las tareas programadas)."
@@ -1551,7 +1552,7 @@
   "fuente": "Fundación Endesa",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 77,
+  "prioridad": 69,
   "estado": "bloqueada",
   "fecha": "2026-11-29",
   "nota": "No se ha podido leer fundacionendesa.org desde la tarea: la red de la sesión no llega (403 del proxy) y WebFetch no obtiene permiso en las pasadas sin nadie delante, así que no se puede ver cómo están hechas las páginas para escribir un lector fiable. La única convocatoria abierta (Emprendimiento Verde, hasta el 18/12/2026) ya está en cache/ayudas_extra.json; la siguiente (Biodiversidad) suele abrir en septiembre. Se puede desbloquear lanzándola con «Ejecutar ahora» con alguien delante que apruebe la lectura de fundacionendesa.org."
@@ -1563,7 +1564,7 @@
   "fuente": "Fundación Banco Sabadell",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 78,
+  "prioridad": 70,
   "estado": "bloqueada",
   "fecha": "2026-11-29",
   "nota": "No se puede leer fundacionbancosabadell.com desde la tarea (la red de la sesión da 403 y no hay lectura de páginas), así que no se puede ver cómo están hechas sus páginas para escribir un lector fiable; hoy no tiene ninguna convocatoria abierta. Los cuatro premios (biomédica, ciencias e ingeniería, economía, talento) se anuncian en la sección V-B del BOE (BOE-B-2026-3037 a 3040) y los recogerá el lector de fundaciones del BOE cuando salgan en febrero; quedan fuera la Convocatoria de Proyectos (julio-septiembre) y las 15 Ayudas a la Investigación, para las que he añadido la tarea sabadell-proyectos-2027-vigilar."
@@ -1575,7 +1576,7 @@
   "fuente": "Programas Interreg (POCTEFA, Sudoe, Espacio Atlántico, Interreg Europe)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 79,
+  "prioridad": 75,
   "estado": "bloqueada",
   "fecha": "2026-11-30",
   "nota": "Hace falta una decisión del responsable: las convocatorias Interreg (POCTEFA, Sudoe, Espacio Atlántico, Interreg Europe) solo financian proyectos de socios de varios países, y el criterio del 15/11/2026 deja fuera las convocatorias europeas en consorcio internacional, así que no he escrito el lector. Además, en esta pasada la red de la sesión no llega a interreg.eu y la lectura de páginas quedó sin permiso. No he cambiado código ni se esperan ayudas nuevas; pregunta en «Para ti» (manual-fuente-interreg)."
@@ -1587,7 +1588,7 @@
   "fuente": "Eurorregión Nueva Aquitania-Euskadi-Navarra",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 80,
+  "prioridad": 74,
   "estado": "bloqueada",
   "fecha": "2026-11-30",
   "nota": "euroregio.eu no se puede leer desde la tarea (el proxy de la sesión rechaza la conexión y WebFetch no tiene permiso), así que no he podido ver qué convocatorias hay abiertas ni la estructura de sus páginas o de /wp-json. La búsqueda web solo da noticias de ediciones pasadas (ciudadanía 2024, premio Bio-Salud 2026) sin ninguna abierta hoy confirmada. No he cambiado código ni datos; se puede retomar si se permite euroregio.eu en la red de la tarea o escribiendo el lector para que lo pruebe el recolector de GitHub Actions."
@@ -1612,9 +1613,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 82,
-  "estado": "bloqueada",
-  "fecha": "2026-11-30",
-  "nota": "El lector va bien: el recolector de hoy publicó 1 convocatoria abierta (Premios a la Innovación Social, X edición, plazo hasta el 01/12/2026) y las Ayudas Larramendi y los Premios Sociales no salen porque sus ediciones 2026 ya cerraron (abren hacia junio y abril). He corregido que la ayuda saliera como «Gobierno de España»: ahora las fundaciones de ámbito estatal (MAPFRE, SGAE, AECC, BBK…) toman su propio organismo y se marcan como privadas. No he podido leer fundacionmapfre.org desde la tarea (la lectura de páginas no se autoriza en las pasadas programadas), así que no he cambiado cache/mapfre.json ni añadido la página de los Premios Sociales: queda para la tarea mapfre-premios-sociales-2027."
+  "estado": "hecha",
+  "fecha": "2026-12-01",
+  "nota": "Cerrada en la revisión mensual (1/12/2026): la nota ya confirmaba que el lector va bien (1 convocatoria publicada y las otras dos cerradas hasta 2027); el seguimiento sigue en mapfre-premios-sociales-2027."
  },
  {
   "id": "fuente-fundacion-princesa-girona",
@@ -1683,7 +1684,7 @@
   "fuente": "Fundación Daniel y Nina Carasso",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 91,
+  "prioridad": 72,
   "estado": "bloqueada",
   "fecha": "2026-11-30",
   "nota": "La web oficial (fundacioncarasso.org y su página de convocatorias fondationcarasso.org/es/convocatorias/convocatorias/) no se puede leer desde la sesión: la petición de acceso al dominio no se aprueba en las pasadas automáticas. Por páginas de terceros (becas.com, recursosculturales.com) y búsqueda web, hoy no hay ninguna convocatoria abierta: Arte por venir 2025-26 cerró el 10/11/2025 sin edición 2026-27 publicada y Complemento Directo 2026-27 cerró el 07/09/2026; no se esperan ayudas nuevas por ahora. Hace falta permitir fondationcarasso.org (cuestión manual-fuente-fundacion-carasso) o retomarla hacia junio de 2027, cuando abra Complemento Directo."
@@ -1707,7 +1708,7 @@
   "fuente": "Fundación Novia Salcedo",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 93,
+  "prioridad": 52,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/03/2027."
@@ -1719,7 +1720,7 @@
   "fuente": "Mondragon Unibertsitatea",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 94,
+  "prioridad": 60,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes de agosto de 2027."
@@ -1756,9 +1757,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 96,
-  "estado": "bloqueada",
-  "fecha": "2026-11-30",
-  "nota": "Esta sesión no puede leer boe.es (ni la API de sumarios ni las páginas: la petición de acceso no se aprueba), así que no he podido ver cómo vienen los anuncios de la sección V-C. He añadido a recolector/boefundaciones.js una muestra en el registro: para el sumario del día escribe, por sección 5B y 5C, cuántos departamentos, epígrafes y anuncios trae y hasta 4 ejemplos «departamento › epígrafe › título» (primero los que nombran una fundación). No cambia qué se publica; la revisión de esa muestra sigue en la tarea boe-fundaciones-revisar-muestra."
+  "estado": "hecha",
+  "fecha": "2026-12-01",
+  "nota": "Cerrada por duplicada en la revisión mensual (1/12/2026): lo mismo se hace en boe-fundaciones-revisar-muestra, que ya no necesita leer boe.es desde la sesión (la muestra sale en el registro del recolector, que se lee con gh api)."
  },
  {
   "id": "entidades-cultura-vasca-2027",
@@ -1767,7 +1768,7 @@
   "fuente": "Tarea fuente-entidades-cultura-vasca",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 97,
+  "prioridad": 29,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
@@ -1779,7 +1780,7 @@
   "fuente": "Museo de Bellas Artes de Bilbao y Museo Guggenheim Bilbao",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 98,
+  "prioridad": 64,
   "estado": "bloqueada",
   "fecha": "2026-12-01",
   "nota": "Ni bilbaomuseoa.eus ni guggenheim-bilbao.eus se pueden leer desde la sesión (el proxy rechaza los dos dominios) y una búsqueda web no muestra ninguna convocatoria abierta de los dos museos: las cinco de 2026 están cerradas y las próximas se esperan hacia marzo-junio de 2027 (las ayudas BBK de investigación, hacia octubre). No he cambiado código ni se esperan ayudas nuevas por ahora; hace falta que el responsable permita esos dos dominios (cuestión manual-fuente-museos-bilbao) y retomarla en marzo de 2027."
@@ -1791,7 +1792,7 @@
   "fuente": "Fundación Bizkaia Bizkaialde",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 99,
+  "prioridad": 66,
   "estado": "bloqueada",
   "fecha": "2026-12-01",
   "nota": "No se pueden leer bizkaialde.eus ni el anuncio del BOB de 05/08/2026 desde la sesión (la petición de acceso no se aprueba y la red no llega), así que no he podido confirmar el plazo de la convocatoria 2026/2027; por el calendario de 2025 (22/09-16/10) lo más probable es que ya esté cerrada. Ninguna ficha de Bizkaialde está en publico/ayudas.json y no se esperan ayudas nuevas por ahora; he añadido la tarea bizkaialde-2027-vigilar para publicar la de 2027/2028 cuando abra (agosto-septiembre de 2027), y hará falta permitir bizkaialde.eus."
@@ -1803,7 +1804,7 @@
   "fuente": "Fundación SGAE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 100,
+  "prioridad": 20,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras"
@@ -1815,7 +1816,7 @@
   "fuente": "Fundación SEPI",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 86,
+  "prioridad": 71,
   "estado": "bloqueada",
   "fecha": "2026-11-30",
   "nota": "No he podido leer fundacionsepi.es ni sepi.es desde la pasada (la lectura web falla en las dos), así que no puedo confirmar ninguna convocatoria abierta; la última que veo republicada (UC3M) es la del ICO, 25 becas de 1.100 €/mes, que cerró el 6/9/2026, y la de Iniciación en la empresa 2026 también es de primavera. Cada convocatoria tiene su ficha en https://www.fundacionsepi.es/becas/convocatorias-nuevas/convocatoria/?id=<código> con las bases en web.fundacionsepi.es/becas/bases/, lo que serviría para un lector si el recolector llega a esa web. No he cambiado código ni se esperan ayudas nuevas ahora."
@@ -1827,7 +1828,7 @@
   "fuente": "Fundación Randstad",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 101,
+  "prioridad": 33,
   "estado": "pendiente"
  },
  {
@@ -1837,7 +1838,7 @@
   "fuente": "Fundación EDP",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 102,
+  "prioridad": 34,
   "estado": "pendiente"
  },
  {
@@ -1847,7 +1848,7 @@
   "fuente": "Fundación Banco Sabadell",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 103,
+  "prioridad": 59,
   "estado": "pendiente",
   "fecha": "2026-11-29",
   "nota": "Añadida al plan de mejoras. No hacer antes de julio de 2027."
@@ -1859,7 +1860,7 @@
   "fuente": "Fundación Moeve",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 105,
+  "prioridad": 35,
   "estado": "pendiente"
  },
  {
@@ -1869,7 +1870,7 @@
   "fuente": "Fundación Orange",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 106,
+  "prioridad": 36,
   "estado": "pendiente"
  },
  {
@@ -1879,7 +1880,7 @@
   "fuente": "Eroski",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 107,
+  "prioridad": 56,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes de mayo de 2027."
@@ -1891,7 +1892,7 @@
   "fuente": "Fundación Naturgy",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 108,
+  "prioridad": 37,
   "estado": "pendiente"
  },
  {
@@ -1901,7 +1902,7 @@
   "fuente": "Fundación MAPFRE",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 109,
+  "prioridad": 62,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
@@ -1913,7 +1914,7 @@
   "fuente": "Fundación Princesa de Girona",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 110,
+  "prioridad": 58,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/07/2027."
@@ -1925,7 +1926,7 @@
   "fuente": "Fundación Pfizer",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 111,
+  "prioridad": 38,
   "estado": "pendiente"
  },
  {
@@ -1935,7 +1936,7 @@
   "fuente": "Fundación Ibercaja",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 112,
+  "prioridad": 39,
   "estado": "pendiente"
  },
  {
@@ -1945,7 +1946,7 @@
   "fuente": "Rural Kutxa",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 113,
+  "prioridad": 54,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/5/2027."
@@ -1957,7 +1958,7 @@
   "fuente": "European Youth Foundation (Consejo de Europa)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 114,
+  "prioridad": 40,
   "estado": "pendiente"
  },
  {
@@ -1967,7 +1968,7 @@
   "fuente": "Vital Fundazioa (Fundación Vital)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 115,
+  "prioridad": 9,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 14/12/2026."
@@ -1991,7 +1992,7 @@
   "fuente": "Fundación Solidaridad Carrefour",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 116,
+  "prioridad": 41,
   "estado": "pendiente"
  },
  {
@@ -2001,7 +2002,7 @@
   "fuente": "DKV Seguros",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 117,
+  "prioridad": 42,
   "estado": "pendiente"
  },
  {
@@ -2011,7 +2012,7 @@
   "fuente": "Fundación Iberdrola España",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 118,
+  "prioridad": 43,
   "estado": "pendiente"
  },
  {
@@ -2021,7 +2022,7 @@
   "fuente": "Basque Team Fundazioa",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 119,
+  "prioridad": 55,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/05/2027."
@@ -2033,7 +2034,7 @@
   "fuente": "Diputación Foral de Bizkaia",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 3,
+  "prioridad": 19,
   "estado": "bloqueada",
   "fecha": "2026-11-30",
   "nota": "No he podido leer la página oficial (bizkaia.eus/es/bizkaiarepara) ni la nota de prensa del 4/11/2026: en esta ejecución programada el acceso web a bizkaia.eus quedó pendiente de permiso sin respuesta, y la búsqueda web solo devuelve los títulos, sin fechas ni si quedan bonos. No he añadido nada a cache/prestaciones.json para no inventar datos; se puede reintentar en una pasada con acceso a bizkaia.eus (o en «Ejecutar ahora» con alguien delante para aprobar el acceso). Reintento con el responsable delante (30/11/2026): bizkaia.eus sirve un CAPTCHA antibots tanto en https://www.bizkaia.eus/es/bizkaiarepara como en la nota de prensa, así que tampoco se puede leer aprobando el acceso. Hace falta copiar el texto desde un navegador o encontrar otra fuente oficial."
@@ -2081,7 +2082,7 @@
   "fuente": "Fundación Telefónica",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 120,
+  "prioridad": 44,
   "estado": "pendiente"
  },
  {
@@ -2091,7 +2092,7 @@
   "fuente": "Comisión Fulbright España",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 121,
+  "prioridad": 27,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
@@ -2103,7 +2104,7 @@
   "fuente": "Fundación Mutualidad (Abogacía)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 122,
+  "prioridad": 45,
   "estado": "pendiente"
  },
  {
@@ -2113,7 +2114,7 @@
   "fuente": "Fundación A.M.A.",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 123,
+  "prioridad": 46,
   "estado": "pendiente"
  },
  {
@@ -2123,7 +2124,7 @@
   "fuente": "Ayuntamiento de Donostia / San Sebastián",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 124,
+  "prioridad": 23,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
@@ -2135,7 +2136,7 @@
   "fuente": "Ayuntamiento de Bilbao",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 124,
+  "prioridad": 24,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
@@ -2147,7 +2148,7 @@
   "fuente": "Acción Cultural Española (AC/E)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 104,
+  "prioridad": 32,
   "estado": "pendiente"
  },
  {
@@ -2157,10 +2158,10 @@
   "fuente": "BDNS",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 125,
+  "prioridad": 7,
   "estado": "pendiente",
   "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Añadida al plan de mejoras · Revisión mensual (1/12): bdns-922783 sigue fuera; el registro dice «250 fichas pedidas (1203 sin revisar aún), 230 siguen abiertas». Depende de bdns-antiguas-cupo."
  },
  {
   "id": "fuente-fundacion-occident",
@@ -2169,7 +2170,7 @@
   "fuente": "Fundación Occident",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 126,
+  "prioridad": 47,
   "estado": "pendiente"
  },
  {
@@ -2179,7 +2180,7 @@
   "fuente": "Fundación Alfonso Martín Escudero (FUNDAME)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 127,
+  "prioridad": 48,
   "estado": "pendiente"
  },
  {
@@ -2189,7 +2190,7 @@
   "fuente": "EIT Food (Instituto Europeo de Innovación y Tecnología)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 88,
+  "prioridad": 73,
   "estado": "bloqueada",
   "fecha": "2026-11-30",
   "nota": "No he podido leer el catálogo de EIT Food: desde la sesión no se aprueba el acceso a eitfood.eu (ni con la lectura de páginas ni desde la red de la sesión), y sin leer cada ficha no se pueden confirmar plazos, si España puede participar ni si hace falta consorcio. No he cambiado código ni añadido ayudas. Hace falta que el responsable permita eitfood.eu (cuestión manual-fuente-eit-food); varias convocatorias cierran pronto (7/12/2026, 5/01 y 15-27/01/2027), así que conviene retomarla en cuanto se permita. Lectura con el responsable delante (30/11/2026): https://www.eitfood.eu/open-calls se lee bien y lista 6 convocatorias abiertas que cierran entre el 7/12/2026 y el 27/01/2027: Venture Studio Founders (7/12/2026, sin financiación), EWA 2027-2028 (5/01/2027), Catalyse NEB 2027 (15/01/2027, start-ups), Proof of Concept & Technology Validation (18/01/2027, start-ups biotech), Agri-Food Biotech Member State Engagement (22/01/2027) y Seedbed Venture Catalyst (27/01/2027, start-ups). Las páginas no aclaran si pueden pedirlas entidades de España, si hace falta consorcio ni los importes (están en PDF y docx enlazados), así que no se ha añadido ninguna."
@@ -2201,7 +2202,7 @@
   "fuente": "CaixaBank Dualiza",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 128,
+  "prioridad": 49,
   "estado": "pendiente"
  },
  {
@@ -2211,7 +2212,7 @@
   "fuente": "Fundación Inocente Inocente",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 129,
+  "prioridad": 28,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
@@ -2223,7 +2224,7 @@
   "fuente": "Fundación Banco Santander",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 130,
+  "prioridad": 30,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras"
@@ -2259,7 +2260,7 @@
   "fuente": "Portal Europeo de la Juventud (Comisión Europea)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 131,
+  "prioridad": 31,
   "estado": "pendiente",
   "fecha": "2026-11-30"
  },
@@ -2273,7 +2274,7 @@
   "detalle": "Las ayudas con organismo «fuera-euskadi» muestran el nombre tal cual viene de la BDNS, en minúsculas y con el artículo al final: «Ayuntamiento de calahorra», «Ayuntamiento de viso del alcor, el», «Ayuntamiento de olleria, l'», «Universitat de valència (estudi general)», «Diputación prov. de alicante - Diputación provincial de alacant/alicante». En normalizaOrganismo (recolector/index.js) poner en mayúscula la inicial de cada palabra del topónimo (salvo de, del, la, el, i, d'…), pasar el artículo final delante («Ayuntamiento de El Viso del Alcor», «Ayuntamiento de L'Olleria») y no repetir el convocante en organismoCompleto cuando es la misma entidad abreviada («Diputación prov. de …»).",
   "fuente": "BDNS",
   "seccion": "base",
-  "prioridad": 132
+  "prioridad": 21
  },
  {
   "id": "fundacion-adecco-becas-2027-vigilar",
@@ -2282,7 +2283,7 @@
   "fuente": "Fundación Adecco",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 133,
+  "prioridad": 57,
   "estado": "pendiente",
   "fecha": "2026-11-30",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/06/2027."
@@ -2294,10 +2295,10 @@
   "fuente": "Fundaciones privadas (BOE sección V)",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 134,
+  "prioridad": 18,
   "estado": "pendiente",
   "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Añadida al plan de mejoras · Revisión mensual (1/12): el registro del recolector se lee sin acceso a boe.es con gh api repos/eskubat/datos/actions/runs?… y …/jobs/<id>/logs. En la pasada del 1/12 no salió ninguna línea «BOE fundaciones (muestra …)» (51 sumarios, 1 descargado, 1 anuncio de fundación sin plazo reconocible): comprobar también por qué no se escribe la muestra."
  },
  {
   "id": "bizkaialde-2027-vigilar",
@@ -2306,9 +2307,177 @@
   "fuente": "Fundación Bizkaia Bizkaialde",
   "seccion": "fuentes",
   "quien": "Claude",
-  "prioridad": 135,
+  "prioridad": 63,
   "estado": "pendiente",
   "fecha": "2026-12-01",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/08/2027."
+ },
+ {
+  "id": "bob-portada-rota",
+  "titulo": "El lector del BOB no encuentra el último boletín desde el 20/11",
+  "detalle": "Qué: en las 12 pasadas programadas del 20/11 al 1/12 el registro dice «BOB: no se encuentra el último boletín» (y «BOB (sumarios del año): no se encuentra…»), y «BOB: 0 convocatorias nuevas» todos los días. El último anuncio del BOB en cache/boletines.json es del 17/11; antes entraban de 1 a 8 por día hábil (81 en 45 días). La regex de bob() en recolector/boletines.js busca «Bao_bob/Sumario/AAAA/MM/BOB-AAAAaNNNs.pdf» en https://www.bizkaia.eus/es/bob y la portada ha cambiado. Por qué: el BOB trae convocatorias municipales de Bizkaia que la BDNS no siempre tiene (en la última lectura, 55 de 163 anuncios de boletines eran únicos) y sirve para fechar 84 fichas de la BDNS. Cómo: ver la portada nueva con el flujo Sondeo (scripts/probe.sh en GitHub Actions sí llega a bizkaia.eus; el registro del trabajo se lee con gh api repos/eskubat/datos/actions/jobs/<id>/logs), sacar el número de boletín de otra forma (o probar números consecutivos desde el último visto, como ya hace el bucle) y arreglar también sumariosBob. Comprobación: el registro vuelve a dar «BOB: N convocatorias nuevas» y cache/boletines.json tiene anuncios del BOB posteriores al 17/11.",
+  "fuente": "BOB",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 1,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "bdns-antiguas-cupo",
+  "titulo": "BDNS antiguas: no volver a pedir en cada pasada las 230 abiertas ya conocidas",
+  "detalle": "Qué: el registro del 1/12 dice «BDNS antiguas abiertas: 250 fichas pedidas (1203 sin revisar aún), 230 siguen abiertas». El lote pide primero todas las abiertas conocidas (recolector/bdns.js: «se piden cada día») y solo quedan unas 20 plazas para las 1.203 sin revisar; como el recolector se lanza muchas veces al día (322 pasadas del 14/11 al 1/12), esas 230 se piden cientos de veces y la parte de «antiguas» tarda unos 140 s por pasada. Cambio: pedir cada abierta conocida como mucho una vez al día (campo visto de vistas) y dedicar el resto del cupo MAX_ANTIGUAS a las no revisadas, primero las de Euskadi. Por qué: más convocatorias antiguas abiertas recuperadas (p. ej. Auto+ Línea 1 para particulares, bdns-922783, que sigue fuera; tarea bdns-estatales-antiguas-comprobar) y menos descargas. Comprobación: «sin revisar aún» baja de 1.203 a lo largo de la semana y la parte de antiguas tarda menos.",
+  "fuente": "BDNS",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 3,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "pdf-invalid-code-point",
+  "titulo": "PDF que fallan con «Invalid code point» (CDTI 0 de 3 fichas leídas)",
+  "detalle": "Qué: cada pasada falla la lectura de 7 documentos con «Invalid code point NNNNNNN»: los 3 PDF de instrumentos del CDTI («CDTI: 3 instrumentos en la lista, 0 fichas leídas») y 4 de prestaciones (tramitePDF 1390 y 864 de egoitza.gipuzkoa.eus, BOPV 2503402a y la directriz 1-2026 de inspección médica de euskadi.eus); se publican solo con los datos de la lista. El error sale de convertir a texto un código de carácter fuera de rango (String.fromCodePoint con un número mayor que 0x10FFFF al decodificar entidades o el texto del PDF). Cambio: en la conversión (recolector/comun.js o textos.js) ignorar o sustituir los códigos inválidos en lugar de abortar el documento. Comprobación: «CDTI: … 3 fichas leídas» y ninguna línea «Invalid code point» en el registro.",
+  "fuente": "CDTI y prestaciones",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 4,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "registro-por-fuente",
+  "titulo": "Guardar en el registro lo que aporta cada fuente en cada pasada",
+  "detalle": "Qué: para medir el rendimiento por fuente (revisión mensual, frente g) hoy solo hay publico/estado.json, que se sobrescribe en cada pasada y solo guarda ok, registros, segundos (no para la UE) y erroresFicha; las cifras de duplicados («Boletines: 55 ayudas nuevas (108 ya estaban por otras fuentes…)», «Vitoria-Gasteiz (sede): 2 nuevas de 4», «BDNS: 5 convocatorias unidas…») solo están en los registros de GitHub Actions, que caducan. Cambio: (1) en estado.json, por fuente: leidos, nuevas (publicadas por esta fuente), duplicadas (ya estaban por otra), unidas, descargas, bytes y segundos (también europa); (2) añadir cada pasada a cache/historial_fuentes.json (fecha, fuente, esas cifras), como mucho una línea por fuente y día; (3) cuando un anuncio de boletín se une a otra ficha por título (porTitulo en index.js), añadirlo también a fuentes[] de esa ficha, porque hoy solo se copia la fecha y el solape no queda en la ficha. Por qué: sin esto la revisión de diciembre tendrá que volver a reconstruir las cifras a mano desde los registros de Actions.",
+  "fuente": "Recolector",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 6,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "sondeo-tareas-bloqueadas",
+  "titulo": "Desbloquear las tareas que no pueden leer una web usando el flujo Sondeo",
+  "detalle": "Qué: 15 tareas están bloqueadas solo porque la sesión nocturna no llega a la web (proxy 403 y permiso de WebFetch sin respuesta): capitales-bilbao, capitales-donostia, oarsoaldea-catalogo, bizkaia-repara, fuente-bizkaialde, fuente-museos-bilbao, fuente-centros-arte, fuente-fundacion-once, fuente-fundacion-mutua, fuente-fundacion-endesa, fuente-fundacion-banco-sabadell, fuente-fundacion-sepi, fuente-fundacion-carasso, fuente-eit-food y fuente-eurorregion-naen. GitHub Actions sí llega a casi todas (el recolector lee bizkaia.eus, araba.eus, cdti.es…). Cómo: escribir en scripts/probe.sh un sondeo que descargue como EskubatBot las páginas de catálogo de cada tarea y saque los fragmentos útiles (enlaces, fechas, títulos), hacer push (lanza «Sondeo de fuentes») y leer el resultado en el registro del trabajo con gh api repos/eskubat/datos/actions/runs/<run>/jobs y …/jobs/<id>/logs. Con lo visto, pasar cada tarea a pendiente con una nota, o dejarla bloqueada con el código HTTP que dio Actions. No sirve para deusto.es (403 también desde Actions) ni lacaixafoundation.org (Cloudflare). Empezar por Bilbao y Donostia: Bilbao tiene 4 ayudas publicadas y 244 líneas en el histórico (30 esperadas hacia el 18/12).",
+  "fuente": "Varios",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 5,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "historico-noviembre-sin-aparecer",
+  "titulo": "Buscar las convocatorias que el histórico esperaba en noviembre y no han salido",
+  "detalle": "Qué: en publico/historico.json hay 35 líneas con mes 11; 21 tuvieron convocatoria en 2025 y no tienen la de 2026, y 16 no parecen nominativas: refuerzo lingüístico del alumnado de reciente incorporación (Educación, Gobierno Vasco), concurso de grupos del Festival de Jazz de Getxo, cuatro de deporte y comunidades educativas de Pasaia, contratación con Lanbide de Durango, igualdad de Oiartzun, estimulación temprana de Bermeo, fomento del fútbol de Galdakao, entre otras. Comprobar una a una si la de 2026 ya está publicada con otro título (y el histórico no la enlazó), si salió en un boletín o la BDNS y no entró (y por qué), o si aún no se ha convocado. Diciembre espera 54 más (30 de Bilbao el 18/12): dejar anotado cuáles entran sin problema. Por qué: son convocatorias que se repiten y que la gente busca; si faltan es un hueco del lector.",
+  "fuente": "Histórico",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 8,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "planes-estrategicos-subvenciones",
+  "titulo": "Usar los Planes Estratégicos de Subvenciones 2026 como lista de control",
+  "detalle": "Qué: cada departamento del Gobierno Vasco y Lanbide publican en euskadi.eus su Plan Estratégico de Subvenciones (p. ej. PES-2026-DPZUB-Anexo-CAS.pdf de Ciencia, Universidades e Innovación, Plan-estrategico-de-Subvenciones-2026-2029 de Lanbide) con cada línea prevista, su importe y su calendario. Hacer una lista de líneas con convocatoria pública (sin las nominativas ni las directas) y compararla con publico/ayudas.json e historico.json para ver qué líneas no tenemos. euskadi.eus se lee desde el recolector con su cabecera habitual. Por qué: hoy no hay forma de saber qué convocatorias del Gobierno Vasco nos faltan; el Gobierno Vasco tiene 53 ayudas publicadas más 13 de Lanbide. Resultado: tareas concretas por cada línea que falte, no un lector nuevo.",
+  "fuente": "Gobierno Vasco",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 12,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "recortar-textos-revision",
+  "titulo": "Dar a la revisión de fichas solo los documentos que han cambiado",
+  "detalle": "Qué: cache/fuentes ocupa 62,8 MB (561 archivos; mediana 62 KB; 219 de más de 100 KB suman 51 MB) y la cola de hoy tiene 69 fichas con 6,6 millones de caracteres (unos 96.000 por ficha). De esa cola, el 17 % son normas de boletines de 2023 o antes y el 5 % leyes consolidadas del BOE (p. ej. la Ley de Dependencia entera dentro de prest-araba-pevs, 630 KB). Cambio: cuando una ficha vuelve a la cola, marcar en cache/pendientes.json qué documentos han cambiado desde la última revisión y poner primero esos en el archivo, con los no cambiados resumidos en una línea («sin cambios desde AAAA-MM-DD»); y no copiar el texto íntegro de las leyes consolidadas del BOE (dejar el enlace y los artículos citados). Por qué: la revisión de Claude es la parte más cara del sistema y lee cada vez decenas de miles de caracteres que no cambian. Comprobación: caracteres de la cola por ficha antes y después.",
+  "fuente": "Recolector",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 13,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "euskera-fichas-sin-eu",
+  "titulo": "Completar la versión en euskera de 69 fichas",
+  "detalle": "Qué: 69 de 540 ayudas publicadas no tienen versión en euskera (campo eu): 41 de la BDNS, 7 de euskadi.eus, 6 de Álava, 5 de la UE, 3 de la AECC, 3 extra, 2 prestaciones, 1 Vitoria-Gasteiz y 1 de boletines; coinciden con las 69 sin resumenIA, así que son fichas sin revisar por Claude o con revisión antigua. Ver por qué no han pasado por la cola (¿pendientes de resumen, ocultas, sin documentación?) y hacer que entren; 4 fichas no tienen título en euskera en ningún sitio. Por qué: la app es bilingüe y la ficha en euskera sale vacía.",
+  "fuente": "Fichas",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 14,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "cuantia-no-especificada",
+  "titulo": "Revisar las 33 fichas con la cuantía «No especificado»",
+  "detalle": "Qué: 35 fichas publicadas tienen «No especificado» en cuantía, destinatarios o requisitos (33 en la cuantía; p. ej. bdns-939450, bdns-939545, bdns-929565, bdns-893245, bdns-939989) y 8 tienen «revisar». Para cada una, mirar si las bases o la convocatoria (documentos de la BDNS, boletín) traen el importe máximo o el presupuesto, y si falta el documento, pedirlo con cache/docs_pedidos.json. Por qué: la cuantía es lo primero que mira la gente y sin ella la ayuda no se puede ordenar por importe.",
+  "fuente": "Fichas",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 15,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "municipios-grandes-sin-ayudas",
+  "titulo": "Municipios de más de 10.000 habitantes sin ninguna ayuda propia",
+  "detalle": "Qué: 166 de los 251 municipios (recolector/municipios.js) no tienen ninguna ayuda propia publicada hoy (Bizkaia 76, Gipuzkoa 57, Álava 33). Entre los grandes: Errenteria, Zarautz, Ermua, Zumaia, Pasaia y Abanto-Zierbena tienen 0, aunque el histórico les da 30, 9, 10, 15, 6 y 5 líneas; Ondarroa, Lekeitio y Markina-Xemein no tienen ninguna ni en el histórico. Comprobar en sus webs, el BOG/BOB y la BDNS si tienen convocatorias abiertas que no entran (y por qué) o si es que ahora no hay ninguna; si publican en un catálogo propio (como Oarsoaldea para Errenteria, Pasaia, Lezo y Oiartzun), proponer lector. Por qué: la mitad de la población vasca vive en municipios donde solo vemos ayudas de otros niveles.",
+  "fuente": "Municipios",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 16,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "fuente-ehu-convocatorias-investigacion",
+  "titulo": "Fuente nueva: «Novedades en convocatorias» de investigación de la UPV/EHU",
+  "detalle": "Qué: la oficina de gestión de la investigación de la UPV/EHU publica una lista al día de convocatorias de investigación de muchos organismos, con resumen y plazo (https://www.ehu.eus/es/web/ikerketaren-kudeaketa/deialdi-gaurkotuak): Fundación BBVA (Becas Leonardo), Gipuzkoa Fellows, Elkartek, Bizkaia, programas estatales… El lector de la UPV/EHU ya llega a ehu.eus. Usarla como lista de descubrimiento: comparar sus convocatorias con publico/ayudas.json y añadir las que se pueden pedir de forma individual o por entidades vascas y no tenemos (cache/ayudas_extra.json o un lector), dejando fuera las internas de la UPV/EHU y las plazas o contratos (criterio de docs/RESUMIR.md). Por qué: las ayudas a la investigación de fundaciones y diputaciones no siempre llegan por la BDNS.",
+  "fuente": "UPV/EHU",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 22,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "fundacion-bbva-leonardo-2027-vigilar",
+  "titulo": "Publicar las Becas Leonardo 2027 de la Fundación BBVA cuando abran (enero de 2027)",
+  "detalle": "La Fundación BBVA convoca cada año las Becas Leonardo a investigadores y creadores culturales de toda España (unos 40.000 € por beca); la de 2026 cerró el 20/03/2026 (tarea explorar-fundaciones-empresas) y no quedó vigilada. Desde mediados de enero de 2027, buscar con WebSearch la convocatoria 2027 y su página oficial en fbbva.es y añadirla a cache/ayudas_extra.json con su plazo. Mirar también si la Fundación BBVA anuncia ayudas en el BOE (sección V) y si el lector de fundaciones del BOE las recoge. No hacer antes del 15/01/2027.",
+  "fuente": "Fundación BBVA",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 26,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+ },
+ {
+  "id": "repsol-fondo-emprendedores-2027-vigilar",
+  "titulo": "Publicar el Fondo de Emprendedores de la Fundación Repsol cuando abra (principios de 2027)",
+  "detalle": "La Fundación Repsol abre cada año (hacia febrero-marzo) el Fondo de Emprendedores, aceleradora con apoyo económico para startups de energía y movilidad de toda España; la 15.ª edición ya está resuelta (tarea explorar-fundaciones-empresas). Desde febrero de 2027, buscar con WebSearch la 16.ª convocatoria, su página oficial y su plazo, y añadirla a cache/ayudas_extra.json si se puede pedir desde Euskadi. No hacer antes del 1/02/2027.",
+  "fuente": "Fundación Repsol",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 50,
+  "estado": "pendiente",
+  "fecha": "2026-12-01",
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
  }
 ]

@@ -655,6 +655,34 @@
    "hacer": "Vigilar la próxima ronda y añadirla a cache/ayudas_extra.json cuando tenga fechas.",
    "quien": "Claude",
    "tarea": "fuente-discovereu"
+  },
+  {
+   "nombre": "Planes Estratégicos de Subvenciones 2026 del Gobierno Vasco y Lanbide",
+   "por": "Cada departamento publica todas sus líneas de subvención previstas con importe y calendario: sirven para ver qué convocatorias del Gobierno Vasco nos faltan (hoy 53 del Gobierno Vasco y 13 de Lanbide publicadas).",
+   "hacer": "Sacar la lista de líneas con convocatoria pública y compararla con publico/ayudas.json e historico.json; crear tareas para las que falten.",
+   "quien": "Claude",
+   "tarea": "planes-estrategicos-subvenciones"
+  },
+  {
+   "nombre": "UPV/EHU: «Novedades en convocatorias» de investigación",
+   "por": "Lista al día de convocatorias de investigación de muchos organismos (Fundación BBVA, Gipuzkoa Fellows, Elkartek…), con resumen y plazo; ehu.eus ya se lee desde el recolector.",
+   "hacer": "Usarla como lista de descubrimiento y añadir las que se pueden pedir y no tenemos, sin las internas de la UPV/EHU ni plazas o contratos.",
+   "quien": "Claude",
+   "tarea": "fuente-ehu-convocatorias-investigacion"
+  },
+  {
+   "nombre": "Fundación BBVA: Becas Leonardo",
+   "por": "Becas anuales de unos 40.000 € para investigadores y creadores culturales de toda España; la de 2026 cerró el 20/03/2026 y no quedó vigilada.",
+   "hacer": "Desde mediados de enero de 2027, añadir la convocatoria 2027 a cache/ayudas_extra.json.",
+   "quien": "Claude",
+   "tarea": "fundacion-bbva-leonardo-2027-vigilar"
+  },
+  {
+   "nombre": "Fundación Repsol: Fondo de Emprendedores",
+   "por": "Aceleradora anual con apoyo económico para startups de energía y movilidad de toda España (15.ª edición ya resuelta).",
+   "hacer": "Desde febrero de 2027, añadir la 16.ª convocatoria a cache/ayudas_extra.json si se puede pedir desde Euskadi.",
+   "quien": "Claude",
+   "tarea": "repsol-fondo-emprendedores-2027-vigilar"
   }
  ]
 }
