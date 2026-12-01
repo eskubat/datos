@@ -2320,9 +2320,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 1,
-  "estado": "pendiente",
+  "estado": "bloqueada",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Sondeo del 1/12 desde GitHub Actions: bizkaia.eus contesta a todo con HTTP 200 y una página de desafío anti-robots (TSPD/«bobcmn», F5), no solo en la portada sino también en los sumarios PDF (BOB-2026aNNNs.pdf, del 220 al 235): no ha cambiado la portada, nos bloquean, y probar números consecutivos no sirve. No he cambiado el lector; saltarse esa protección (navegador sin pantalla o pedir acceso a la Diputación) es una decisión tuya: está en «Para ti». Mientras tanto el BOB aporta 0 anuncios y la BDNS sigue trayendo las convocatorias municipales de Bizkaia."
  },
  {
   "id": "bdns-antiguas-cupo",
