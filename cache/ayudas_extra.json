@@ -465,5 +465,22 @@
       "asociacion",
       "ayuntamiento"
     ]
+  },
+  {
+    "id": "extra-fund-randstad-tu-sumas-plus-2026",
+    "titulo": "Plan tú sumas plus: fondo de asistencia para personas con discapacidad (Fundación Randstad), 1ª edición",
+    "url": "https://dghqs88jwcgws.cloudfront.net/wp-content/uploads/2026/05/bases_plan_tu_sumas_plus_def2026.pdf",
+    "fuente": "randstad.es (Fundación Randstad)",
+    "organismo": "Fundación Randstad",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-05-12",
+    "fin": "2027-04-30",
+    "resumen": "Primera edición del Plan tú sumas plus de la Fundación Randstad: un fondo de 75.000 € para pagar tratamientos terapéuticos (físicos, cognitivos o emocionales), material de apoyo y soluciones de accesibilidad que mejoren la autonomía y la empleabilidad de personas con discapacidad, al menos 50 personas. Hasta 1.500 € al año por persona (IVA incluido). Inscripción desde el 12/05/2026 hasta el 30/04/2027 o hasta que se agote el fondo; se atiende por orden de entrada de expedientes completos y los que pasen de los 50 primeros quedan en lista de espera. Página oficial: https://www.randstad.es/fundacion-randstad/empresas/plan-tu-sumas/",
+    "dirigido": "Personas de 3 a 60 años con certificado de discapacidad igual o superior al 33 % (o incapacidad permanente total), con residencia legal y domicilio en España y prescripción de los tratamientos o apoyos que piden",
+    "para": [
+      "particular"
+    ]
   }
 ]

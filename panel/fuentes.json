@@ -530,9 +530,9 @@
   {
    "nombre": "Fundación Randstad: premios, becas y Plan Tú Sumas Plus",
    "por": "Premios anuales a la inclusión laboral de personas con discapacidad, becas para estudiantes con discapacidad y el Plan Tú Sumas Plus, abiertos a toda España y que no nos llegan.",
-   "hacer": "Localizar su catálogo oficial y publicar las convocatorias cuando abran.",
+   "hacer": "Revisado el 2/12/2026: Plan tú sumas plus añadido a mano (cache/ayudas_extra.json). Vigilar los XXII Premios (enero de 2027) y las becas con CaixaBank 2027-28 (tarea fundacion-randstad-2027-vigilar).",
    "quien": "Claude",
-   "tarea": "fuente-fundacion-randstad"
+   "tarea": "fundacion-randstad-2027-vigilar"
   },
   {
    "nombre": "Fundación EDP: EDP Energía Solidaria",

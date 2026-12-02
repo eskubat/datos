@@ -1829,7 +1829,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 33,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "Catálogo oficial en randstad.es/fundacion-randstad (los PDF están en su CDN dghqs88jwcgws.cloudfront.net, el mismo que usan sus notas de prensa). Hoy solo hay una convocatoria abierta, el Plan tú sumas plus (hasta 1.500 € al año para tratamientos y apoyos de personas con discapacidad, del 12/05/2026 al 30/04/2027 o hasta agotar 75.000 €), que se añade a cache/ayudas_extra.json (1 ayuda nueva esperada). Los XXI Premios (enero-febrero de 2026) y las becas con CaixaBank 2026-27 (1/07-15/09/2026) ya cerraron y de NesTECHIE y Becas Capaz no hay edición abierta; no hace falta lector, queda la tarea fundacion-randstad-2027-vigilar."
  },
  {
   "id": "fuente-fundacion-edp",
@@ -2644,5 +2646,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al cerrar fuente-ace-pice. No hacer antes del 1/01/2027."
+ },
+ {
+  "id": "fundacion-randstad-2027-vigilar",
+  "titulo": "Publicar los XXII Premios Fundación Randstad (enero de 2027) y las becas Fundación Randstad-CaixaBank 2027-28 (julio de 2027) cuando abran",
+  "detalle": "Los Premios Fundación Randstad a la inclusión laboral de personas con discapacidad abren cada año en enero (XXI edición: bases https://dghqs88jwcgws.cloudfront.net/wp-content/uploads/2026/01/bases_21_edicion_premios_fundacion_randstad_2025_.pdf). Las becas de estudio con CaixaBank (10 de 1.000 € para universitarios y FP de grado superior con discapacidad) se pidieron del 1/07 al 15/09/2026. Mirar también NesTECHIE (con Nestlé) y Becas Capaz (con Atresmedia) en https://www.randstad.es/fundacion-randstad/talento/becas-formacion/. Cuando abran con bases, añadirlas a cache/ayudas_extra.json (organismo «Fundación Randstad», ámbito estado). No hacer antes del 15/01/2027.",
+  "fuente": "Fundación Randstad",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 110,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
  }
 ]
