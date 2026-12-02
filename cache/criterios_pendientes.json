@@ -1,5 +1,19 @@
 [
  {
+  "id": "eus-ayuda-subvencion-2026-ercstartingrants0926",
+  "h": "e841cf42f42b1b0c",
+  "titulo": "Ciencia: el Consejo Europeo de Investigación (ERC) ha anunciado 421 becas de inicio o starting grants",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ercstartingrants0926-81ecd7ba.txt",
+  "revisar": true
+ },
+ {
   "id": "extra-fund-ibercaja-reporteros-red-2027",
   "h": "ed767f0c5f0624a3",
   "titulo": "Reporteros en la Red (Fundación Ibercaja)",
@@ -13,16 +27,5 @@
   ],
   "archivo": "cache/fuentes/extra-fund-ibercaja-reporteros-red-2027-bffae4bf.txt",
   "revisar": false
- },
- {
-  "id": "eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza",
-  "h": "99a69fa9788b0ffb",
-  "titulo": "FEADER, Fondo Europeo Agrícola y de Desarrollo Rural, en el marco de la Política Agraria Común de la UE",
-  "para": [],
-  "temas": [
-   "rural"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
-  "revisar": true
  }
 ]
