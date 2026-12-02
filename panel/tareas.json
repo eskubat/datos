@@ -1901,7 +1901,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 37,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "Hay dos convocatorias abiertas: la VIII edición del Premio a la mejor iniciativa social en el ámbito energético (notas de prensa de Naturgy del 1/12/2026; hasta 230.000 €, candidaturas hasta el 28/02/2027) y la IX edición del Certamen Tecnológico Efigy para 3º y 4º de ESO (nota del 19/10/2026; inscripción hasta el 14/01/2027); el Premio Naturgy-CSIC (V edición, junio de 2026) está cerrado. Añadidas las dos a cache/ayudas_extra.json con la nota de prensa oficial como página (fundacionnaturgy.org no deja leer sus páginas ni PDF desde aquí, así que el recolector tendrá que descargar las bases). Se esperan 2 ayudas nuevas; la vigilancia sigue en fundacion-naturgy-2027-vigilar."
  },
  {
   "id": "mapfre-premios-sociales-2027",
@@ -2676,5 +2678,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/02/2027."
+ },
+ {
+  "id": "fundacion-naturgy-2027-vigilar",
+  "titulo": "Publicar las siguientes convocatorias de la Fundación Naturgy (Premio Naturgy-CSIC hacia junio de 2027, Efigy X y premio social IX)",
+  "detalle": "La Fundación Naturgy convoca tres premios estatales al año: el Premio a la mejor iniciativa social en el ámbito energético (la VIII edición, hasta el 28/02/2027, y el Certamen Efigy IX, hasta el 14/01/2027, ya están en cache/ayudas_extra.json), y el Premio Fundación Naturgy-CSIC a la investigación e innovación tecnológica en el ámbito energético (V edición convocada en junio de 2026). Hacia junio de 2027 buscar la VI edición del Premio Naturgy-CSIC en las notas de prensa de naturgy.com (https://www.naturgy.com/notas-de-prensa/) y csic.es y publicarla si está abierta; en octubre de 2027 buscar Efigy X y en noviembre-diciembre de 2027 el premio social IX. fundacionnaturgy.org no deja leer sus páginas desde las sesiones de Claude: usar las notas de prensa de naturgy.com.",
+  "fuente": "Fundación Naturgy",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 112,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 1/06/2027."
  }
 ]

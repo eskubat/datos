@@ -572,9 +572,9 @@
   {
    "nombre": "Fundación Naturgy: premio social de la energía, Premio Naturgy-CSIC y Certamen Efigy",
    "por": "Premios estatales para entidades sociales, investigadores y alumnado de ESO, Bachillerato y FP; salen una vez al año.",
-   "hacer": "Comprobar los plazos en las bases y publicar en cache/ayudas_extra.json las abiertas o próximas.",
+   "hacer": "Revisado el 2/12/2026: Premio a la mejor iniciativa social (VIII, hasta el 28/02/2027) y Certamen Efigy (IX, hasta el 14/01/2027) añadidos a mano (cache/ayudas_extra.json). Vigilar el Premio Naturgy-CSIC (junio) y las siguientes ediciones (tarea fundacion-naturgy-2027-vigilar).",
    "quien": "Claude",
-   "tarea": "fuente-fundacion-naturgy"
+   "tarea": "fundacion-naturgy-2027-vigilar"
   },
   {
    "nombre": "Fundación Pfizer: Premios de Innovación Científica para Jóvenes Investigadores",
