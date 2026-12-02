@@ -649,9 +649,9 @@
   {
    "nombre": "Acción Cultural Española (AC/E): programa PICE de movilidad, visitantes y residencias",
    "por": "Ayudas anuales (en tres fases) para que artistas y profesionales culturales de toda España, también de Euskadi, lleven su trabajo al extranjero o hagan residencias fuera; unas 3 líneas al año.",
-   "hacer": "Comprobar si se publica en la BDNS; si no, dar de alta el organismo y publicar cada línea del PICE con su fase abierta y sus bases.",
+   "hacer": "Revisado el 2/12/2026: Visitantes 2027 añadida a mano (cache/ayudas_extra.json); Movilidad la piden entidades extranjeras y no se publica. Vigilar las residencias 2028 (tarea ace-residencias-2028-vigilar).",
    "quien": "Claude",
-   "tarea": "fuente-ace-pice"
+   "tarea": "ace-residencias-2028-vigilar"
   },
   {
    "nombre": "Fundación Occident: Becas de Grado y Premios de Investigación Jesús Serra",

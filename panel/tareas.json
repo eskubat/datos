@@ -2149,7 +2149,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 32,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "El PICE 2027 de AC/E ya está abierto: Visitantes 2027 (la piden entidades públicas o privadas constituidas en España; hasta 20.000 € por evento y área, fase 1 hasta el 12/01/2027 y fases hasta el 05/09/2027) se añade a cache/ayudas_extra.json (1 ayuda nueva esperada). Movilidad 2027 no se añade porque la solicitan entidades extranjeras que proponen a los artistas españoles, y las residencias 2027 (Cité des Arts, Angulema, Rijksakademie) ya cerraron. No hace falta lector: es una convocatoria anual con tres fases; queda una tarea para vigilar las residencias 2028."
  },
  {
   "id": "bdns-estatales-antiguas-comprobar",
@@ -2630,5 +2632,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-01",
   "nota": "Añadida al plan de mejoras"
+ },
+ {
+  "id": "ace-residencias-2028-vigilar",
+  "titulo": "Publicar las residencias 2028 de Acción Cultural Española (Cité des Arts, Angulema, Rijksakademie) cuando abran",
+  "detalle": "AC/E convoca cada año residencias para creadores españoles: escritura en la Cité des Arts de París (3.000 € más viaje; la de 2027 abrió del 27/04 al 25/05/2026), novela gráfica en Angulema (1.300 €/mes más viaje y alojamiento; del 22/04 al 18/05/2026) y artes visuales en la Rijksakademie de Ámsterdam (del 1/01 al 1/02/2026). Cuando cada una abra con sus bases en accioncultural.es, añadirla a cache/ayudas_extra.json (organismo Acción Cultural Española (AC/E), ámbito estado, para particular). Revisar también en septiembre de 2027 la convocatoria PICE Visitantes 2028. No hacer antes del 1/01/2027.",
+  "fuente": "Acción Cultural Española (AC/E)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 109,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al cerrar fuente-ace-pice. No hacer antes del 1/01/2027."
  }
 ]

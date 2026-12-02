@@ -446,5 +446,24 @@
     "para": [
       "particular"
     ]
+  },
+  {
+    "id": "extra-ace-pice-visitantes-2027",
+    "titulo": "Programa para la Internacionalización de la Cultura Española (PICE): Visitantes 2027",
+    "url": "https://www.accioncultural.es/es/visitantes-2027",
+    "fuente": "accioncultural.es",
+    "organismo": "Acción Cultural Española (AC/E)",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-09-10",
+    "fin": "2027-09-05",
+    "resumen": "Ayudas de Acción Cultural Española para que entidades culturales españolas traigan a programadores, comisarios y otros profesionales internacionales a sus festivales, ferias y eventos: cubren viaje, alojamiento, manutención, transporte interno, seguro y traducción de los visitantes. Hasta 20.000 € por convocatoria anual, evento y área, con un máximo de 2.000 € por visitante; presupuesto total de 1.200.000 €. Solicitud en tres fases (resto de áreas: 10/09/2026-12/01/2027, 13/01-09/05/2027 y 10/05-05/09/2027; cine: hasta 10/01/2027, 11/01-25/04/2027 y 26/04-01/09/2027) en https://www.accionculturalpice.com/login.html; bases: https://www.accioncultural.es/media/2027/PICE/BasesVisitantes2027.pdf y https://www.accioncultural.es/media/2027/PICE/BasesMarco2027.pdf",
+    "dirigido": "Entidades e instituciones públicas o privadas legal y fiscalmente constituidas en España, con capacidad de emitir facturas (no personas físicas)",
+    "para": [
+      "empresa",
+      "asociacion",
+      "ayuntamiento"
+    ]
   }
 ]
