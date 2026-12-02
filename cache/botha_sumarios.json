@@ -862,7 +862,15 @@
     "publicacion": "2026-11-27"
    }
   ],
-  "2026-138": []
+  "2026-138": [],
+  "2026-139": [
+   {
+    "entidad": "DIPUTACIÓN FORAL DE ÁLAVA",
+    "titulo": "Acuerdo 810/2026, de 24 de noviembre, del Consejo de Gobierno Foral. Aprobar la tramitación anticipada de la convocatoria del Plan de Ayudas Forestales para el año 2027",
+    "url": "https://www.araba.eus/botha/Boletines/2026/139/2026_139_03429_C.pdf",
+    "publicacion": "2026-12-02"
+   }
+  ]
  },
  "fallidos": {
   "2026-139": {
@@ -891,6 +899,10 @@
   "2026-138": [
    3335,
    3380
+  ],
+  "2026-139": [
+   3340,
+   3434
   ]
  },
  "anuncios": {}
