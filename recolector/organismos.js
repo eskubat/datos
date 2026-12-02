@@ -67,6 +67,8 @@ const FUNDACIONES = [
   ['fund-lacaixa', 'Fundación «la Caixa»', 'Fundación «la Caixa»', '«la Caixa» Fundazioa', ['fundacion la caixa', 'la caixa']],
   // Fundación de la mutua de los profesionales sanitarios (tarea fuente-fundacion-ama): becas y premios solo para mutualistas o asegurados
   ['fund-ama', 'Fundación A.M.A.', 'Fundación A.M.A.', 'A.M.A. Fundazioa', ['fundacion a.m.a', 'fundacion a m a', 'fundacion ama', 'a.m.a. fundazioa']],
+  // Fundación de Grupo Catalana Occidente (tarea fuente-fundacion-occident): becas de grado, premios de investigación y convocatoria EcoSocial Jesús Serra
+  ['fund-occident', 'Fundación Occident', 'Fundación Occident', 'Occident Fundazioa', ['fundacion occident', 'fundacio occident', 'occident fundazioa', 'fundacion jesus serra']],
   // Universidad privada (tarea fuente-deusto): sus becas propias no son ayudas públicas
   ['deusto', 'Universidad de Deusto', 'Universidad de Deusto', 'Deustuko Unibertsitatea', ['universidad de deusto', 'deustuko unibertsitatea', 'deusto business school']],
   // Universidad privada (cooperativa; tarea fuente-mondragon): sus becas propias no son ayudas públicas

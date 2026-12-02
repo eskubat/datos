@@ -2201,7 +2201,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 47,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "Revisada el 2/12/2026: no hay nada abierto. Las Becas de Grado Jesús Serra (3.ª edición, curso 2026/27) cerraron el 29/05/2026 (BOE-B-2026-10841), los Premios de Investigación (8.ª edición) el 28/04/2026 y la 2.ª Convocatoria EcoSocial Jesús Serra (hasta 150.000 € en tres años para dos proyectos de entidades sociales de España) el 10/11/2026. Doy de alta el organismo fund-occident (privada) en recolector/organismos.js para que las próximas ediciones, también las que lleguen por el lector de fundaciones del BOE, se asignen bien; 0 ayudas nuevas por ahora y la vigilancia de 2027 queda en la tarea fundacion-occident-2027-vigilar."
  },
  {
   "id": "fuente-fundame",
@@ -2732,5 +2734,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al cerrar fuente-fundacion-ama. No hacer antes del 1/06/2027."
+ },
+ {
+  "id": "fundacion-occident-2027-vigilar",
+  "titulo": "Publicar las convocatorias 2027 de la Fundación Occident (Premios de Investigación y Becas de Grado Jesús Serra en primavera, EcoSocial en octubre)",
+  "detalle": "Fundación Occident (organismo fund-occident, privada). Calendario visto el 2/12/2026: Premios de Investigación Jesús Serra en nutrición, alimentación y salud (8.ª edición hasta el 28/04/2026; dos premios de 50.000 €; https://www.fundacionoccident.org/premios-investigacion), Becas de Grado Jesús Serra (3.ª edición del 8/04 al 29/05/2026, anunciada en el BOE sección V-C: BOE-B-2026-10841; https://www.fundacionoccident.org/becas-jesus-serra) y Convocatoria EcoSocial Jesús Serra (2.ª edición del 8/10 al 10/11/2026; hasta 150.000 € en tres años para un proyecto de acción social con infancia y juventud y otro de economía azul, para entidades sin ánimo de lucro, de economía social y empresas sociales de España). Desde marzo de 2027 buscar las bases de los premios y las becas; comprobar en abril si las becas llegan por el lector de fundaciones del BOE y, si no, añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md con organismo «Fundación Occident» y ámbito estado. En octubre de 2027, la 3.ª EcoSocial. No hacer antes del 1/03/2027.",
+  "fuente": "Fundación Occident",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 115,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al cerrar fuente-fundacion-occident. No hacer antes del 1/03/2027."
  }
 ]
