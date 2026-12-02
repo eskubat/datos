@@ -2223,9 +2223,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 73,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): eitfood.eu/open-calls-overview responde 200 con las convocatorias y su «Deadline»: Venture Studio Founders (7/12/2026), EWA 2027-2028 (5/1/2027), Catalyse NEB 2027 (15/1/2027), Proof of Concept (18/1/2027) y otras sin fecha en el listado."
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "El catálogo de EIT Food (eitfood.eu/open-calls-overview) tenía 7 convocatorias abiertas y ya teníamos 0. Solo una cumple el criterio europeo (que la pida directamente una pyme, sin consorcio): Proof of Concept & Technology Validation para startups de biotecnología (hasta 60.000 € o 250.000 €, cierra el 18/01/2027), añadida a cache/ayudas_extra.json con organismo «Unión Europea»; se descartan Catalyse NEB (solo mentoría), la de Member State Engagement (consorcios), EWA y Venture Studio (socios ejecutores) y las dos reservadas a quien ya participa en EIT Food. Se espera 1 ayuda nueva; el alta del organismo y las demás comunidades del EIT quedan en la tarea eit-organismo-otras-comunidades."
  },
  {
   "id": "fuente-caixabank-dualiza",
@@ -2746,5 +2746,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al cerrar fuente-fundacion-occident. No hacer antes del 1/03/2027."
+ },
+ {
+  "id": "eit-organismo-otras-comunidades",
+  "titulo": "EIT: alta del organismo EIT Food y revisar las convocatorias de las demás comunidades del EIT",
+  "detalle": "Seguimiento de fuente-eit-food. 1) Proponer o añadir en recolector/organismos.js una entrada para el Instituto Europeo de Innovación y Tecnología / EIT Food (hoy extra-eit-food-poc-biotech-2027 va con organismo «Unión Europea»). 2) Revisar los catálogos de EIT Manufacturing (https://www.eitmanufacturing.eu/calls/), EIT Health, EIT InnoEnergy, EIT Climate-KIC, EIT Digital y EIT Urban Mobility y añadir a cache/ayudas_extra.json las convocatorias abiertas que pueda pedir directamente una pyme o startup vasca sin consorcio (criterio europeo de docs/RESUMIR.md). 3) Volver a mirar el catálogo de EIT Food en primavera de 2027. Nota: desde la sesión no se pudieron leer los PDF de assets.eitfood.eu (permiso sin responder); los datos de la convocatoria salieron de la página oficial y del portal de financiación de Chipre.",
+  "fuente": "EIT (Instituto Europeo de Innovación y Tecnología)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 116,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al cerrar fuente-eit-food."
  }
 ]

@@ -552,5 +552,22 @@
     "para": [
       "particular"
     ]
+  },
+  {
+    "id": "extra-eit-food-poc-biotech-2027",
+    "titulo": "Proof of Concept & Technology Validation Call (EIT Food, biotecnología agroalimentaria)",
+    "url": "https://www.eitfood.eu/open-calls/proof-of-concept-technology-validation-call",
+    "fuente": "eitfood.eu",
+    "organismo": "Unión Europea",
+    "ambito": {
+      "nivel": "ue"
+    },
+    "inicio": "2026-11-06",
+    "fin": "2027-01-18",
+    "resumen": "Convocatoria de EIT Food (comunidad de agroalimentación del Instituto Europeo de Innovación y Tecnología) para que startups de biotecnología validen su tecnología en condiciones reales con un socio industrial. Ruta 1 (validación, TRL 4-6): hasta 60.000 € a tanto alzado; ruta 2 (demostrador, TRL 7-9): hasta 250.000 €; subvención no dilutiva que cubre los costes aprobados de la startup. Se solicita en myEIT Food hasta el 18/01/2027, con carta de intenciones firmada por una empresa socia de la EU Agri-Food Biotech Alliance (guías: https://assets.eitfood.eu/files/OPEN-CALLS/Route-1-Call-guidelines.pdf y https://assets.eitfood.eu/files/OPEN-CALLS/Route-2-Call-guidelines.pdf).",
+    "dirigido": "Pequeñas y microempresas de biotecnología constituidas en la UE o en un país asociado a Horizonte Europa, con al menos 12 meses de actividad, como única beneficiaria y con una empresa socia de la EU Agri-Food Biotech Alliance",
+    "para": [
+      "empresa"
+    ]
   }
 ]
