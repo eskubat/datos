@@ -318,6 +318,19 @@
   "docsSinCambios": 0
  },
  {
+  "id": "eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza",
+  "h": "6793d815409fefc0",
+  "titulo": "FEADER, Fondo Europeo Agrícola y de Desarrollo Rural, en el marco de la Política Agraria Común de la UE",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Agricultura y Desarrollo Rural",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
+  "caracteres": 151638,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
+  "caracteresRevision": 17867,
+  "docsCambiados": 9,
+  "docsSinCambios": 4
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -1088,6 +1101,17 @@
   "caracteres": 131545,
   "archivoRevision": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
   "caracteresRevision": 131545
+ },
+ {
+  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
+  "h": "541f9c27e3a71fce",
+  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteres": 6561,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteresRevision": 6561
  },
  {
   "id": "bdns-913078",
