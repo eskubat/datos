@@ -1865,7 +1865,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 35,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "La única convocatoria abierta a Euskadi son los Premios Fundación Moeve a la transición ecológica justa, una al año: la III edición (17/02-11/03/2026) ya se falló en junio de 2026 y no hay anuncio de la IV ni bases 2027 en fundacion.moeveglobal.com. No hace falta lector (solo páginas y PDF); 0 ayudas nuevas por ahora y queda la tarea fundacion-moeve-2027-vigilar para publicarla cuando abra."
  },
  {
   "id": "fuente-fundacion-orange",
@@ -2660,5 +2662,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
+ },
+ {
+  "id": "fundacion-moeve-2027-vigilar",
+  "titulo": "Publicar la IV edición de los Premios Fundación Moeve a la transición ecológica justa cuando abra (febrero de 2027)",
+  "detalle": "Los Premios Fundación Moeve (antes Fundación Cepsa) son para pymes, startups, entidades sociales, centros educativos y ONG con sede y actuación en España o Portugal (País Vasco incluido); la III edición se pidió del 17/02 al 11/03/2026, hasta 120.000 € en un máximo de tres premios (bases: https://fundacion.moeveglobal.com/stfls/fundacion/Ficheros_Fundacion/bases-legales-fundacion-moeve-2026-es.pdf). Buscar las bases 2027 en fundacion.moeveglobal.com (/stfls/fundacion/Ficheros_Fundacion/) y, si están publicadas y el plazo abierto, añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md (organismo «Fundación Moeve», ámbito estado). No sirven los Premios al Valor Social (solo Canarias). No hacer antes del 1/02/2027.",
+  "fuente": "Fundación Moeve",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 111,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 1/02/2027."
  }
 ]
