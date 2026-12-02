@@ -1,16 +1,5 @@
 [
  {
-  "id": "bdns-885396",
-  "h": "aa48ad9d68af358e",
-  "titulo": "Ayudas municipales de carácter social no periódicas",
-  "organismoSugerido": "ayto-arrasate-mondragon",
-  "organismoFuente": "Ayuntamiento de arrasate/mondragón",
-  "archivo": "cache/fuentes/bdns-885396-4ee923fe.txt",
-  "caracteres": 71718,
-  "archivoRevision": "cache/fuentes/bdns-885396-4ee923fe.txt",
-  "caracteresRevision": 71718
- },
- {
   "id": "bdns-944124",
   "h": "eb11b96431e9f018",
   "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 717/",
@@ -154,6 +143,19 @@
   "caracteresRevision": 202761,
   "docsCambiados": 7,
   "docsSinCambios": 0
+ },
+ {
+  "id": "ara-01122002",
+  "h": "bd86e95f50e01950",
+  "titulo": "Ayudas forestales",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01122002-f280766c.txt",
+  "caracteres": 56669,
+  "archivoRevision": "cache/revision/ara-01122002-f280766c.txt",
+  "caracteresRevision": 11828,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "extra-amaltea-2nd-open-call",
@@ -1042,6 +1044,28 @@
   "caracteresRevision": 59804,
   "docsCambiados": 3,
   "docsSinCambios": 0
+ },
+ {
+  "id": "extra-ace-pice-visitantes-2027",
+  "h": "082327c40fa55779",
+  "titulo": "Programa para la Internacionalización de la Cultura Española (PICE): Visitantes",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Acción Cultural Española (AC/E)",
+  "archivo": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
+  "caracteres": 131545,
+  "archivoRevision": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
+  "caracteresRevision": 131545
+ },
+ {
+  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
+  "h": "541f9c27e3a71fce",
+  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteres": 6561,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteresRevision": 6561
  },
  {
   "id": "bdns-913078",

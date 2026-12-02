@@ -996,12 +996,16 @@
    "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-01",
-  "intentos": 4,
+  "fecha": "2026-12-02",
+  "intentos": 5,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564734",
     "motivo": "es de otra convocatoria"
+   },
+   {
+    "url": "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx",
+    "motivo": "fetch failed"
    }
   ]
  },
@@ -1013,12 +1017,16 @@
    "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-01",
-  "intentos": 4,
+  "fecha": "2026-12-02",
+  "intentos": 5,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1564590",
     "motivo": "es de otra convocatoria"
+   },
+   {
+    "url": "https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx",
+    "motivo": "fetch failed"
    }
   ]
  },
@@ -1044,8 +1052,8 @@
    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/941207"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-01",
-  "intentos": 3,
+  "fecha": "2026-12-02",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/941207",
@@ -1053,7 +1061,7 @@
    },
    {
     "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/BOB-2026a219.pdf",
-    "motivo": "no es PDF (text/html, 44790 bytes)"
+    "motivo": "no es PDF (text/html, 44834 bytes)"
    }
   ]
  },
@@ -1129,8 +1137,8 @@
    "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362004"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-01",
-  "intentos": 3,
+  "fecha": "2026-12-02",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362003",
@@ -1172,8 +1180,8 @@
   ],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2026-12-01",
-  "intentos": 2,
+  "fecha": "2026-12-02",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.araba.eus/botha/Boletines/2025/120/2025_120_02870_C.pdf",
@@ -1204,8 +1212,8 @@
    "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-01",
-  "intentos": 2,
+  "fecha": "2026-12-02",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972",
@@ -1218,8 +1226,8 @@
   "botha": [],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2026-12-01",
-  "intentos": 1,
+  "fecha": "2026-12-02",
+  "intentos": 2,
   "probadas": []
  }
 }

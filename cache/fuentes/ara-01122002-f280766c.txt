@@ -83,6 +83,8 @@ descripcion tramite: Solicitud de ayudas forestales
 denominacion tramite: Solicitud de la Ayuda
 descripcion:
 Únicamente personas físicas. Las personas no obligadas a la presentación telemática tendrán también la opción de hacer su solicitud en impreso normalizado y presentarla ante el Registro General de la Diputación Foral de Álava, o ante la Oficina Comarcal Agraria correspondiente a la ubicación de los terrenos objeto de la inversión, todo ello sin perjuicio de lo establecido en el artículo 16.4 de la Ley de Procedimiento Administrativo Común de las Administraciones Públicas.
+estado: En plazo
+descripcion plazo: ABIERTO (01/12/2026 - 22/01/2027)
 descripcion documento:
 En caso de abonados, informe técnico con análisis de suelo o, en abonado foliar, memoria o informe técnico que justifique el tratamiento.
 nombre documento: Abonado: informe técnico con análisis de suelo
@@ -99,18 +101,12 @@ descripcion documento: Documentación justificativa para la priorización de la 
 nombre documento: Documentación justificativa priorización
 descripcion documento: Presupuesto de la inversión a realizar (sólo cuando la inversión no está modulada)
 nombre documento: Presupuesto de la inversión
-descripcion documento: Solicitud de ayuda línea 43 - Infraestructuras silvopascícolas, viarias y biodesbroces (solo para trámite presencial).
-nombre documento: Solicitud de ayuda línea 43 - Infraestructuras silvopascícolas, viarias y biodesbroces
 descripcion documento: Solicitud de ayuda línea 81 - Forestación (solo para trámite presencial).
 nombre documento: Solicitud de ayuda línea 81 - Forestación
 descripcion documento: Solicitud de ayuda línea 83 - Prevención de daños forestales (solo para trámite presencial).
 nombre documento: Solicitud de ayuda línea 83 - Prevención de daños forestales
-descripcion documento: Solicitud de ayuda línea 85 - Ordenación, propiedad y uso público (solo para trámite presencial).
-nombre documento: Solicitud de ayuda línea 85 - Ordenación, propiedad y uso público
 descripcion documento: Solicitud de ayuda línea 86 - Inversiones para la mejora del potencial forestal (solo para trámite presencial).
 nombre documento: Solicitud de ayuda línea 86 - Inversiones para la mejora del potencial forestal
-descripcion documento: Solicitud de ayuda línea 99 - Conservación de los bosques (solo para trámite presencial)
-nombre documento: Solicitud de ayuda línea 99 - Conservación de los bosques
 descripcion documento: Solicitud de ayuda medida 84 - Reparación de daños forestales (solo para trámite presencial).
 nombre documento: Solicitud de ayuda medida 84 - Reparación de daños forestales
 descripcion documento: En caso de los biodesbroces: memoria con la información necesaria.
@@ -135,7 +131,7 @@ Medida 99. Conservación de los bosques.
 Medida 8.1. Forestación y creación de masas arboladas:
 plantación de árboles o siembra, reposición de marras y micorrización.
 cierres de plantaciones y protectores
-Medida 8.3. Prevención de daños forestales: desbroces, clareos y claras, podas, abonados, tratamientos fitosanitarios y otros en bosques y plantaciones.
+Medida 8.3. Prevención de daños forestales: desbroces, clareos y claras, podas, abonados, tratamientos fitosanitarios y otros en bosques y plantaciones. Los desbroces de pastos y los desbroces de pistas se deben solicitar en la medida 4.3.
 Medida 8.5. Ordenación, propiedad y uso público:
 elaboración de Planes de Ordenación y Planes de Gestión Forestal Sostenible.
 reforzamiento de la propiedad forestal: deslindes, amojonamientos, catalogación, permutas, inventarios, etc.
@@ -143,8 +139,10 @@ planes técnicos de gestión de pastos, planes de prevención de incendios, plan
 adquisición de enclavados y terrenos colindantes a montes.
 actuaciones relacionadas con el uso público (señalética, senderos, etc.).
 Medida 4.3. Infraestructuras silvopascícolas, viarias y biodesbroces:
-cierres ganaderos, construcción de abrevaderos, pasos canadienses, mangas, desbroces de pastos, etc.
-arreglo de pistas, afirmado-hormigonado, arreglo de explanación y cunetas, apertura de nueva pista, desbroces laterales, etc.
+desbroces de pastizales y actuaciones de mejora de pastos.
+cierres ganaderos, construcción de abrevaderos, pasos canadienses, mangas, etc.
+desbroces laterales de pistas.
+arreglo de pistas, afirmado-hormigonado, arreglo de explanación y cunetas, apertura de nueva pista, etc.
 biodesbroces, pastoreo dirigido a la prevención de incendios.
 equipos de uso colectivo (cubas de extinción, trituradoras, desbrozadoras, etc).
 actuaciones en zonas de interfaz urbano-forestal, etc.
@@ -152,7 +150,6 @@ Medida 8.6. Inversiones para la mejora del potencial forestal:
 elaboración de planes técnicos de gestión forestal sostenible.
 abonados.
 Medida 8.4. Reparación de daños forestales tras incendios forestales o catástrofes naturales (vendavales, granizo, plagas o enfermedades).
-estado: En plazo
 descripcion plazo: ABIERTO (20/11/2026 - 31/12/2028)
 titulo: Ayudas forestales 2027
 
