@@ -1949,7 +1949,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 39,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "Revisada el 2/12/2026: la Fundación Ibercaja tiene cinco convocatorias estatales al año (Ayuda a la Infancia en enero-febrero, Convocatoria nacional para el tercer sector en febrero-marzo, Docentes Referentes en primavera, Cooperación Internacional de septiembre a noviembre y el concurso escolar Reporteros en la Red de septiembre a enero); solo está abierta Reporteros en la Red 2027 (inscripción hasta el 11/01/2027, bases oficiales en PDF), que he añadido a cache/ayudas_extra.json (1 ayuda nueva esperada). No hay datos abiertos y la web de convocatorias no se deja leer desde la sesión, así que en vez de lector queda la tarea ibercaja-2027-vigilar para publicar las demás cuando abran."
  },
  {
   "id": "rural-kutxa-2027-vigilar",
@@ -2692,5 +2694,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al plan de mejoras. No hacer antes del 1/06/2027."
+ },
+ {
+  "id": "ibercaja-2027-vigilar",
+  "titulo": "Publicar las convocatorias estatales 2027 de la Fundación Ibercaja cuando abran",
+  "detalle": "Calendario visto el 2/12/2026: Ayuda a la Infancia (3.ª edición; la 2.ª del 22/01 al 17/02/2026, hasta 20.000 € por proyecto, bases https://www.fundacionibercaja.es/resources/activities/documents/1768999040-1768999039260.pdf), Convocatoria nacional para entidades del tercer sector (XXI edición hasta el 18/03/2026; XXII hacia febrero de 2027), Docentes Referentes (1.ª edición en 2026, 12.000 € por categoría, anunciada el 26/02/2026), Cooperación Internacional (2026: acreditación hasta el 8/10 y proyectos hasta el 11/11/2026) y Reporteros en la Red (la de 2027 ya está en cache/ayudas_extra.json). Desde mediados de enero de 2027 buscar con WebSearch las bases nuevas en fundacionibercaja.es/resources/activities/documents/ y añadir a cache/ayudas_extra.json (organismo «Fundación Ibercaja», ámbito estado) las que estén abiertas y no sean solo de Aragón u otras comunidades.",
+  "fuente": "Fundación Ibercaja",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 113,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
  }
 ]
