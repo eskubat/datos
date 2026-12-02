@@ -1,1 +1,142 @@
-[]
+[
+ {
+  "id": "bdns-945741",
+  "h": "7a634515d66faadb",
+  "titulo": "Premios Nacionales eTwinning dirigidos a profesorado de enseñanzas oficiales no universitarias",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945741-2254e8a8.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946341",
+  "h": "5cb42f7e6d7ff599",
+  "titulo": "Subvención para acometer intervenciones constructivas de rehabilitación del patrimonio cultural mueble e inmueble",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-946341-69b6524a.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-isv-promocion",
+  "h": "685cfaf6d2e32e34",
+  "titulo": "ISV Promoción - Ayudas a la promoción y comunicación en terceros países del programa de la Intervención Sectorial Vitivinícola",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-promocion-1b13101e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-mscadoktoretzaostekobeka2",
+  "h": "042c8a6ac02d63b4",
+  "titulo": "MSCA. becas Posdoctorales de las Acciones Marie Sk?odowska-Curie",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-mscadoktoretzaostekobeka2-46a7226e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946077",
+  "h": "dc6af1a7e35009ef",
+  "titulo": "CPD Refuerzo de la dignidad y de la autonomía de las mujeres supervivientes de VBG",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-946077-f90eeddd.txt",
+  "revisar": false
+ },
+ {
+  "id": "oarso-1267",
+  "h": "f041ce8ecadc25d1",
+  "titulo": "Subvenciones para abrir pequeños comercios en locales vacíos",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "vivienda",
+   "empleo",
+   "estudios",
+   "comercio",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/oarso-1267-999b2aa7.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-auto-plus-linea1-2026",
+  "h": "528019485398dfed",
+  "titulo": "Orden por la que se efectúa la convocatoria correspondiente al de la del Programa Auto+",
+  "para": [],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945801",
+  "h": "a35f13a003d71136",
+  "titulo": "Ii edición del concurso de educación financiera universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945801-85a0078c.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946122",
+  "h": "101ac4f42a62060c",
+  "titulo": "Subvenciones para la igualdad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-946122-b793e9dc.txt",
+  "revisar": false
+ }
+]

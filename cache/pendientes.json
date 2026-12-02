@@ -44,6 +44,30 @@
   "caracteresRevision": 119640
  },
  {
+  "id": "bdns-946341",
+  "h": "31a781e216280dd0",
+  "titulo": "Subvención para acometer intervenciones constructivas de rehabilitación del patrimonio cultural mueble e inmueble",
+  "organismoSugerido": "ayto-elorrio",
+  "organismoFuente": "Ayuntamiento de elorrio",
+  "archivo": "cache/fuentes/bdns-946341-69b6524a.txt",
+  "caracteres": 21320,
+  "archivoRevision": "cache/fuentes/bdns-946341-69b6524a.txt",
+  "caracteresRevision": 21320
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-isv-promocion",
+  "h": "8e7bb06ac0e9735b",
+  "titulo": "ISV Promoción - Ayudas a la promoción y comunicación en terceros países del programa de la Intervención Sectorial Vitivinícola",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-promocion-1b13101e.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-isv-promocion-1b13101e.txt",
+  "caracteresRevision": 107633,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
+ },
+ {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -272,6 +296,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-946122",
+  "h": "1fc8c5c115a9e8d9",
+  "titulo": "Subvenciones para la igualdad",
+  "organismoSugerido": "ayto-oiartzun",
+  "organismoFuente": "Ayuntamiento de oiartzun",
+  "archivo": "cache/fuentes/bdns-946122-b793e9dc.txt",
+  "caracteres": 69930,
+  "archivoRevision": "cache/fuentes/bdns-946122-b793e9dc.txt",
+  "caracteresRevision": 69930
+ },
+ {
   "id": "bdns-945337",
   "h": "92048708e2d34bc4",
   "titulo": "Decreto 1044-26, de 9 de noviembre y Decreto 1087-26, de 19 de noviembre",
@@ -314,6 +349,19 @@
   "caracteres": 366,
   "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteresRevision": 366
+ },
+ {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749,
+  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
+  "caracteresRevision": 1357,
+  "docsCambiados": 0,
+  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -360,6 +408,17 @@
   "caracteresRevision": 18966
  },
  {
+  "id": "bdns-945741",
+  "h": "4bc737a508064203",
+  "titulo": "Premios Nacionales eTwinning dirigidos a profesorado de enseñanzas oficiales no universitarias",
+  "organismoSugerido": "estado-educacion",
+  "organismoFuente": "Dirección general de evaluación y cooperación territorial",
+  "archivo": "cache/fuentes/bdns-945741-2254e8a8.txt",
+  "caracteres": 169460,
+  "archivoRevision": "cache/fuentes/bdns-945741-2254e8a8.txt",
+  "caracteresRevision": 169460
+ },
+ {
   "id": "bdns-940683",
   "h": "b3470e4f2229b6d8",
   "titulo": "Concurso de agrupaciones carnavalescas c. a. c. - cabra",
@@ -371,56 +430,15 @@
   "caracteresRevision": 64549
  },
  {
-  "id": "bdns-945737",
-  "h": "722618b65e261096",
-  "titulo": "Unicef - contribución voluntaria - clt 3",
+  "id": "bdns-946077",
+  "h": "fcdf508f875fcb7d",
+  "titulo": "CPD Refuerzo de la dignidad y de la autonomía de las mujeres supervivientes de VBG",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-945737-bfe61705.txt",
-  "caracteres": 144166,
-  "archivoRevision": "cache/revision/bdns-945737-bfe61705.txt",
-  "caracteresRevision": 8488,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-945733",
-  "h": "722618b65e261096",
-  "titulo": "Unrwa - contribución voluntaria - clt 3",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-945733-9573dfea.txt",
-  "caracteres": 144166,
-  "archivoRevision": "cache/revision/bdns-945733-9573dfea.txt",
-  "caracteresRevision": 8488,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-945727",
-  "h": "722618b65e261096",
-  "titulo": "Pma - contribución voluntaria - clt 3",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-945727-fac3199f.txt",
-  "caracteres": 144166,
-  "archivoRevision": "cache/revision/bdns-945727-fac3199f.txt",
-  "caracteresRevision": 8488,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-945722",
-  "h": "722618b65e261096",
-  "titulo": "Fnuap - contribución voluntaria - clt 3",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-945722-c42e04b1.txt",
-  "caracteres": 144166,
-  "archivoRevision": "cache/revision/bdns-945722-c42e04b1.txt",
-  "caracteresRevision": 8488,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
+  "archivo": "cache/fuentes/bdns-946077-f90eeddd.txt",
+  "caracteres": 63587,
+  "archivoRevision": "cache/fuentes/bdns-946077-f90eeddd.txt",
+  "caracteresRevision": 63587
  },
  {
   "id": "bdns-928329",
@@ -445,39 +463,6 @@
   "caracteres": 26523,
   "archivoRevision": "cache/fuentes/bdns-911379-14f9782d.txt",
   "caracteresRevision": 26523
- },
- {
-  "id": "bdns-903495",
-  "h": "3b703120e1381fe2",
-  "titulo": "Certamen “IX Premio Jóvenes Creadores Aragoneses”",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Instituto aragonés de la juventud (iaj)",
-  "archivo": "cache/fuentes/bdns-903495-85d18ec6.txt",
-  "caracteres": 36884,
-  "archivoRevision": "cache/fuentes/bdns-903495-85d18ec6.txt",
-  "caracteresRevision": 36884
- },
- {
-  "id": "bdns-903193",
-  "h": "da14f7699281ba5e",
-  "titulo": "Expediente 2766979C: subvenció PER al foment I ÚS del valenciÀ en LES activitats de LES associacions culturals I festives de picassent",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-903193-bc0d631d.txt",
-  "caracteres": 163835,
-  "archivoRevision": "cache/fuentes/bdns-903193-bc0d631d.txt",
-  "caracteresRevision": 163835
- },
- {
-  "id": "bdns-890941",
-  "h": "ec9110725067bd87",
-  "titulo": "Ayudas Acción Social Causa Sobrevenida",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat politècnica de valència",
-  "archivo": "cache/fuentes/bdns-890941-2bf8d61b.txt",
-  "caracteres": 29237,
-  "archivoRevision": "cache/fuentes/bdns-890941-2bf8d61b.txt",
-  "caracteresRevision": 29237
  },
  {
   "id": "bdns-890874",
@@ -535,76 +520,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-890285",
-  "h": "20990c5106807879",
-  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) 717/ de minimis Pesca y acuicultura",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890285-3dc5948a.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890285-3dc5948a.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890282",
-  "h": "0a39c0ede584e643",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 717/ de minimis Pesca y acuicultura",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890282-ebf82a6b.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890282-ebf82a6b.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890279",
-  "h": "d38ac9f5b2c7456c",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890279-889f1605.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890279-889f1605.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890274",
-  "h": "375dc56669f52c7f",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) 1408/ de minimis, Agrícola",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890274-43adf9a0.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890274-43adf9a0.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-888328",
-  "h": "6a715274887b7544",
-  "titulo": "Subvenciones estatales-anuales (gastos de seguridad) a partidos político",
-  "organismoSugerido": "estado",
-  "organismoFuente": "D.g. de política interior",
-  "archivo": "cache/fuentes/bdns-888328-f59badb3.txt",
-  "caracteres": 136114,
-  "archivoRevision": "cache/revision/bdns-888328-f59badb3.txt",
-  "caracteresRevision": 75224,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-888316",
-  "h": "c69210355ca3299e",
-  "titulo": "Subvenciones estatales-anuales (Financiación Ordinaria) a partidos políticos",
-  "organismoSugerido": "estado",
-  "organismoFuente": "D.g. de política interior",
-  "archivo": "cache/fuentes/bdns-888316-5acd51ca.txt",
-  "caracteres": 136114,
-  "archivoRevision": "cache/revision/bdns-888316-5acd51ca.txt",
-  "caracteresRevision": 75224,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-886810",
   "h": "163ed8f8855779a8",
   "titulo": "Subvenciones al transporte aéreo para familias numerosas",
@@ -614,39 +529,6 @@
   "caracteres": 52066,
   "archivoRevision": "cache/fuentes/bdns-886810-7bd1fab8.txt",
   "caracteresRevision": 52066
- },
- {
-  "id": "bdns-884952",
-  "h": "263202d06740c63e",
-  "titulo": "Subvenciones de ayudas puntuales para personas en situación de urgencia social",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
-  "archivo": "cache/fuentes/bdns-884952-d19398ce.txt",
-  "caracteres": 16579,
-  "archivoRevision": "cache/fuentes/bdns-884952-d19398ce.txt",
-  "caracteresRevision": 16579
- },
- {
-  "id": "bdns-884888",
-  "h": "0cd581b16fc2e6e6",
-  "titulo": "Subvenciones para la realización de actividades de entidades de ámbito social y asistencial",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
-  "archivo": "cache/fuentes/bdns-884888-9c94b448.txt",
-  "caracteres": 15608,
-  "archivoRevision": "cache/fuentes/bdns-884888-9c94b448.txt",
-  "caracteresRevision": 15608
- },
- {
-  "id": "bdns-884823",
-  "h": "82646a3620259728",
-  "titulo": "Subvenciones servicios funerarios",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de vandellòs i l'hospitalet de i'infant",
-  "archivo": "cache/fuentes/bdns-884823-1493c675.txt",
-  "caracteres": 13805,
-  "archivoRevision": "cache/fuentes/bdns-884823-1493c675.txt",
-  "caracteresRevision": 13805
  },
  {
   "id": "bdns-882970",
@@ -669,6 +551,17 @@
   "caracteres": 28240,
   "archivoRevision": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
   "caracteresRevision": 28240
+ },
+ {
+  "id": "extra-auto-plus-linea1-2026",
+  "h": "7f33c622e300a42c",
+  "titulo": "Orden por la que se efectúa la convocatoria correspondiente al de la del Programa Auto+",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
+  "caracteres": 3082,
+  "archivoRevision": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
+  "caracteresRevision": 3082
  },
  {
   "id": "bdns-934864",
@@ -749,14 +642,14 @@
  },
  {
   "id": "bdns-945801",
-  "h": "5a6943adaa16f5ee",
+  "h": "297c1f62b7b0a4cb",
   "titulo": "Ii edición del concurso de educación financiera universidad de alicante",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-945801-85a0078c.txt",
-  "caracteres": 40668,
+  "caracteres": 41238,
   "archivoRevision": "cache/fuentes/bdns-945801-85a0078c.txt",
-  "caracteresRevision": 40668
+  "caracteresRevision": 41238
  },
  {
   "id": "bdns-944857",
@@ -915,39 +808,6 @@
   "caracteresRevision": 27977
  },
  {
-  "id": "bdns-883338",
-  "h": "2c81cb47538c6017",
-  "titulo": "Línea de financiación “ico crecimiento\" - minimis agricultura",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-883338-f9d992d9.txt",
-  "caracteres": 126619,
-  "archivoRevision": "cache/fuentes/bdns-883338-f9d992d9.txt",
-  "caracteresRevision": 126619
- },
- {
-  "id": "bdns-883323",
-  "h": "41961f2d449f0b20",
-  "titulo": "Línea de financiación “ico crecimiento\" - minimis pesca",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-883323-8d8f75f7.txt",
-  "caracteres": 126619,
-  "archivoRevision": "cache/fuentes/bdns-883323-8d8f75f7.txt",
-  "caracteresRevision": 126619
- },
- {
-  "id": "bdns-883316",
-  "h": "7999a1087574e522",
-  "titulo": "Línea de financiación “ico crecimiento” - minimis general",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de crédito oficial",
-  "archivo": "cache/fuentes/bdns-883316-4773dad6.txt",
-  "caracteres": 126619,
-  "archivoRevision": "cache/fuentes/bdns-883316-4773dad6.txt",
-  "caracteresRevision": 126619
- },
- {
   "id": "bdns-915204",
   "h": "b8e281518720cd17",
   "titulo": "Subvenciones del artículo 6 del Real Decreto-ley 4/, de 15 de marzo",
@@ -1009,17 +869,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "bdns-945929",
-  "h": "580073770d4f84ad",
-  "titulo": "Becas dirigidas a deportistas y entrenadores montijanos",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de montijo",
-  "archivo": "cache/fuentes/bdns-945929-fdac69fb.txt",
-  "caracteres": 5286,
-  "archivoRevision": "cache/fuentes/bdns-945929-fdac69fb.txt",
-  "caracteresRevision": 5286
- },
- {
   "id": "bdns-945749",
   "h": "bea269a0cbee9403",
   "titulo": "Concurso de belenes y de la muestra de villancicos. navidad",
@@ -1029,17 +878,6 @@
   "caracteres": 26259,
   "archivoRevision": "cache/fuentes/bdns-945749-ecef9196.txt",
   "caracteresRevision": 26259
- },
- {
-  "id": "bdns-945741",
-  "h": "fbf1bb1a18cbfc80",
-  "titulo": "Premios Nacionales eTwinning dirigidos a profesorado de enseñanzas oficiales no universitarias",
-  "organismoSugerido": "estado-educacion",
-  "organismoFuente": "Dirección general de evaluación y cooperación territorial",
-  "archivo": "cache/fuentes/bdns-945741-2254e8a8.txt",
-  "caracteres": 155448,
-  "archivoRevision": "cache/fuentes/bdns-945741-2254e8a8.txt",
-  "caracteresRevision": 155448
  },
  {
   "id": "bdns-934088",
