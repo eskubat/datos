@@ -2125,9 +2125,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 23,
-  "estado": "pendiente",
+  "estado": "bloqueada",
   "fecha": "2026-12-02",
-  "nota": "Pasada 02/12 (00:36-01:00), sin tiempo para acabarla: no hay texto consolidado de las ordenanzas fiscales 2026 aprobadas en donostia.eus (la búsqueda solo da la propuesta 2026, que WebFetch devuelve como portada, y el consolidado de 2025: https://donostia.eus/home.nsf/0/3D56E54FB6559208C1258B630029BAAE/$file/zerga%20arauak%202025.pdf). Pistas para la siguiente: el acuerdo del pleno del 25/09/2025 (https://www.donostia.eus/secretaria/asuntospleno.nsf/vListadoId/DA5D494990F3A1CEC1258D07003B95BF/$file/ac20250925-35.zd_sin.pdf) y las fichas de trámite «Hobariak eta salbuespenak OHZ» e «Hobariak ibilgailuen zergan» de donostia.eus (hay que llegar a ellas por WebSearch). Sigue pendiente; no se ha añadido nada."
+  "nota": "Bloqueada tras tres pasadas (02/12): WebFetch devuelve la portada de donostia.eus para todos los PDF de ordenanzas (el consolidado 2025 «zerga arauak 2025.pdf» y la propuesta 2026), la shell de la sesión no llega a donostia.eus (proxy 403) y en las búsquedas no aparece el texto aprobado de 2026 ni su anuncio en el BOG; las actas y dictámenes del pleno que sí se leen no traen los artículos del IBI ni del IVTM. No se ha añadido nada: hace falta el texto oficial (PDF adjunto por el responsable o acceso a donostia.eus), véase la cuestión manual-bonificaciones-fiscales-donostia."
  },
  {
   "id": "bonificaciones-fiscales-bilbao",
