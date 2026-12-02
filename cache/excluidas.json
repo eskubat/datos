@@ -478,5 +478,15 @@
   "parecidaA": "bdns-884152",
   "motivo": "Dos convocatorias de la Universitat Politècnica de València de movilidad Erasmus+ BIP en la Alianza ENHANCE (proyectos 2025 y 2026), con el mismo título y fines distintos (abril de 2027 y marzo de 2028).",
   "fecha": "2026-12-01"
+ },
+ "oarso-1223": {
+  "parecidaA": "bdns-890221",
+  "motivo": "La misma convocatoria 2026 del Ayuntamiento de Lezo (Área de Euskara, Línea H: poner hojas web en euskera) llegada por dos fuentes: bdns-890221 por la BDNS (sede foral de Gipuzkoa) y oarso-1223 por el catálogo de Oarsoaldea; mismas personas jurídicas con domicilio fiscal en Lezo y mismos requisitos, con plazo hasta el 31/12/2026 en las dos.",
+  "fecha": "2026-12-02"
+ },
+ "bdns-890221": {
+  "parecidaA": "oarso-1223",
+  "motivo": "La misma convocatoria 2026 del Ayuntamiento de Lezo (Área de Euskara, Línea H: poner hojas web en euskera) llegada por dos fuentes: bdns-890221 por la BDNS (sede foral de Gipuzkoa) y oarso-1223 por el catálogo de Oarsoaldea; mismas personas jurídicas con domicilio fiscal en Lezo y mismos requisitos, con plazo hasta el 31/12/2026 en las dos.",
+  "fecha": "2026-12-02"
  }
 }

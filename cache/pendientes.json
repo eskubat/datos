@@ -66,39 +66,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "oarso-1127",
-  "h": "339073535cddfb26",
-  "titulo": "Abiatu - Apoyo a Personas Emprendedoras",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
-  "archivo": "cache/fuentes/oarso-1127-c0044a8b.txt",
-  "caracteres": 1083,
-  "archivoRevision": "cache/fuentes/oarso-1127-c0044a8b.txt",
-  "caracteresRevision": 1083
- },
- {
-  "id": "oarso-1121",
-  "h": "73530bba41c04048",
-  "titulo": "Berrabiatu - Transmisión de Negocios",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
-  "archivo": "cache/fuentes/oarso-1121-62b17cda.txt",
-  "caracteres": 1445,
-  "archivoRevision": "cache/fuentes/oarso-1121-62b17cda.txt",
-  "caracteresRevision": 1445
- },
- {
-  "id": "oarso-1130",
-  "h": "4915d4699f135bc7",
-  "titulo": "Pyme digital (Aceleración de Procesos de Transformación Digital)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
-  "archivo": "cache/fuentes/oarso-1130-9095da10.txt",
-  "caracteres": 1287,
-  "archivoRevision": "cache/fuentes/oarso-1130-9095da10.txt",
-  "caracteresRevision": 1287
- },
- {
   "id": "oarso-1223",
   "h": "637f06e7ae0261fa",
   "titulo": "Subvenciones para poner páginas web en euskera",
@@ -108,28 +75,6 @@
   "caracteres": 1723,
   "archivoRevision": "cache/fuentes/oarso-1223-7bb9dc7b.txt",
   "caracteresRevision": 1723
- },
- {
-  "id": "oarso-818",
-  "h": "654a46ef54a5439a",
-  "titulo": "Subvenciones para el fomento del euskera en empresas y establecimientos comerciales (planes de euskera, rotulación",
-  "organismoSugerido": "ayto-pasaia",
-  "organismoFuente": "Ayuntamiento de Pasaia",
-  "archivo": "cache/fuentes/oarso-818-bbc77675.txt",
-  "caracteres": 2709,
-  "archivoRevision": "cache/fuentes/oarso-818-bbc77675.txt",
-  "caracteresRevision": 2709
- },
- {
-  "id": "oarso-1267",
-  "h": "caad8df3c0671bcd",
-  "titulo": "Subvenciones para el fomento del pequeño comercio",
-  "organismoSugerido": "ayto-oiartzun",
-  "organismoFuente": "Ayuntamiento de Oiartzun",
-  "archivo": "cache/fuentes/oarso-1267-999b2aa7.txt",
-  "caracteres": 3257,
-  "archivoRevision": "cache/fuentes/oarso-1267-999b2aa7.txt",
-  "caracteresRevision": 3257
  },
  {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
@@ -143,30 +88,6 @@
   "caracteresRevision": 202761,
   "docsCambiados": 7,
   "docsSinCambios": 0
- },
- {
-  "id": "ara-01122002",
-  "h": "bd86e95f50e01950",
-  "titulo": "Ayudas forestales",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01122002-f280766c.txt",
-  "caracteres": 56669,
-  "archivoRevision": "cache/revision/ara-01122002-f280766c.txt",
-  "caracteresRevision": 11828,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
- },
- {
-  "id": "extra-amaltea-2nd-open-call",
-  "h": "ece6717d26bcb055",
-  "titulo": "Amaltea 2nd Open Call - Call for SMEs & Start-ups: Innovative Solutions for Sustainable Construction",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/extra-amaltea-2nd-open-call-d469d47d.txt",
-  "caracteres": 143496,
-  "archivoRevision": "cache/fuentes/extra-amaltea-2nd-open-call-d469d47d.txt",
-  "caracteresRevision": 143496
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -318,19 +239,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza",
-  "h": "6793d815409fefc0",
-  "titulo": "FEADER, Fondo Europeo Agrícola y de Desarrollo Rural, en el marco de la Política Agraria Común de la UE",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Agricultura y Desarrollo Rural",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
-  "caracteres": 151638,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
-  "caracteresRevision": 17867,
-  "docsCambiados": 9,
-  "docsSinCambios": 4
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -362,17 +270,6 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
- },
- {
-  "id": "bdns-945775",
-  "h": "df07e9d670a61a45",
-  "titulo": "Subvenciones dirigidas a la organización de festejos y eventos de interés cultural en el municipio",
-  "organismoSugerido": "ayto-getxo",
-  "organismoFuente": "Ayuntamiento de getxo",
-  "archivo": "cache/fuentes/bdns-945775-6aac9a97.txt",
-  "caracteres": 222095,
-  "archivoRevision": "cache/fuentes/bdns-945775-6aac9a97.txt",
-  "caracteresRevision": 222095
  },
  {
   "id": "bdns-945337",
@@ -419,19 +316,6 @@
   "caracteresRevision": 366
  },
  {
-  "id": "bdns-942787",
-  "h": "f3d565444dc23520",
-  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
-  "organismoSugerido": "ayto-errenteria",
-  "organismoFuente": "Ayuntamiento de errenteria",
-  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteres": 147749,
-  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
-  "caracteresRevision": 1357,
-  "docsCambiados": 0,
-  "docsSinCambios": 9
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -476,19 +360,6 @@
   "caracteresRevision": 18966
  },
  {
-  "id": "bdns-945465",
-  "h": "4e6da050b94c0906",
-  "titulo": "Subvenciones destinadas a entidades locales adscritas a los Planes de Emergencia Nuclear",
-  "organismoSugerido": "estado",
-  "organismoFuente": "D.g. de protección civil y emergencias",
-  "archivo": "cache/fuentes/bdns-945465-dc435264.txt",
-  "caracteres": 212569,
-  "archivoRevision": "cache/revision/bdns-945465-dc435264.txt",
-  "caracteresRevision": 9476,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
- },
- {
   "id": "bdns-940683",
   "h": "b3470e4f2229b6d8",
   "titulo": "Concurso de agrupaciones carnavalescas c. a. c. - cabra",
@@ -498,41 +369,6 @@
   "caracteres": 64549,
   "archivoRevision": "cache/fuentes/bdns-940683-84324f04.txt",
   "caracteresRevision": 64549
- },
- {
-  "id": "bdns-945340",
-  "h": "fb8dfa6903745fdb",
-  "titulo": "Subvenciones, en régimen de concurrencia competitiva, para la promoción de la lectura y las letras españolas",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general del libro, del cómic y de la lectura",
-  "archivo": "cache/fuentes/bdns-945340-01cabe3e.txt",
-  "caracteres": 168953,
-  "archivoRevision": "cache/revision/bdns-945340-01cabe3e.txt",
-  "caracteresRevision": 4813,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "bdns-928655",
-  "h": "5455cf0a558a1b25",
-  "titulo": "Bases del concurso de carteles de la “lxvii fiesta de la lamprea”: categoría libre",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de arbo",
-  "archivo": "cache/fuentes/bdns-928655-dae49dd5.txt",
-  "caracteres": 33071,
-  "archivoRevision": "cache/fuentes/bdns-928655-dae49dd5.txt",
-  "caracteresRevision": 33071
- },
- {
-  "id": "bdns-945988",
-  "h": "6af39f8152598b76",
-  "titulo": "IV Concurso de Fotografía Luces de Otoño",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cieza",
-  "archivo": "cache/fuentes/bdns-945988-2d9e57ea.txt",
-  "caracteres": 18649,
-  "archivoRevision": "cache/fuentes/bdns-945988-2d9e57ea.txt",
-  "caracteresRevision": 18649
  },
  {
   "id": "bdns-945737",
@@ -585,17 +421,6 @@
   "caracteresRevision": 8488,
   "docsCambiados": 2,
   "docsSinCambios": 0
- },
- {
-  "id": "bdns-944330",
-  "h": "14a9acf04a357d5d",
-  "titulo": "I concurso de escultura artesanal y contemporánea \"fusión rural\"",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de viso, el",
-  "archivo": "cache/fuentes/bdns-944330-ce5ebb2e.txt",
-  "caracteres": 14397,
-  "archivoRevision": "cache/fuentes/bdns-944330-ce5ebb2e.txt",
-  "caracteresRevision": 14397
  },
  {
   "id": "bdns-928329",
@@ -846,28 +671,6 @@
   "caracteresRevision": 28240
  },
  {
-  "id": "extra-auto-plus-linea1-2026",
-  "h": "4c802c96073bc476",
-  "titulo": "Orden por la que se efectúa la convocatoria correspondiente al de la del Programa Auto+",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
-  "caracteres": 1110,
-  "archivoRevision": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
-  "caracteresRevision": 1110
- },
- {
-  "id": "bdns-938125",
-  "h": "6b24a7ed6301e24a",
-  "titulo": "Premio \" juan valera \" novela",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cabra",
-  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
-  "caracteres": 8759,
-  "archivoRevision": "cache/fuentes/bdns-938125-645b1be3.txt",
-  "caracteresRevision": 8759
- },
- {
   "id": "bdns-934864",
   "h": "15fe4ac09959a170",
   "titulo": "Premios con motivo de la realización de la v bienal de artes visuales pluri-identitats. curso",
@@ -877,17 +680,6 @@
   "caracteres": 33165,
   "archivoRevision": "cache/fuentes/bdns-934864-96899c32.txt",
   "caracteresRevision": 33165
- },
- {
-  "id": "extra-fund-ibercaja-reporteros-red-2027",
-  "h": "1acfb7f92f437591",
-  "titulo": "Reporteros en la Red (Fundación Ibercaja)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Fundación Ibercaja",
-  "archivo": "cache/fuentes/extra-fund-ibercaja-reporteros-red-2027-bffae4bf.txt",
-  "caracteres": 8442,
-  "archivoRevision": "cache/fuentes/extra-fund-ibercaja-reporteros-red-2027-bffae4bf.txt",
-  "caracteresRevision": 8442
  },
  {
   "id": "extra-fund-naturgy-efigy-ix",
@@ -1044,19 +836,6 @@
   "caracteresRevision": 42349
  },
  {
-  "id": "bdns-945346",
-  "h": "7c32f72bd195a78b",
-  "titulo": "Becas de Internacionalización Empresarial 52ª Promoción",
-  "organismoSugerido": "estado-icex",
-  "organismoFuente": "Icex españa exportación e inversiones, ep e.",
-  "archivo": "cache/fuentes/bdns-945346-53deba1d.txt",
-  "caracteres": 185047,
-  "archivoRevision": "cache/revision/bdns-945346-53deba1d.txt",
-  "caracteresRevision": 8807,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
- },
- {
   "id": "bdns-884152",
   "h": "05cf524b9314f607",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
@@ -1066,17 +845,6 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
- },
- {
-  "id": "extra-fund-randstad-tu-sumas-plus-2026",
-  "h": "f224f277d2c1499f",
-  "titulo": "Plan tú sumas plus: fondo de asistencia para personas con discapacidad (Fundación Randstad)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Fundación Randstad",
-  "archivo": "cache/fuentes/extra-fund-randstad-tu-sumas-plus-2026-ec4d7944.txt",
-  "caracteres": 8997,
-  "archivoRevision": "cache/fuentes/extra-fund-randstad-tu-sumas-plus-2026-ec4d7944.txt",
-  "caracteresRevision": 8997
  },
  {
   "id": "bdns-945906",
