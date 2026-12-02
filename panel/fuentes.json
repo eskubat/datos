@@ -640,11 +640,11 @@
    "tarea": "fuente-fundacion-mutualidad"
   },
   {
-   "nombre": "Fundación A.M.A.: Premios Científicos y Premio Mutualista Solidario",
-   "por": "Premio de 25.000 € (y accésit de 12.500 €) a la investigación sanitaria y 60.000 € para proyectos sociales; solo para mutualistas de A.M.A. (profesionales sanitarios).",
-   "hacer": "Publicar las dos convocatorias de 2027 cuando abran, con su página oficial.",
+   "nombre": "Fundación A.M.A.: Becas, Premios Científicos y Premio Mutualista Solidario",
+   "por": "Becas de 1.000 a 3.000 € para preparar el MIR, FIR, EIR y otras especialidades, premio de 25.000 € (y accésit de 12.500 €) a la investigación sanitaria y 60.000 € para proyectos sociales; solo para mutualistas o asegurados de A.M.A. (profesionales sanitarios) y, en las becas, sus familiares.",
+   "hacer": "Revisado el 2/12/2026: Becas 2026/2027 añadidas a mano (cache/ayudas_extra.json) y organismo fund-ama dado de alta. Publicar los dos premios de 2027 (verano) y las becas 2027/2028 (noviembre) cuando abran.",
    "quien": "Claude",
-   "tarea": "fuente-fundacion-ama"
+   "tarea": "fundacion-ama-2027-vigilar"
   },
   {
    "nombre": "Acción Cultural Española (AC/E): programa PICE de movilidad, visitantes y residencias",

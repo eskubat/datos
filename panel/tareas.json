@@ -2141,7 +2141,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 46,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "Los Premios Científicos XXII y el XIII Premio Nacional Mutualista Solidario (abierto del 6/07 al 30/09/2026) están cerrados, pero las Becas Fundación A.M.A. 2026/2027 están abiertas del 13/11/2026 al 17/02/2027 (137 becas de 1.000 a 3.000 € para cursos MIR, FIR, EIR, PIR, QIR, BIR, RFIR y posgrados de Veterinaria y Fisioterapia, para mutualistas o asegurados y sus familiares de primer grado). Doy de alta el organismo fund-ama (privada) en recolector/organismos.js y añado las becas a cache/ayudas_extra.json con la página oficial y las bases en cache/docs_extra.json (amaseguros.com no se deja leer desde la sesión; las bases se leyeron en la copia del Colegio de Médicos de La Rioja). Se espera 1 ayuda nueva; la vigilancia anual de las tres convocatorias queda en la tarea fundacion-ama-2027-vigilar."
  },
  {
   "id": "bonificaciones-fiscales-donostia",
@@ -2718,5 +2720,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al plan de mejoras. No hacer antes del 15/01/2027."
+ },
+ {
+  "id": "fundacion-ama-2027-vigilar",
+  "titulo": "Publicar los Premios Científicos XXIII y el XIV Premio Nacional Mutualista Solidario de la Fundación A.M.A. cuando abran (verano de 2027), y las Becas 2027/2028 (noviembre de 2027)",
+  "detalle": "Fundación A.M.A. (organismo fund-ama, solo para mutualistas o asegurados de A.M.A.). Calendario visto el 2/12/2026: Premios Científicos (XXII edición con plazo hasta el 30/09/2026; bases de 2026 en https://www.amaseguros.com/documents/37837/132151/bases-xxii-premios-cinetificos.pdf), Premio Nacional Mutualista Solidario (XIII edición abierta del 6/07 al 30/09/2026, 60.000 € para proyectos sociales de mutualistas) y Becas (2026/2027 del 13/11/2026 al 17/02/2027; página https://www.amaseguros.com/fundacion-ama/becas). Desde junio de 2027 buscar las bases nuevas de los dos premios y, en noviembre de 2027, las de las becas 2027/2028, y añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md con organismo «Fundación A.M.A.» y ámbito estado. No hacer antes del 1/06/2027.",
+  "fuente": "Fundación A.M.A.",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 114,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al cerrar fuente-fundacion-ama. No hacer antes del 1/06/2027."
  }
 ]
