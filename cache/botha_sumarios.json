@@ -872,13 +872,7 @@
    }
   ]
  },
- "fallidos": {
-  "2026-139": {
-   "intentos": 1,
-   "ultimo": "2026-12-02",
-   "motivo": "red: fetch failed"
-  }
- },
+ "fallidos": {},
  "rangos": {
   "2026-134": [
    3276,
