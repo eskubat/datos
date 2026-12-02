@@ -1,4 +1,4 @@
 {
- "fecha": "2026-12-01",
- "nota": "Tras el recolector de hoy (06:05 UTC, 623 ayudas) todas las fuentes van bien: la AECC ya da 3 convocatorias con plazo (antes 0) y el CDTI sigue con sus 3 instrumentos tras el arreglo de «Invalid code point»; dan 0 con motivo UPV/EHU, Mondragon, SGAE y BOE fundaciones, y lo único nuevo son 8 errores de ficha en euskadi.eus (117 registros, igual que en la pasada anterior), fuente que no se tocó ayer, así que se vigila en la próxima comprobación."
+ "fecha": "2026-12-02",
+ "nota": "Tras el recolector de hoy (06:15 UTC, 594 ayudas) Oarsoaldea (8), Donostia (1), SGAE (1), AECC (3), CDTI (3) y la BDNS van bien y euskadi.eus ya no tiene errores de ficha; BOE fundaciones sigue en 0 tras releer los 51 sumarios con el cambio de V-C, así que la muestra del registro ahora cuenta los identificadores de la sección para confirmar si se pierden anuncios (tarea boe-fundaciones-5c-confirmar); UPV/EHU, Mondragon y MAPFRE dan 0 por no tener convocatorias abiertas."
 }

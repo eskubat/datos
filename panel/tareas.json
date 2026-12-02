@@ -1841,7 +1841,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 34,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Revisada el 2/12/2026: no hay ninguna edición de EDP Energía Solidaria abierta (la última noticia es la décima edición, de 2025, y la página de EDP sitúa la próxima en 2027 sin fechas). Sigue pendiente hasta que se anuncie la convocatoria de 2027; 0 ayudas nuevas por ahora."
  },
  {
   "id": "sabadell-proyectos-2027-vigilar",
@@ -2633,7 +2635,7 @@
   "prioridad": 108,
   "estado": "pendiente",
   "fecha": "2026-12-01",
-  "nota": "Añadida al plan de mejoras"
+  "nota": "Comprobación del 2/12/2026: la caché v2 se releyó entera (51 sumarios) y da 0 anuncios de fundaciones; la muestra del 1/12 dice que en V-C el departamento trae las claves codigo, nombre y texto y solo sale 1 anuncio (un fondo de inversión). Para saber si itemsDe se deja anuncios, la muestra ahora cuenta los «identificador» del JSON de la sección y enseña el principio de «texto»; mirarlo en el primer recolector de la tarde (por la mañana el sumario del día aún no está)."
  },
  {
   "id": "ace-residencias-2028-vigilar",

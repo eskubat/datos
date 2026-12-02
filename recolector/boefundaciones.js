@@ -89,7 +89,11 @@ function muestra(sumario) {
     }
     const fund = ej.filter((x) => ES_FUNDACION.test(x.join(' ')));
     const ejemplos = [...fund, ...ej.filter((x) => !fund.includes(x))].slice(0, 4).map((x) => x.map((y) => String(y).slice(0, 90)).join(' › '));
-    lineas.push(`sección ${s.codigo}: ${deps} departamentos, ${epis} epígrafes, ${ej.length} anuncios (${fund.length} nombran una fundación); claves del departamento: ${[...claves].join(', ') || 'ninguna'}; ejemplos: ${ejemplos.join(' | ') || 'ninguno'}`);
+    // 2/12/2026: en V-C el departamento trae la clave «texto» y solo salía 1 anuncio; se cuentan los identificadores
+    // del JSON de la sección para saber si itemsDe se deja alguno, y se muestra el principio de «texto»
+    const ids = (JSON.stringify(s).match(/"identificador"/g) || []).length;
+    const textos = lista(s.departamento).filter((dep) => dep && dep.texto).map((dep) => JSON.stringify(dep.texto).slice(0, 300));
+    lineas.push(`sección ${s.codigo}: ${deps} departamentos, ${epis} epígrafes, ${ej.length} anuncios (${fund.length} nombran una fundación; ${ids} identificadores en el JSON); claves del departamento: ${[...claves].join(', ') || 'ninguna'}; ejemplos: ${ejemplos.join(' | ') || 'ninguno'}${textos.length ? `; texto: ${textos.join(' | ')}` : ''}`);
   }
   return lineas;
 }
