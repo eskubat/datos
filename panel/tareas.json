@@ -1913,9 +1913,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 62,
-  "estado": "pendiente",
-  "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "estado": "hecha",
+  "fecha": "2026-12-03",
+  "nota": "fundacionmapfre.org se lee con WebFetch (el listado en inglés no se pudo abrir desde la sesión). En cache/mapfre.json se fijan título, dirigido, resumen y bases de las Ayudas Larramendi (el H1 de su página es «Promoting research», que habría salido como título) y de Innovación Social, y se añaden tres páginas vigiladas: Premios Sociales (4 premios de 40.000 €; 2026 del 25/03 al 25/05), Ayudas a Proyectos Sociales para entidades (50 de 10.000 €; 2026 del 17/03 al 24/04) y Ayudas al Empleo Accedemos para pymes, autónomos y entidades (2026 del 18/02 al 30/09, agotadas). Hoy todas están cerradas, así que 0 ayudas nuevas ahora; se esperan hasta 4-5 de MAPFRE entre febrero y junio de 2027, que el lector publicará solo con plazo abierto."
  },
  {
   "id": "princesa-girona-2028-comprobar",
