@@ -2137,9 +2137,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 24,
-  "estado": "pendiente",
-  "fecha": "2026-11-30",
-  "nota": "Añadida al plan de mejoras"
+  "estado": "bloqueada",
+  "fecha": "2026-12-02",
+  "nota": "Bloqueada (02/12): no se puede leer el texto oficial. WebFetch no obtiene permiso para los PDF de bilbao.eus (libro de ordenanzas 2026, blobwhere=1274420683420 y 1274420998248 en euskera) ni para el BOB de bizkaia.eus (n.º 192 de 8/10/2025 y el anuncio II-4973 de 29/09/2026 con la modificación provisional para 2027), y la shell de la sesión no llega a esos dominios (proxy 403). Solo hay fuentes no oficiales (guiafiscal.es: IBI 10 % hasta 3 años por autoconsumo solar con tope del 30 % del coste; IVTM 95 % eléctricos y 75 % híbridos y de gas, art. 8.4), que no bastan: no se ha añadido nada. Hace falta que el responsable adjunte el PDF de la ordenanza o permita bilbao.eus o bizkaia.eus (cuestión manual-bonificaciones-fiscales-bilbao)."
  },
  {
   "id": "fuente-ace-pice",
