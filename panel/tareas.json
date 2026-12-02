@@ -1932,12 +1932,14 @@
  {
   "id": "fuente-fundacion-pfizer",
   "titulo": "Fuente nueva: Fundación Pfizer",
-  "detalle": "Premios de Innovación Científica para Jóvenes Investigadores (XXVII edición 2026: 15.000 € en Investigación Básica y otros 15.000 € en Investigación Clínica), para investigadores de hasta 40 años en instituciones españolas, también de Euskadi. La edición 2026 cerró hacia el 10/04/2026 (dato de un resumen de https://www.corresponsables.com/actualidad/abierta-la-convocatoria-de-los-premios-de-innovacion-cientifica-de-la-fundacion-pfizer-para-jovenes-investigadores/; no lo he confirmado en la web oficial de la fundación). Hoy no hay nada abierto: una convocatoria al año, que suele abrir hacia febrero. Solo páginas, sin datos abiertos. Encontrada por búsqueda web (Explorador, 30/11/2026). Comprobar en la web oficial de la Fundación Pfizer las bases de la XXVIII edición (2027) y publicarla en cache/ayudas_extra.json cuando abra.",
+  "detalle": "Premios de Innovación Científica para Jóvenes Investigadores (XXVII edición 2026: 15.000 € en Investigación Básica y otros 15.000 € en Investigación Clínica), para investigadores de hasta 40 años en instituciones españolas, también de Euskadi. La edición 2026 cerró hacia el 10/04/2026 (dato de un resumen de https://www.corresponsables.com/actualidad/abierta-la-convocatoria-de-los-premios-de-innovacion-cientifica-de-la-fundacion-pfizer-para-jovenes-investigadores/; no lo he confirmado en la web oficial de la fundación). Hoy no hay nada abierto: una convocatoria al año, que suele abrir hacia febrero. Solo páginas, sin datos abiertos. Encontrada por búsqueda web (Explorador, 30/11/2026). Comprobar en la web oficial de la Fundación Pfizer las bases de la XXVIII edición (2027) y publicarla en cache/ayudas_extra.json cuando abra. Revisar también si hay nueva edición de Innomakers4Health (Wayra, Pfizer y Fundación Pfizer; suele abrir en septiembre-octubre).",
   "fuente": "Fundación Pfizer",
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 38,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Revisada el 2/12/2026: no hay ninguna convocatoria de la Fundación Pfizer abierta. Las bases oficiales de la XXVII edición de los Premios de Innovación Científica (https://www.fundacionpfizer.org/files/Bases_Innovacion_2026.pdf) confirman 15.000 € por categoría (básica y clínica), investigadores de hasta 40 años y cierre el 10/04/2026; la convocatoria suele salir a mediados de febrero. Innomakers4Health (con Wayra, 3.000 € por categoría) tuvo su 7ª edición hasta el 17/10/2025 y no hay noticia de una 8ª. 0 ayudas nuevas; sigue pendiente hasta febrero de 2027."
  },
  {
   "id": "fuente-fundacion-ibercaja",
