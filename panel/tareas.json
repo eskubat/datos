@@ -2213,7 +2213,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 48,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2026-12-02",
+  "nota": "Revisada el 2/12/2026: no hay convocatoria abierta. La de 2026 (30 becas posdoctorales de 12 a 24 meses en el extranjero) se pidió del 2/03 al 17/04/2026, prorrogada hasta el 3/05/2026, y la de 2027 no está anunciada; FUNDAME no publica su convocatoria en el BOE (la búsqueda no encuentra ningún anuncio suyo en la sección V), así que no llegará por el lector de fundaciones. Doy de alta el organismo fund-fundame (privada) en recolector/organismos.js; 0 ayudas nuevas por ahora y la publicación de la convocatoria 2027 queda en la tarea fundame-2027-vigilar."
  },
  {
   "id": "fuente-eit-food",
@@ -2758,5 +2760,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al cerrar fuente-eit-food."
+ },
+ {
+  "id": "fundame-2027-vigilar",
+  "titulo": "Publicar las Becas FUNDAME 2027 de investigación en universidades y centros del extranjero cuando abran (marzo de 2027)",
+  "detalle": "Fundación Alfonso Martín Escudero (organismo fund-fundame, privada). Cada año convoca unas 30 becas posdoctorales de 12 a 24 meses en el extranjero (agricultura y ganadería, ciencias del mar, ciencias de la salud y tecnología de alimentos) para doctores de nacionalidad española, sin requisito de residencia; en 2026 el plazo fue del 2/03 al 17/04 (prorrogado al 3/05). No se anuncia en el BOE. Desde el 1/03/2027 buscar la convocatoria 2027 en fundame.org (en 2026: https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/) y sus bases y, si el plazo está abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md con organismo «Fundación Alfonso Martín Escudero» y ámbito estado. No hacer antes del 1/03/2027.",
+  "fuente": "Fundación Alfonso Martín Escudero (FUNDAME)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 117,
+  "estado": "pendiente",
+  "fecha": "2026-12-02",
+  "nota": "Añadida al cerrar fuente-fundame. No hacer antes del 1/03/2027."
  }
 ]
