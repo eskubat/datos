@@ -33,6 +33,17 @@
   "caracteresRevision": 233884
  },
  {
+  "id": "ara-01617002",
+  "h": "f5c6e0bfe342fe64",
+  "titulo": "Entidades sin ánimo de lucro: convocatoria: Ayudas destinadas a la implantación",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01617002-f0904aea.txt",
+  "caracteres": 34243,
+  "archivoRevision": "cache/fuentes/ara-01617002-f0904aea.txt",
+  "caracteresRevision": 34243
+ },
+ {
   "id": "extra-euskadi-adherencia-copago-2026",
   "h": "860cd86bb89f5d6b",
   "titulo": "Ayudas para la adherencia a los tratamientos médicos (devolución del copago farmacéutico)",
@@ -53,6 +64,17 @@
   "caracteres": 21320,
   "archivoRevision": "cache/fuentes/bdns-946341-69b6524a.txt",
   "caracteresRevision": 21320
+ },
+ {
+  "id": "extra-tabakalera-2deo-serieak-2027",
+  "h": "3fc9da40c1e44daa",
+  "titulo": "2deo serieak: convocatoria para el desarrollo de proyectos innovadores de nuevos/as creadores/as de series",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Tabakalera",
+  "archivo": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
+  "caracteres": 813,
+  "archivoRevision": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
+  "caracteresRevision": 813
  },
  {
   "id": "eus-ayuda-subvencion-2026-isv-promocion",
@@ -111,6 +133,45 @@
   "archivoRevision": "cache/revision/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
   "caracteresRevision": 202761,
   "docsCambiados": 7,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-state-university-tsu-de-tiblisi-2027",
+  "h": "a6083573edd36e4c",
+  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
+  "organismoSugerido": "etxepare",
+  "organismoFuente": "Instituto Vasco Etxepare",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-4904cdf2.txt",
+  "caracteres": 298169,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-4904cdf2.txt",
+  "caracteresRevision": 174187,
+  "docsCambiados": 9,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-cork-2027",
+  "h": "3b4ddc5ed559a468",
+  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Cork",
+  "organismoSugerido": "etxepare",
+  "organismoFuente": "Instituto Vasco Etxepare",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
+  "caracteres": 298170,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
+  "caracteresRevision": 174814,
+  "docsCambiados": 9,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027",
+  "h": "f459670d950c6800",
+  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
+  "organismoSugerido": "etxepare",
+  "organismoFuente": "Instituto Vasco Etxepare",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
+  "caracteres": 298169,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
+  "caracteresRevision": 173897,
+  "docsCambiados": 9,
   "docsSinCambios": 0
  },
  {
