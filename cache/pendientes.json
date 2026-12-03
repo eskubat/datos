@@ -101,6 +101,19 @@
   "caracteresRevision": 1723
  },
  {
+  "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
+  "h": "48d33c5a11f774e7",
+  "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de Donostia / San Sebastián",
+  "archivo": "cache/fuentes/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
+  "caracteresRevision": 202761,
+  "docsCambiados": 7,
+  "docsSinCambios": 0
+ },
+ {
   "id": "extra-eit-food-poc-biotech-2027",
   "h": "f2b7f1022f3300e7",
   "titulo": "Proof of Concept & Technology Validation Call (EIT Food, biotecnología agroalimentaria)",
