@@ -2537,9 +2537,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 97,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Añadida al revisar las convocatorias de noviembre que el histórico daba por no aparecidas (1/12/2026)."
+  "estado": "hecha",
+  "fecha": "2026-12-03",
+  "nota": "El fallo tenía tres causas: el recolector buscaba la línea del histórico por el título reescrito de la ficha (solo 2 ayudas actuales casaban), el histórico no leía el mes en curso y no unía ediciones con el título cambiado. Ahora se busca por título oficial y de ficha (89 ayudas casan), con una clave parecida del mismo organismo y mes ±1 como respaldo (8 más: Balmaseda cooperación, Getxo festejos, Lantarón…), y historico.js lee desde el mes en curso y une las ediciones renombradas. No añade ayudas: quita previstas falsas; se verá en el histórico semanal y en el recolector de las 05:41."
  },
  {
   "id": "pes-ciencia-lineas-faltan",
@@ -2774,5 +2774,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-02",
   "nota": "Añadida al cerrar fuente-fundame. No hacer antes del 1/03/2027."
+ },
+ {
+  "id": "historico-parecidas-falsos",
+  "titulo": "Histórico: revisar los emparejamientos por clave parecida tras la primera pasada semanal",
+  "detalle": "historico.js y recolector/index.js unen ahora líneas del mismo organismo con palabras parecidas (clavesParecidas, mes ±1). Tras la siguiente regeneración de publico/historico.json, comparar el número de líneas y de previstas con la versión anterior y revisar a mano una muestra de uniones; si aparecen falsos (p. ej. «centros docentes» frente a «asociaciones de madres y padres» del mismo ayuntamiento), endurecer el umbral o exigir que coincidan las palabras distintivas.",
+  "fuente": "Histórico",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 118,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida al cerrar historico-enlazar-renombradas."
  }
 ]

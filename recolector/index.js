@@ -17,7 +17,7 @@ import * as sgae from './sgae.js';
 import * as mapfre from './mapfre.js';
 import * as aecc from './aecc.js';
 import * as oarsoaldea from './oarsoaldea.js';
-import { claveLinea } from './historico.js';
+import { claveLinea, clavesParecidas, mesCerca } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { vistaRevision, huellasDocs, leerRevisados, guardarRevisados, DIR_REVISION } from './revision.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
@@ -839,11 +839,17 @@ async function main() {
     const hist = JSON.parse(fs.readFileSync(path.join(SALIDA, 'historico.json'), 'utf8'));
     const porClave = new Map(hist.lineas.map((l) => [l.clave, l]));
     const actuales = new Set();
+    // Se busca la línea por el título oficial y por el de la ficha; si ninguno coincide, por una clave parecida del
+    // mismo organismo (la convocatoria de este año ha cambiado de nombre: tarea historico-enlazar-renombradas)
+    const porOrganismo = new Map();
+    for (const l of hist.lineas) { const o = l.clave.split('|')[0]; if (!porOrganismo.has(o)) porOrganismo.set(o, []); porOrganismo.get(o).push(l); }
     for (const a of ayudas) {
-      const k = claveLinea(a.titulo, a.organismo);
-      actuales.add(k);
-      const l = porClave.get(k);
-      if (l) a.recurrente = { años: l.años, mes: l.mes };
+      const ks = [...new Set([a.tituloOficial, a.titulo].filter(Boolean).map((t) => claveLinea(t, a.organismo)))];
+      ks.forEach((k) => actuales.add(k));
+      let l = ks.map((k) => porClave.get(k)).find(Boolean);
+      const mesA = +String(a.inicio || a.registrada || '').slice(5, 7);
+      if (!l) l = ks.map((k) => (porOrganismo.get(k.split('|')[0]) || []).find((x) => clavesParecidas(k, x.clave) && (!mesA || mesCerca(mesA, x.mes)))).find(Boolean);
+      if (l) { actuales.add(l.clave); a.recurrente = { años: l.años, mes: l.mes }; }
     }
     const ahora = new Date();
     for (const l of hist.lineas) {

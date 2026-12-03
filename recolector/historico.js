@@ -30,6 +30,22 @@ export function claveLinea(titulo, organismo) {
   return norm(organismo).replace(/[^a-z0-9]+/g, '-') + '|' + [...new Set(pal)].sort().join(' ');
 }
 
+// Dos claves de línea son la misma ayuda con otro título (tarea historico-enlazar-renombradas): mismo organismo y
+// palabras casi iguales (las de una contienen las de la otra, con 3 o más palabras y al menos la mitad del total,
+// o comparten el 75 %).
+// Sirve para no anunciar como «prevista» una línea que ya se convocó con el nombre cambiado.
+export function clavesParecidas(k1, k2) {
+  const [o1, t1] = k1.split('|'); const [o2, t2] = k2.split('|');
+  if (o1 !== o2 || !t1 || !t2) return false;
+  const a = new Set(t1.split(' ')); const b = new Set(t2.split(' '));
+  const comunes = [...a].filter((w) => b.has(w)).length;
+  const menor = Math.min(a.size, b.size);
+  const parecido = comunes / (a.size + b.size - comunes);
+  if (menor >= 3 && comunes === menor && parecido >= 0.5) return true;
+  return comunes >= 3 && parecido >= 0.75;
+}
+export const mesCerca = (m1, m2) => { const d = Math.abs(m1 - m2); return Math.min(d, 12 - d) <= 1; };
+
 function ddmmyyyy(d) { return String(d.getUTCDate()).padStart(2, '0') + '/' + String(d.getUTCMonth() + 1).padStart(2, '0') + '/' + d.getUTCFullYear(); }
 
 async function numerosRegionAño(desde) {
@@ -53,7 +69,9 @@ async function bdnsHistorico() {
   const regionAño = await numerosRegionAño(new Date(Date.now() - DIAS_ABIERTAS * 864e5));
   let estatales = 0;
   const meses = [];
-  for (let k = 1; k <= AÑOS_ATRAS * 12 + 1; k++) {
+  // Desde el mes en curso (k = 0): si no, lo convocado este mes no cuenta hasta el mes siguiente y la revisión
+  // mensual da por «esperadas y no aparecidas» líneas que ya salieron
+  for (let k = 0; k <= AÑOS_ATRAS * 12 + 1; k++) {
     const ini = new Date(Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth() - k, 1));
     const fin = new Date(Date.UTC(ini.getUTCFullYear(), ini.getUTCMonth() + 1, 0));
     meses.push([ini, fin]);
@@ -114,6 +132,22 @@ export function agrupar(registros) {
     if (k.split('|')[1].split(' ').length < 2) continue;
     if (!g.has(k)) g.set(k, []);
     g.get(k).push(r);
+  }
+  // Ediciones con el título cambiado: un grupo cuyas palabras se parecen a las de otro del mismo organismo, con
+  // ediciones en otros años y en el mismo mes ±1, se une a él (al de más años, que da la clave)
+  const grupos = [...g.entries()].sort((x, y) => new Set(y[1].map((r) => r.fecha.slice(0, 4))).size - new Set(x[1].map((r) => r.fecha.slice(0, 4))).size);
+  const unido = new Set();
+  for (let i = 0; i < grupos.length; i++) {
+    const [ki, ri] = grupos[i];
+    if (unido.has(ki)) continue;
+    for (let j = i + 1; j < grupos.length; j++) {
+      const [kj, rj] = grupos[j];
+      if (unido.has(kj) || !clavesParecidas(ki, kj)) continue;
+      const añosI = new Set(ri.map((r) => r.fecha.slice(0, 4)));
+      if (rj.some((r) => añosI.has(r.fecha.slice(0, 4)))) continue;
+      if (!rj.some((r) => ri.some((q) => mesCerca(+r.fecha.slice(5, 7), +q.fecha.slice(5, 7))))) continue;
+      ri.push(...rj); unido.add(kj); g.delete(kj);
+    }
   }
   const lineas = [];
   for (const [clave, rs] of g) {
