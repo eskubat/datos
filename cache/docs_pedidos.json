@@ -1061,7 +1061,7 @@
    },
    {
     "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/BOB-2026a219.pdf",
-    "motivo": "no es PDF (text/html, 44922 bytes)"
+    "motivo": "no es PDF (text/html, 48694 bytes)"
    }
   ]
  },
@@ -1142,11 +1142,11 @@
   "probadas": [
    {
     "url": "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362003",
-    "motivo": "es de otra convocatoria"
+    "motivo": "fetch failed"
    },
    {
     "url": "https://egoitza.araba.eus/es/inicio/tramites/fitxa/01362004",
-    "motivo": "es de otra convocatoria"
+    "motivo": "fetch failed"
    }
   ]
  },

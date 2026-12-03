@@ -11,6 +11,17 @@
   "revisar": true
  },
  {
+  "id": "ara-01362003",
+  "h": "7b2830bcd2e5b0da",
+  "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir a traves de la viticultura",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
+  "revisar": true
+ },
+ {
   "id": "ue-crea-media-2027-cinnet",
   "h": "360ffae6fe445998",
   "titulo": "Networks of European Cinemas",
@@ -44,15 +55,12 @@
   "revisar": true
  },
  {
-  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
-  "h": "ad0965c7950699d0",
-  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
+  "id": "ara-subvenciones-adquisicion-herramientas-para-veredas-2026",
+  "h": "46c030f91ee62373",
+  "titulo": "Ayudas para financiar la adquisición de herramientas y equipos de protección individual",
   "para": [],
-  "temas": [
-   "estudios",
-   "familia"
-  ],
-  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "temas": [],
+  "archivo": "cache/fuentes/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
   "revisar": true
  },
  {
@@ -105,6 +113,17 @@
    "social"
   ],
   "archivo": "cache/fuentes/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
+  "h": "66b9f2abc5d8b224",
+  "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
   "revisar": true
  },
  {

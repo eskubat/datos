@@ -158,6 +158,19 @@
   "caracteresRevision": 36508
  },
  {
+  "id": "ara-01362003",
+  "h": "93b680d1ef4329b0",
+  "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir a traves de la viticultura",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
+  "caracteres": 37451,
+  "archivoRevision": "cache/revision/ara-01362003-2cf30e1e.txt",
+  "caracteresRevision": 2367,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
   "id": "bdns-945555",
   "h": "18a91f210a757e40",
   "titulo": "Subvención para la realización de acciones educativas en los espacios verdes de los centros educativos. Curso escolar",
@@ -309,17 +322,17 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
-  "h": "a5af429627baa6ac",
-  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
+  "id": "ara-subvenciones-adquisicion-herramientas-para-veredas-2026",
+  "h": "144b1c22d3135daa",
+  "titulo": "Ayudas para financiar la adquisición de herramientas y equipos de protección individual",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
-  "caracteres": 65972,
-  "archivoRevision": "cache/revision/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
-  "caracteresRevision": 521,
+  "archivo": "cache/fuentes/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
+  "caracteres": 56624,
+  "archivoRevision": "cache/revision/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
+  "caracteresRevision": 663,
   "docsCambiados": 0,
-  "docsSinCambios": 3
+  "docsSinCambios": 4
  },
  {
   "id": "ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-reh",
@@ -394,6 +407,19 @@
   "caracteres": 32163,
   "archivoRevision": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayu-dab63d35.txt",
   "caracteresRevision": 32163
+ },
+ {
+  "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
+  "h": "7aee016ebfb36cf2",
+  "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
+  "caracteres": 43067,
+  "archivoRevision": "cache/revision/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
+  "caracteresRevision": 3654,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
  },
  {
   "id": "ara-subvenciones-espacios-culturales-independientes-que-apoyen-c",
