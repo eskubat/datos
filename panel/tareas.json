@@ -2575,7 +2575,7 @@
   "prioridad": 100,
   "estado": "pendiente",
   "fecha": "2026-12-01",
-  "nota": "Añadida desde la tarea planes-estrategicos-subvenciones."
+  "nota": "Intento del 3/12/2026 (14:50): desde la sesión no se pudo abrir la página de planes de euskadi.eus (WebFetch pidió permiso y no hubo respuesta; la red del shell no llega a euskadi.eus). Sigue pendiente; en la próxima pasada buscar los PDF con WebSearch y leerlos desde los resultados. Nota anterior: Añadida desde la tarea planes-estrategicos-subvenciones."
  },
  {
   "id": "ritmo-cola-fichas",
@@ -2585,9 +2585,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 101,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Añadida desde la tarea euskera-fichas-sin-eu."
+  "estado": "hecha",
+  "fecha": "2026-12-03",
+  "nota": "Según cache/historial_cola.json, la cola de fichas pasó de 46-48 (18-23/11) a 65 (fin del 30/11), 118 (1/12), 93 (2/12) y 105 hoy: el recolector mete unas 12-50 fichas al día (y 113 títulos de golpe esta madrugada) y la tarea de fichas solo saca unas 20-25 en su única pasada de la tarde (2/12: 20 fichas), así que la cola crece unas 10-15 al día. No cambia código; propongo al responsable una segunda pasada diaria de fichas (cuestión manual-ritmo-cola-fichas). No añade ayudas por sí misma."
  },
  {
   "id": "msca-extra-texto-topic",
