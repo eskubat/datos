@@ -2651,9 +2651,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 107,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Añadida al plan de mejoras"
+  "estado": "bloqueada",
+  "fecha": "2026-12-03",
+  "nota": "Revisada el 3/12/2026: la app solo filtra por los niveles ue, estado, euskadi, territorio y municipio (y por vinculoTerritorial), así que las 3 ayudas comarcales de Oarsoaldea (Abiatu, Berrabiatu, Pyme Digital) salen como Gipuzkoa entera, con comarca y municipios anotados. Publicarlas solo para Errenteria, Lezo, Oiartzun y Pasaia exige o un nivel nuevo «comarca» que la app entienda o duplicar cada ficha por municipio; las dos cosas cambian la app o el modelo de fichas, así que queda a la espera de la decisión del responsable (cuestión manual-ambito-comarcal). 0 ayudas nuevas: es un cambio de alcance, no de cobertura."
  },
  {
   "id": "boe-fundaciones-5c-confirmar",
