@@ -2561,9 +2561,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 99,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Añadida desde la tarea planes-estrategicos-subvenciones."
+  "estado": "hecha",
+  "fecha": "2026-12-03",
+  "nota": "Revisadas en el BOPV las líneas del plan de Lanbide que faltaban: reducción de parcialidad no deseada (convocatoria 2026 del 30/09/2026, cerró el 30/11/2026), orientación para el empleo 2026-2027 (BOPV 25/03/2026, cerró en abril), empleo con apoyo 2026-2027 (cerró en julio) y empresas de inserción 2026 (cerró hacia el 1/11/2026); prácticas de certificados de profesionalidad, arraigo e inversión en innovación de entidades de formación ya están en ayudas.json o historico.json. La de centros de empleo 2026-2027 tiene ficha en euskadi.eus (servicios/1015708) pero sin plazo ni extracto en el BOPV, y estudios supraempresariales y formación por catálogo de especialidades no aparecen convocadas. Ninguna está abierta, así que no se añade nada ni se esperan ayudas nuevas."
  },
  {
   "id": "pes-resto-departamentos",
