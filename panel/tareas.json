@@ -2549,9 +2549,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 98,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Añadida desde la tarea planes-estrategicos-subvenciones."
+  "estado": "hecha",
+  "fecha": "2026-12-03",
+  "nota": "Ninguna de las líneas que faltaban tiene hoy plazo abierto: Basque Visiting Fellow 2026-2027 cerró el 8/6/2026, difusión social del conocimiento científico (Orden de 26/5/2026, BOPV 10/6/2026, 700.000 €, entidades de Jakindari) cerró hacia el 11/7/2026, la convocatoria de grupos (GIC 2026-2029) es de 2025 y PIBA 2026-2028 sí está en el histórico; del Premio Euskadi de Investigación solo hay bases nuevas (Decreto 181/2026, BOPV 23/11/2026), sin la orden anual. Egonlabur 2027 sí entró y tiene ficha (eus-ayuda-subvencion-2026-egonlabur-2027), pero no se publica porque la fuente da el cierre de la modalidad A (26/11/2026) y la modalidad B se pide del 15/1 al 16/2/2027: se propone al responsable un ajuste para publicarla como próxima (cuestión manual-pes-ciencia-lineas-faltan). 0 ayudas nuevas hoy; 1 si se aprueba el ajuste, y 2 tareas nuevas en el plan (Premio Euskadi 2027 e histórico de Ciencia)."
  },
  {
   "id": "pes-lanbide-lineas-faltan",
@@ -2786,5 +2786,29 @@
   "estado": "pendiente",
   "fecha": "2026-12-03",
   "nota": "Añadida al cerrar historico-enlazar-renombradas."
+ },
+ {
+  "id": "premio-euskadi-investigacion-2027-vigilar",
+  "titulo": "Publicar la convocatoria del Premio Euskadi de Investigación cuando salga la orden anual",
+  "detalle": "El Decreto 181/2026, de 3 de noviembre (BOPV 224, 23/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604987a.pdf), aprueba las bases nuevas del Premio Euskadi de Investigación (Departamento de Ciencia, Universidades e Innovación; personas doctoras de centros acreditados de la RVCTI con al menos 12 años de carrera científica en Euskadi). La cuantía y el plazo (no menos de un mes) los fija la orden anual de convocatoria, aún no publicada. Página: https://www.euskadi.eus/informacion/premio-euskadi-de-investigacion/web01-a2hunib/es/. Buscar la orden en el BOPV y, si el recolector no la recoge, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md.",
+  "fuente": "Gobierno Vasco · Ciencia, Universidades e Innovación",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 119,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida al cerrar pes-ciencia-lineas-faltan. No hacer antes del 15/01/2027."
+ },
+ {
+  "id": "historico-ciencia-lineas",
+  "titulo": "Histórico: averiguar por qué faltan Basque Visiting Fellow, difusión social del conocimiento científico y el Premio Euskadi de Investigación",
+  "detalle": "Ninguna de las tres aparece en publico/historico.json ni en cache/ (tarea pes-ciencia-lineas-faltan), aunque se convocan cada año por el Departamento de Ciencia, Universidades e Innovación (BVF: euskadi.eus/informacion/ayudas-al-personal-investigador-basque-visiting-fellow/web01-a2hunib/es/, plazo en mayo-junio; difusión social: Orden de 26/5/2026, BOPV 10/6/2026). Mirar si están en Open Data Euskadi (ds_ayudas_subvenciones) y en la BDNS y, si están, qué filtro de historico.js (clasifica, RUIDO) las deja fuera; si no están en ninguna, proponer cómo vigilarlas (p. ej. el BOPV del mes en que suelen salir).",
+  "fuente": "Histórico",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 120,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida al cerrar pes-ciencia-lineas-faltan."
  }
 ]
