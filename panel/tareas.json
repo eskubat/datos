@@ -1481,7 +1481,7 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 65,
-  "estado": "pendiente",
+  "estado": "en_curso",
   "fecha": "2026-12-03",
   "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): tabakalera.eus, azkunazentroa.eus y artium.eus responden 200 (bilbaoarte.eus/web redirige a una imagen). Tabakalera enlaza dos convocatorias 2027: /es/convocatoria-2deo-serieak-2027 y /es/convocatoria-audiogile-berriak-2027. Falta un sondeo de esas fichas y de las páginas de convocatorias de los otros tres centros. Pasada del 3/12/2026: desde la sesión no se pueden abrir las fichas de tabakalera.eus (WebFetch pide un permiso que nadie aprueba de madrugada) y la búsqueda no trae las convocatorias 2027; los datos de Tabakalera solo muestran que Audiogile Berriak 2024 y 2025 se pidieron de mediados de noviembre a principios de enero, así que la de 2027 probablemente esté abierta ahora. Sin cambios; falta un sondeo desde GitHub Actions de /es/convocatoria-audiogile-berriak-2027 y /es/convocatoria-2deo-serieak-2027 para leer plazo y bases antes de añadirlas a cache/ayudas_extra.json."
  },
