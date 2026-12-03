@@ -1,4 +1,4 @@
 {
- "fecha": "2026-12-02",
- "nota": "Tras el recolector de hoy (06:15 UTC, 594 ayudas) Oarsoaldea (8), Donostia (1), SGAE (1), AECC (3), CDTI (3) y la BDNS van bien y euskadi.eus ya no tiene errores de ficha; BOE fundaciones sigue en 0 tras releer los 51 sumarios con el cambio de V-C, así que la muestra del registro ahora cuenta los identificadores de la sección para confirmar si se pierden anuncios (tarea boe-fundaciones-5c-confirmar); UPV/EHU, Mondragon y MAPFRE dan 0 por no tener convocatorias abiertas."
+ "fecha": "2026-12-03",
+ "nota": "El recolector programado de las 05:41 aún no había corrido a las 07:40, así que se revisa la última pasada (02:05 UTC, 578 ayudas, 17 fuentes sin errores de ficha): las 7 ayudas añadidas a mano el 2/12 (Randstad Tú Sumas Plus, Naturgy Efigy IX e iniciativa social VIII, Ibercaja Reporteros en la Red, becas A.M.A., PICE Visitantes y EIT Food PoC) ya salen abiertas, MAPFRE descarga sus 7 páginas y da 0 porque todo está cerrado, y las previstas suben de 764 a 809 al leer el histórico desde el mes en curso; BOE fundaciones sigue en 0 (tarea boe-fundaciones-5c-confirmar) y UPV/EHU y Mondragon dan 0 por no tener plazos abiertos."
 }
