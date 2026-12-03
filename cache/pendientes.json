@@ -44,6 +44,17 @@
   "caracteresRevision": 34243
  },
  {
+  "id": "bdns-946686",
+  "h": "bb6151099f1e4631",
+  "titulo": "Convocatoria de la subvención a asociaciones, clubes deportivos y juntas administrativas del término municipal por la realización de acciones",
+  "organismoSugerido": "ayto-berantevilla",
+  "organismoFuente": "Ayuntamiento de berantevilla",
+  "archivo": "cache/fuentes/bdns-946686-0a863a21.txt",
+  "caracteres": 23740,
+  "archivoRevision": "cache/fuentes/bdns-946686-0a863a21.txt",
+  "caracteresRevision": 23740
+ },
+ {
   "id": "extra-euskadi-adherencia-copago-2026",
   "h": "860cd86bb89f5d6b",
   "titulo": "Ayudas para la adherencia a los tratamientos médicos (devolución del copago farmacéutico)",
@@ -254,19 +265,6 @@
   "caracteresRevision": 120288
  },
  {
-  "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
-  "h": "66b852f87633e86a",
-  "titulo": "Subvenciones destinadas al diseño, desarrollo o evaluación de proyectos",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/vg--los-centros-educativos-que-participan-en-programas-educa-c5bafce1.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/vg--los-centros-educativos-que-participan-en-programas-educa-c5bafce1.txt",
-  "caracteresRevision": 66242,
-  "docsCambiados": 10,
-  "docsSinCambios": 0
- },
- {
   "id": "ue-crea-media-2027-cinnet",
   "h": "11ecc5ca2b733894",
   "titulo": "Networks of European Cinemas",
@@ -300,6 +298,17 @@
   "caracteresRevision": 5215
  },
  {
+  "id": "bdns-946675",
+  "h": "f7d318ebe18c1869",
+  "titulo": "BBRR y la convocatoria de sub venciones para aytos y agrupaciones",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-946675-9538a0ff.txt",
+  "caracteres": 229430,
+  "archivoRevision": "cache/fuentes/bdns-946675-9538a0ff.txt",
+  "caracteresRevision": 229430
+ },
+ {
   "id": "bdns-942548",
   "h": "c0338974134d4fef",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
@@ -312,14 +321,14 @@
  },
  {
   "id": "bdns-944630",
-  "h": "196e16d533e275cd",
+  "h": "3a37518e8acc2ad1",
   "titulo": "Convocatoria para la concesion de subvenciones para el uso del servicio auzotaxi",
   "organismoSugerido": "ayto-mungia",
   "organismoFuente": "Ayuntamiento de mungia",
   "archivo": "cache/fuentes/bdns-944630-83c48dd7.txt",
-  "caracteres": 44036,
+  "caracteres": 44026,
   "archivoRevision": "cache/fuentes/bdns-944630-83c48dd7.txt",
-  "caracteresRevision": 44036
+  "caracteresRevision": 44026
  },
  {
   "id": "bdns-899204",
@@ -518,6 +527,17 @@
   "caracteresRevision": 4838,
   "docsCambiados": 1,
   "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-946576",
+  "h": "ecd31f7e1d94ae6f",
+  "titulo": "XVI congreso español de sociologíA",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-946576-3d836c68.txt",
+  "caracteres": 22099,
+  "archivoRevision": "cache/fuentes/bdns-946576-3d836c68.txt",
+  "caracteresRevision": 22099
  },
  {
   "id": "bdns-946122",
@@ -810,6 +830,17 @@
   "caracteresRevision": 42123
  },
  {
+  "id": "bdns-946532",
+  "h": "f5230d6aa913443f",
+  "titulo": "Bases premios prueba xxxviii edición medio maratón _villa de puente genil_2026",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de puente genil",
+  "archivo": "cache/fuentes/bdns-946532-94c14fad.txt",
+  "caracteres": 29726,
+  "archivoRevision": "cache/fuentes/bdns-946532-94c14fad.txt",
+  "caracteresRevision": 29726
+ },
+ {
   "id": "bdns-932953",
   "h": "3b34b7403ba81bc8",
   "titulo": "Edición del Premio de Investigación del CES de Andalucía",
@@ -907,6 +938,17 @@
   "caracteres": 145606,
   "archivoRevision": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
   "caracteresRevision": 145606
+ },
+ {
+  "id": "bdns-946642",
+  "h": "932ce6f879ace6c1",
+  "titulo": "Becas para realizar cursos de idiomas en el centro superior de idiomas de la universidad de alicante – segundo semestre",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-946642-0c90b2e5.txt",
+  "caracteres": 51439,
+  "archivoRevision": "cache/fuentes/bdns-946642-0c90b2e5.txt",
+  "caracteresRevision": 51439
  },
  {
   "id": "bdns-945133",
