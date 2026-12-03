@@ -44,6 +44,17 @@
   "caracteresRevision": 119640
  },
  {
+  "id": "extra-tabakalera-2deo-serieak-2027",
+  "h": "0e844bdbb7e209d9",
+  "titulo": "2deo serieak: convocatoria para el desarrollo de proyectos innovadores de nuevos/as creadores/as de series",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Tabakalera",
+  "archivo": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
+  "caracteres": 15136,
+  "archivoRevision": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
+  "caracteresRevision": 15136
+ },
+ {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -123,6 +134,17 @@
   "caracteresRevision": 36508
  },
  {
+  "id": "bdns-945552",
+  "h": "ebb6fe9ce3f2589d",
+  "titulo": "Subvención para la realización de acciones para la promoción de la movilidad activa y autónoma en los desplazamientos al colegio. Curso escolar",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
+  "archivo": "cache/fuentes/bdns-945552-0260b79d.txt",
+  "caracteres": 92931,
+  "archivoRevision": "cache/fuentes/bdns-945552-0260b79d.txt",
+  "caracteresRevision": 92931
+ },
+ {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
   "h": "66b852f87633e86a",
   "titulo": "Subvenciones destinadas al diseño, desarrollo o evaluación de proyectos",
@@ -136,17 +158,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ue-crea-media-2027-cinnet",
-  "h": "11ecc5ca2b733894",
-  "titulo": "Networks of European Cinemas",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-cinnet-14f73c05.txt",
-  "caracteres": 7607,
-  "archivoRevision": "cache/fuentes/ue-crea-media-2027-cinnet-14f73c05.txt",
-  "caracteresRevision": 7607
- },
- {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
   "h": "b40050bc3e34dc61",
   "titulo": "Resist II process innovation OPEN CALL",
@@ -156,17 +167,6 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
- },
- {
-  "id": "ue-crea-media-2027-devminislate",
-  "h": "2160a93db62a0ce2",
-  "titulo": "European mini-slate development",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-devminislate-98846af8.txt",
-  "caracteres": 5215,
-  "archivoRevision": "cache/fuentes/ue-crea-media-2027-devminislate-98846af8.txt",
-  "caracteresRevision": 5215
  },
  {
   "id": "bdns-942548",
@@ -272,17 +272,6 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "bdns-946576",
-  "h": "ecd31f7e1d94ae6f",
-  "titulo": "XVI congreso español de sociologíA",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-946576-3d836c68.txt",
-  "caracteres": 22099,
-  "archivoRevision": "cache/fuentes/bdns-946576-3d836c68.txt",
-  "caracteresRevision": 22099
- },
- {
   "id": "bdns-945007",
   "h": "dc2fc49f6b2a8ea4",
   "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
@@ -292,6 +281,19 @@
   "caracteres": 366,
   "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteresRevision": 366
+ },
+ {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749,
+  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
+  "caracteresRevision": 1357,
+  "docsCambiados": 0,
+  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -325,28 +327,6 @@
   "caracteres": 200111,
   "archivoRevision": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
   "caracteresRevision": 200111
- },
- {
-  "id": "bdns-946077",
-  "h": "fcdf508f875fcb7d",
-  "titulo": "CPD Refuerzo de la dignidad y de la autonomía de las mujeres supervivientes de VBG",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-946077-f90eeddd.txt",
-  "caracteres": 63587,
-  "archivoRevision": "cache/fuentes/bdns-946077-f90eeddd.txt",
-  "caracteresRevision": 63587
- },
- {
-  "id": "bdns-911379",
-  "h": "59807c9557916550",
-  "titulo": "Expediente 2835865C: XLII premis picassent Cristòfor Aguado i Medina: Narrativa, Poesía",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de picassent",
-  "archivo": "cache/fuentes/bdns-911379-14f9782d.txt",
-  "caracteres": 26523,
-  "archivoRevision": "cache/fuentes/bdns-911379-14f9782d.txt",
-  "caracteresRevision": 26523
  },
  {
   "id": "bdns-890304",

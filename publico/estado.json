@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generado": "2026-12-03T17:04:22.354Z",
-  "total": 587,
+  "generado": "2026-12-03T17:30:10.934Z",
+  "total": 583,
   "porAmbito": {
-    "municipio": 227,
+    "municipio": 226,
     "euskadi": 81,
-    "estado": 152,
-    "territorio": 93,
-    "ue": 34
+    "estado": 150,
+    "territorio": 94,
+    "ue": 32
   },
   "porEstado": {
-    "abierta": 473,
-    "proxima": 62,
-    "sinfecha": 52
+    "abierta": 472,
+    "proxima": 60,
+    "sinfecha": 51
   },
   "previstas": 808,
   "fuentes": {
@@ -33,14 +33,14 @@
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 25,
-      "segundos": 18,
+      "segundos": 19,
       "erroresFicha": 0,
       "leidos": 25,
       "nuevas": 7,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 56,
-      "bytes": 9627510
+      "bytes": 9626153
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
@@ -49,23 +49,23 @@
       "segundos": 19,
       "erroresFicha": 0,
       "leidos": 145,
-      "nuevas": 46,
+      "nuevas": 47,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 17,
-      "bytes": 435274
+      "bytes": 435262
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1329,
-      "segundos": 195,
+      "segundos": 187,
       "erroresFicha": 0,
       "leidos": 1329,
-      "nuevas": 335,
+      "nuevas": 332,
       "duplicadas": 6,
       "unidas": 6,
-      "descargas": 1442,
+      "descargas": 1452,
       "bytes": 16215787
     },
     "boletines": {
@@ -79,26 +79,26 @@
       "duplicadas": 108,
       "unidas": 105,
       "descargas": 5,
-      "bytes": 547002
+      "bytes": 548423
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 17,
+      "segundos": 19,
       "erroresFicha": 0,
       "leidos": 33,
       "nuevas": 27,
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 33,
-      "bytes": 8277213
+      "bytes": 8288952
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 0,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -118,13 +118,13 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 196387
+      "bytes": 196874
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 4,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -150,14 +150,14 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 87,
+      "segundos": 94,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 36,
-      "bytes": 7465364
+      "bytes": 7463874
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
@@ -196,7 +196,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1182270
+      "bytes": 1182289
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
@@ -215,7 +215,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 11,
+      "segundos": 18,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 3,
@@ -231,7 +231,7 @@
       "segundos": 10,
       "erroresFicha": 0,
       "leidos": 30,
-      "nuevas": 27,
+      "nuevas": 25,
       "duplicadas": 3,
       "unidas": 0,
       "descargas": 14,
@@ -239,7 +239,7 @@
     }
   },
   "enlaces": {
-    "comprobados": 1051,
+    "comprobados": 1046,
     "rotos": 1,
     "sustituidos": 0,
     "quitados": 1
