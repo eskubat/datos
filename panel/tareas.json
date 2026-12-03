@@ -1481,9 +1481,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 65,
-  "estado": "en_curso",
+  "estado": "hecha",
   "fecha": "2026-12-03",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): tabakalera.eus, azkunazentroa.eus y artium.eus responden 200 (bilbaoarte.eus/web redirige a una imagen). Tabakalera enlaza dos convocatorias 2027: /es/convocatoria-2deo-serieak-2027 y /es/convocatoria-audiogile-berriak-2027. Falta un sondeo de esas fichas y de las páginas de convocatorias de los otros tres centros. Pasada del 3/12/2026: desde la sesión no se pueden abrir las fichas de tabakalera.eus (WebFetch pide un permiso que nadie aprueba de madrugada) y la búsqueda no trae las convocatorias 2027; los datos de Tabakalera solo muestran que Audiogile Berriak 2024 y 2025 se pidieron de mediados de noviembre a principios de enero, así que la de 2027 probablemente esté abierta ahora. Sin cambios; falta un sondeo desde GitHub Actions de /es/convocatoria-audiogile-berriak-2027 y /es/convocatoria-2deo-serieak-2027 para leer plazo y bases antes de añadirlas a cache/ayudas_extra.json."
+  "nota": "Sondeos desde GitHub Actions del 3/12: 2deo serieak 2027 de Tabakalera (mentoría y 4.000 € por proyecto de serie, del 10/11 al 30/12/2026) está abierta y se añade a cache/ayudas_extra.json (1 ayuda nueva esperada). Audiogile Berriak 2027 (2.000 € por guion de ficción sonora) tiene bases publicadas pero el plazo no salió en el sondeo; BilbaoArte solo tiene abierta una contratación de mediación (no es ayuda), Irudika 2027 ya cerró y la página de Artium se carga por JavaScript. El resto queda en la tarea centros-arte-seguimiento."
  },
  {
   "id": "fuente-fundacion-sgae",
@@ -2822,5 +2822,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-03",
   "nota": "Añadida al cerrar fuente-fundacion-carasso. No hacer antes del 15/12/2026."
+ },
+ {
+  "id": "centros-arte-seguimiento",
+  "titulo": "Centros de arte: plazo de Audiogile Berriak 2027 y convocatorias de Azkuna Zentroa y Artium",
+  "detalle": "Sondear desde GitHub Actions (scripts/probe.sh, con poppler-utils) el texto completo de https://cms.tabakalera.eus/sites/default/files/2026-11/audiogile_berriak_2027_eitb-tbk_elebidun_oinarriak__0.pdf (buscar el plazo de inscripción, a partir de la página 3) y, si sigue abierta, añadirla a cache/ayudas_extra.json. Leer también las residencias de Azkuna Zentroa con su API de WordPress (https://www.azkunazentroa.eus/es/wp-json/wp/v2/residencia) y la página de becas de Artium (se carga por JavaScript; probar su wp-json o la versión en euskera).",
+  "fuente": "Tabakalera, Azkuna Zentroa y Artium",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 122,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida al cerrar fuente-centros-arte."
  }
 ]
