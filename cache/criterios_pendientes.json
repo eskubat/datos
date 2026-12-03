@@ -1,1 +1,85 @@
-[]
+[
+ {
+  "id": "bdns-944330",
+  "h": "1bccb9cb2a5c40d6",
+  "titulo": "Concurso de escultura artesanal y contemporánea Fusión Rural",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-944330-ce5ebb2e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-938125",
+  "h": "cda5ce2fb81961bf",
+  "titulo": "Premio \" juan valera \" novela",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-939355",
+  "h": "fad846cdf9defa7d",
+  "titulo": "Aprobación de bases xxvii festival de cine de sant joan d’alacant. convocatoria anticipada",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-939355-de8ab964.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-msca-citizens-2027",
+  "h": "ffe364f47a1c8c08",
+  "titulo": "MSCA and Citizens",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/extra-msca-citizens-2027-46c1f5a3.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-msca-pf-2027",
+  "h": "63d5e9ed1766c5cc",
+  "titulo": "MSCA Postdoctoral Fellowships",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-eic-accelerator-2027",
+  "h": "3ecef196a867bc3a",
+  "titulo": "EIC Accelerator",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
+  "revisar": true
+ }
+]

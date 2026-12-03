@@ -135,16 +135,14 @@
  },
  {
   "id": "extra-msca-citizens-2027",
-  "h": "ea00091257ef1bc1",
+  "h": "0ba04ac9d12136a8",
   "titulo": "MSCA and Citizens",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/extra-msca-citizens-2027-46c1f5a3.txt",
-  "caracteres": 10642,
-  "archivoRevision": "cache/revision/extra-msca-citizens-2027-46c1f5a3.txt",
-  "caracteresRevision": 10165,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 9990,
+  "archivoRevision": "cache/fuentes/extra-msca-citizens-2027-46c1f5a3.txt",
+  "caracteresRevision": 9990
  },
  {
   "id": "bdns-945552",
@@ -183,29 +181,25 @@
  },
  {
   "id": "extra-msca-pf-2027",
-  "h": "0df9f2002fd344da",
+  "h": "8ddf3a5ad52f18fa",
   "titulo": "MSCA Postdoctoral Fellowships",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
-  "caracteres": 13101,
-  "archivoRevision": "cache/revision/extra-msca-pf-2027-194cb28b.txt",
-  "caracteresRevision": 12543,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 12368,
+  "archivoRevision": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
+  "caracteresRevision": 12368
  },
  {
   "id": "extra-eic-accelerator-2027",
-  "h": "e9f0f358a1535bff",
+  "h": "2b14b74de59c1418",
   "titulo": "EIC Accelerator",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
-  "caracteres": 7326,
-  "archivoRevision": "cache/revision/extra-eic-accelerator-2027-21815301.txt",
-  "caracteresRevision": 6863,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 6688,
+  "archivoRevision": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
+  "caracteresRevision": 6688
  },
  {
   "id": "bdns-942548",
@@ -368,19 +362,6 @@
   "caracteresRevision": 200111
  },
  {
-  "id": "bdns-944330",
-  "h": "4284872d2574b290",
-  "titulo": "I concurso de escultura artesanal y contemporánea \"fusión rural\"",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de viso, el",
-  "archivo": "cache/fuentes/bdns-944330-ce5ebb2e.txt",
-  "caracteres": 13829,
-  "archivoRevision": "cache/revision/bdns-944330-ce5ebb2e.txt",
-  "caracteresRevision": 546,
-  "docsCambiados": 0,
-  "docsSinCambios": 3
- },
- {
   "id": "bdns-890304",
   "h": "f46650f9e5b90146",
   "titulo": "Reafianzamiento programa de avales para PYMES MRR Reglamento (UE) 651/ SA.112149",
@@ -456,6 +437,19 @@
   "caracteres": 3082,
   "archivoRevision": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
   "caracteresRevision": 3082
+ },
+ {
+  "id": "bdns-938125",
+  "h": "846fa1b149919551",
+  "titulo": "Premio \" juan valera \" novela",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cabra",
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "caracteres": 8093,
+  "archivoRevision": "cache/revision/bdns-938125-645b1be3.txt",
+  "caracteresRevision": 251,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-934864",
@@ -613,14 +607,14 @@
  },
  {
   "id": "bdns-939355",
-  "h": "9adaa32a6435b21e",
+  "h": "3c623202246c10e9",
   "titulo": "Aprobación de bases xxvii festival de cine de sant joan d’alacant. convocatoria anticipada",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Ayuntamiento de sant joan d'alacant",
   "archivo": "cache/fuentes/bdns-939355-de8ab964.txt",
-  "caracteres": 28809,
+  "caracteres": 29491,
   "archivoRevision": "cache/fuentes/bdns-939355-de8ab964.txt",
-  "caracteresRevision": 28809
+  "caracteresRevision": 29491
  },
  {
   "id": "bdns-911713",
