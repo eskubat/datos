@@ -2575,7 +2575,7 @@
   "prioridad": 100,
   "estado": "pendiente",
   "fecha": "2026-12-03",
-  "nota": "Pasada del 3/12/2026 (17:45): leídos con WebSearch+WebFetch los planes de Educación 2026 (PES-2026-DPE-Anexo-Educacion_ES.pdf) y de URA 2026-2029 (PES-URA-Firm-Cast.pdf). De Educación casi todas las convocatorias ya están en ayudas.json o historico.json (EIMA, Ulibarri, STEAM, música, infantil, AMPA, cooperativas, FP dual, maquinaria, Erasmus KA1, profesorado FP, cultura emprendedora, aprendizaje a lo largo de la vida, idiomas en el extranjero); faltan 6 líneas y se crea la tarea pes-educacion-lineas-faltan. URA tiene una sola línea (medidores de volúmenes de agua para pequeños aprovechamientos, «concesión sucesiva») que no tenemos: tarea pes-ura-lineas-faltan. Quedan Alimentación y Desarrollo Rural, Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Cultura, Vivienda, Salud y Seguridad (los PDF se leen bien buscándolos con WebSearch). Nota anterior: Intento del 3/12/2026 (14:50): desde la sesión no se pudo abrir la página de planes de euskadi.eus (WebFetch pidió permiso y no hubo respuesta; la red del shell no llega a euskadi.eus). Sigue pendiente; en la próxima pasada buscar los PDF con WebSearch y leerlos desde los resultados. Nota anterior: Añadida desde la tarea planes-estrategicos-subvenciones."
+  "nota": "Pasada del 3/12/2026 (18:40): leídos el plan 2026-2028 de Alimentación, Desarrollo Rural, Agricultura y Pesca (Plan-Estrategico-de-Subvenviones-2026-2028.pdf, anuncio_tablon inf_3762455) y el PAS 2026 de Cultura y Política Lingüística (PES-2025-2028-ALDAKETA-II-eta-PAS-2026-ONARTZEA.pdf). Casi todas las líneas de concurrencia ya están en ayudas.json o historico.json; faltan 6 de Alimentación (tarea pes-alimentacion-lineas-faltan) y 6 de Cultura (tarea pes-cultura-lineas-faltan; las Becas Basque Team ya las vigila basque-team-2027-comprobar). Quedan Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Vivienda, Salud y Seguridad. Nota anterior: Pasada del 3/12/2026 (17:45): leídos con WebSearch+WebFetch los planes de Educación 2026 (PES-2026-DPE-Anexo-Educacion_ES.pdf) y de URA 2026-2029 (PES-URA-Firm-Cast.pdf). De Educación casi todas las convocatorias ya están en ayudas.json o historico.json (EIMA, Ulibarri, STEAM, música, infantil, AMPA, cooperativas, FP dual, maquinaria, Erasmus KA1, profesorado FP, cultura emprendedora, aprendizaje a lo largo de la vida, idiomas en el extranjero); faltan 6 líneas y se crea la tarea pes-educacion-lineas-faltan. URA tiene una sola línea (medidores de volúmenes de agua para pequeños aprovechamientos, «concesión sucesiva») que no tenemos: tarea pes-ura-lineas-faltan. Quedan Alimentación y Desarrollo Rural, Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Cultura, Vivienda, Salud y Seguridad (los PDF se leen bien buscándolos con WebSearch). Nota anterior: Intento del 3/12/2026 (14:50): desde la sesión no se pudo abrir la página de planes de euskadi.eus (WebFetch pidió permiso y no hubo respuesta; la red del shell no llega a euskadi.eus). Sigue pendiente; en la próxima pasada buscar los PDF con WebSearch y leerlos desde los resultados. Nota anterior: Añadida desde la tarea planes-estrategicos-subvenciones."
  },
  {
   "id": "ritmo-cola-fichas",
@@ -2855,6 +2855,30 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 124,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida desde pes-resto-departamentos."
+ },
+ {
+  "id": "pes-alimentacion-lineas-faltan",
+  "titulo": "Alimentación, Desarrollo Rural, Agricultura y Pesca: buscar las convocatorias del plan de subvenciones 2026-2028 que no tenemos",
+  "detalle": "El plan 2026-2028 (https://www.euskadi.eus/contenidos/anuncio_tablon/inf_3762455/es_def/adjuntos/Plan-Estrategico-de-Subvenviones-2026-2028.pdf) trae líneas que no aparecen ni en ayudas.json ni en historico.json: ayudas al impulso del relevo generacional (concurrencia sucesiva, personas cedentes de explotaciones), proyecto BEROSI (instituciones públicas y empresas), programa Ikerbat, ayudas Baskegur, programa Sendotu (Dirección de Política e Industria Alimentaria) y programa Itsaspen (Dirección de Puertos). Para cada una, buscar con WebSearch si tiene convocatoria pública (orden en el BOPV o ficha en euskadi.eus); descartar las que sean nominativas o directas; si alguna tiene plazo abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md, y si se convoca cada año, apuntar cuándo suele abrir.",
+  "fuente": "Planes estratégicos de subvenciones (Gobierno Vasco)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 125,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida desde pes-resto-departamentos."
+ },
+ {
+  "id": "pes-cultura-lineas-faltan",
+  "titulo": "Cultura y Política Lingüística: buscar las convocatorias del plan anual de subvenciones 2026 que no tenemos",
+  "detalle": "El PAS 2026 de Cultura y Política Lingüística (https://www.euskadi.eus/contenidos/plan_departamental/saileko_planak_25_28/es_def/adjuntos/PES-2025-2028-ALDAKETA-II-eta-PAS-2026-ONARTZEA.pdf) trae líneas que no aparecen ni en ayudas.json ni en historico.json: Laboratorios Audiovisuales (26/27), Bitartez (innovación cultural y social, 26/27), Premios Gure Artea 2026, Premio Juvenil Kultura Ondarea Gazte Saria 2026, Patrimonio Cultural Marítimo y Naval 2026 y Salas de Cine 2026 (comprobar esta última, puede estar con otro título). Para cada una, buscar la orden en el BOPV o la ficha en euskadi.eus; si tiene plazo abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md, y si no, ver por qué no la recoge el recolector (Open Data Euskadi / BOPV) y apuntar cuándo suele abrir.",
+  "fuente": "Planes estratégicos de subvenciones (Gobierno Vasco)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 126,
   "estado": "pendiente",
   "fecha": "2026-12-03",
   "nota": "Añadida desde pes-resto-departamentos."
