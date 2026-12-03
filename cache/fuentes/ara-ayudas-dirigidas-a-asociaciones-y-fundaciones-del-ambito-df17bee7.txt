@@ -80,8 +80,8 @@ Necesitarás alguno de estos sistemas de identificación digital:
 BAKQ
 Certificado electrónico
 titulo: Electrónico
-estado: En plazo
-descripcion plazo: ABIERTO (19/06/2026 - 00:01 - 30/11/2026)
+estado: Fuera de plazo
+descripcion plazo: CERRADO (19/06/2026 - 00:01 - 30/11/2026)
 descripcion plazo ampliada:
 Solicitud ordinaria. CERRADA. Del 12 de febrero al 4 de marzo de 2026, ambos incluidos.
 Solicitud excepcional. ABIERTA. Del 19 de junio al 30 de noviembre de 2026.
@@ -99,6 +99,7 @@ descripcion tramite:
 Presentar la documentación justificativa de los gastos de mantenimiento y de personal subvencionados.
 Este trámite está dirigido exclusivamente a las entidades beneficiarias.
 denominacion tramite: Justificación de la ayuda
+estado: En plazo
 descripcion plazo: ABIERTO (18/06/2026 - 00:01 - 15/02/2027)
 descripcion plazo ampliada:
 Plazo general de justificación: hasta el 31 de diciembre de 2026.

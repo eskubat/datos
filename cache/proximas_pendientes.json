@@ -1,5 +1,17 @@
 [
  {
+  "id": "prev-direccion-general-de-osalan-subdireccion-de-planificacion-de-osalan-actividades-",
+  "h": "11eeb58a2b3e6cb7",
+  "titulo": "Subvención para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales",
+  "mes": 12,
+  "años": [
+   2023,
+   2025
+  ],
+  "organismo": "Osalan",
+  "archivo": "cache/fuentes_prox/prev-direccion-general-de-osalan-subdireccion-de-planificaci-e97972fc.txt"
+ },
+ {
   "id": "prev-viceconsejeria-de-pesca-puertos-y-litoral-ayudas-conocimiento-impulso-investigac",
   "h": "f9d02c9b2140c1b4",
   "titulo": "Ayudas al impulso a la investigación y a la mejora del conocimiento",
@@ -35,6 +47,19 @@
   ],
   "organismo": "Gobierno Vasco",
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-juventud-y-reto-demografico-actividad-1a0a2d51.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-politica-linguistica-cultura-helsinki-lector-lectora-lengua-se",
+  "h": "2902b717a30fe4e5",
+  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Helsinki",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2025
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-politica-linguistica-cultura-helsinki-10172561.txt"
  },
  {
   "id": "prev-consejero-a-de-justicia-y-derechos-humanos-viceconsejeria-de-bienestar-ayudas-se",
@@ -96,6 +121,19 @@
   ],
   "organismo": "Gobierno Vasco",
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-bienestar-aes-ayudas-emergencia-socia-71df22e9.txt"
+ },
+ {
+  "id": "prev-director-a-general-de-lanbide-servicio-publico-vasco-de-empleo-acciones-ambitos-",
+  "h": "c27018e44fa04b7b",
+  "titulo": "Convocatoria de subvenciones para la formación con compromiso de contratación y formación y contratación de mujeres y hombres desempleadas/os",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2025
+  ],
+  "organismo": "Lanbide",
+  "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-b2e3fc20.txt"
  },
  {
   "id": "prev-director-a-general-de-lanbide-servicio-publico-vasco-de-empleo-ayudas-conciliaci",

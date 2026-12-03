@@ -148,7 +148,7 @@
  },
  {
   "id": "ara-01362004",
-  "h": "a2f6dd95e1dcce18",
+  "h": "5788d605cf7d3819",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
@@ -193,6 +193,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "ue-crea-media-2027-cinnet",
+  "h": "11ecc5ca2b733894",
+  "titulo": "Networks of European Cinemas",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-cinnet-14f73c05.txt",
+  "caracteres": 7607,
+  "archivoRevision": "cache/fuentes/ue-crea-media-2027-cinnet-14f73c05.txt",
+  "caracteresRevision": 7607
+ },
+ {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
   "h": "b40050bc3e34dc61",
   "titulo": "Resist II process innovation OPEN CALL",
@@ -202,6 +213,17 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
+ },
+ {
+  "id": "ue-crea-media-2027-devminislate",
+  "h": "2160a93db62a0ce2",
+  "titulo": "European mini-slate development",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-devminislate-98846af8.txt",
+  "caracteres": 5215,
+  "archivoRevision": "cache/fuentes/ue-crea-media-2027-devminislate-98846af8.txt",
+  "caracteresRevision": 5215
  },
  {
   "id": "bdns-942548",
@@ -224,6 +246,19 @@
   "caracteres": 44036,
   "archivoRevision": "cache/fuentes/bdns-944630-83c48dd7.txt",
   "caracteresRevision": 44036
+ },
+ {
+  "id": "bdns-899204",
+  "h": "5c263c9343b260ce",
+  "titulo": "Convocatoria de acceso a ayudas económicas para la activación de lonjas vacías",
+  "organismoSugerido": "bilbao-ekintza",
+  "organismoFuente": "Bilbao ekintza",
+  "archivo": "cache/fuentes/bdns-899204-61a22a18.txt",
+  "caracteres": 41500,
+  "archivoRevision": "cache/revision/bdns-899204-61a22a18.txt",
+  "caracteresRevision": 728,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "eus-servicios-0048214",
@@ -274,6 +309,45 @@
   "docsSinCambios": 0
  },
  {
+  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
+  "h": "a5af429627baa6ac",
+  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "caracteres": 65972,
+  "archivoRevision": "cache/revision/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "caracteresRevision": 521,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-reh",
+  "h": "6ec1c83fb8f31f9a",
+  "titulo": "Ayudas para rehabilitar y equipar locales de asociaciones y fundaciones",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
+  "caracteres": 359579,
+  "archivoRevision": "cache/revision/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
+  "caracteresRevision": 34591,
+  "docsCambiados": 2,
+  "docsSinCambios": 5
+ },
+ {
+  "id": "ara-ayudas-inversiones-explotaciones-agrarias-2026",
+  "h": "e8f44c7da0aa6197",
+  "titulo": "Ayudas a las inversiones en explotaciones agrarias",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
+  "caracteres": 187431,
+  "archivoRevision": "cache/revision/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
+  "caracteresRevision": 8679,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -283,6 +357,32 @@
   "caracteres": 34820,
   "archivoRevision": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
   "caracteresRevision": 34820
+ },
+ {
+  "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
+  "h": "b9eb5c876aad31d1",
+  "titulo": "Becas de investigación “Fuentes Documentales”",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "caracteres": 93057,
+  "archivoRevision": "cache/revision/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "caracteresRevision": 4232,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-de-",
+  "h": "dc6ba4fa8ec2762b",
+  "titulo": "Ayudas para el mantenimiento de asociaciones y fundaciones del ámbito de los servicios sociales",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
+  "caracteres": 280202,
+  "archivoRevision": "cache/revision/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
+  "caracteresRevision": 7846,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
@@ -296,6 +396,19 @@
   "caracteresRevision": 32163
  },
  {
+  "id": "ara-subvenciones-espacios-culturales-independientes-que-apoyen-c",
+  "h": "e308f77e63656d46",
+  "titulo": "Subvenciones a espacios culturales independientes",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
+  "caracteres": 257281,
+  "archivoRevision": "cache/revision/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
+  "caracteresRevision": 5930,
+  "docsCambiados": 1,
+  "docsSinCambios": 5
+ },
+ {
   "id": "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c",
   "h": "da09f3b1d2692b80",
   "titulo": "Ayudas extraordinarias y temporales para el transporte por carretera previstas en los artículos 55 y 58 del Real Decreto-ley 7/",
@@ -305,6 +418,19 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
+ },
+ {
+  "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
+  "h": "46b75bcf05bfa61e",
+  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "caracteres": 234428,
+  "archivoRevision": "cache/revision/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "caracteresRevision": 4838,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
  },
  {
   "id": "bdns-946122",
