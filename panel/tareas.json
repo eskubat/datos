@@ -1685,9 +1685,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 72,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): fondationcarasso.org/es/convocatorias/ responde 200 con la lista de convocatorias (Arte por venir 2026, Complemento directo 2026-2027, Sustentta 2026, NOTAR V…). La lista no dice cuáles están abiertas: falta un sondeo de cada ficha."
+  "estado": "hecha",
+  "fecha": "2026-12-03",
+  "nota": "Revisada el 3/12/2026: ninguna convocatoria de la Fundación Daniel y Nina Carasso está abierta. Arte por venir 2026 cerró el 03/11/2026, Complemento Directo 2026-27 el 07/09/2026, Alianzas para una democracia cultural (4.ª) el 23/04/2026, Entornos el 31/03/2026, NOTAR V el 15/02/2026 y Sustentta es de 2023; no se cambia código ni se esperan ayudas nuevas hoy. Se vigilan las ediciones de 2027 en la tarea carasso-2027-vigilar."
  },
  {
   "id": "aecc-revisar-salida",
@@ -2810,5 +2810,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-03",
   "nota": "Añadida al cerrar pes-ciencia-lineas-faltan."
+ },
+ {
+  "id": "carasso-2027-vigilar",
+  "titulo": "Publicar las convocatorias 2027 de la Fundación Daniel y Nina Carasso cuando abran (NOTAR VI, Alianzas, Entornos, Complemento Directo y Arte por venir)",
+  "detalle": "Calendario visto el 3/12/2026 (catálogo en https://fondationcarasso.org/es/convocatorias/): NOTAR, residencias de investigación en mediación con hablarenarte (5.ª edición con bases subidas en diciembre de 2025 y plazo hasta el 15/02/2026; hasta 7.000 € por residencia, para no residentes en Madrid; https://fondationcarasso.org/es/wp-content/uploads/2025/12/dossier-convocatoria-2026.pdf); Entornos, alimentación sostenible (2/03-31/03/2026; 570.000 € para 6-9 proyectos de entidades sin ánimo de lucro; https://fondationcarasso.org/es/noticias/convocatoria-entornos/); Alianzas para una democracia cultural (10/03-23/04/2026; 600.000 € para 7-15 iniciativas de entidades con sede en España; https://fondationcarasso.org/es/convocatorias/cuarta-edicion-alianzas/); Complemento Directo con hablarenarte (25/06-07/09/2026; 14 becas de 2.200 € de posgrado en mediación cultural); Arte por venir (21/09-03/11/2026; 20.000 € a artistas y 25.000 € a colectivos residentes en España; https://fondationcarasso.org/es/noticias/arte-por-venir-convocatoria-2026/). Desde mediados de diciembre buscar NOTAR VI en hablarenarte.com y, en marzo, Entornos y Alianzas; añadir a cache/ayudas_extra.json siguiendo docs/RESUMIR.md las que estén abiertas, con organismo «Fundación Daniel y Nina Carasso» y ámbito estado. No hacer antes del 15/12/2026.",
+  "fuente": "Fundación Daniel y Nina Carasso",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 121,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida al cerrar fuente-fundacion-carasso. No hacer antes del 15/12/2026."
  }
 ]
