@@ -22,8 +22,12 @@ async function pagina(tipo, estado, n) {
   } finally { clearTimeout(t); }
 }
 
-export async function convocatoriasUE(log = console.log) {
+// extraIds: identificadores de topic (en mayúsculas) de las convocatorias europeas añadidas a mano en
+// cache/ayudas_extra.json con URL topic-details (tarea msca-extra-texto-topic): de esas se guarda también el texto del
+// topic (presupuesto, descripción y condiciones) en textoTopic, aunque no sean directas, para su ficha.
+export async function convocatoriasUE(log = console.log, extraIds = []) {
   const out = [];
+  const extra = new Set(extraIds.map((x) => String(x).toUpperCase()));
   let camposVistos = false;
   // 1 = topics de programas de la UE (Horizon Europe, LIFE, Erasmus+, Europa Creativa, CEF, Digital…)
   // 8 = convocatorias en cascada (terceros que reparten fondos europeos a pymes, startups…)
@@ -49,6 +53,7 @@ export async function convocatoriasUE(log = console.log) {
           const ult = out[out.length - 1];
           if (tipo === 8) { if (!camposVistos) { camposVistos = true; log(`UE cascada: campos de la API: ${Object.keys(m).join(', ')}`); } ult.texto = textoCascada(m); ult.enlace = enlaceCascada(m); }
           else if (esDirecta(ult)) ult.texto = textoDe(m);
+          if (tipo === 1 && extra.has(String(ult.id).toUpperCase())) ult.textoTopic = textoTopic(m);
         }
         if (!d.results || d.results.length < 100) break;
       }
@@ -188,6 +193,47 @@ function textoDe(m) {
   const partes = [['Descripción', m.descriptionByte || m.description], ['Condiciones', m.topicConditions || m.conditions], ['Presupuesto', m.budgetOverview]]
     .map(([t, v]) => [t, limpia(uno(v))]).filter(([, v]) => v && v.length > 20);
   return partes.map(([t, v]) => `${t}:\n${v}`).join('\n\n').slice(0, 12000);
+}
+
+// Presupuesto del topic en frases (budgetOverview es un JSON: acción, presupuesto por año, subvenciones previstas y
+// contribución mínima y máxima por proyecto; los ceros son «sin dato»).
+const euros = (n) => Number(n).toLocaleString('es-ES') + ' €';
+function presupuestoLegible(m) {
+  let b;
+  try { b = JSON.parse(uno(m.budgetOverview)); } catch { return ''; }
+  const lineas = [];
+  for (const acciones of Object.values((b && b.budgetTopicActionMap) || {})) {
+    for (const a of acciones || []) {
+      const partes = [];
+      const anios = Object.entries(a.budgetYearMap || {}).filter(([, v]) => Number(v) > 0);
+      if (anios.length) partes.push('presupuesto ' + anios.map(([y, v]) => `${euros(v)} (${y})`).join(', '));
+      if (Number(a.expectedGrants) > 0) partes.push(`${a.expectedGrants} subvenciones previstas`);
+      const min = Number(a.minContribution) || 0, max = Number(a.maxContribution) || 0;
+      if (min && max && min !== max) partes.push(`contribución de la UE por proyecto de ${euros(min)} a ${euros(max)}`);
+      else if (min || max) partes.push(`contribución de la UE por proyecto de ${euros(max || min)}`);
+      if (partes.length) lineas.push(`${String(a.action || '').replace(/\s+/g, ' ').trim()}: ${partes.join('; ')}`);
+    }
+  }
+  return lineas.join('\n');
+}
+function textoTopic(m) {
+  const p = presupuestoLegible(m);
+  return [p ? 'Presupuesto del topic:\n' + p : '', textoDe(m)].filter(Boolean).join('\n\n').slice(0, 14000);
+}
+// Texto del topic para las convocatorias europeas añadidas a mano (cache/ayudas_extra.json) con URL topic-details:
+// se guarda en a._topicUE y el recolector lo añade a su archivo de fuentes, para que la ficha tenga la cuantía.
+export const topicDeUrl = (u) => (String(u || '').match(/\/topic-details\/([A-Za-z0-9._-]+)/) || [])[1] || '';
+export function textoTopicsExtra(ayudas, lista, log = console.log) {
+  const porId = new Map((lista || []).filter((c) => !c.cascada).map((c) => [String(c.id).toUpperCase(), c]));
+  let con = 0, sin = 0;
+  for (const a of ayudas) {
+    const top = String(a.id || '').startsWith('extra-') ? topicDeUrl(a.url).toUpperCase() : '';
+    if (!top) continue;
+    const c = porId.get(top);
+    const t = c && (c.textoTopic || c.texto);
+    if (t) { a._topicUE = { url: a.url, texto: t }; con++; } else sin++;
+  }
+  if (con || sin) log(`UE: texto del topic para ${con} convocatorias añadidas a mano${sin ? ` (${sin} sin topic en la búsqueda)` : ''}`);
 }
 
 // Las convocatorias directas, con el formato de las demás fuentes (se publican con ámbito UE y se categorizan como el resto)

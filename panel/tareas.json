@@ -2596,10 +2596,10 @@
   "fuente": "Funding & Tenders Portal",
   "quien": "Claude",
   "prioridad": 102,
-  "estado": "pendiente",
+  "estado": "hecha",
   "seccion": "fuentes",
-  "fecha": "2026-12-01",
-  "nota": "Añadida al cerrar cuantia-no-especificada."
+  "fecha": "2026-12-03",
+  "nota": "El lector de europa (recolector/europa.js) guarda ahora el texto del topic (presupuesto en frases, descripción y condiciones de la búsqueda SEDIA) de las convocatorias de cache/ayudas_extra.json con URL topic-details, aunque no sean directas, y el recolector lo añade a su archivo de fuentes como «### Ficha del topic»; afecta a extra-msca-pf-2027, extra-msca-citizens-2027 y extra-eic-accelerator-2027. Probado con cache/europa.json (PF y EIC ya tienen texto; Citizens lo tendrá en la primera búsqueda real, porque la red de la sesión no llega a la API de la Comisión): la primera prueba real será el recolector de las 05:41 y, al cambiar su texto, la tarea de fichas rehará las tres y podrá rellenar la cuantía. 0 ayudas nuevas."
  },
  {
   "id": "municipios-grandes-primavera-2027",

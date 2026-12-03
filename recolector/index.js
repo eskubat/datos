@@ -24,7 +24,7 @@ import { documentacion, quitaRepetidas } from './enlaces.js';
 import { docsCopiados } from './textos.js';
 import { resolver, estatal, fundacion, POR_ID, CATALOGO } from './organismos.js';
 import { aplicarTitulos } from './titulos.js';
-import { convocatoriasUE, ayudasDirectasUE } from './europa.js';
+import { convocatoriasUE, ayudasDirectasUE, textoTopicsExtra, topicDeUrl } from './europa.js';
 import { esPosibleNoticia, cotejar, extras, separar } from './noticias.js';
 import { prepararProximas, aplicarProximas } from './proximas.js';
 import { aplicarCriterios, pendientesCriterios } from './criterios.js';
@@ -548,11 +548,13 @@ async function main() {
   let europa = [];
   const t0Ue = Date.now();
   fuenteActual = 'europa';
-  try { europa = await convocatoriasUE(log); } catch (e) { log(`UE: ${e.message}`); }
+  const topicsExtra = ayudas.filter((a) => String(a.id || '').startsWith('extra-')).map((a) => topicDeUrl(a.url)).filter(Boolean);
+  try { europa = await convocatoriasUE(log, topicsExtra); } catch (e) { log(`UE: ${e.message}`); }
   fuenteActual = '_fichas';
   const segundosUe = Math.round((Date.now() - t0Ue) / 1000);
   let leidosUe = 0;
   if (!europa.length) { try { europa = JSON.parse(fs.readFileSync(path.join('cache', 'europa.json'), 'utf8')); } catch {} }
+  try { textoTopicsExtra(ayudas, europa, log); } catch (e) { log(`UE topics de extras: ${e.message}`); }
   // Convocatorias europeas que se piden sin consorcio: solo las que no están ya (por noticias o en cache/ayudas_extra.json)
   try {
     const urls = ayudas.map((a) => a.url || '');
@@ -990,9 +992,11 @@ async function main() {
     const partes = String(a.id).startsWith('ue-') ? [extracto, docs[a.id] || ''] : [docs[a.id] || '', !docs[a.id] ? extracto : ''];
     // Extractos de boletín unidos por el número de la BDNS: al final, si su texto no está ya en la documentación
     for (const e of a._extractos || []) partes.push(`### Extracto del boletín (${e.nombre}): ${e.url}\n${e.texto}`);
+    // Convocatorias europeas añadidas a mano: texto del topic del Funding & Tenders Portal (tarea msca-extra-texto-topic)
+    if (a._topicUE) partes.push(`### Ficha del topic (Funding & Tenders Portal): ${a._topicUE.url}\n${a._topicUE.texto}`);
     const t = sinSecretos(quitaRepetidas(partes.filter(Boolean).join('\n\n').trim()));
     if (t) { fuentes[a.id] = t; fs.writeFileSync(path.join(DIR_F, nombreF(a.id)), t); }
-    delete a._texto; delete a._docs; delete a._ficha; delete a._urls; delete a._extractos; delete a._secciones;
+    delete a._texto; delete a._docs; delete a._ficha; delete a._urls; delete a._extractos; delete a._secciones; delete a._topicUE;
   }
   // Cierre leído de la documentación recién descargada (tarea bdns-plazo-segun-bases, 22/11): finDelTexto solo veía
   // el texto de la pasada anterior, así que una convocatoria de la BDNS sin fecha de fin («según las bases») cuya
