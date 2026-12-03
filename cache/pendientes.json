@@ -33,28 +33,6 @@
   "caracteresRevision": 233884
  },
  {
-  "id": "ara-01617002",
-  "h": "f5c6e0bfe342fe64",
-  "titulo": "Entidades sin ánimo de lucro: convocatoria: Ayudas destinadas a la implantación",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01617002-f0904aea.txt",
-  "caracteres": 34243,
-  "archivoRevision": "cache/fuentes/ara-01617002-f0904aea.txt",
-  "caracteresRevision": 34243
- },
- {
-  "id": "bdns-946686",
-  "h": "bb6151099f1e4631",
-  "titulo": "Convocatoria de la subvención a asociaciones, clubes deportivos y juntas administrativas del término municipal por la realización de acciones",
-  "organismoSugerido": "ayto-berantevilla",
-  "organismoFuente": "Ayuntamiento de berantevilla",
-  "archivo": "cache/fuentes/bdns-946686-0a863a21.txt",
-  "caracteres": 23740,
-  "archivoRevision": "cache/fuentes/bdns-946686-0a863a21.txt",
-  "caracteresRevision": 23740
- },
- {
   "id": "extra-euskadi-adherencia-copago-2026",
   "h": "860cd86bb89f5d6b",
   "titulo": "Ayudas para la adherencia a los tratamientos médicos (devolución del copago farmacéutico)",
@@ -64,41 +42,6 @@
   "caracteres": 119640,
   "archivoRevision": "cache/fuentes/extra-euskadi-adherencia-copago-2026-25963974.txt",
   "caracteresRevision": 119640
- },
- {
-  "id": "bdns-946341",
-  "h": "31a781e216280dd0",
-  "titulo": "Subvención para acometer intervenciones constructivas de rehabilitación del patrimonio cultural mueble e inmueble",
-  "organismoSugerido": "ayto-elorrio",
-  "organismoFuente": "Ayuntamiento de elorrio",
-  "archivo": "cache/fuentes/bdns-946341-69b6524a.txt",
-  "caracteres": 21320,
-  "archivoRevision": "cache/fuentes/bdns-946341-69b6524a.txt",
-  "caracteresRevision": 21320
- },
- {
-  "id": "extra-tabakalera-2deo-serieak-2027",
-  "h": "3fc9da40c1e44daa",
-  "titulo": "2deo serieak: convocatoria para el desarrollo de proyectos innovadores de nuevos/as creadores/as de series",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Tabakalera",
-  "archivo": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
-  "caracteres": 813,
-  "archivoRevision": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
-  "caracteresRevision": 813
- },
- {
-  "id": "eus-ayuda-subvencion-2026-isv-promocion",
-  "h": "8e7bb06ac0e9735b",
-  "titulo": "ISV Promoción - Ayudas a la promoción y comunicación en terceros países del programa de la Intervención Sectorial Vitivinícola",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-promocion-1b13101e.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-isv-promocion-1b13101e.txt",
-  "caracteresRevision": 107633,
-  "docsCambiados": 2,
-  "docsSinCambios": 2
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -147,56 +90,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-state-university-tsu-de-tiblisi-2027",
-  "h": "a6083573edd36e4c",
-  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
-  "organismoSugerido": "etxepare",
-  "organismoFuente": "Instituto Vasco Etxepare",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-4904cdf2.txt",
-  "caracteres": 298169,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-4904cdf2.txt",
-  "caracteresRevision": 174187,
-  "docsCambiados": 9,
-  "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-cork-2027",
-  "h": "3b4ddc5ed559a468",
-  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Cork",
-  "organismoSugerido": "etxepare",
-  "organismoFuente": "Instituto Vasco Etxepare",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
-  "caracteres": 298170,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
-  "caracteresRevision": 174814,
-  "docsCambiados": 9,
-  "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027",
-  "h": "f459670d950c6800",
-  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
-  "organismoSugerido": "etxepare",
-  "organismoFuente": "Instituto Vasco Etxepare",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
-  "caracteres": 298169,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
-  "caracteresRevision": 173897,
-  "docsCambiados": 9,
-  "docsSinCambios": 0
- },
- {
-  "id": "extra-eit-food-poc-biotech-2027",
-  "h": "f2b7f1022f3300e7",
-  "titulo": "Proof of Concept & Technology Validation Call (EIT Food, biotecnología agroalimentaria)",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/extra-eit-food-poc-biotech-2027-6ca3504f.txt",
-  "caracteres": 180049,
-  "archivoRevision": "cache/fuentes/extra-eit-food-poc-biotech-2027-6ca3504f.txt",
-  "caracteresRevision": 180049
- },
- {
   "id": "ue-crea-media-2027-tvonline-3",
   "h": "edb329094bf69b46",
   "titulo": "TV and online content Fiction projects",
@@ -228,41 +121,6 @@
   "caracteres": 36508,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 36508
- },
- {
-  "id": "ara-01362003",
-  "h": "93b680d1ef4329b0",
-  "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir a traves de la viticultura",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
-  "caracteres": 37451,
-  "archivoRevision": "cache/revision/ara-01362003-2cf30e1e.txt",
-  "caracteresRevision": 2367,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
- },
- {
-  "id": "bdns-945555",
-  "h": "18a91f210a757e40",
-  "titulo": "Subvención para la realización de acciones educativas en los espacios verdes de los centros educativos. Curso escolar",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
-  "archivo": "cache/fuentes/bdns-945555-66199159.txt",
-  "caracteres": 92841,
-  "archivoRevision": "cache/fuentes/bdns-945555-66199159.txt",
-  "caracteresRevision": 92841
- },
- {
-  "id": "bdns-945552",
-  "h": "b2a019c44290af79",
-  "titulo": "Subvención para la realización de acciones para la promoción de la movilidad activa y autónoma en los desplazamientos al colegio. Curso escolar",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
-  "archivo": "cache/fuentes/bdns-945552-0260b79d.txt",
-  "caracteres": 120288,
-  "archivoRevision": "cache/fuentes/bdns-945552-0260b79d.txt",
-  "caracteresRevision": 120288
  },
  {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
@@ -311,17 +169,6 @@
   "caracteresRevision": 5215
  },
  {
-  "id": "bdns-946675",
-  "h": "f7d318ebe18c1869",
-  "titulo": "BBRR y la convocatoria de sub venciones para aytos y agrupaciones",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-946675-9538a0ff.txt",
-  "caracteres": 229430,
-  "archivoRevision": "cache/fuentes/bdns-946675-9538a0ff.txt",
-  "caracteresRevision": 229430
- },
- {
   "id": "bdns-942548",
   "h": "c0338974134d4fef",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
@@ -342,19 +189,6 @@
   "caracteres": 44026,
   "archivoRevision": "cache/fuentes/bdns-944630-83c48dd7.txt",
   "caracteresRevision": 44026
- },
- {
-  "id": "bdns-899204",
-  "h": "5c263c9343b260ce",
-  "titulo": "Convocatoria de acceso a ayudas económicas para la activación de lonjas vacías",
-  "organismoSugerido": "bilbao-ekintza",
-  "organismoFuente": "Bilbao ekintza",
-  "archivo": "cache/fuentes/bdns-899204-61a22a18.txt",
-  "caracteres": 41500,
-  "archivoRevision": "cache/revision/bdns-899204-61a22a18.txt",
-  "caracteresRevision": 728,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
  },
  {
   "id": "eus-servicios-0048214",
@@ -405,45 +239,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-subvenciones-adquisicion-herramientas-para-veredas-2026",
-  "h": "144b1c22d3135daa",
-  "titulo": "Ayudas para financiar la adquisición de herramientas y equipos de protección individual",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
-  "caracteres": 56624,
-  "archivoRevision": "cache/revision/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
-  "caracteresRevision": 663,
-  "docsCambiados": 0,
-  "docsSinCambios": 4
- },
- {
-  "id": "ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-reh",
-  "h": "6ec1c83fb8f31f9a",
-  "titulo": "Ayudas para rehabilitar y equipar locales de asociaciones y fundaciones",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
-  "caracteres": 359579,
-  "archivoRevision": "cache/revision/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
-  "caracteresRevision": 34591,
-  "docsCambiados": 2,
-  "docsSinCambios": 5
- },
- {
-  "id": "ara-ayudas-inversiones-explotaciones-agrarias-2026",
-  "h": "e8f44c7da0aa6197",
-  "titulo": "Ayudas a las inversiones en explotaciones agrarias",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
-  "caracteres": 187431,
-  "archivoRevision": "cache/revision/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
-  "caracteresRevision": 8679,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "bd13c5857921e44a",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -453,32 +248,6 @@
   "caracteres": 34820,
   "archivoRevision": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
   "caracteresRevision": 34820
- },
- {
-  "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
-  "h": "b9eb5c876aad31d1",
-  "titulo": "Becas de investigación “Fuentes Documentales”",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
-  "caracteres": 93057,
-  "archivoRevision": "cache/revision/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
-  "caracteresRevision": 4232,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
- },
- {
-  "id": "ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-de-",
-  "h": "dc6ba4fa8ec2762b",
-  "titulo": "Ayudas para el mantenimiento de asociaciones y fundaciones del ámbito de los servicios sociales",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
-  "caracteres": 280202,
-  "archivoRevision": "cache/revision/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
-  "caracteresRevision": 7846,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
@@ -492,32 +261,6 @@
   "caracteresRevision": 32163
  },
  {
-  "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
-  "h": "7aee016ebfb36cf2",
-  "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
-  "caracteres": 43067,
-  "archivoRevision": "cache/revision/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
-  "caracteresRevision": 3654,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "ara-subvenciones-espacios-culturales-independientes-que-apoyen-c",
-  "h": "e308f77e63656d46",
-  "titulo": "Subvenciones a espacios culturales independientes",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
-  "caracteres": 257281,
-  "archivoRevision": "cache/revision/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
-  "caracteresRevision": 5930,
-  "docsCambiados": 1,
-  "docsSinCambios": 5
- },
- {
   "id": "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c",
   "h": "da09f3b1d2692b80",
   "titulo": "Ayudas extraordinarias y temporales para el transporte por carretera previstas en los artículos 55 y 58 del Real Decreto-ley 7/",
@@ -527,19 +270,6 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
- },
- {
-  "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
-  "h": "46b75bcf05bfa61e",
-  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
-  "caracteres": 234428,
-  "archivoRevision": "cache/revision/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
-  "caracteresRevision": 4838,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
  },
  {
   "id": "bdns-946576",
@@ -553,50 +283,6 @@
   "caracteresRevision": 22099
  },
  {
-  "id": "bdns-946122",
-  "h": "1fc8c5c115a9e8d9",
-  "titulo": "Subvenciones para la igualdad",
-  "organismoSugerido": "ayto-oiartzun",
-  "organismoFuente": "Ayuntamiento de oiartzun",
-  "archivo": "cache/fuentes/bdns-946122-b793e9dc.txt",
-  "caracteres": 69930,
-  "archivoRevision": "cache/fuentes/bdns-946122-b793e9dc.txt",
-  "caracteresRevision": 69930
- },
- {
-  "id": "bdns-945337",
-  "h": "92048708e2d34bc4",
-  "titulo": "Decreto 1044-26, de 9 de noviembre y Decreto 1087-26, de 19 de noviembre",
-  "organismoSugerido": "ayto-iurreta",
-  "organismoFuente": "Ayuntamiento de iurreta",
-  "archivo": "cache/fuentes/bdns-945337-eee38b55.txt",
-  "caracteres": 13936,
-  "archivoRevision": "cache/fuentes/bdns-945337-eee38b55.txt",
-  "caracteresRevision": 13936
- },
- {
-  "id": "bdns-945307",
-  "h": "f4444bde004acaff",
-  "titulo": "Decreto 1043-26, de 9 de noviembre, y decreto 1086-26, de 19 de noviembre",
-  "organismoSugerido": "ayto-iurreta",
-  "organismoFuente": "Ayuntamiento de iurreta",
-  "archivo": "cache/fuentes/bdns-945307-6c4e9a6e.txt",
-  "caracteres": 14261,
-  "archivoRevision": "cache/fuentes/bdns-945307-6c4e9a6e.txt",
-  "caracteresRevision": 14261
- },
- {
-  "id": "bdns-945088",
-  "h": "6341689e88432740",
-  "titulo": "Decreto Alcaldía 1045-26, de 9 de nov y 1090-26 de 19 nov convocatoria subvenciones para la rehabilitación de fachadas",
-  "organismoSugerido": "ayto-iurreta",
-  "organismoFuente": "Ayuntamiento de iurreta",
-  "archivo": "cache/fuentes/bdns-945088-bd137cf4.txt",
-  "caracteres": 12682,
-  "archivoRevision": "cache/fuentes/bdns-945088-bd137cf4.txt",
-  "caracteresRevision": 12682
- },
- {
   "id": "bdns-945007",
   "h": "dc2fc49f6b2a8ea4",
   "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
@@ -606,19 +292,6 @@
   "caracteres": 366,
   "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteresRevision": 366
- },
- {
-  "id": "bdns-942787",
-  "h": "f3d565444dc23520",
-  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
-  "organismoSugerido": "ayto-errenteria",
-  "organismoFuente": "Ayuntamiento de errenteria",
-  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteres": 147749,
-  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
-  "caracteresRevision": 1357,
-  "docsCambiados": 0,
-  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -654,39 +327,6 @@
   "caracteresRevision": 200111
  },
  {
-  "id": "bdns-935647",
-  "h": "8531ba3127f64ced",
-  "titulo": "Bases del concurso para la elección del cartel del carnaval",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de navalmoral de la mata",
-  "archivo": "cache/fuentes/bdns-935647-129182b2.txt",
-  "caracteres": 18966,
-  "archivoRevision": "cache/fuentes/bdns-935647-129182b2.txt",
-  "caracteresRevision": 18966
- },
- {
-  "id": "bdns-945741",
-  "h": "4bc737a508064203",
-  "titulo": "Premios Nacionales eTwinning dirigidos a profesorado de enseñanzas oficiales no universitarias",
-  "organismoSugerido": "estado-educacion",
-  "organismoFuente": "Dirección general de evaluación y cooperación territorial",
-  "archivo": "cache/fuentes/bdns-945741-2254e8a8.txt",
-  "caracteres": 169460,
-  "archivoRevision": "cache/fuentes/bdns-945741-2254e8a8.txt",
-  "caracteresRevision": 169460
- },
- {
-  "id": "bdns-940683",
-  "h": "b3470e4f2229b6d8",
-  "titulo": "Concurso de agrupaciones carnavalescas c. a. c. - cabra",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cabra",
-  "archivo": "cache/fuentes/bdns-940683-84324f04.txt",
-  "caracteres": 64549,
-  "archivoRevision": "cache/fuentes/bdns-940683-84324f04.txt",
-  "caracteresRevision": 64549
- },
- {
   "id": "bdns-946077",
   "h": "fcdf508f875fcb7d",
   "titulo": "CPD Refuerzo de la dignidad y de la autonomía de las mujeres supervivientes de VBG",
@@ -698,19 +338,6 @@
   "caracteresRevision": 63587
  },
  {
-  "id": "bdns-928329",
-  "h": "ed464750abf4efcf",
-  "titulo": "II Edición del premio internacional “Mediterráneo de la Paz” de la Cátedra unesco-UV al mejor TFG o TFM y tesis doctoral relacionada",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat de valència (estudi general)",
-  "archivo": "cache/fuentes/bdns-928329-7af18078.txt",
-  "caracteres": 275348,
-  "archivoRevision": "cache/revision/bdns-928329-7af18078.txt",
-  "caracteresRevision": 141887,
-  "docsCambiados": 11,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-911379",
   "h": "59807c9557916550",
   "titulo": "Expediente 2835865C: XLII premis picassent Cristòfor Aguado i Medina: Narrativa, Poesía",
@@ -720,17 +347,6 @@
   "caracteres": 26523,
   "archivoRevision": "cache/fuentes/bdns-911379-14f9782d.txt",
   "caracteresRevision": 26523
- },
- {
-  "id": "bdns-890874",
-  "h": "6e39e2ab8437cfb8",
-  "titulo": "Subvenciones para la bonificación de paquetes turísticos con destino en melilla",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería de economía",
-  "archivo": "cache/fuentes/bdns-890874-a87ef2e2.txt",
-  "caracteres": 84672,
-  "archivoRevision": "cache/fuentes/bdns-890874-a87ef2e2.txt",
-  "caracteresRevision": 84672
  },
  {
   "id": "bdns-890304",
@@ -775,17 +391,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "bdns-886810",
-  "h": "163ed8f8855779a8",
-  "titulo": "Subvenciones al transporte aéreo para familias numerosas",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de aviación civil",
-  "archivo": "cache/fuentes/bdns-886810-7bd1fab8.txt",
-  "caracteres": 52066,
-  "archivoRevision": "cache/fuentes/bdns-886810-7bd1fab8.txt",
-  "caracteresRevision": 52066
  },
  {
   "id": "bdns-882970",
