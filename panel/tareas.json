@@ -1554,8 +1554,8 @@
   "quien": "Claude",
   "prioridad": 69,
   "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): fundacionendesa.org responde 200 y la portada enlaza la «II convocatoria de ayudas a proyectos de emprendimiento verde» (/es/formacion-empleo/…). Falta leer esa ficha (plazo, requisitos) con otro sondeo."
+  "fecha": "2026-12-03",
+  "nota": "Revisada el 3/12/2026: la Emprendimiento Verde 2026 sigue en cache/ayudas_extra.json (extra-fund-endesa-emprendimiento-verde-2026, plazo hasta el 18/12/2026) y sale en publico/ayudas.json. La búsqueda trae además una nota de Endesa «Premios Endesa Educa XI edición» (https://www.endesa.com/es/prensa/sala-de-prensa/noticias/social/premios-endesa-educa-xi-edicion) cuyo plazo no he podido comprobar: en esta pasada no se pudo leer ninguna página (fundacionendesa.org ni sede.camara.es; las peticiones de acceso caducaron sin respuesta). Sigue pendiente: leer la ficha de Emprendimiento Verde y la nota de Endesa Educa XI (con WebFetch o un sondeo) y, si Endesa Educa está abierta y se puede pedir desde Euskadi, añadirla a cache/ayudas_extra.json. 0 ayudas nuevas por ahora."
  },
  {
   "id": "fuente-fundacion-banco-sabadell",
