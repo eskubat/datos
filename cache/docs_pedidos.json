@@ -1235,6 +1235,15 @@
   "botha": [],
   "urls": [
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-03",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf",
+    "motivo": "no es PDF (text/html, 50626 bytes)"
+   }
   ]
  }
 }
