@@ -2574,8 +2574,8 @@
   "quien": "Claude",
   "prioridad": 100,
   "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Intento del 3/12/2026 (14:50): desde la sesión no se pudo abrir la página de planes de euskadi.eus (WebFetch pidió permiso y no hubo respuesta; la red del shell no llega a euskadi.eus). Sigue pendiente; en la próxima pasada buscar los PDF con WebSearch y leerlos desde los resultados. Nota anterior: Añadida desde la tarea planes-estrategicos-subvenciones."
+  "fecha": "2026-12-03",
+  "nota": "Pasada del 3/12/2026 (17:45): leídos con WebSearch+WebFetch los planes de Educación 2026 (PES-2026-DPE-Anexo-Educacion_ES.pdf) y de URA 2026-2029 (PES-URA-Firm-Cast.pdf). De Educación casi todas las convocatorias ya están en ayudas.json o historico.json (EIMA, Ulibarri, STEAM, música, infantil, AMPA, cooperativas, FP dual, maquinaria, Erasmus KA1, profesorado FP, cultura emprendedora, aprendizaje a lo largo de la vida, idiomas en el extranjero); faltan 6 líneas y se crea la tarea pes-educacion-lineas-faltan. URA tiene una sola línea (medidores de volúmenes de agua para pequeños aprovechamientos, «concesión sucesiva») que no tenemos: tarea pes-ura-lineas-faltan. Quedan Alimentación y Desarrollo Rural, Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Cultura, Vivienda, Salud y Seguridad (los PDF se leen bien buscándolos con WebSearch). Nota anterior: Intento del 3/12/2026 (14:50): desde la sesión no se pudo abrir la página de planes de euskadi.eus (WebFetch pidió permiso y no hubo respuesta; la red del shell no llega a euskadi.eus). Sigue pendiente; en la próxima pasada buscar los PDF con WebSearch y leerlos desde los resultados. Nota anterior: Añadida desde la tarea planes-estrategicos-subvenciones."
  },
  {
   "id": "ritmo-cola-fichas",
@@ -2834,5 +2834,29 @@
   "estado": "pendiente",
   "fecha": "2026-12-03",
   "nota": "Añadida al cerrar fuente-centros-arte."
+ },
+ {
+  "id": "pes-educacion-lineas-faltan",
+  "titulo": "Educación: buscar las convocatorias del plan de subvenciones 2026 que no tenemos",
+  "detalle": "Según https://www.euskadi.eus/contenidos/informacion/pes_plana/es_def/adjuntos/PES-2026-DPE-Anexo-Educacion_ES.pdf hay líneas por orden de convocatoria que no aparecen ni en ayudas.json ni en historico.json: Convocatoria EUSKARARTEA (centros privados concertados, 190.000 €), Convocatoria HUHEZI (profesorado, 100.000 €; comprobar si es abierta o va a una entidad concreta), ayudas a centros concertados para el mantenimiento del empleo (14.766.022 €), oferta modular flexible de FP en centros concertados (125.828 €), proyectos de investigación e innovación aplicadas en FP del Fondo de Innovación (1.291.590 €; mirar si es la de «proyectos de innovación y emprendimiento» que ya está en el histórico) e innovación aplicada 4ª revolución industrial en FP (173.250 €). Transporte escolar individualizado e intérpretes de lengua de signos se conceden por Acuerdo de Consejo de Gobierno y no cuentan. Buscar en el BOPV y en euskadi.eus si ya se han convocado, por qué no entraron (Open Data, filtros de historico.js) y, si tienen plazo abierto, añadirlas a cache/ayudas_extra.json según docs/RESUMIR.md.",
+  "fuente": "Gobierno Vasco · Educación",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 123,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida desde pes-resto-departamentos."
+ },
+ {
+  "id": "pes-ura-lineas-faltan",
+  "titulo": "URA: ayudas para medidores de volúmenes de agua (plan de subvenciones 2026-2029)",
+  "detalle": "El plan de URA 2026-2029 (https://www.euskadi.eus/contenidos/plan_departamental/plan_subvenciones_ura_2026_29/es_def/adjuntos/PES-URA-Firm-Cast.pdf) tiene una sola línea: ayudas para la adquisición e instalación de sistemas de medición de los volúmenes de agua detraídos, para pequeños usuarios de aprovechamientos de categoría primera no conectados a la red (usos domésticos o agropecuarios), en «concesión sucesiva», con 50.000 € y 450.000 € previstos (probablemente 2026 y 2027). No está en ayudas.json ni en historico.json. Buscar en el BOPV y en uragentzia.euskadi.eus si ya hay bases u orden de convocatoria y plazo; si está abierta, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md, y si es anual, mirar por qué no llega por euskadi.eus o la BDNS.",
+  "fuente": "URA - Agencia Vasca del Agua",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 124,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida desde pes-resto-departamentos."
  }
 ]
