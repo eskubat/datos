@@ -1302,8 +1302,8 @@
   "quien": "Claude",
   "prioridad": 67,
   "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): becas.fundaciononce.es responde 200 y es legible: Becas Excelencia, Oposiciones, Prácticas ONCE-Crue, Investiga, Radia, Talento Digital, con fechas «Convocatoria abierta hasta el …». Las que se ven están cerradas (octubre-noviembre de 2026); comprobar cuáles siguen abiertas."
+  "fecha": "2026-12-03",
+  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): becas.fundaciononce.es responde 200 y es legible: Becas Excelencia, Oposiciones, Prácticas ONCE-Crue, Investiga, Radia, Talento Digital, con fechas «Convocatoria abierta hasta el …». Las que se ven están cerradas (octubre-noviembre de 2026); comprobar cuáles siguen abiertas. Pasada del 3/12/2026: desde la sesión no se pueden abrir becas.fundaciononce.es ni el PDF de bases (WebFetch pide un permiso que nadie aprueba de madrugada). La búsqueda solo confirma que está en marcha la XI edición de las Becas Prácticas Fundación ONCE-Crue 2026-27 (unas 316 becas de 600 €/mes, bases en https://becas.fundaciononce.es/doc/CONVOCATORIA BECAS CRUE XI Edición 26-27DEF.pdf), sin plazo para estudiantes en los resultados. Sin cambios; falta un sondeo desde GitHub Actions de becas.fundaciononce.es/Paginas/BecasPracticasOnceCrue.aspx y del PDF para leer el plazo antes de añadirla a cache/ayudas_extra.json."
  },
  {
   "id": "upv-ehu-2027-comprobar",
