@@ -2575,7 +2575,7 @@
   "prioridad": 100,
   "estado": "pendiente",
   "fecha": "2026-12-03",
-  "nota": "Pasada del 3/12/2026 (18:40): leídos el plan 2026-2028 de Alimentación, Desarrollo Rural, Agricultura y Pesca (Plan-Estrategico-de-Subvenviones-2026-2028.pdf, anuncio_tablon inf_3762455) y el PAS 2026 de Cultura y Política Lingüística (PES-2025-2028-ALDAKETA-II-eta-PAS-2026-ONARTZEA.pdf). Casi todas las líneas de concurrencia ya están en ayudas.json o historico.json; faltan 6 de Alimentación (tarea pes-alimentacion-lineas-faltan) y 6 de Cultura (tarea pes-cultura-lineas-faltan; las Becas Basque Team ya las vigila basque-team-2027-comprobar). Quedan Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Vivienda, Salud y Seguridad. Nota anterior: Pasada del 3/12/2026 (17:45): leídos con WebSearch+WebFetch los planes de Educación 2026 (PES-2026-DPE-Anexo-Educacion_ES.pdf) y de URA 2026-2029 (PES-URA-Firm-Cast.pdf). De Educación casi todas las convocatorias ya están en ayudas.json o historico.json (EIMA, Ulibarri, STEAM, música, infantil, AMPA, cooperativas, FP dual, maquinaria, Erasmus KA1, profesorado FP, cultura emprendedora, aprendizaje a lo largo de la vida, idiomas en el extranjero); faltan 6 líneas y se crea la tarea pes-educacion-lineas-faltan. URA tiene una sola línea (medidores de volúmenes de agua para pequeños aprovechamientos, «concesión sucesiva») que no tenemos: tarea pes-ura-lineas-faltan. Quedan Alimentación y Desarrollo Rural, Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Cultura, Vivienda, Salud y Seguridad (los PDF se leen bien buscándolos con WebSearch). Nota anterior: Intento del 3/12/2026 (14:50): desde la sesión no se pudo abrir la página de planes de euskadi.eus (WebFetch pidió permiso y no hubo respuesta; la red del shell no llega a euskadi.eus). Sigue pendiente; en la próxima pasada buscar los PDF con WebSearch y leerlos desde los resultados. Nota anterior: Añadida desde la tarea planes-estrategicos-subvenciones."
+  "nota": "Pasada del 3/12/2026 (19:40): leídos el plan 2026 del Departamento de Economía, Trabajo y Empleo (ORDEN-DEL-VICEPRESIDENTE-SEGUNDO-DEL-GOBIERNO-Y-CONSEJERO-DE-ECONOMIA_cas_2, 39 líneas, casi todas nominativas) y el PES 2025-2028 de Vivienda y Agenda Urbana (ORDEN-PES-2025-2028-firmada). De Trabajo y Economía Social ya tenemos las convocatorias (planes de igualdad, sindicatos, Decreto 232/2021, Emprender, asistencia técnica, intercooperación, estructuras asociativas, formación, RSE, emprendimiento de mujeres); faltan 3: Premio Juan de los Toyos, becas para oposiciones de Inspección de Trabajo y Premio Ekonomiaz (tarea pes-trabajo-lineas-faltan). De Vivienda tenemos Gaztelagun, alquiler protegido, alojamientos dotacionales, viviendas colaborativas, rehabilitación y Eraikal; faltan unas 7 líneas para ayuntamientos y grupos de investigación (tarea pes-vivienda-lineas-faltan). Quedan PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Salud y Seguridad. Nota anterior: Pasada del 3/12/2026 (18:40): leídos el plan 2026-2028 de Alimentación, Desarrollo Rural, Agricultura y Pesca (Plan-Estrategico-de-Subvenviones-2026-2028.pdf, anuncio_tablon inf_3762455) y el PAS 2026 de Cultura y Política Lingüística (PES-2025-2028-ALDAKETA-II-eta-PAS-2026-ONARTZEA.pdf). Casi todas las líneas de concurrencia ya están en ayudas.json o historico.json; faltan 6 de Alimentación (tarea pes-alimentacion-lineas-faltan) y 6 de Cultura (tarea pes-cultura-lineas-faltan; las Becas Basque Team ya las vigila basque-team-2027-comprobar). Quedan Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Vivienda, Salud y Seguridad. Nota anterior: Pasada del 3/12/2026 (17:45): leídos con WebSearch+WebFetch los planes de Educación 2026 (PES-2026-DPE-Anexo-Educacion_ES.pdf) y de URA 2026-2029 (PES-URA-Firm-Cast.pdf). De Educación casi todas las convocatorias ya están en ayudas.json o historico.json (EIMA, Ulibarri, STEAM, música, infantil, AMPA, cooperativas, FP dual, maquinaria, Erasmus KA1, profesorado FP, cultura emprendedora, aprendizaje a lo largo de la vida, idiomas en el extranjero); faltan 6 líneas y se crea la tarea pes-educacion-lineas-faltan. URA tiene una sola línea (medidores de volúmenes de agua para pequeños aprovechamientos, «concesión sucesiva») que no tenemos: tarea pes-ura-lineas-faltan. Quedan Alimentación y Desarrollo Rural, Economía y Hacienda, PES-2026-TABLA.pdf, 2026-PES.pdf e Industria, Bienestar, Cultura, Vivienda, Salud y Seguridad (los PDF se leen bien buscándolos con WebSearch). Nota anterior: Intento del 3/12/2026 (14:50): desde la sesión no se pudo abrir la página de planes de euskadi.eus (WebFetch pidió permiso y no hubo respuesta; la red del shell no llega a euskadi.eus). Sigue pendiente; en la próxima pasada buscar los PDF con WebSearch y leerlos desde los resultados. Nota anterior: Añadida desde la tarea planes-estrategicos-subvenciones."
  },
  {
   "id": "ritmo-cola-fichas",
@@ -2879,6 +2879,30 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 126,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida desde pes-resto-departamentos."
+ },
+ {
+  "id": "pes-trabajo-lineas-faltan",
+  "titulo": "Economía, Trabajo y Empleo: buscar las convocatorias del plan de subvenciones 2026 que no tenemos",
+  "detalle": "Del plan 2026 del Departamento de Economía, Trabajo y Empleo (https://www.euskadi.eus/contenidos/plan_departamental/act_plan_estrategico_2025_2028/es_def/adjuntos/ORDEN-DEL-VICEPRESIDENTE-SEGUNDO-DEL-GOBIERNO-Y-CONSEJERO-DE-ECONOMIA_cas_2_1774349532725.pdf) faltan en ayudas.json e historico.json tres convocatorias públicas: Premio «Juan de los Toyos» al Trabajo (Dirección de Trabajo y Seguridad Social; personas físicas o jurídicas), becas para preparar oposiciones a los Cuerpos de Inspección de Trabajo (personas físicas) y III Premio Ekonomiaz a la mejor tesis doctoral sobre la economía vasca (Dirección de Economía). Buscar en el BOPV y en euskadi.eus la convocatoria de cada una; si alguna está abierta, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md; si es anual y entra por el BOPV, mirar por qué no la recoge el lector.",
+  "fuente": "Gobierno Vasco · plan estratégico de subvenciones",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 127,
+  "estado": "pendiente",
+  "fecha": "2026-12-03",
+  "nota": "Añadida desde pes-resto-departamentos."
+ },
+ {
+  "id": "pes-vivienda-lineas-faltan",
+  "titulo": "Vivienda y Agenda Urbana: buscar las convocatorias del plan de subvenciones 2025-2028 que no tenemos",
+  "detalle": "Del PES 2025-2028 de Vivienda y Agenda Urbana (https://www.euskadi.eus/web01-a2etxebi/eu/contenidos/informacion/pes_2025_28_0/eu_def/adjuntos/ORDEN-PES-2025-2028-firmada.pdf) no aparecen en ayudas.json ni en historico.json estas líneas de concurrencia: ayudas a grupos de investigación en planificación territorial y en agenda urbana; perspectiva de género en el planeamiento municipal (ayuntamientos); instrumentos de ordenación, protección y gestión del paisaje (Decreto 90/2014, administraciones públicas); Agenda Urbana Local en municipios; regeneración urbana integral (ayuntamientos y sociedades públicas); ayudas a ayuntamientos para planes estratégicos locales; y ayudas al alquiler a precio razonable (promotores privados). Buscar en el BOPV y euskadi.eus la última convocatoria de cada una; si está abierta, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md, y si es anual y sale en el BOPV, mirar por qué no la recoge el lector.",
+  "fuente": "Gobierno Vasco · plan estratégico de subvenciones",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 128,
   "estado": "pendiente",
   "fecha": "2026-12-03",
   "nota": "Añadida desde pes-resto-departamentos."
