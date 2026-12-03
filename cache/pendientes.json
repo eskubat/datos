@@ -134,6 +134,19 @@
   "caracteresRevision": 36508
  },
  {
+  "id": "extra-msca-citizens-2027",
+  "h": "ea00091257ef1bc1",
+  "titulo": "MSCA and Citizens",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/extra-msca-citizens-2027-46c1f5a3.txt",
+  "caracteres": 10642,
+  "archivoRevision": "cache/revision/extra-msca-citizens-2027-46c1f5a3.txt",
+  "caracteresRevision": 10165,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
   "id": "bdns-945552",
   "h": "ebb6fe9ce3f2589d",
   "titulo": "Subvención para la realización de acciones para la promoción de la movilidad activa y autónoma en los desplazamientos al colegio. Curso escolar",
@@ -167,6 +180,32 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
+ },
+ {
+  "id": "extra-msca-pf-2027",
+  "h": "0df9f2002fd344da",
+  "titulo": "MSCA Postdoctoral Fellowships",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
+  "caracteres": 13101,
+  "archivoRevision": "cache/revision/extra-msca-pf-2027-194cb28b.txt",
+  "caracteresRevision": 12543,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "extra-eic-accelerator-2027",
+  "h": "e9f0f358a1535bff",
+  "titulo": "EIC Accelerator",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
+  "caracteres": 7326,
+  "archivoRevision": "cache/revision/extra-eic-accelerator-2027-21815301.txt",
+  "caracteresRevision": 6863,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-942548",
@@ -327,6 +366,19 @@
   "caracteres": 200111,
   "archivoRevision": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
   "caracteresRevision": 200111
+ },
+ {
+  "id": "bdns-944330",
+  "h": "4284872d2574b290",
+  "titulo": "I concurso de escultura artesanal y contemporánea \"fusión rural\"",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de viso, el",
+  "archivo": "cache/fuentes/bdns-944330-ce5ebb2e.txt",
+  "caracteres": 13829,
+  "archivoRevision": "cache/revision/bdns-944330-ce5ebb2e.txt",
+  "caracteresRevision": 546,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
  },
  {
   "id": "bdns-890304",
@@ -561,14 +613,14 @@
  },
  {
   "id": "bdns-939355",
-  "h": "3c623202246c10e9",
+  "h": "9adaa32a6435b21e",
   "titulo": "Aprobación de bases xxvii festival de cine de sant joan d’alacant. convocatoria anticipada",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Ayuntamiento de sant joan d'alacant",
   "archivo": "cache/fuentes/bdns-939355-de8ab964.txt",
-  "caracteres": 29491,
+  "caracteres": 28809,
   "archivoRevision": "cache/fuentes/bdns-939355-de8ab964.txt",
-  "caracteresRevision": 29491
+  "caracteresRevision": 28809
  },
  {
   "id": "bdns-911713",
