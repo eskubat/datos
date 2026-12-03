@@ -1793,9 +1793,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 66,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): bizkaialde.eus responde 200 y es legible. La última convocatoria enlazada es la 2025-2026 (ANUNCIOCONVOCATORIAAYUDASBIZKAIALDE2025-26O2026.pdf) y no aparece la 2026-2027; véase también bizkaialde-2027-vigilar."
+  "estado": "hecha",
+  "fecha": "2026-12-03",
+  "nota": "Sondeo desde GitHub Actions del 3/12 (como EskubatBot): bizkaialde.eus/es/info/entregas-dinerarias ya publica la convocatoria de la temporada 2026/2027 (BOB 05/08/2026, I-903) y el anuncio 3/2026 que incrementa su crédito, con los anexos de solicitud 2026/2027; el plazo no se pudo leer (el PDF del BOB devuelve HTML a los robots y el runner no tiene pdftotext), pero por el calendario de años anteriores (septiembre-octubre) está cerrado y no se añade nada. No se esperan ayudas nuevas hasta la de 2027/2028, que vigila bizkaialde-2027-vigilar (para leer los PDF, el sondeo tendrá que instalar poppler-utils)."
  },
  {
   "id": "sgae-listado-js",
@@ -2340,7 +2340,7 @@
  {
   "id": "bizkaialde-2027-vigilar",
   "titulo": "Publicar la convocatoria 2027/2028 de entregas dinerarias de la Fundación Bizkaia Bizkaialde a clubes deportivos cuando abra",
-  "detalle": "Una convocatoria al año, anunciada en el BOB en agosto-septiembre (2025/2026: BOB 04/09/2025, plazo del 22/09 al 16/10/2025; 2026/2027: BOB 05/08/2026). A partir de agosto de 2027, buscar el anuncio en el BOB y la página https://bizkaialde.eus/es/info/entregas-dinerarias; si está abierta, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md con organismo «Fundación Bizkaia Bizkaialde» y ámbito territorio Bizkaia. Antes, comprobar que no llega ya por la BDNS o el lector del BOB. Necesita que bizkaialde.eus y bizkaia.eus se puedan leer desde la sesión.",
+  "detalle": "Una convocatoria al año, anunciada en el BOB en agosto-septiembre (2025/2026: BOB 04/09/2025, plazo del 22/09 al 16/10/2025; 2026/2027: BOB 05/08/2026). A partir de agosto de 2027, buscar el anuncio en el BOB y la página https://bizkaialde.eus/es/info/entregas-dinerarias; si está abierta, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md con organismo «Fundación Bizkaia Bizkaialde» y ámbito territorio Bizkaia. Antes, comprobar que no llega ya por la BDNS o el lector del BOB. Necesita que bizkaialde.eus y bizkaia.eus se puedan leer desde la sesión. Datos del 3/12/2026: la página enlaza la convocatoria desde bizkaia.eus (Bao_bob/AAAA/MM/DD/I-NNN_cas.pdf, que a los robots devuelve HTML) y los anuncios de la fundación en /images/info/ANEXOS/BOB/; para leer los PDF desde GitHub Actions, instalar poppler-utils en el sondeo.",
   "fuente": "Fundación Bizkaia Bizkaialde",
   "seccion": "fuentes",
   "quien": "Claude",
