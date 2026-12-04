@@ -34,10 +34,39 @@ export function claveLinea(titulo, organismo) {
 // palabras casi iguales (las de una contienen las de la otra, con 3 o más palabras y al menos la mitad del total,
 // o comparten el 75 %).
 // Sirve para no anunciar como «prevista» una línea que ya se convocó con el nombre cambiado.
+// No se unen si se diferencian en una sola palabra cambiada por otra que no es variante suya (tarea
+// historico-parecidas-falsos): «oficina de farmacia en Berango» y «… en Derio», «actividades culturales» y
+// «… deportivas», convocatoria «general» y «específica» son líneas distintas. Los nombres de mes no cuentan.
+const MESES = new Set('enero febrero marzo abril mayo junio julio agosto septiembre setiembre octubre noviembre diciembre'.split(' '));
+function variante(x, y) {
+  if (x.includes(y) || y.includes(x)) return true;
+  let p = 0; while (p < x.length && x[p] === y[p]) p++;
+  if (p >= 5) return true;
+  // Erratas: distancia de edición 1 en palabras largas («nversiones» / «inversiones» ya entra por includes)
+  if (Math.min(x.length, y.length) < 6 || Math.abs(x.length - y.length) > 1) return false;
+  let i = 0; let j = 0; let d = 0;
+  while (i < x.length && j < y.length) {
+    if (x[i] === y[j]) { i++; j++; continue; }
+    if (++d > 1) return false;
+    if (x.length > y.length) i++; else if (y.length > x.length) j++; else { i++; j++; }
+  }
+  return d + (x.length - i) + (y.length - j) <= 1;
+}
+function sustituyeUnaPalabra(a, b) {
+  let sa = [...a].filter((w) => !b.has(w) && !MESES.has(w));
+  let sb = [...b].filter((w) => !a.has(w) && !MESES.has(w));
+  // Se quitan los pares que son la misma palabra con otra forma (dirigidas/dirigida, suscrito/suscribe)
+  for (const w of [...sa]) {
+    const v = sb.find((z) => variante(w, z));
+    if (v) { sa = sa.filter((z) => z !== w); sb = sb.filter((z) => z !== v); }
+  }
+  return sa.length === 1 && sb.length === 1;
+}
 export function clavesParecidas(k1, k2) {
   const [o1, t1] = k1.split('|'); const [o2, t2] = k2.split('|');
   if (o1 !== o2 || !t1 || !t2) return false;
   const a = new Set(t1.split(' ')); const b = new Set(t2.split(' '));
+  if (sustituyeUnaPalabra(a, b)) return false;
   const comunes = [...a].filter((w) => b.has(w)).length;
   const menor = Math.min(a.size, b.size);
   const parecido = comunes / (a.size + b.size - comunes);

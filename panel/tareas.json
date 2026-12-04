@@ -2783,9 +2783,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 118,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida al cerrar historico-enlazar-renombradas."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "La regeneración del 3/12 (ya con clavesParecidas) pasó de 1638 a 1824 líneas y las previstas de 764 a 809; de las 101 uniones que se ven (la última edición tiene otro título), 7 juntaban líneas distintas o dudosas: concursos de farmacia de municipios distintos (Berango/Derio, Urduliz/Hernani), actividades culturales/deportivas de Sopela y convocatorias general/específica de Ciencia y Educación. clavesParecidas ya no une dos claves que solo se diferencian en una palabra cambiada por otra que no es variante suya (sin contar meses ni plurales o erratas); a cambio se pierden 2 uniones correctas (Juegos de Policías Braga/Vigo y un convenio de Bilbao Ekintza con errata). El cruce diario con las ayudas actuales no cambia (110 exactas y 8 parecidas) y el push relanza el histórico, que debería dejar unas pocas líneas más."
  },
  {
   "id": "premio-euskadi-investigacion-2027-vigilar",
