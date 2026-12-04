@@ -2976,9 +2976,9 @@
   "fuente": "Gobierno Vasco · plan estratégico de subvenciones",
   "seccion": "fuentes",
   "quien": "Claude",
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos.",
+  "estado": "hecha",
+  "fecha": "2026-12-05",
+  "nota": "La línea Indartuz ya tiene bases: Decreto 168/2026, de 13 de octubre (BOPV 6/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604692a.pdf), préstamos de 200.000 a 2.000.000 € para pymes y grandes empresas elegibles y de 50.000 a 250.000 € para autónomos, avalados por Elkargi con la comisión anual de aval subvencionada al 100 %; la primera convocatoria será de 100 millones, pero la orden del Departamento de Hacienda y Finanzas que fija plazo y lugar de solicitud aún no ha salido en el BOPV ni aparece en la web. No se añade nada (0 ayudas nuevas); queda la tarea indartuz-convocatoria-vigilar para publicarla cuando salga la orden.",
   "prioridad": 134
  },
  {
@@ -3180,5 +3180,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar pes-osalan-lineas-faltan. No hacer antes del 15/05/2027."
+ },
+ {
+  "id": "indartuz-convocatoria-vigilar",
+  "titulo": "Publicar la primera convocatoria de la línea Indartuz (préstamos avalados por Elkargi) cuando salga la orden",
+  "detalle": "El Decreto 168/2026, de 13 de octubre (BOPV 6/11/2026, https://www.euskadi.eus/bopv2/datos/2026/11/2604692a.pdf), crea la línea Indartuz del Departamento de Hacienda y Finanzas (Euskadi Eraldatuz 2030): préstamos para inversiones transformadoras de pymes, grandes empresas elegibles (hasta 499 personas) y autónomos con domicilio en Euskadi, avalados por Elkargi SGR con la comisión de aval subvencionada al 100 %; solicitud electrónica a Elkargi y orden de entrada. La primera convocatoria (100 millones) se hará por orden del consejero, que fijará plazo y lugar de solicitud. Buscar esa orden en el BOPV y en euskadi.eus; cuando esté publicada y abierta, comprobar si llega por el recolector (BOPV, euskadi.eus o BDNS) y, si no, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md (como extra-euskadi-antiaranceles-2026, organismo Gobierno Vasco, ámbito euskadi, para empresa y autonomo). Volver a mirar cada semana.",
+  "fuente": "Gobierno Vasco · plan estratégico de subvenciones",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 151,
+  "estado": "pendiente",
+  "fecha": "2026-12-05",
+  "nota": "Añadida al cerrar pes-hacienda-lineas-faltan. Volver a mirar desde el 12/12/2026."
  }
 ]
