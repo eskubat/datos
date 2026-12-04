@@ -3121,8 +3121,8 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 30,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-04",
-  "nota": "Añadida por la tarea de resúmenes."
+  "nota": "El PDF de ordenanzas fiscales de Vitoria-Gasteiz tiene la ordenanza general (unos 200.000 caracteres) delante del IBI, así que el archivo se cortaba justo al empezar esa ordenanza. Ahora las prestaciones de cache/prestaciones.json pueden llevar «partes» (títulos de las ordenanzas que tratan de la bonificación) y recolector/enlaces.js guarda solo esas partes del documento, sin el índice, con otra clave de caché; para prest-vitoria-bonificaciones-energia son las ordenanzas del IBI y del impuesto de vehículos (arts. 17.8, 17 bis y 4.5). Probado con el texto guardado; la primera descarga real será en el recolector de las 05:41 y la ficha volverá a la cola con el texto completo (0 ayudas nuevas, 1 ficha que se podrá redactar)."
  }
 ]

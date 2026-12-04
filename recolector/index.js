@@ -996,7 +996,7 @@ async function main() {
     if (a._topicUE) partes.push(`### Ficha del topic (Funding & Tenders Portal): ${a._topicUE.url}\n${a._topicUE.texto}`);
     const t = sinSecretos(quitaRepetidas(partes.filter(Boolean).join('\n\n').trim()));
     if (t) { fuentes[a.id] = t; fs.writeFileSync(path.join(DIR_F, nombreF(a.id)), t); }
-    delete a._texto; delete a._docs; delete a._ficha; delete a._urls; delete a._extractos; delete a._secciones; delete a._topicUE;
+    delete a._texto; delete a._docs; delete a._ficha; delete a._urls; delete a._extractos; delete a._secciones; delete a._topicUE; delete a._partes;
   }
   // Cierre leído de la documentación recién descargada (tarea bdns-plazo-segun-bases, 22/11): finDelTexto solo veía
   // el texto de la pasada anterior, así que una convocatoria de la BDNS sin fecha de fin («según las bases») cuya

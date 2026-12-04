@@ -41,6 +41,8 @@ export async function recoger(log = console.log) {
       url: x.url,
       fuentes: [{ nombre: x.fuente || 'Fuente oficial', url: x.url }],
       _texto: [x.titulo, x.resumen || '', x.dirigido || '', pagina].join('\n'),
+      // Recopilaciones largas (ordenanzas fiscales): solo las partes que tratan de la prestación (ver recortaPartes)
+      _partes: Array.isArray(x.partes) && x.partes.length ? x.partes : undefined,
     });
   });
   log(`Prestaciones permanentes: ${items.length} en la lista, ${leidas} páginas leídas`);

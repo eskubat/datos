@@ -54,6 +54,35 @@ export function docxATexto(buf) {
 }
 const ES_DOCX = /\.docx(\?|$)|-docx(\?|$)/i;
 
+// Recopilaciones largas (p. ej. las ordenanzas fiscales de un ayuntamiento en un solo PDF de 400 páginas): solo
+// las partes que tratan de la ayuda, para que no se corten en MAX_POR_DOC (tarea ordenanzas-fiscales-cortadas).
+// `partes`: títulos de cada parte tal como salen en el documento (p. ej. «ORDENANZA FISCAL REGULADORA DEL IMPUESTO
+// SOBRE BIENES INMUEBLES»). Cada parte va desde su título en el cuerpo (no en el índice, donde va seguido de
+// puntos y número de página) hasta la siguiente línea en mayúsculas que empieza otra ordenanza, tasa o precio
+// público. Si no se encuentra ninguna parte, se devuelve el texto entero (y se corta como cualquier otro).
+const INICIO_PARTE = /\n(ORDENANZA|ORDENANA|TASAS?|PRECIOS? P[ÚU]BLICOS?)\b[^\na-zà-ÿ]*(?=\n)/g;
+export function recortaPartes(t, partes) {
+  const trozos = [];
+  for (const titulo of partes || []) {
+    const re = new RegExp(String(titulo).trim().split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s+'), 'gi');
+    for (const m of t.matchAll(re)) {
+      const resto = t.slice(m.index + m[0].length);
+      if (/^[^\n]*\.{4,}\s*\d+/.test(resto)) continue; // entrada del índice
+      INICIO_PARTE.lastIndex = m.index + m[0].length;
+      let fin = t.length;
+      for (const n of t.matchAll(INICIO_PARTE)) {
+        if (n.index <= m.index + m[0].length) continue;
+        fin = n.index; break;
+      }
+      // El número de la parte siguiente va en la línea anterior a su título
+      const corte = t.slice(m.index, fin).replace(/\n\d+(\.\d+)?\s*$/, '');
+      trozos.push(corte.trim());
+      break;
+    }
+  }
+  return trozos.length ? trozos.join('\n[…]\n') : t;
+}
+
 // Texto del PDF sin cabeceras de página de los boletines y, en normas largas, sin la exposición de motivos
 const CABECERA = /^\d+\s*\/\s*\d+$|^p[aá]g(ina)?\.? ?\d+|^BOLET[IÍ]N OFICIAL|^EHAA|^N\.?º\s*\d+$|^\d{4}\/\d+\s*\(\d+\/\d+\)$|^(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo),? \d+ de \w+ de \d{4}$|^\w+ \d{4}ko \w+ \d+/i;
 const DISPOSITIVA = /\n(DISPONGO|DISPONE|ACUERDO|ACUERDA|ACUERDAN|RESUELVO|RESUELVE|HE RESUELTO|SE RESUELVE|SE ACUERDA|DECRETO|DECRETA|ORDENO)\s*:?\s*(?=\n)/;
@@ -155,7 +184,10 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
   const refrescados = new Set();
   let nuevos = 0, fallos = 0, respaldos = 0;
   const estados = {}; // url → estado HTTP del último fallo (0: sin respuesta)
-  const obtener = async (u) => {
+  // `partes`: solo esas partes del documento (ver recortaPartes); se guarda con otra clave, porque el mismo
+  // documento entero puede servir a otra ayuda
+  const obtener = async (url, partes) => {
+    const u = partes && partes.length ? `${url}#partes=${sha(partes.join('|'))}` : url;
     let e = indice[u];
     // Copia buena guardada antes de volver a bajarla: si la nueva descarga falla (la web no responde en esa pasada),
     // se sigue usando, para que el texto de la ayuda no se quede solo con el extracto y su ficha no vuelva a la cola
@@ -164,22 +196,23 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
     // Los .docx que fallaron antes de saber leerlos (sin «dx») se vuelven a intentar una vez
     if (e && e.v === V && e.fecha >= limite && (e.ok || (e.intentos >= 3 && (e.dx || !ES_DOCX.test(u))))) {
       const c = leer(u);
-      if (!e.ok) estados[u] = e.estado;
+      if (!e.ok) estados[u] = estados[url] = e.estado;
       // Documentos guardados cortados con un límite menor que el actual: se vuelven a bajar
       const lim = (c && c.max) || 60000;
       if (!(c && c.texto.length >= lim && lim < MAX_POR_DOC)) return c;
       previa = c;
     }
-    const r = await bajar(u);
+    const r = await bajar(url);
+    if (r.texto && partes && partes.length) r.texto = recortaPartes(r.texto, partes);
     if (r.texto && r.texto.length > 80) {
-      const guardado = { tipo: r.tipo, max: MAX_POR_DOC, texto: r.texto.slice(0, MAX_POR_DOC), enlaces: r.html ? enlacesDe(r.html, u).slice(0, 25) : [] };
+      const guardado = { tipo: r.tipo, max: MAX_POR_DOC, texto: r.texto.slice(0, MAX_POR_DOC), enlaces: r.html ? enlacesDe(r.html, url).slice(0, 25) : [] };
       fs.writeFileSync(path.join(DIR, sha(u) + '.json'), JSON.stringify(guardado));
       indice[u] = { fecha: hoy(), ok: true, v: V };
       nuevos++;
       return guardado;
     }
     fallos++;
-    estados[u] = r.estado;
+    estados[u] = r.estado; estados[url] = r.estado;
     if (previa) return previa; // se conserva la entrada del índice: se vuelve a intentar en la próxima pasada
     indice[u] = { fecha: hoy(), ok: false, v: V, dx: 1, intentos: ((e && !e.ok && e.v === V && (e.dx || !ES_DOCX.test(u)) && e.intentos) || 0) + 1, estado: r.estado };
     return null;
@@ -194,8 +227,8 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
       const m = p.match(/^### .*: (\S+)\n([\s\S]+)$/);
       if (m && m[2].trim().length > 80 && !anteriores.has(m[1])) anteriores.set(m[1], m[2]);
     }
-    const obtenerOPrevio = async (u) => {
-      const d = await obtener(u);
+    const obtenerOPrevio = async (u, partes) => {
+      const d = await obtener(u, partes);
       // Un 404 de la API de documentos de la BDNS no es definitivo: la convocatoria sigue publicada con ese documento
       // en su lista (tarea bdns-documentos-perdidos-22nov), así que se reutiliza el texto anterior
       if (d || (BORRADO.has(estados[u]) && !DOC_BDNS.test(u)) || !anteriores.has(u)) return d;
@@ -206,7 +239,7 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
     const vistos = new Set();
     const add = (titulo, url, t) => { if (t && !vistos.has(url)) { vistos.add(url); partes.push(`### ${titulo}: ${url}\n${t}`); } };
     // Ficha ya leída por el lector de la fuente (p. ej. la sede de Álava, que sin cookies solo da la plantilla)
-    const principal = a._ficha ? { texto: a._ficha, enlaces: [] } : a.url ? await obtenerOPrevio(a.url) : null;
+    const principal = a._ficha ? { texto: a._ficha, enlaces: [] } : a.url ? await obtenerOPrevio(a.url, a._partes) : null;
     if (principal) add('Ficha oficial', a.url, principal.texto);
     const cola = [
       // Ayuda conservada de una fuente que hoy falló: primero las secciones de su texto anterior, en su orden y con
