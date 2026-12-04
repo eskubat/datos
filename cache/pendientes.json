@@ -181,14 +181,16 @@
  },
  {
   "id": "extra-msca-pf-2027",
-  "h": "8ddf3a5ad52f18fa",
+  "h": "0df9f2002fd344da",
   "titulo": "MSCA Postdoctoral Fellowships",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
-  "caracteres": 12368,
-  "archivoRevision": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
-  "caracteresRevision": 12368
+  "caracteres": 13101,
+  "archivoRevision": "cache/revision/extra-msca-pf-2027-194cb28b.txt",
+  "caracteresRevision": 12543,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "extra-eic-accelerator-2027",
@@ -681,6 +683,17 @@
   "caracteres": 131545,
   "archivoRevision": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
   "caracteresRevision": 131545
+ },
+ {
+  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
+  "h": "541f9c27e3a71fce",
+  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteres": 6561,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteresRevision": 6561
  },
  {
   "id": "bdns-913078",
