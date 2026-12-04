@@ -271,5 +271,16 @@
   ],
   "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
   "revisar": false
+ },
+ {
+  "id": "prest-vitoria-bonificaciones-energia",
+  "h": "66d7ac13cda9372e",
+  "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
+  "para": [],
+  "temas": [
+   "energia"
+  ],
+  "archivo": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
+  "revisar": true
  }
 ]
