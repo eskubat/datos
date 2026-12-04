@@ -2759,9 +2759,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 116,
-  "estado": "pendiente",
-  "fecha": "2026-12-02",
-  "nota": "Añadida al cerrar fuente-eit-food."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Alta del organismo «eit» (Unión Europea - Instituto Europeo de Innovación y Tecnología) en recolector/organismos.js, con alias para EIT Food, Health, Manufacturing, InnoEnergy, Climate-KIC, Digital, Urban Mobility y otras comunidades, y extra-eit-food-poc-biotech-2027 pasa a organismo «EIT Food» (su ficha ya categorizada sigue con «ue» hasta que se rehaga). En el listado de oportunidades del EIT (eit.europa.eu, 4/12/2026) hay 13 abiertas: Innovation Validation 2027 (EIT Health) y FactoryX (EIT AI & Robotics) exigen consorcio, SME Market Expansion 2027 (Urban Mobility) cerró el 1/12, Seedbed Venture Catalyst solo admite proyectos de sus 7 socios y Rocket Up es mentoría sin dinero; la de EIT Food PoC ya la teníamos. 0 ayudas nuevas."
  },
  {
   "id": "fundame-2027-vigilar",
@@ -2990,5 +2990,17 @@
   "fecha": "2026-12-03",
   "nota": "Añadida desde pes-resto-departamentos.",
   "prioridad": 135
+ },
+ {
+  "id": "eit-2027-vigilar",
+  "titulo": "Revisar en primavera de 2027 las convocatorias abiertas del EIT y sus comunidades",
+  "detalle": "Seguimiento de eit-organismo-otras-comunidades. Desde marzo de 2027, revisar https://www.eit.europa.eu/our-activities/opportunities y los catálogos de EIT Food, EIT Manufacturing, EIT Health, EIT InnoEnergy, EIT Climate-KIC, EIT Digital y EIT Urban Mobility (p. ej. la próxima Financial Support to Startups Open Call y SME Market Expansion de Urban Mobility, monobeneficiarias) y añadir a cache/ayudas_extra.json las que pueda pedir sola una pyme o startup vasca, con organismo «EIT …» para que se asignen al organismo eit. No hacer antes del 1/03/2027.",
+  "fuente": "Instituto Europeo de Innovación y Tecnología (EIT)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 136,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar eit-organismo-otras-comunidades. No hacer antes del 1/03/2027."
  }
 ]

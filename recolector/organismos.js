@@ -54,6 +54,8 @@ const PROPIOS = [
   ['inguralde', 'Inguralde', 'Inguralde - Agencia de Desarrollo Local', 'Inguralde', ['inguralde']],
   ['behargintza', 'Behargintza', 'Behargintza - Agencia de Desarrollo Local', 'Behargintza', ['behargintza']],
   ['upv-ehu', 'UPV/EHU', 'Universidad del País Vasco / Euskal Herriko Unibertsitatea (UPV/EHU)', 'UPV/EHU', ['universidad del pais vasco', 'euskal herriko unibertsitatea', 'upv/ehu', 'upv-ehu']],
+  // Instituto Europeo de Innovación y Tecnología y sus comunidades (EIT Food, EIT Health…); tarea eit-organismo-otras-comunidades
+  ['eit', 'EIT', 'Unión Europea - Instituto Europeo de Innovación y Tecnología (EIT)', 'EIT', ['instituto europeo de innovacion y tecnologia', 'european institute of innovation and technology', 'eit food', 'eit health', 'eit manufacturing', 'eit innoenergy', 'eit climate-kic', 'eit digital', 'eit urban mobility', 'eit raw materials', 'eit culture', 'eit water']],
 ];
 // Fundaciones y obras sociales privadas: sus convocatorias no son ayudas públicas (la app las marca con «privada»).
 // Las añade la tarea de resumen a cache/ayudas_extra.json (ver docs/RESUMIR.md, «Fundaciones y obras sociales»).
@@ -121,6 +123,7 @@ const PROPIOS_EU = {
   osakidetza: 'Osakidetza - Euskal Osasun Zerbitzua', ue: 'Europar Batasuna', 'bilbao-ekintza': 'Bilboko Udala - Bilbao Ekintza', 'bilbao-kirolak': 'Bilboko Udala - Bilbao Kirolak',
   surbisa: 'Bilboko Udala - Surbisa', 'fomento-ss': 'Donostiako Udala - Donostia Sustapena', 'donostia-kultura': 'Donostiako Udala - Donostia Kultura',
   inguralde: 'Inguralde - Tokiko Garapen Agentzia', behargintza: 'Behargintza - Tokiko Garapen Agentzia', 'upv-ehu': 'Euskal Herriko Unibertsitatea (UPV/EHU)',
+  eit: 'Europar Batasuna - Berrikuntza eta Teknologiako Europako Institutua (EIT)',
 };
 
 export const CATALOGO = [
