@@ -2881,9 +2881,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 126,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las seis líneas tiene hoy plazo abierto, así que no se esperan ayudas nuevas. Patrimonio marítimo y naval 2026 (Orden de 15/07/2026, BOPV 24/08, un mes) ya está en el histórico; Bitartez 2026 (mediación cultural, Orden de 29/04/2026, BOPV mayo, proyectos hasta el 31/12/2026) y Gure Artea 2026 (Orden de 20/05/2026, BOPV 15/06, candidaturas solo del jurado, hasta mediados de julio) cerraron y no están en el histórico; de Laboratorios Audiovisuales (300.000 € en 26/27) y Salas de Cine (1,1 M€) no se encuentra orden 2026 en el BOPV, y el Kultura Ondarea Gazte Saria suele convocarse en diciembre (órdenes de 12/2019, 12/2023 y 12/2024) sin que haya salido aún la siguiente. No he cambiado código; añado la tarea kultura-ondarea-gazte-saria-vigilar."
  },
  {
   "id": "pes-trabajo-lineas-faltan",
@@ -3064,5 +3064,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar pes-alimentacion-lineas-faltan."
+ },
+ {
+  "id": "kultura-ondarea-gazte-saria-vigilar",
+  "titulo": "Publicar el Premio Kultura Ondarea Gazte Saria (patrimonio cultural, estudiantes) cuando salga su orden de diciembre",
+  "detalle": "El Departamento de Cultura y Política Lingüística convoca este premio juvenil (30.000 € en el PAS 2026, Dirección de Patrimonio Cultural) para estudiantes que difundan el patrimonio cultural vasco; las órdenes anteriores salieron en el BOPV en diciembre (2019/12/1905783, 2023/12/2305652, 2024/12/2405834). Desde el 15/12/2026 buscar en el BOPV y en euskadi.eus la nueva orden y, si tiene plazo abierto y no ha llegado por Open Data o el lector del BOPV, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md y mirar por qué no entró. Mirar a la vez si han salido Laboratorios Audiovisuales 2026-2027 y Salas de Cine.",
+  "fuente": "Gobierno Vasco · Cultura y Política Lingüística",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 142,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar pes-cultura-lineas-faltan. No hacer antes del 15/12/2026."
  }
 ]
