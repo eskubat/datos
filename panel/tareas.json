@@ -2893,9 +2893,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 127,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las tres convocatorias tiene hoy plazo abierto, así que no se esperan ayudas nuevas. Las becas para preparar Inspección y Subinspección de Trabajo se convocan cada dos años (Orden de 2/12/2025, BOPV 24/12/2025, 6 becas de 6.600 €/año, plazo de un mes; la anterior, octubre de 2023) y ya están en el histórico; el III Premio Ekonomiaz (6.000 €, Orden de 21/05/2026, BOPV 15/06/2026, un mes) se concedió el 2/10/2026 y no está en el histórico, como casi todos los premios, porque no pasa por la BDNS ni Open Data; el Premio Juan de los Toyos al Trabajo se creó por decreto aprobado en el Consejo de Gobierno del 6/10/2026 (10.000 € en 2026, un mes desde su publicación en el BOPV, convocatoria anual), pero no he encontrado esa publicación ni una ficha con plazo en euskadi.eus. No he cambiado código; añado la tarea trabajo-premios-becas-vigilar."
  },
  {
   "id": "pes-vivienda-lineas-faltan",
@@ -3076,5 +3076,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar pes-cultura-lineas-faltan. No hacer antes del 15/12/2026."
+ },
+ {
+  "id": "trabajo-premios-becas-vigilar",
+  "titulo": "Publicar el Premio Juan de los Toyos al Trabajo, las becas de Inspección de Trabajo y el Premio Ekonomiaz cuando se convoquen",
+  "detalle": "Premio Juan de los Toyos al Trabajo (Economía, Trabajo y Empleo): decreto aprobado el 6/10/2026 (https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/economia-trabajo-y-empleo-crea-premio-juan-toyos-reconocer-dignidad-igualdad-y-calidad-trabajo-consejo-gobierno-06-10-2026/), 10.000 € en 2026, candidaturas de cualquier persona física o jurídica a favor de un tercero durante un mes desde la publicación en el BOPV, y convocatoria anual. Buscar en el BOPV la publicación del decreto y la ficha en euskadi.eus; si el plazo está abierto, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md. Becas para preparar Inspección y Subinspección de Trabajo: bienales (BOPV 10/2023 y 24/12/2025), la siguiente hacia finales de 2027. Premio Ekonomiaz a la mejor tesis sobre economía vasca: ediciones 2022, 2024 y 2026 (BOPV 15/06/2026, ficha https://www.euskadi.eus/servicios/1208703), la IV hacia mayo-junio de 2028.",
+  "fuente": "Gobierno Vasco · Economía, Trabajo y Empleo",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 143,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida desde pes-trabajo-lineas-faltan. Volver a mirar el Juan de los Toyos desde el 15/12/2026."
  }
 ]
