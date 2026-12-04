@@ -1,1 +1,56 @@
-[]
+[
+ {
+  "id": "extra-tabakalera-audiogile-berriak-2027",
+  "h": "cc9c67bab07feb25",
+  "titulo": "Audiogile Berriak. Convocatoria de proyectos de ficción sonora de Tabakalera y EITB",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
+  "revisar": false
+ },
+ {
+  "id": "extra-naen-documental-2027",
+  "h": "ed9051457d58f38b",
+  "titulo": "Premio «Documental Eurorregional» de la Eurorregión Nueva Aquitania-Euskadi-Navarra",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/extra-naen-documental-2027-80112b9f.txt",
+  "revisar": false
+ },
+ {
+  "id": "botha-2026-140-03393-c-pdf",
+  "h": "3ec82e5be8da429a",
+  "titulo": "Resolución por la que se determina la composición efectiva de la comisión de valoración encargada de la evaluación de las solicitudes",
+  "para": [],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/botha-2026-140-03393-c-pdf-66582fb7.txt",
+  "revisar": false
+ },
+ {
+  "id": "botha-2026-140-03403-c-pdf",
+  "h": "ad8df92fab9a7e07",
+  "titulo": "Aprobación de las bases reguladoras de la convocatoria de subvenciones culturales y deportivas",
+  "para": [],
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/botha-2026-140-03403-c-pdf-8bd341c2.txt",
+  "revisar": false
+ },
+ {
+  "id": "botha-2026-140-03427-c-pdf",
+  "h": "76688f34ee37f9f1",
+  "titulo": "Bases para la concesión de ayudas para el estudio de euskara",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/botha-2026-140-03427-c-pdf-8a6c17f7.txt",
+  "revisar": false
+ }
+]

@@ -55,6 +55,17 @@
   "caracteresRevision": 15136
  },
  {
+  "id": "extra-tabakalera-audiogile-berriak-2027",
+  "h": "86da6e4c64159574",
+  "titulo": "Audiogile Berriak. Convocatoria de proyectos de ficción sonora de Tabakalera y EITB",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Tabakalera",
+  "archivo": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
+  "caracteres": 938,
+  "archivoRevision": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
+  "caracteresRevision": 938
+ },
+ {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -97,6 +108,30 @@
   "caracteres": 270350,
   "archivoRevision": "cache/fuentes/extra-naen-documental-2027-80112b9f.txt",
   "caracteresRevision": 270350
+ },
+ {
+  "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
+  "h": "48d33c5a11f774e7",
+  "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de Donostia / San Sebastián",
+  "archivo": "cache/fuentes/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
+  "caracteresRevision": 202761,
+  "docsCambiados": 7,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "botha-2026-140-03393-c-pdf",
+  "h": "4b80bef4bd9cf8a4",
+  "titulo": "Resolución por la que se determina la composición efectiva de la comisión de valoración encargada de la evaluación de las solicitudes",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
+  "archivo": "cache/fuentes/botha-2026-140-03393-c-pdf-66582fb7.txt",
+  "caracteres": 5632,
+  "archivoRevision": "cache/fuentes/botha-2026-140-03393-c-pdf-66582fb7.txt",
+  "caracteresRevision": 5632
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -347,6 +382,28 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
+ },
+ {
+  "id": "botha-2026-140-03403-c-pdf",
+  "h": "8052e0efa6a86370",
+  "titulo": "Aprobación de las bases reguladoras de la convocatoria de subvenciones culturales y deportivas",
+  "organismoSugerido": "ayto-artziniega",
+  "organismoFuente": "Ayuntamiento de Artziniega",
+  "archivo": "cache/fuentes/botha-2026-140-03403-c-pdf-8bd341c2.txt",
+  "caracteres": 25206,
+  "archivoRevision": "cache/fuentes/botha-2026-140-03403-c-pdf-8bd341c2.txt",
+  "caracteresRevision": 25206
+ },
+ {
+  "id": "botha-2026-140-03427-c-pdf",
+  "h": "6f79599cbe033ed2",
+  "titulo": "Bases para la concesión de ayudas para el estudio de euskara",
+  "organismoSugerido": "ayto-lagran",
+  "organismoFuente": "Ayuntamiento de Lagrán",
+  "archivo": "cache/fuentes/botha-2026-140-03427-c-pdf-8a6c17f7.txt",
+  "caracteres": 7434,
+  "archivoRevision": "cache/fuentes/botha-2026-140-03427-c-pdf-8a6c17f7.txt",
+  "caracteresRevision": 7434
  },
  {
   "id": "prest-vitoria-bonificaciones-energia",
@@ -692,6 +749,17 @@
   "caracteres": 131545,
   "archivoRevision": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
   "caracteresRevision": 131545
+ },
+ {
+  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
+  "h": "541f9c27e3a71fce",
+  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteres": 6561,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteresRevision": 6561
  },
  {
   "id": "bdns-913078",
