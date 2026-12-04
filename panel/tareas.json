@@ -2636,12 +2636,14 @@
  {
   "id": "fuente-fundacion-antonio-gala",
   "titulo": "Fuente nueva: Fundación Antonio Gala (ayudas a la creación para jóvenes)",
-  "detalle": "Convocatoria internacional anual de ayudas a la creación para jóvenes creadores (18-25 años, literatura, artes plásticas, música…), con residencia en Córdoba durante el curso; abierta a cualquier país, también desde Euskadi. La de 2026/2027 (XXV) se publicó en enero de 2026 (bases oficiales: https://www.fundacionantoniogala.org/wp-content/uploads/2026/01/Bases-convocat-26-27-logos_pd.pdf); la de 2027/2028 saldrá previsiblemente en enero-febrero de 2027. No he podido leer las bases (solo búsqueda): confirmar plazo y requisitos. Una convocatoria al año, solo PDF en fundacionantoniogala.org. Encontrada por búsqueda web (Explorador, 01/12/2026). Añadirla a cache/ayudas_extra.json cuando abra.",
+  "detalle": "Convocatoria internacional anual de ayudas a la creación para jóvenes creadores (18-30 años y que hablen español; literatura, artes plásticas, música…), con residencia en Córdoba durante el curso; abierta a cualquier país, también desde Euskadi. La de 2026/2027 (XXV) se publicó en enero de 2026 (bases oficiales: https://www.fundacionantoniogala.org/wp-content/uploads/2026/01/Bases-convocat-26-27-logos_pd.pdf); la de 2027/2028 saldrá previsiblemente en enero-febrero de 2027. Bases 2026/2027 leídas el 4/12/2026: plazo del 30/01 al 15/04/2026, 15 plazas generales más 3 extraordinarias (países mediterráneos) y 1 de investigación sobre la obra de Antonio Gala; cubren alojamiento, manutención, materiales y tutorías en Córdoba de octubre a mayo; solicitud por correo postal (o PDF a convocatoria@fundacionantoniogala.org desde fuera de España). No hacer antes del 20/01/2027. Una convocatoria al año, solo PDF en fundacionantoniogala.org. Encontrada por búsqueda web (Explorador, 01/12/2026). Añadirla a cache/ayudas_extra.json cuando abra.",
   "fuente": "Fundación Antonio Gala",
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 106,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Revisada el 4/12/2026: la XXV convocatoria (curso 2026/2027, bases de enero de 2026) se pidió del 30/01 al 15/04/2026 y está cerrada; la búsqueda no encuentra todavía la XXVI (2027/2028) y la web de la fundación no se ha podido leer (el permiso no se respondió). Corregida la edad en el detalle (18-30 años, no 18-25). No hacer antes del 20/01/2027: entonces buscar las bases 2027-2028 (suelen subirse a /wp-content/uploads/2027/01/) y añadir 1 ayuda a cache/ayudas_extra.json."
  },
  {
   "id": "ambito-comarcal",
