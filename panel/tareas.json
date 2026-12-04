@@ -2941,9 +2941,9 @@
   "fuente": "Gobierno Vasco",
   "seccion": "fuentes",
   "quien": "Claude",
-  "estado": "en_curso",
+  "estado": "hecha",
   "fecha": "2026-12-04",
-  "nota": "Empezada el 4/12/2026 (pasada sin tiempo para acabar): AZPITEK 2026 (euskadi.eus/servicios/1110706) se pidió del 30/12/2025 al 27/03/2026 y está cerrada; la última de inversiones de empresas en protección ambiental que aparece en euskadi.eus (servicios/1026409) es la de 2024, ya resuelta; la de entidades locales que promueven el desarrollo sostenible salió por Orden de 21/10/2026 (BOPV 29/10/2026, 4 M€ en cambio climático, patrimonio natural y Asteklima; plazo de un mes) y cerró hacia el 30/11/2026. Ninguna abierta hasta ahora, 0 ayudas nuevas; falta revisar el resto de líneas (PRUG Urdaibai, Agenda 21 Escolar, US2030, educación ambiental, cambio climático, ideas innovadoras, ciencia ciudadana). Las cámaras de comercio se volvieron a mirar: la sede sigue sin poder leerse y no hay programa 2027 abierto."
+  "nota": "Ninguna línea que falte está abierta; 0 ayudas nuevas. AZPITEK 2026 cerró el 27/03/2026, la de entidades locales que promueven el desarrollo sostenible (Orden de 21/10/2026, BOPV n.º 207 de 29/10/2026, 4 M€) cerró hacia el 30/11/2026, y de inversiones de empresas en protección ambiental y de compensaciones forestales del PRUG de Urdaibai solo aparecen en euskadi.eus las de 2024 y 2020 (ya resueltas), sin orden de 2025 ni 2026 encontrada. La modificación del PES de 18/05/2026 suprime Agenda 21 Escolar, educación para la sostenibilidad en ayuntamientos y US2030, y deja educación ambiental para la ciudadanía, retos del cambio climático e ideas innovadoras (y al parecer ciencia ciudadana) sin dinero hasta 2028 (500.000 € cada una), así que no se convocarán antes."
  },
  {
   "id": "pes-lehendakaritza-lineas-faltan",
@@ -3146,5 +3146,15 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar pes-bienestar-lineas-faltan. No hacer antes del 1/07/2027."
+ },
+ {
+  "id": "industria-medioambiente-2027-vigilar",
+  "titulo": "Publicar las ayudas a empresas para inversiones en protección ambiental y las compensaciones forestales del PRUG de Urdaibai cuando se convoquen",
+  "detalle": "El PES 2025-2028 de Industria, Transición Energética y Sostenibilidad prevé cada año 5 M€ para inversiones de empresas en protección del medio ambiente (convocatoria anual, procedimientos ordinario y simplificado) y 150.000 € para compensaciones forestales del PRUG de Urdaibai, pero en euskadi.eus solo aparecen las convocatorias de 2024 (servicios/1026409) y 2020 (servicios/1077101). Buscar en el BOPV la orden de 2027; si está abierta y no llega por el recolector, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md y mirar por qué no llega por euskadi.eus o la BDNS.",
+  "prioridad": 148,
+  "fuente": "Gobierno Vasco",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "estado": "pendiente"
  }
 ]
