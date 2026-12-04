@@ -736,6 +736,13 @@
    "hacer": "Añadirla a cache/ayudas_extra.json cuando abra, tras comprobar las bases.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-antonio-gala"
+  },
+  {
+   "nombre": "PreZero Iberia: Convocatoria Súmate de proyectos sociales y medioambientales",
+   "por": "Una convocatoria anual para ONG, asociaciones y fundaciones de toda España (también de Euskadi); la de 2026 se pidió en septiembre-octubre.",
+   "hacer": "Vigilar la VI edición (agosto-septiembre de 2027) y añadirla a mano a cache/ayudas_extra.json cuando abra.",
+   "quien": "Claude",
+   "tarea": "fuente-prezero-sumate"
   }
  ]
 }

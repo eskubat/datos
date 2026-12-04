@@ -3124,5 +3124,15 @@
   "estado": "hecha",
   "fecha": "2026-12-04",
   "nota": "El PDF de ordenanzas fiscales de Vitoria-Gasteiz tiene la ordenanza general (unos 200.000 caracteres) delante del IBI, así que el archivo se cortaba justo al empezar esa ordenanza. Ahora las prestaciones de cache/prestaciones.json pueden llevar «partes» (títulos de las ordenanzas que tratan de la bonificación) y recolector/enlaces.js guarda solo esas partes del documento, sin el índice, con otra clave de caché; para prest-vitoria-bonificaciones-energia son las ordenanzas del IBI y del impuesto de vehículos (arts. 17.8, 17 bis y 4.5). Probado con el texto guardado; la primera descarga real será en el recolector de las 05:41 y la ficha volverá a la cola con el texto completo (0 ayudas nuevas, 1 ficha que se podrá redactar)."
+ },
+ {
+  "id": "fuente-prezero-sumate",
+  "titulo": "Fuente nueva: PreZero Iberia (Convocatoria Súmate)",
+  "detalle": "PreZero Iberia (gestión de residuos) convoca cada año la Convocatoria de Ayudas a proyectos sociales y medioambientales «Súmate», abierta a ONG, asociaciones y fundaciones sin ánimo de lucro con domicilio en España e inscritas desde hace al menos un año, también de Euskadi (proyectos en territorio nacional; una solicitud por cada una de las tres áreas). La V edición (2026) se pidió del 1/09 al 4/10/2026 y está cerrada: la dotación son las donaciones de la plantilla más la misma cantidad de la empresa; la plantilla vota 20 preseleccionados y se financian los 10 más votados. Bases oficiales: https://prezero.com/es/asset/download/43456/pz_media_file_file/Bases%2520S%25C3%25BAmate%25202026.docx.pdf?version=2 (solicitud solo por el formulario de la página «Súmate» de prezero.com). 1 convocatoria al año, solo PDF y formulario, sin datos abiertos. Encontrada por búsqueda web (Explorador, 04/12/2026). No hacer antes de agosto de 2027: entonces buscar las bases de la VI edición y añadir 1 ayuda a cache/ayudas_extra.json cuando abra.",
+  "fuente": "PreZero Iberia",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 146,
+  "estado": "pendiente"
  }
 ]
