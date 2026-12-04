@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "id": "bdns-941291",
+  "h": "96db27405e37152f",
+  "titulo": "Premios del certamen de teatro aficionado Ana María Vidal de Brunete",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-msca-pf-2027",
+  "h": "63d5e9ed1766c5cc",
+  "titulo": "MSCA Postdoctoral Fellowships",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
+  "revisar": true
+ }
+]
