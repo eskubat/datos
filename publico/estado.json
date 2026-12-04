@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2026-12-04T17:51:32.814Z",
-  "total": 580,
+  "generado": "2026-12-04T18:06:16.419Z",
+  "total": 579,
   "porAmbito": {
     "municipio": 231,
     "estado": 143,
     "euskadi": 81,
-    "territorio": 93,
+    "territorio": 92,
     "ue": 32
   },
   "porEstado": {
-    "abierta": 466,
+    "abierta": 465,
     "proxima": 60,
     "sinfecha": 54
   },
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 125,
-      "segundos": 32,
+      "segundos": 35,
       "erroresFicha": 0,
       "leidos": 125,
       "nuevas": 65,
@@ -40,7 +40,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 56,
-      "bytes": 9642437
+      "bytes": 9631581
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
@@ -49,56 +49,56 @@
       "segundos": 20,
       "erroresFicha": 0,
       "leidos": 145,
-      "nuevas": 47,
+      "nuevas": 46,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 17,
-      "bytes": 433794
+      "bytes": 435290
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1331,
-      "segundos": 196,
+      "segundos": 188,
       "erroresFicha": 0,
       "leidos": 1331,
       "nuevas": 327,
       "duplicadas": 6,
       "unidas": 6,
-      "descargas": 1421,
+      "descargas": 1422,
       "bytes": 16321599
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 166,
-      "segundos": 6,
+      "segundos": 5,
       "erroresFicha": 0,
       "leidos": 166,
       "nuevas": 38,
       "duplicadas": 108,
       "unidas": 105,
       "descargas": 5,
-      "bytes": 497013
+      "bytes": 494769
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 33,
-      "segundos": 22,
+      "segundos": 21,
       "erroresFicha": 0,
       "leidos": 33,
       "nuevas": 27,
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 33,
-      "bytes": 8286571
+      "bytes": 8289482
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 0,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -124,7 +124,7 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -137,7 +137,7 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 22,
+      "segundos": 24,
       "erroresFicha": 0,
       "leidos": 4,
       "nuevas": 2,
@@ -150,7 +150,7 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 102,
+      "segundos": 106,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -163,7 +163,7 @@
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -215,7 +215,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 16,
+      "segundos": 3,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 3,
@@ -228,7 +228,7 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 27,
-      "segundos": 12,
+      "segundos": 11,
       "erroresFicha": 0,
       "leidos": 30,
       "nuevas": 25,
@@ -239,7 +239,7 @@
     }
   },
   "enlaces": {
-    "comprobados": 1034,
+    "comprobados": 1033,
     "rotos": 1,
     "sustituidos": 0,
     "quitados": 1
