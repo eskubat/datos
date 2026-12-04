@@ -551,9 +551,9 @@
   {
    "nombre": "Eurorregión Nueva Aquitania-Euskadi-Navarra",
    "por": "Convocatorias anuales propias (cultura, ciudadanía, juventud, euskera, investigación, premio de series) para entidades y personas de Euskadi.",
-   "hacer": "Leer el apartado de convocatorias de euroregio.eu y añadir un lector o fichas en cache/ayudas_extra.json.",
+   "hacer": "Web oficial euroregion-naen.eu (euroregio.eu es la Eurorregión Pirineos-Mediterráneo). Con 4-6 convocatorias al año se añaden a mano a cache/ayudas_extra.json (tarea naen-2027-vigilar); el Premio Documental Eurorregional 2027 ya está añadido.",
    "quien": "Claude",
-   "tarea": "fuente-eurorregion-naen"
+   "tarea": "naen-2027-vigilar"
   },
   {
    "nombre": "Fundación Moeve: Premios a la transición ecológica justa",

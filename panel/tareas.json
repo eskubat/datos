@@ -1589,9 +1589,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 74,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-04",
-  "nota": "Sondeos desde GitHub Actions del 4/12 (runs 47291335570 y 47291558653): euroregio.eu es la Eurorregión Pirineos-Mediterráneo (sin convocatorias abiertas y fuera de nuestro ámbito); la web de la NAEN es www.euroregion-naen.eu y su API WordPress responde. Allí hay un anuncio del 26/11/2026 «Punto de Vista acoge el Premio del Documental Eurorregional 2027: candidaturas abiertas» (https://www.euroregion-naen.eu/es/articulos/punto-de-vista-acoge-el-premio-del-documental-eurorregional-2027-candidaturas-abiertas/), que no tenemos; Innovación eurorregional 2026 (abrió el 1/09), Ciudadanía 2026 (marzo) y la Beca eurorregional 2026 (hasta el 1/11) parecen cerradas. Sin tiempo en esta pasada para leer bases y plazo del premio: en la próxima, sondear esa página y las de /es/proyectos/convocatoria-de-proyectos-innovacion/ y /es/premio-audiovisual-eurorregional/ y añadir a cache/ayudas_extra.json las que sigan abiertas. 0 ayudas nuevas por ahora."
+  "nota": "La web de la Eurorregión NAEN es euroregion-naen.eu (euroregio.eu es Pirineos-Mediterráneo). Leída el 4/12 desde GitHub Actions: está abierto el Premio «Documental Eurorregional» 2027 (6.000 €, productoras de Nueva Aquitania, Euskadi y Navarra, del 26/11 al 31/12/2026 a las 12:00), que se añade a cache/ayudas_extra.json (1 ayuda nueva en el recolector de mañana); Innovación eurorregional 2026 (1/09-9/10), Ciudadanía y la Beca eurorregional están cerradas. Con 4-6 convocatorias al año no compensa un lector: queda la tarea naen-2027-vigilar para revisarlas según abran."
  },
  {
   "id": "fuente-eroski-solidaria",
@@ -3016,5 +3016,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar historico-ciencia-lineas."
+ },
+ {
+  "id": "naen-2027-vigilar",
+  "titulo": "Publicar las convocatorias 2027 de la Eurorregión Nueva Aquitania-Euskadi-Navarra cuando abran",
+  "detalle": "Calendario visto el 4/12/2026 en https://www.euroregion-naen.eu/es/ (no en euroregio.eu, que es otra eurorregión): Ciudadanía (marzo), Innovación eurorregional (del 1/09 al 9/10 en 2026, 400.000 €, proyectos con un socio de cada territorio), Beca eurorregional (hasta el 1/11), Premio BIOSALUD Eurorregional, concurso fotográfico «Instantes transfronterizos» y el premio audiovisual anual. La web no deja leerse desde la sesión con WebFetch; usar el sondeo de GitHub Actions (scripts/probe.sh) con las páginas /es/proyectos/… y la API /wp-json/wp/v2/posts. En marzo, junio y septiembre de 2027 mirar qué está abierto y añadirlo a cache/ayudas_extra.json siguiendo docs/RESUMIR.md (las de proyectos en consorcio transfronterizo entre entidades sí se las puede pedir una asociación vasca; comprobar el criterio de convocatorias europeas). No hacer antes del 1/03/2027.",
+  "fuente": "Eurorregión Nueva Aquitania-Euskadi-Navarra",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 138,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar fuente-eurorregion-naen. No hacer antes del 1/03/2027."
  }
 ]
