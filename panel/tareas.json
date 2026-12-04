@@ -2663,9 +2663,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 108,
-  "estado": "pendiente",
-  "fecha": "2026-12-01",
-  "nota": "Comprobación del 2/12/2026: la caché v2 se releyó entera (51 sumarios) y da 0 anuncios de fundaciones; la muestra del 1/12 dice que en V-C el departamento trae las claves codigo, nombre y texto y solo sale 1 anuncio (un fondo de inversión). Para saber si itemsDe se deja anuncios, la muestra ahora cuenta los «identificador» del JSON de la sección y enseña el principio de «texto»; mirarlo en el primer recolector de la tarde (por la mañana el sumario del día aún no está)."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Confirmado en los registros del recolector (GitHub Actions): el 2/12 la sección V-C traía los anuncios bajo dep.texto.item y itemsDe los recogió todos (2 de 2 identificadores, dos fondos de inversión de Kutxabank); el 3/12 el sumario no traía V-C. En 52 sumarios (60 días) hay 0 anuncios de fundaciones y 0 «sin plazo reconocible», así que no hace falta ampliar finAntesDe; he quitado la muestra de recolector/boefundaciones.js. No cambia el número de ayudas: el lector publicará las de fundaciones cuando salgan en el BOE."
  },
  {
   "id": "ace-residencias-2028-vigilar",
