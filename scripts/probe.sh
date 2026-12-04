@@ -1,21 +1,22 @@
 #!/bin/bash
-# Sondeo 4 (tarea historico-ciencia-lineas): ¿están Basque Visiting Fellow (Clare Hall / Ikercambridge), la difusión social
-# del conocimiento científico y el Premio Euskadi de Investigación en Open Data Euskadi y en la BDNS?
-NAV="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+# Sondeo 5 (tarea fuente-eurorregion-naen): ¿qué convocatorias tiene abiertas la Eurorregión Nueva Aquitania-Euskadi-Navarra?
 UA="EskubatBot/1.0 (+https://github.com/eskubat/datos)"
-PAT='cambrid|clare hall|visiting|difusi[oó]n social|conocimiento cient|premio euskadi de investig|ikerketa sari|ikerketako euskadi saria'
-for y in 2023 2024 2025 2026; do
-  echo "=== [historico-ciencia-lineas] Open Data Euskadi $y"
-  curl -sL -A "$NAV" --max-time 120 -o /tmp/od$y.json "https://opendata.euskadi.eus/contenidos/ds_ayudas_subvenciones/ayudas_subvencion_becas_$y/opendata/ayudas.json"
-  node -e '
-const fs=require("fs");let d;try{d=JSON.parse(fs.readFileSync(process.argv[1],"utf8"))}catch(e){console.log("no JSON",e.message);process.exit(0)}
-const arr=Array.isArray(d)?d:Object.values(d).find(Array.isArray)||[];console.log("registros",arr.length);
-const re=new RegExp(process.argv[2],"i");
-const serv=arr.filter(x=>/\/servicios\//.test((x.friendlyUrl||"")+(x.physicalUrl||""))).length;console.log("con url /servicios/:",serv);
-for(const x of arr){const s=JSON.stringify(x);if(re.test(s))console.log(JSON.stringify({t:x.documentName,p:x.procedureDenomination,ini:x.procedureStartDate,fin:x.procedureEndDate,m:x.manager||x.department,u:x.friendlyUrl||x.physicalUrl}))}' /tmp/od$y.json "$PAT"
+txt(){ sed -e 's/<script[^>]*>.*<\/script>//g' -e 's/<[^>]*>/ /g' | tr -s ' \t' ' ' | grep -v '^\s*$'; }
+for u in "https://euroregio.eu/es/convocatorias-euroregionales/ayudas-y-subvenciones/" \
+         "https://euroregio.eu/convocatories-euroregionals/ajuts-i-subvencions" \
+         "https://euroregio.eu/en/" ; do
+  echo "=== [naen] $u"
+  curl -sL -A "$UA" --max-time 60 -w '\nHTTP %{http_code} %{url_effective}\n' "$u" -o /tmp/p.html | tail -1
+  grep -oE 'href="[^"]*(appel|call|convoc|ajut|ayuda|deialdi|aap|apc|projet|proyect)[^"]*"' /tmp/p.html | sort -u | head -60
+  txt < /tmp/p.html | grep -iE 'abiert|obert|ouvert|open|plazo|termini|date limite|deadline|hasta|jusqu|202[67]' | head -60
 done
-for q in "Clare Hall" "Ikercambridge" "difusion social del conocimiento" "Premio Euskadi de Investigacion"; do
-  echo "=== [historico-ciencia-lineas] BDNS «$q»"
-  curl -sG -A "$UA" --max-time 60 "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/busqueda" --data-urlencode "vpd=GE" --data-urlencode "page=0" --data-urlencode "pageSize=30" --data-urlencode "descripcion=$q" --data-urlencode "order=fechaRecepcion" --data-urlencode "direccion=desc" \
-    | node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>{try{const r=JSON.parse(s);for(const x of r.content||[])console.log(x.numeroConvocatoria,x.fechaRecepcion,x.nivel1,"|",x.nivel2,"|",x.nivel3,"|",String(x.descripcion).slice(0,150))}catch(e){console.log("error",s.slice(0,200))}})'
+for t in pages posts; do
+  echo "=== [naen] wp-json $t"
+  curl -sL -A "$UA" --max-time 60 "https://euroregio.eu/wp-json/wp/v2/$t?per_page=40&orderby=modified&_fields=id,date,modified,link,title" \
+   | node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>{try{for(const x of JSON.parse(s))console.log(x.modified,x.link,"|",x.title&&x.title.rendered)}catch(e){console.log("error",s.slice(0,300))}})'
+done
+for q in appel convocatoria deialdia call; do
+  echo "=== [naen] wp-json search $q"
+  curl -sL -A "$UA" --max-time 60 "https://euroregio.eu/wp-json/wp/v2/search?search=$q&per_page=30" \
+   | node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>{try{for(const x of JSON.parse(s))console.log(x.subtype,x.url,"|",x.title)}catch(e){console.log("error",s.slice(0,300))}})'
 done

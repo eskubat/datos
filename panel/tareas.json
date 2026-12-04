@@ -1589,7 +1589,7 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 74,
-  "estado": "pendiente",
+  "estado": "en_curso",
   "fecha": "2026-12-03",
   "nota": "Intento del 3/12/2026 (16:45): WebFetch de euroregio.eu pidió permiso y no hubo respuesta, así que sigue sin leerse la lista de convocatorias abiertas de la Eurorregión NAEN; la búsqueda solo trae las bases de APC 2025 y 2026 (cerradas). Ojo: euroregio-epm.wiin.io es el portal de la Eurorregión Pirineos-Mediterráneo (no la nuestra); allí solo está abierto TERRA-Med (doctorado MSCA de Occitania, Cataluña y Baleares, hasta el 31/12/2026), que no se añade por no ser de nuestro ámbito. 0 ayudas nuevas; en la próxima pasada leer euroregio.eu (o con un sondeo de GitHub Actions como el del 1/12). Sondeo desde GitHub Actions del 1/12 (run 46584321963, como EskubatBot): euroregio.eu responde 200 y enlaza /convocatories-euroregionals/ajuts-i-subvencions#convocatories-obertes; falta leer esa página con otro sondeo."
  },
