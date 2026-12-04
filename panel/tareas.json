@@ -2905,9 +2905,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 128,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las siete líneas tiene plazo abierto: las ayudas a promotores para alquiler protegido o asequible ya las tenemos (fomento al alquiler, abiertas hasta agotar crédito), y de grupos de investigación, perspectiva de género en el planeamiento, paisaje, regeneración urbana y planes estratégicos locales no aparece ninguna convocatoria de 2026 en el BOPV (la última de género es de 2022). Las dos órdenes que Vivienda anunció el 9/07/2026 (200.000 € para Agendas Urbanas Locales de ayuntamientos y 600.000 € para nuevas Opengela) no se encuentran publicadas en el BOPV. No se añade nada; 0 ayudas nuevas y sin cambios de código."
  },
  {
   "id": "pes-salud-lineas-faltan",
@@ -3088,5 +3088,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida desde pes-trabajo-lineas-faltan. Volver a mirar el Juan de los Toyos desde el 15/12/2026."
+ },
+ {
+  "id": "vivienda-agenda-urbana-opengela-vigilar",
+  "titulo": "Publicar las órdenes de Agendas Urbanas Locales y Opengela del Departamento de Vivienda cuando salgan en el BOPV",
+  "detalle": "El Gobierno Vasco anunció el 9/07/2026 (Irekia, noticia 111824) dos órdenes en tramitación: 200.000 € para que los ayuntamientos elaboren su Agenda Urbana Local (hasta 15.000 € según población, 100 % de la asistencia técnica) y 600.000 € para crear nuevas Opengela (oficinas de barrio de regeneración urbana) en barrios vulnerables. A 4/12/2026 no se encuentran en el BOPV. Desde el 15/12/2026, buscarlas en el BOPV y euskadi.eus; si alguna tiene plazo abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md y mirar por qué no la recoge el lector del BOPV.",
+  "fuente": "Departamento de Vivienda y Agenda Urbana",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 144,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar pes-vivienda-lineas-faltan. No hacer antes del 15/12/2026."
  }
 ]
