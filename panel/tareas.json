@@ -2869,9 +2869,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 125,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las seis líneas tiene hoy plazo abierto, así que no se esperan ayudas nuevas. Relevo generacional 2026 (Orden de 16/06/2026, BOPV 30/06, concurrencia sucesiva, espacios test y cesión de explotaciones) se pidió del 1/07 al 30/09/2026 e Ikerbat 2026 (Orden de 27/08/2026, BOPV 22/09, I+D+i en la cadena agroalimentaria y de la madera; sucede a Berriker) del 23/09 al 22/10/2026; ninguna de las dos está en el histórico. Sendotu (avales y bonificación de intereses para pymes, 18 M€ previstos en mayo) no tiene orden 2026 publicada que se encuentre, Itsaspen no se convoca desde 2023 y BEROSI y Baskegur no tienen convocatoria pública (proyecto y clúster, sin rastro en el BOPV). No he cambiado código; las dos líneas de 2026 que faltan en el histórico quedan en la tarea nueva historico-alimentacion-2026-faltan."
  },
  {
   "id": "pes-cultura-lineas-faltan",
@@ -3052,5 +3052,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar pes-educacion-lineas-faltan."
+ },
+ {
+  "id": "historico-alimentacion-2026-faltan",
+  "titulo": "Histórico: convocatorias 2026 de Alimentación que no llegaron (Relevo generacional e Ikerbat)",
+  "detalle": "Al cerrar pes-alimentacion-lineas-faltan se vio que dos órdenes de 2026 del Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca no están en publico/historico.json: Relevo generacional 2026 (Orden de 16/06/2026, BOPV 30/06/2026, https://www.euskadi.eus/bopv2/datos/2026/06/2602922a.pdf; ficha https://www.euskadi.eus/ayuda_subvencion/2026/incentivacion-relevo-generacional/web01-tramite/es/) e Ikerbat 2026 (Orden de 27/08/2026, BOPV 22/09/2026, https://www.euskadi.eus/bopv2/datos/2026/09/2603975a.pdf; ficha https://www.euskadi.eus/ayuda_subvencion/2026/ikerbat/web01-tramite/es/). Mirar por qué no entraron (Open Data, boletines, filtros de historico.js) y corregirlo para que las de 2027 sí lleguen; Ikerbat sucede a Berriker (que sí está en el histórico de 2024), así que conviene enlazarlas.",
+  "fuente": "Histórico",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 141,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar pes-alimentacion-lineas-faltan."
  }
 ]
