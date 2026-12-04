@@ -3112,5 +3112,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida desde pes-salud-lineas-faltan."
+ },
+ {
+  "id": "ordenanzas-fiscales-cortadas",
+  "titulo": "No cortar las ordenanzas fiscales largas de las bonificaciones municipales",
+  "detalle": "El archivo de prest-vitoria-bonificaciones-energia (ordenanzas fiscales 2026 de Vitoria-Gasteiz, https://www.vitoria-gasteiz.org/docs/wb021/contenidosEstaticos/adjuntos/es/59/86/105986.pdf) se corta en el límite MAX_POR_DOC = 200.000 caracteres de recolector/enlaces.js, al empezar la ordenanza del IBI, así que no trae los artículos de las bonificaciones (IBI art. 17.8 y 17 bis, IVTM art. 4.5) y la ficha no se puede redactar. Qué hacer: para las prestaciones de bonificaciones fiscales (cache/prestaciones.json), quedarse solo con los artículos de las ordenanzas que tratan de la bonificación (o subir el límite para esos documentos), de modo que el archivo incluya los artículos citados. Mientras tanto se ha pedido el documento en cache/docs_pedidos.json.",
+  "fuente": "Revisión de fichas",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 30,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida por la tarea de resúmenes."
  }
 ]

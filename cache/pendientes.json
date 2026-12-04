@@ -44,28 +44,6 @@
   "caracteresRevision": 119640
  },
  {
-  "id": "extra-tabakalera-2deo-serieak-2027",
-  "h": "0e844bdbb7e209d9",
-  "titulo": "2deo serieak: convocatoria para el desarrollo de proyectos innovadores de nuevos/as creadores/as de series",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Tabakalera",
-  "archivo": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
-  "caracteres": 15136,
-  "archivoRevision": "cache/fuentes/extra-tabakalera-2deo-serieak-2027-ce8699bc.txt",
-  "caracteresRevision": 15136
- },
- {
-  "id": "extra-tabakalera-audiogile-berriak-2027",
-  "h": "86da6e4c64159574",
-  "titulo": "Audiogile Berriak. Convocatoria de proyectos de ficción sonora de Tabakalera y EITB",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Tabakalera",
-  "archivo": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
-  "caracteres": 938,
-  "archivoRevision": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
-  "caracteresRevision": 938
- },
- {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -97,17 +75,6 @@
   "caracteres": 1723,
   "archivoRevision": "cache/fuentes/oarso-1223-7bb9dc7b.txt",
   "caracteresRevision": 1723
- },
- {
-  "id": "extra-naen-documental-2027",
-  "h": "707164760df555fe",
-  "titulo": "Premio «Documental Eurorregional» de la Eurorregión Nueva Aquitania-Euskadi-Navarra",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Eurorregión Nueva Aquitania-Euskadi-Navarra",
-  "archivo": "cache/fuentes/extra-naen-documental-2027-80112b9f.txt",
-  "caracteres": 270350,
-  "archivoRevision": "cache/fuentes/extra-naen-documental-2027-80112b9f.txt",
-  "caracteresRevision": 270350
  },
  {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
@@ -167,28 +134,6 @@
   "caracteresRevision": 36508
  },
  {
-  "id": "extra-msca-citizens-2027",
-  "h": "0ba04ac9d12136a8",
-  "titulo": "MSCA and Citizens",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/extra-msca-citizens-2027-46c1f5a3.txt",
-  "caracteres": 9990,
-  "archivoRevision": "cache/fuentes/extra-msca-citizens-2027-46c1f5a3.txt",
-  "caracteresRevision": 9990
- },
- {
-  "id": "bdns-945552",
-  "h": "ebb6fe9ce3f2589d",
-  "titulo": "Subvención para la realización de acciones para la promoción de la movilidad activa y autónoma en los desplazamientos al colegio. Curso escolar",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
-  "archivo": "cache/fuentes/bdns-945552-0260b79d.txt",
-  "caracteres": 92931,
-  "archivoRevision": "cache/fuentes/bdns-945552-0260b79d.txt",
-  "caracteresRevision": 92931
- },
- {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
   "h": "66b852f87633e86a",
   "titulo": "Subvenciones destinadas al diseño, desarrollo o evaluación de proyectos",
@@ -211,28 +156,6 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
- },
- {
-  "id": "extra-msca-pf-2027",
-  "h": "8ddf3a5ad52f18fa",
-  "titulo": "MSCA Postdoctoral Fellowships",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
-  "caracteres": 12368,
-  "archivoRevision": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
-  "caracteresRevision": 12368
- },
- {
-  "id": "extra-eic-accelerator-2027",
-  "h": "2b14b74de59c1418",
-  "titulo": "EIC Accelerator",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
-  "caracteres": 6688,
-  "archivoRevision": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
-  "caracteresRevision": 6688
  },
  {
   "id": "bdns-942548",
@@ -349,19 +272,6 @@
   "caracteresRevision": 366
  },
  {
-  "id": "bdns-942787",
-  "h": "f3d565444dc23520",
-  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
-  "organismoSugerido": "ayto-errenteria",
-  "organismoFuente": "Ayuntamiento de errenteria",
-  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteres": 147749,
-  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
-  "caracteresRevision": 1357,
-  "docsCambiados": 0,
-  "docsSinCambios": 9
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -384,28 +294,6 @@
   "caracteresRevision": 29159
  },
  {
-  "id": "botha-2026-140-03403-c-pdf",
-  "h": "8052e0efa6a86370",
-  "titulo": "Aprobación de las bases reguladoras de la convocatoria de subvenciones culturales y deportivas",
-  "organismoSugerido": "ayto-artziniega",
-  "organismoFuente": "Ayuntamiento de Artziniega",
-  "archivo": "cache/fuentes/botha-2026-140-03403-c-pdf-8bd341c2.txt",
-  "caracteres": 25206,
-  "archivoRevision": "cache/fuentes/botha-2026-140-03403-c-pdf-8bd341c2.txt",
-  "caracteresRevision": 25206
- },
- {
-  "id": "botha-2026-140-03427-c-pdf",
-  "h": "c7c57758a0295d76",
-  "titulo": "Bases para la concesión de ayudas para el estudio de euskara",
-  "organismoSugerido": "ayto-lagran",
-  "organismoFuente": "Ayuntamiento de Lagrán",
-  "archivo": "cache/fuentes/botha-2026-140-03427-c-pdf-8a6c17f7.txt",
-  "caracteres": 7432,
-  "archivoRevision": "cache/fuentes/botha-2026-140-03427-c-pdf-8a6c17f7.txt",
-  "caracteresRevision": 7432
- },
- {
   "id": "prest-vitoria-bonificaciones-energia",
   "h": "e66797a656b07605",
   "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
@@ -415,19 +303,6 @@
   "caracteres": 200111,
   "archivoRevision": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
   "caracteresRevision": 200111
- },
- {
-  "id": "bdns-945988",
-  "h": "125eb5a90ba54ae2",
-  "titulo": "IV Concurso de Fotografía Luces de Otoño",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cieza",
-  "archivo": "cache/fuentes/bdns-945988-2d9e57ea.txt",
-  "caracteres": 25548,
-  "archivoRevision": "cache/revision/bdns-945988-2d9e57ea.txt",
-  "caracteresRevision": 7299,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
  },
  {
   "id": "bdns-890304",
@@ -474,105 +349,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-882970",
-  "h": "73ba4e470e02ef84",
-  "titulo": "Real Decreto 3/, de 10 de enero, por el que se establecen las normas especiales para la concesión de ayudas previas a la jubilación ordinaria",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de trabajo",
-  "archivo": "cache/fuentes/bdns-882970-56a85656.txt",
-  "caracteres": 44246,
-  "archivoRevision": "cache/fuentes/bdns-882970-56a85656.txt",
-  "caracteresRevision": 44246
- },
- {
-  "id": "bdns-882964",
-  "h": "0ee0df992f116415",
-  "titulo": "Real Decreto 908/, de 22 de noviembre,",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de trabajo",
-  "archivo": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
-  "caracteres": 28240,
-  "archivoRevision": "cache/fuentes/bdns-882964-b9bb2d7b.txt",
-  "caracteresRevision": 28240
- },
- {
-  "id": "extra-auto-plus-linea1-2026",
-  "h": "7f33c622e300a42c",
-  "titulo": "Orden por la que se efectúa la convocatoria correspondiente al de la del Programa Auto+",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
-  "caracteres": 3082,
-  "archivoRevision": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
-  "caracteresRevision": 3082
- },
- {
-  "id": "bdns-934864",
-  "h": "15fe4ac09959a170",
-  "titulo": "Premios con motivo de la realización de la v bienal de artes visuales pluri-identitats. curso",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-934864-96899c32.txt",
-  "caracteres": 33165,
-  "archivoRevision": "cache/fuentes/bdns-934864-96899c32.txt",
-  "caracteresRevision": 33165
- },
- {
-  "id": "extra-fund-naturgy-efigy-ix",
-  "h": "1a6dedcec7561fa5",
-  "titulo": "Certamen Tecnológico Efigy (Fundación Naturgy), IX edición",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Fundación Naturgy",
-  "archivo": "cache/fuentes/extra-fund-naturgy-efigy-ix-8bbe6573.txt",
-  "caracteres": 42123,
-  "archivoRevision": "cache/fuentes/extra-fund-naturgy-efigy-ix-8bbe6573.txt",
-  "caracteresRevision": 42123
- },
- {
-  "id": "bdns-946532",
-  "h": "f5230d6aa913443f",
-  "titulo": "Bases premios prueba xxxviii edición medio maratón _villa de puente genil_2026",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de puente genil",
-  "archivo": "cache/fuentes/bdns-946532-94c14fad.txt",
-  "caracteres": 29726,
-  "archivoRevision": "cache/fuentes/bdns-946532-94c14fad.txt",
-  "caracteresRevision": 29726
- },
- {
-  "id": "bdns-932953",
-  "h": "3b34b7403ba81bc8",
-  "titulo": "Edición del Premio de Investigación del CES de Andalucía",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería de empleo, empresa y trabajo autónomo",
-  "archivo": "cache/fuentes/bdns-932953-b347e514.txt",
-  "caracteres": 58104,
-  "archivoRevision": "cache/fuentes/bdns-932953-b347e514.txt",
-  "caracteresRevision": 58104
- },
- {
-  "id": "bdns-907995",
-  "h": "3ff17b2216fcd44b",
-  "titulo": "Premio histórico-literario castillo de matrera",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de villamartín",
-  "archivo": "cache/fuentes/bdns-907995-5b0acde4.txt",
-  "caracteres": 179517,
-  "archivoRevision": "cache/fuentes/bdns-907995-5b0acde4.txt",
-  "caracteresRevision": 179517
- },
- {
-  "id": "bdns-921434",
-  "h": "91cd8ff47b334320",
-  "titulo": "Xxvii premios jorge juan de matemáticas de la universidad de alicante",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-921434-2d521030.txt",
-  "caracteres": 31008,
-  "archivoRevision": "cache/fuentes/bdns-921434-2d521030.txt",
-  "caracteresRevision": 31008
- },
- {
   "id": "bdns-888786",
   "h": "91930a1980e69f51",
   "titulo": "Ayudas a la movilidad erasmus + ka131 prácticas para estudiantes de doctorado de la universidad de alicante",
@@ -582,17 +358,6 @@
   "caracteres": 59488,
   "archivoRevision": "cache/fuentes/bdns-888786-6fab0933.txt",
   "caracteresRevision": 59488
- },
- {
-  "id": "bdns-909881",
-  "h": "564213752248b517",
-  "titulo": "Vii concurso nacional de teatro aficionado \"raúl ferrández\"",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Instituto municipal de cultura joaquín chapaprieta torregrosa",
-  "archivo": "cache/fuentes/bdns-909881-a79a91d7.txt",
-  "caracteres": 11265,
-  "archivoRevision": "cache/fuentes/bdns-909881-a79a91d7.txt",
-  "caracteresRevision": 11265
  },
  {
   "id": "bdns-945801",
@@ -606,39 +371,6 @@
   "caracteresRevision": 41238
  },
  {
-  "id": "bdns-944857",
-  "h": "ea1399c02687540d",
-  "titulo": "Subvenciones comunidades asturianas con reconocimiento de asturianía",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Consejería de presidencia, reto demográfico, igualdad y turismo",
-  "archivo": "cache/fuentes/bdns-944857-3b8ce258.txt",
-  "caracteres": 68380,
-  "archivoRevision": "cache/fuentes/bdns-944857-3b8ce258.txt",
-  "caracteresRevision": 68380
- },
- {
-  "id": "bdns-941499",
-  "h": "392db6bc4481a90b",
-  "titulo": "Bases y convocatoria de premio antón losada diéguez-edición xlii",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de carballiño, o",
-  "archivo": "cache/fuentes/bdns-941499-f407d2d3.txt",
-  "caracteres": 20077,
-  "archivoRevision": "cache/fuentes/bdns-941499-f407d2d3.txt",
-  "caracteresRevision": 20077
- },
- {
-  "id": "aecc-biologia-medicina-prevencion-aecc-2027",
-  "h": "62ccc85dd4798072",
-  "titulo": "Biología y Medicina de la Prevención AECC",
-  "organismoSugerido": "fund-aecc",
-  "organismoFuente": "Asociación Española Contra el Cáncer",
-  "archivo": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
-  "caracteres": 145606,
-  "archivoRevision": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
-  "caracteresRevision": 145606
- },
- {
   "id": "bdns-946642",
   "h": "932ce6f879ace6c1",
   "titulo": "Becas para realizar cursos de idiomas en el centro superior de idiomas de la universidad de alicante – segundo semestre",
@@ -650,28 +382,6 @@
   "caracteresRevision": 51439
  },
  {
-  "id": "bdns-945133",
-  "h": "dd47fd061eea2504",
-  "titulo": "Concurso del cartel anunciador de las Fiestas Mayores",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cullera",
-  "archivo": "cache/fuentes/bdns-945133-00f96630.txt",
-  "caracteres": 20654,
-  "archivoRevision": "cache/fuentes/bdns-945133-00f96630.txt",
-  "caracteresRevision": 20654
- },
- {
-  "id": "bdns-939355",
-  "h": "3c623202246c10e9",
-  "titulo": "Aprobación de bases xxvii festival de cine de sant joan d’alacant. convocatoria anticipada",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de sant joan d'alacant",
-  "archivo": "cache/fuentes/bdns-939355-de8ab964.txt",
-  "caracteres": 29491,
-  "archivoRevision": "cache/fuentes/bdns-939355-de8ab964.txt",
-  "caracteresRevision": 29491
- },
- {
   "id": "bdns-911713",
   "h": "d551ee8f45809cdf",
   "titulo": "Programa erasmus+ prácticas. estancias hasta el 31/07/",
@@ -681,28 +391,6 @@
   "caracteres": 40978,
   "archivoRevision": "cache/fuentes/bdns-911713-4f3742e1.txt",
   "caracteresRevision": 40978
- },
- {
-  "id": "extra-fund-ama-becas-2026-27",
-  "h": "a7b684cc56d34e3f",
-  "titulo": "Becas Fundación A. M. A. (cursos de preparación MIR, FIR, EIR, PIR, QIR",
-  "organismoSugerido": "fund-ama",
-  "organismoFuente": "Fundación A.M.A.",
-  "archivo": "cache/fuentes/extra-fund-ama-becas-2026-27-fd53203c.txt",
-  "caracteres": 27042,
-  "archivoRevision": "cache/fuentes/extra-fund-ama-becas-2026-27-fd53203c.txt",
-  "caracteresRevision": 27042
- },
- {
-  "id": "extra-fund-naturgy-iniciativa-social-viii",
-  "h": "c188713595ef6634",
-  "titulo": "Premio a la mejor iniciativa social en el ámbito energético (Fundación Naturgy), VIII edición",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Fundación Naturgy",
-  "archivo": "cache/fuentes/extra-fund-naturgy-iniciativa-social-viii-60804716.txt",
-  "caracteres": 42349,
-  "archivoRevision": "cache/fuentes/extra-fund-naturgy-iniciativa-social-viii-60804716.txt",
-  "caracteresRevision": 42349
  },
  {
   "id": "bdns-884152",
@@ -749,17 +437,6 @@
   "caracteres": 131545,
   "archivoRevision": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
   "caracteresRevision": 131545
- },
- {
-  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
-  "h": "541f9c27e3a71fce",
-  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
-  "caracteres": 6561,
-  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
-  "caracteresRevision": 6561
  },
  {
   "id": "bdns-913078",
