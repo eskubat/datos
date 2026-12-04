@@ -1,5 +1,18 @@
 [
  {
+  "id": "eus-ayuda-subvencion-2026-faros",
+  "h": "9e24cb63cb595b9e",
+  "titulo": "Faros de innovación",
+  "organismoSugerido": "gv-ciencia",
+  "organismoFuente": "Ciencia, Universidades e Innovación",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-faros-c620574c.txt",
+  "caracteres": 143484,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-faros-c620574c.txt",
+  "caracteresRevision": 70857,
+  "docsCambiados": 9,
+  "docsSinCambios": 4
+ },
+ {
   "id": "bdns-944124",
   "h": "eb11b96431e9f018",
   "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 717/",
@@ -437,19 +450,6 @@
   "caracteres": 3082,
   "archivoRevision": "cache/fuentes/extra-auto-plus-linea1-2026-e3803090.txt",
   "caracteresRevision": 3082
- },
- {
-  "id": "bdns-938125",
-  "h": "846fa1b149919551",
-  "titulo": "Premio \" juan valera \" novela",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cabra",
-  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
-  "caracteres": 8093,
-  "archivoRevision": "cache/revision/bdns-938125-645b1be3.txt",
-  "caracteresRevision": 251,
-  "docsCambiados": 0,
-  "docsSinCambios": 1
  },
  {
   "id": "bdns-934864",

@@ -1180,16 +1180,16 @@
   ],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2026-12-03",
-  "intentos": 4,
+  "fecha": "2026-12-04",
+  "intentos": 5,
   "probadas": [
    {
     "url": "https://www.araba.eus/botha/Boletines/2025/120/2025_120_02870_C.pdf",
-    "motivo": "pdftotext falla (189503 bytes)"
+    "motivo": "red: fetch failed"
    },
    {
     "url": "https://www.araba.eus/botha/Boletines/2025/120/2025_120_02870_c.pdf",
-    "motivo": "pdftotext falla (189503 bytes)"
+    "motivo": "es de otra convocatoria"
    }
   ]
  },
@@ -1212,8 +1212,8 @@
    "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-03",
-  "intentos": 4,
+  "fecha": "2026-12-04",
+  "intentos": 5,
   "probadas": [
    {
     "url": "https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/bonificacion-en-el-impuesto-de-bienes-inmuebles-por-sistemas-de-aprovechamiento-de-energia-solar-3025972",
@@ -1226,8 +1226,8 @@
   "botha": [],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2026-12-03",
-  "intentos": 3,
+  "fecha": "2026-12-04",
+  "intentos": 4,
   "probadas": []
  },
  "bdns-899204": {
@@ -1237,12 +1237,12 @@
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-03",
-  "intentos": 1,
+  "fecha": "2026-12-04",
+  "intentos": 2,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf",
-    "motivo": "no es PDF (text/html, 44334 bytes)"
+    "motivo": "no es PDF (text/html, 49146 bytes)"
    }
   ]
  }
