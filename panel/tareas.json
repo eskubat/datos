@@ -2965,9 +2965,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 133,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las 4 líneas que faltan está abierta; 0 ayudas nuevas. Los proyectos de investigación en PRL 2026 (Resolución de 27/05/2026, BOPV n.º 105 de 5/06/2026, 350.000 €, hasta 100.000 € por proyecto; ficha https://www.euskadi.eus/servicios/0048512) cerraron hacia el 6/07/2026, y el Premio al compromiso con la PRL 2026 (BOPV n.º 166 de 1/09/2026, sin dotación: diploma y placa) cerró hacia el 2/10/2026; ninguna de las dos está en historico.json, así que no entraron por euskadi.eus ni por el BOPV. De la formación y divulgación para autónomos y emprendedores no se ha encontrado convocatoria en 2025 ni 2026, y las unidades docentes MIR/EIR van a servicios de salud públicos (no es para el público de la app). Queda la tarea osalan-2027-vigilar."
  },
  {
   "id": "pes-hacienda-lineas-faltan",
@@ -3168,5 +3168,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida desde pes-lehendakaritza-lineas-faltan."
+ },
+ {
+  "id": "osalan-2027-vigilar",
+  "titulo": "Publicar los proyectos de investigación en PRL de OSALAN 2027 cuando se convoquen y mirar por qué no entran por el recolector",
+  "detalle": "La convocatoria de OSALAN de ayudas a proyectos de investigación en seguridad y salud en el trabajo (2026: Resolución de 27/05/2026, BOPV n.º 105 de 5/06/2026, un mes de plazo, 350.000 €, personas jurídicas con actividad económica en la CAE; ficha https://www.euskadi.eus/servicios/0048512) no está en historico.json, así que no llegó por euskadi.eus ni por el lector de boletines (BOPV). Desde el 15/05/2027 buscarla en el BOPV y en euskadi.eus; si está abierta, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md, y mirar por qué no la recogen los lectores de euskadi.eus y del BOPV (quizá por el organismo «Osalan-Instituto Vasco de Seguridad y Salud Laborales»), arreglándolo si es sencillo. El Premio al compromiso con la PRL (septiembre) no tiene dotación económica, así que no hace falta publicarlo. No hacer antes del 15/05/2027.",
+  "fuente": "Gobierno Vasco · OSALAN",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 150,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar pes-osalan-lineas-faltan. No hacer antes del 15/05/2027."
  }
 ]
