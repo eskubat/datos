@@ -2917,9 +2917,9 @@
   "fuente": "Gobierno Vasco",
   "seccion": "fuentes",
   "quien": "Claude",
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las líneas que faltan tiene plazo abierto: las rotaciones externas de residentes 2026 (Orden de 8/09/2026, BOPV 18/09/2026, hasta 1.260 €) se pidieron del 19/09 al 18/10/2026; las líneas 3.4.3 (participación ciudadana en salud) y 3.4.4 (medicina familiar y comunitaria), nuevas en el PAS 2026 con 60.000 € cada una, no tienen orden publicada, y las becas de formación de profesionales sanitarios 2026 tampoco (la de 2025 salió en el BOPV el 15/09/2025). No se añade nada; 0 ayudas nuevas. La línea de rotaciones (anual desde 2023) no está en publico/historico.json, así que queda una tarea de seguimiento."
  },
  {
   "id": "pes-bienestar-lineas-faltan",
@@ -3100,5 +3100,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar pes-vivienda-lineas-faltan. No hacer antes del 15/12/2026."
+ },
+ {
+  "id": "salud-formacion-profesionales-vigilar",
+  "titulo": "Publicar las becas de formación de profesionales sanitarios 2026 y las órdenes de participación ciudadana en salud y medicina familiar y comunitaria cuando salgan; meter las rotaciones de residentes en el histórico",
+  "detalle": "Del PES/PAS 2026 de Salud (Dirección de Transformación, Planificación y Digitalización en Salud, programa 41142) quedan sin convocar a 4/12/2026: becas y ayudas para la formación de profesionales del ámbito sanitario 2026 (108.000 € en 2026 y 72.000 € en 2027; la de 2025 fue la Orden de 16/07/2025, BOPV 15/09/2025, servicio https://www.euskadi.eus/servicios/0086112, un mes de plazo), formación y fortalecimiento de la participación ciudadana en salud (60.000 €, asociaciones de pacientes) y apoyo a la medicina familiar y comunitaria (60.000 €). Buscar en el BOPV (consejero de Salud) cada mes; si sale una orden con plazo abierto y no llega por euskadi.eus o la BDNS, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md. Además, las ayudas para rotaciones externas de residentes (anuales desde 2023; 2026: Orden de 8/09/2026, BOPV 18/09/2026, https://www.euskadi.eus/bopv2/datos/2026/09/2603937a.shtml, plazo 19/09-18/10) no están en publico/historico.json: mirar en recolector/historico.js por qué no entran (BDNS u Open Data) para que se anuncie como prevista en septiembre de 2027.",
+  "fuente": "Departamento de Salud (BOPV)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 145,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida desde pes-salud-lineas-faltan."
  }
 ]
