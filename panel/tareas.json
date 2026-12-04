@@ -1554,8 +1554,8 @@
   "quien": "Claude",
   "prioridad": 69,
   "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Revisada el 3/12/2026: la Emprendimiento Verde 2026 sigue en cache/ayudas_extra.json (extra-fund-endesa-emprendimiento-verde-2026, plazo hasta el 18/12/2026) y sale en publico/ayudas.json. La búsqueda trae además una nota de Endesa «Premios Endesa Educa XI edición» (https://www.endesa.com/es/prensa/sala-de-prensa/noticias/social/premios-endesa-educa-xi-edicion) cuyo plazo no he podido comprobar: en esta pasada no se pudo leer ninguna página (fundacionendesa.org ni sede.camara.es; las peticiones de acceso caducaron sin respuesta). Sigue pendiente: leer la ficha de Emprendimiento Verde y la nota de Endesa Educa XI (con WebFetch o un sondeo) y, si Endesa Educa está abierta y se puede pedir desde Euskadi, añadirla a cache/ayudas_extra.json. 0 ayudas nuevas por ahora."
+  "fecha": "2026-12-04",
+  "nota": "Revisada el 4/12/2026: los Premios Endesa Educa XI (2026-2027; equipos de ESO, Bachillerato y FP y centros educativos de toda España, 10.000 € en cuatro premios) solo admitían inscripción del 1/10 al 30/10/2026, así que están cerrados y no se añaden; la Emprendimiento Verde 2026 sigue publicada desde cache/ayudas_extra.json hasta el 18/12/2026. 0 ayudas nuevas y sin cambios de código. Volver a mirar desde el 1/09/2027 (Biodiversidad en septiembre, Endesa Educa XII en octubre y Emprendimiento Verde en noviembre)."
  },
  {
   "id": "fuente-fundacion-banco-sabadell",
