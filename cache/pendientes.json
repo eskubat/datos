@@ -88,17 +88,15 @@
   "caracteresRevision": 1723
  },
  {
-  "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
-  "h": "48d33c5a11f774e7",
-  "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de Donostia / San Sebastián",
-  "archivo": "cache/fuentes/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
-  "caracteresRevision": 202761,
-  "docsCambiados": 7,
-  "docsSinCambios": 0
+  "id": "extra-naen-documental-2027",
+  "h": "707164760df555fe",
+  "titulo": "Premio «Documental Eurorregional» de la Eurorregión Nueva Aquitania-Euskadi-Navarra",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Eurorregión Nueva Aquitania-Euskadi-Navarra",
+  "archivo": "cache/fuentes/extra-naen-documental-2027-80112b9f.txt",
+  "caracteres": 270350,
+  "archivoRevision": "cache/fuentes/extra-naen-documental-2027-80112b9f.txt",
+  "caracteresRevision": 270350
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -694,17 +692,6 @@
   "caracteres": 131545,
   "archivoRevision": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
   "caracteresRevision": 131545
- },
- {
-  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
-  "h": "541f9c27e3a71fce",
-  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
-  "caracteres": 6561,
-  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
-  "caracteresRevision": 6561
  },
  {
   "id": "bdns-913078",
