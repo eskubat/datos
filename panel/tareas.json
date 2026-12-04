@@ -2845,9 +2845,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 123,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las seis líneas tiene hoy plazo abierto, así que no se esperan ayudas nuevas. EUSKARARTEA de concertados (Orden de 24/08/2026, BOPV 31/08) se pidió del 1 al 30/09/2026; mantenimiento del empleo (Orden de 19/05/2026, BOPV 11/06/2026) ya está en el histórico como recolocación y jubilación parcial; investigación e innovación aplicadas e innovación 4.0 en FP corresponden a proyectos de innovación y emprendimiento 2026-2027 (ya en el histórico) y a la orden de maquinaria y equipamiento de FP (BOPV 07/07/2026, ámbito 2 entornos 4.0/5.0, cerrada en agosto); no hay convocatoria 2026 publicada de la oferta modular flexible de FP (la última, BOPV octubre de 2024) ni convocatoria pública de HUHEZI (orden de 100.000 € para profesorado, sin rastro en BOPV). No he cambiado código; las líneas de 2026 que faltan en el histórico quedan en la tarea nueva historico-educacion-2026-faltan."
  },
  {
   "id": "pes-ura-lineas-faltan",
@@ -3040,5 +3040,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar centros-arte-seguimiento. No hacer antes del 15/01/2027."
+ },
+ {
+  "id": "historico-educacion-2026-faltan",
+  "titulo": "Histórico: convocatorias 2026 de Educación que no llegaron (maquinaria FP, 6º Plan FP, EUSKARARTEA y Gestión Lingüística de concertados)",
+  "detalle": "Al revisar pes-educacion-lineas-faltan (04/12/2026) vi que publico/historico.json no recoge estas convocatorias de 2026, todas ya cerradas: maquinaria y equipamiento de FP en concertados (Orden de 16/06/2026, BOPV 07/07/2026, https://www.euskadi.eus/bopv2/datos/2026/07/2603080a.pdf; el histórico solo tiene 2023 y 2024), líneas de los ámbitos estratégicos del 6º Plan Vasco de FP 2026-2027 (https://www.euskadi.eus/contenidos/anuncio_tablon/res_4031912/es_def/adjuntos/Resolucion_cast-Lineas-2026-2027.pdf; el histórico llega a 2025), EUSKARARTEA en concertados (Orden de 24/08/2026, BOPV 31/08/2026, plazo 1-30/09; https://www.euskadi.eus/convocatorias-ehika/-/euskarartea-es/) y Proyecto de Gestión Lingüística en concertados 2026-2027 (Orden de 27/08/2026, BOPV 07/09/2026, https://www.euskadi.eus/bopv2/datos/2026/09/2603822a.pdf). Mirar si están en Open Data Euskadi y por qué no entran (filtros de recolector/historico.js o clave distinta), y corregirlo para que el histórico y las próximas de 2027 las tengan.",
+  "fuente": "Gobierno Vasco · Educación",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 140,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar pes-educacion-lineas-faltan."
  }
 ]
