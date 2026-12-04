@@ -2953,9 +2953,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 132,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Ninguna de las 3 líneas que faltan está abierta; 0 ayudas nuevas. El Premio Emakunde a la Igualdad 2026 (Resolución de 9/09/2026, BOPV n.º 185 de 28/09/2026, 15.000 €, un mes de plazo) cerró hacia el 28/10/2026, y las subvenciones para giras culturales en el exterior de 2026 (Resolución de 9/09/2026, 70.000 €, gasto antes del 31/12/2026; ficha https://www.euskadi.eus/servicios/1273301) también están cerradas; de los proyectos de difusión europeos (1.7) no se ha encontrado ninguna convocatoria de 2025 ni de 2026. Las dos que sí se convocaron no figuran en historico.json, así que no llegaron por euskadi.eus ni por el BOPV: queda la tarea lehendakaritza-2027-vigilar para publicarlas en 2027 y mirar por qué no entran."
  },
  {
   "id": "pes-osalan-lineas-faltan",
@@ -3156,5 +3156,17 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "estado": "pendiente"
+ },
+ {
+  "id": "lehendakaritza-2027-vigilar",
+  "titulo": "Publicar el Premio Emakunde a la Igualdad, las giras culturales en el exterior y los proyectos de difusión europeos de Lehendakaritza cuando se convoquen en 2027",
+  "detalle": "Tres líneas del Plan de Subvenciones de Lehendakaritza que no llegan por el recolector (ni están en historico.json): Premio Emakunde a la Igualdad (15.000 €; la de 2026, Resolución de 9/09/2026, salió en el BOPV n.º 185 de 28/09/2026 con un mes de plazo; ficha https://www.euskadi.eus/servicios/0028612), subvenciones para giras culturales en el exterior de la Dirección para la Comunidad Vasca en el Exterior (70.000 €; la de 2026, Resolución de 9/09/2026; ficha https://www.euskadi.eus/servicios/1273301) y proyectos de difusión europeos de la SG de Acción Exterior (150.000 €; sin convocatoria encontrada en 2025 ni 2026). Desde el 1/09/2027 buscar en el BOPV la convocatoria de cada una; si está abierta, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md, y mirar por qué no la recogen el lector de euskadi.eus ni el de boletines (BOPV), arreglándolo si es sencillo. No hacer antes del 1/09/2027.",
+  "fuente": "Gobierno Vasco · Lehendakaritza",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 149,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida desde pes-lehendakaritza-lineas-faltan."
  }
 ]
