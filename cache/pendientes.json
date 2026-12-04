@@ -124,14 +124,14 @@
  },
  {
   "id": "botha-2026-140-03393-c-pdf",
-  "h": "4b80bef4bd9cf8a4",
+  "h": "57d5da2a2abe9a3b",
   "titulo": "Resolución por la que se determina la composición efectiva de la comisión de valoración encargada de la evaluación de las solicitudes",
   "organismoSugerido": "ayto-vitoria-gasteiz",
   "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
   "archivo": "cache/fuentes/botha-2026-140-03393-c-pdf-66582fb7.txt",
-  "caracteres": 5632,
+  "caracteres": 5158,
   "archivoRevision": "cache/fuentes/botha-2026-140-03393-c-pdf-66582fb7.txt",
-  "caracteresRevision": 5632
+  "caracteresRevision": 5158
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -203,25 +203,27 @@
  },
  {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
-  "h": "b40050bc3e34dc61",
+  "h": "983d9898f3862725",
   "titulo": "Resist II process innovation OPEN CALL",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
-  "caracteres": 4954,
+  "caracteres": 5641,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
-  "caracteresRevision": 4954
+  "caracteresRevision": 5641
  },
  {
   "id": "extra-msca-pf-2027",
-  "h": "8ddf3a5ad52f18fa",
+  "h": "0df9f2002fd344da",
   "titulo": "MSCA Postdoctoral Fellowships",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
-  "caracteres": 12368,
-  "archivoRevision": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
-  "caracteresRevision": 12368
+  "caracteres": 13101,
+  "archivoRevision": "cache/revision/extra-msca-pf-2027-194cb28b.txt",
+  "caracteresRevision": 12543,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "extra-eic-accelerator-2027",
@@ -396,14 +398,14 @@
  },
  {
   "id": "botha-2026-140-03427-c-pdf",
-  "h": "6f79599cbe033ed2",
+  "h": "c7c57758a0295d76",
   "titulo": "Bases para la concesión de ayudas para el estudio de euskara",
   "organismoSugerido": "ayto-lagran",
   "organismoFuente": "Ayuntamiento de Lagrán",
   "archivo": "cache/fuentes/botha-2026-140-03427-c-pdf-8a6c17f7.txt",
-  "caracteres": 7434,
+  "caracteres": 7432,
   "archivoRevision": "cache/fuentes/botha-2026-140-03427-c-pdf-8a6c17f7.txt",
-  "caracteresRevision": 7434
+  "caracteresRevision": 7432
  },
  {
   "id": "prest-vitoria-bonificaciones-energia",
@@ -415,6 +417,19 @@
   "caracteres": 200111,
   "archivoRevision": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
   "caracteresRevision": 200111
+ },
+ {
+  "id": "ue-cs-resist-ii-product-innovation-open-call",
+  "h": "b49061b9782f4676",
+  "titulo": "Resist II product innovation OPEN CALL",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-cs-resist-ii-product-innovation-open-call-385d00a0.txt",
+  "caracteres": 6149,
+  "archivoRevision": "cache/revision/ue-cs-resist-ii-product-innovation-open-call-385d00a0.txt",
+  "caracteresRevision": 859,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "bdns-945988",
