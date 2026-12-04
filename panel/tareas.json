@@ -2833,9 +2833,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 122,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida al cerrar fuente-centros-arte."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Sondeo del 4/12/2026: las bases de Audiogile Berriak 2027 (Tabakalera y EITB, ficción sonora) fijan el plazo hasta el 30/12/2026 a las 12:00, con 2.000 € por proyecto preseleccionado (hasta tres); añadida a cache/ayudas_extra.json, se espera 1 ayuda nueva. La API de residencias de Azkuna Zentroa solo devuelve páginas fijas de 2021-2024 sin plazos, y la web de Artium bloquea las peticiones automáticas (antibots), así que no se añade nada de ellas; queda la tarea artium-azkuna-2027-vigilar."
  },
  {
   "id": "pes-educacion-lineas-faltan",
@@ -3028,5 +3028,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar fuente-eurorregion-naen. No hacer antes del 1/03/2027."
+ },
+ {
+  "id": "artium-azkuna-2027-vigilar",
+  "titulo": "Publicar las becas y residencias 2027 de Artium y Azkuna Zentroa cuando abran",
+  "detalle": "La web de Artium (artium.eus) responde con una página antibots a las peticiones automáticas, también a su wp-json, y la API de residencias de Azkuna Zentroa (https://www.azkunazentroa.eus/es/wp-json/wp/v2/residencia) solo trae páginas fijas sin plazo. Con WebSearch buscar las convocatorias 2027 (becas de investigación/creación de Artium, residencias de Azkuna Zentroa) y, si tienen página oficial y plazo abierto, añadirlas a cache/ayudas_extra.json según docs/RESUMIR.md. No hacer antes del 15/01/2027.",
+  "fuente": "Artium y Azkuna Zentroa",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 139,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar centros-arte-seguimiento. No hacer antes del 15/01/2027."
  }
 ]
