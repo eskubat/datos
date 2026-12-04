@@ -33,6 +33,17 @@
   "caracteresRevision": 233884
  },
  {
+  "id": "bdns-946920",
+  "h": "ac9f4c1e8acf6d5d",
+  "titulo": "Convocatoria de la subvención a asociaciones, clubes deportivos y juntas administrativas del término municipal por la realización de acciones",
+  "organismoSugerido": "ayto-berantevilla",
+  "organismoFuente": "Ayuntamiento de berantevilla",
+  "archivo": "cache/fuentes/bdns-946920-00b9a5f9.txt",
+  "caracteres": 23740,
+  "archivoRevision": "cache/fuentes/bdns-946920-00b9a5f9.txt",
+  "caracteresRevision": 23740
+ },
+ {
   "id": "extra-euskadi-adherencia-copago-2026",
   "h": "860cd86bb89f5d6b",
   "titulo": "Ayudas para la adherencia a los tratamientos médicos (devolución del copago farmacéutico)",
@@ -42,6 +53,30 @@
   "caracteres": 119640,
   "archivoRevision": "cache/fuentes/extra-euskadi-adherencia-copago-2026-25963974.txt",
   "caracteresRevision": 119640
+ },
+ {
+  "id": "bdns-944928",
+  "h": "291adeecb3ff1e68",
+  "titulo": "Subvenciones a deportistas individuales de alto nivel",
+  "organismoSugerido": "ayto-elgoibar",
+  "organismoFuente": "Ayuntamiento de elgoibar",
+  "archivo": "cache/fuentes/bdns-944928-e8cb9f5d.txt",
+  "caracteres": 158593,
+  "archivoRevision": "cache/revision/bdns-944928-e8cb9f5d.txt",
+  "caracteresRevision": 4709,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
+  "id": "extra-tabakalera-audiogile-berriak-2027",
+  "h": "20779bb458f84299",
+  "titulo": "Audiogile Berriak. Convocatoria de proyectos de ficción sonora de Tabakalera y EITB",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Tabakalera",
+  "archivo": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
+  "caracteres": 54674,
+  "archivoRevision": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
+  "caracteresRevision": 54674
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -90,17 +125,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "botha-2026-140-03393-c-pdf",
-  "h": "57d5da2a2abe9a3b",
-  "titulo": "Resolución por la que se determina la composición efectiva de la comisión de valoración encargada de la evaluación de las solicitudes",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/botha-2026-140-03393-c-pdf-66582fb7.txt",
-  "caracteres": 5158,
-  "archivoRevision": "cache/fuentes/botha-2026-140-03393-c-pdf-66582fb7.txt",
-  "caracteresRevision": 5158
- },
- {
   "id": "ue-crea-media-2027-tvonline-3",
   "h": "edb329094bf69b46",
   "titulo": "TV and online content Fiction projects",
@@ -147,6 +171,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "bdns-946994",
+  "h": "ba9051bd75cd0b21",
+  "titulo": "Subvenciones para actividades arqueológicas y paleontológicas",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-946994-0a6e5db4.txt",
+  "caracteres": 205089,
+  "archivoRevision": "cache/fuentes/bdns-946994-0a6e5db4.txt",
+  "caracteresRevision": 205089
+ },
+ {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
   "h": "b40050bc3e34dc61",
   "titulo": "Resist II process innovation OPEN CALL",
@@ -167,6 +202,17 @@
   "caracteres": 47711,
   "archivoRevision": "cache/fuentes/bdns-942548-835312a3.txt",
   "caracteresRevision": 47711
+ },
+ {
+  "id": "bdns-947087",
+  "h": "27d03b20957b5eb1",
+  "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-947087-c0de5aec.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-947087-c0de5aec.txt",
+  "caracteresRevision": 300000
  },
  {
   "id": "bdns-944630",
@@ -261,6 +307,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-947051",
+  "h": "b473ccd62c2529c3",
+  "titulo": "Segunda convocatoria de subvenciones para proyectos de empleo protegido",
+  "organismoSugerido": "ayto-galdakao",
+  "organismoFuente": "Ayuntamiento de galdakao",
+  "archivo": "cache/fuentes/bdns-947051-b993c1fe.txt",
+  "caracteres": 157886,
+  "archivoRevision": "cache/fuentes/bdns-947051-b993c1fe.txt",
+  "caracteresRevision": 157886
+ },
+ {
   "id": "bdns-945007",
   "h": "dc2fc49f6b2a8ea4",
   "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
@@ -270,6 +327,30 @@
   "caracteres": 366,
   "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteresRevision": 366
+ },
+ {
+  "id": "bdns-944276",
+  "h": "17937e6ecad385d5",
+  "titulo": "Subvenciones para la selección de entidades que ejecuten los proyectos de Empleo-Formación",
+  "organismoSugerido": "ayto-basauri",
+  "organismoFuente": "Ayuntamiento de basauri",
+  "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
+  "caracteres": 91661,
+  "archivoRevision": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
+  "caracteresRevision": 91661
+ },
+ {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749,
+  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
+  "caracteresRevision": 1357,
+  "docsCambiados": 0,
+  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -303,6 +384,17 @@
   "caracteres": 200111,
   "archivoRevision": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
   "caracteresRevision": 200111
+ },
+ {
+  "id": "bdns-946915",
+  "h": "f0af0df61b24e78d",
+  "titulo": "XII Premios iiama a la mejor Tesis Doctoral y a los mejores Trabajos Académicos en Ingeniería del Agua",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat politècnica de valència",
+  "archivo": "cache/fuentes/bdns-946915-57e3c9fc.txt",
+  "caracteres": 20731,
+  "archivoRevision": "cache/fuentes/bdns-946915-57e3c9fc.txt",
+  "caracteresRevision": 20731
  },
  {
   "id": "bdns-890304",
@@ -349,48 +441,17 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-888786",
-  "h": "91930a1980e69f51",
-  "titulo": "Ayudas a la movilidad erasmus + ka131 prácticas para estudiantes de doctorado de la universidad de alicante",
+  "id": "bdns-945940",
+  "h": "3ab8875d747a1f17",
+  "titulo": "II Edición Premio Cátedra powerco-UV de la Universitat de València al mejor TFG y TFM sobre investigación, desarrollo",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-888786-6fab0933.txt",
-  "caracteres": 59488,
-  "archivoRevision": "cache/fuentes/bdns-888786-6fab0933.txt",
-  "caracteresRevision": 59488
- },
- {
-  "id": "bdns-945801",
-  "h": "297c1f62b7b0a4cb",
-  "titulo": "Ii edición del concurso de educación financiera universidad de alicante",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-945801-85a0078c.txt",
-  "caracteres": 41238,
-  "archivoRevision": "cache/fuentes/bdns-945801-85a0078c.txt",
-  "caracteresRevision": 41238
- },
- {
-  "id": "bdns-946642",
-  "h": "932ce6f879ace6c1",
-  "titulo": "Becas para realizar cursos de idiomas en el centro superior de idiomas de la universidad de alicante – segundo semestre",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-946642-0c90b2e5.txt",
-  "caracteres": 51439,
-  "archivoRevision": "cache/fuentes/bdns-946642-0c90b2e5.txt",
-  "caracteresRevision": 51439
- },
- {
-  "id": "bdns-911713",
-  "h": "d551ee8f45809cdf",
-  "titulo": "Programa erasmus+ prácticas. estancias hasta el 31/07/",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat politècnica de valència",
-  "archivo": "cache/fuentes/bdns-911713-4f3742e1.txt",
-  "caracteres": 40978,
-  "archivoRevision": "cache/fuentes/bdns-911713-4f3742e1.txt",
-  "caracteresRevision": 40978
+  "organismoFuente": "Universitat de valència (estudi general)",
+  "archivo": "cache/fuentes/bdns-945940-aabbc784.txt",
+  "caracteres": 276796,
+  "archivoRevision": "cache/revision/bdns-945940-aabbc784.txt",
+  "caracteresRevision": 141871,
+  "docsCambiados": 11,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-884152",
@@ -402,17 +463,6 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
- },
- {
-  "id": "bdns-945906",
-  "h": "df8c2444dff9854e",
-  "titulo": "Fases locales de las olimpiadas del saber universidad de alicante, ayudas para las fases nacionales y/o estatales",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-945906-acb08562.txt",
-  "caracteres": 43512,
-  "archivoRevision": "cache/fuentes/bdns-945906-acb08562.txt",
-  "caracteresRevision": 43512
  },
  {
   "id": "bdns-886334",
@@ -509,16 +559,16 @@
   "docsSinCambios": 0
  },
  {
-  "id": "bdns-945940",
-  "h": "07392637bf5fb08d",
-  "titulo": "II Edición Premio Cátedra powerco-UV de la Universitat de València al mejor TFG y TFM sobre investigación, desarrollo",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat de valència (estudi general)",
-  "archivo": "cache/fuentes/bdns-945940-aabbc784.txt",
-  "caracteres": 276796,
-  "archivoRevision": "cache/revision/bdns-945940-aabbc784.txt",
-  "caracteresRevision": 141301,
-  "docsCambiados": 10,
+  "id": "bdns-946956",
+  "h": "b5d38e2dc211ac34",
+  "titulo": "Programa de becas de prácticas para nacionales españoles Másteres ED y CEI",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Subsecretaría de asuntos exteriores, unión europea y cooperación",
+  "archivo": "cache/fuentes/bdns-946956-13d05022.txt",
+  "caracteres": 66717,
+  "archivoRevision": "cache/revision/bdns-946956-13d05022.txt",
+  "caracteresRevision": 39563,
+  "docsCambiados": 2,
   "docsSinCambios": 0
  },
  {
