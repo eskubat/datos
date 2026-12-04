@@ -2807,9 +2807,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 120,
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida al cerrar pes-ciencia-lineas-faltan."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Sondeo de Open Data Euskadi 2023-2026 y la BDNS (4/12): Basque Visiting Fellow sí está en Open Data los cuatro años con el mismo título («Ayudas para investigadores o investigadoras visitantes en Clare Hall…»), pero historico.js usa como organismo el campo manager, que cambia de un año a otro («Viceconsejería de Política Universitaria#Consejero/a de Educación», «…Ciencia e Innovación#…», en distinto orden), así que cada año da una clave distinta y no se une; la difusión social del conocimiento científico solo está en Open Data en 2026 (un solo año, no forma línea hasta la edición 2027) y el Premio Euskadi de Investigación no está ni en Open Data ni en la BDNS (lo vigila premio-euskadi-investigacion-2027-vigilar). No cambio código en esta pasada; el arreglo del organismo queda en la tarea nueva historico-organismo-opendata. 0 ayudas nuevas, unas cuantas líneas previstas más cuando se arregle."
  },
  {
   "id": "carasso-2027-vigilar",
@@ -3002,5 +3002,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-04",
   "nota": "Añadida al cerrar eit-organismo-otras-comunidades. No hacer antes del 1/03/2027."
+ },
+ {
+  "id": "historico-organismo-opendata",
+  "titulo": "Histórico: clave estable para las líneas de Open Data Euskadi aunque cambie el órgano gestor",
+  "detalle": "En recolector/historico.js (openDataHistorico) el organismo es x.manager, una lista separada por «#» de viceconsejerías y consejeros que cambia de orden y de nombre de un año a otro (reorganización de departamentos). Como claveLinea incluye el organismo, la misma ayuda queda partida en grupos de un solo año y no entra en publico/historico.json (caso visto: «Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge», en Open Data 2023, 2024, 2025 y 2026). Propuesta: para las filas de Open Data, calcular la clave con un organismo fijo («Gobierno Vasco») o con las partes del manager ordenadas y sin «Consejero/a de…», manteniendo el organismo legible para mostrarlo; comprobar con agrupar() sobre un volcado de Open Data cuántas líneas nuevas salen y que no se unen líneas distintas de departamentos diferentes.",
+  "fuente": "Histórico",
+  "seccion": "revision",
+  "quien": "Claude",
+  "prioridad": 137,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar historico-ciencia-lineas."
  }
 ]
