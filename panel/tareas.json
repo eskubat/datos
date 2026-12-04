@@ -2929,9 +2929,9 @@
   "fuente": "Gobierno Vasco",
   "seccion": "fuentes",
   "quien": "Claude",
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos."
+  "estado": "hecha",
+  "fecha": "2026-12-04",
+  "nota": "Las 2 líneas que faltaban ya se convocaron en 2026 y están cerradas: el Premio de Buenas Prácticas en Amigabilidad para las personas mayores 2026 (Orden de 30/09/2026, BOPV n.º 191 de 6/10/2026, 3.000 €, 15 días hábiles desde el 7/10/2026: https://www.euskadi.eus/bopv2/datos/2026/10/2604129a.pdf) y las ayudas a entidades locales para actividades de inmigración y convivencia intercultural 2026 (Orden de 1/07/2026, BOPV n.º 165 de 31/08/2026, 1.330.000 €, hasta 50.000 € por entidad, un mes de plazo: https://www.euskadi.eus/bopv2/datos/2026/08/2603743a.pdf). No se añade nada a cache/ayudas_extra.json; 0 ayudas nuevas. El premio (convocado en 2019, 2020, 2023, 2024, 2025 y 2026) no está en historico.json, seguramente porque sale como servicio y no en el conjunto de ayudas de Open Data Euskadi, y la de inmigración de 2026 no se ha unido a su línea de 2024-2025; se crea la tarea bienestar-amigabilidad-inmigracion-2027-vigilar para publicarlas cuando abran en 2027."
  },
  {
   "id": "pes-industria-lineas-faltan",
@@ -3134,5 +3134,17 @@
   "quien": "Claude",
   "prioridad": 146,
   "estado": "pendiente"
+ },
+ {
+  "id": "bienestar-amigabilidad-inmigracion-2027-vigilar",
+  "titulo": "Publicar el Premio de Buenas Prácticas en Amigabilidad 2027 y las ayudas a entidades locales para inmigración y convivencia intercultural 2027 cuando abran",
+  "detalle": "Dos convocatorias anuales del Departamento de Bienestar, Juventud y Reto Demográfico que no llegan al histórico: el Premio de Buenas Prácticas en Amigabilidad para las personas mayores (3.000 €, entidades públicas y privadas con prácticas en Euskadi; la de 2026 salió en el BOPV de 6/10/2026, https://www.euskadi.eus/bopv2/datos/2026/10/2604129a.pdf, con 15 días hábiles de plazo) y las ayudas a entidades locales para actividades de inmigración y convivencia intercultural (1.330.000 € en 2026, hasta 50.000 € por entidad; BOPV de 31/08/2026, https://www.euskadi.eus/bopv2/datos/2026/08/2603743a.pdf, un mes de plazo). Desde julio de 2027 buscar en el BOPV la orden de cada una; si está abierta y no ha llegado por el lector de boletines o euskadi.eus, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md, y mirar por qué no llegó. No hacer antes del 1/07/2027.",
+  "fuente": "Gobierno Vasco",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 147,
+  "estado": "pendiente",
+  "fecha": "2026-12-04",
+  "nota": "Añadida al cerrar pes-bienestar-lineas-faltan. No hacer antes del 1/07/2027."
  }
 ]
