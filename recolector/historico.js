@@ -31,6 +31,18 @@ const ROMANOS = /^(?=[ivxlc]+$)c{0,3}(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
 // la pesca y la acuicultura» (Open Data 2023-2024) pasa a llamarse IKERBAT en 2026 (Orden de 27/08/2026, BOPV 22/09/2026,
 // BDNS 931855; tarea historico-alimentacion-2026-faltan)
 const RENOMBRES = { euskarartea: 'nolega', ikerbat: 'berriker' };
+// El nombre propio no basta si el resto del título también cambia: IKERBAT 2026 («… en la cadena de valor
+// agroalimentaria y de la madera …») y BERRIKER 2023-2024 («… de los sectores agrícola, forestal y de los productos de
+// la pesca …») solo comparten 9 de 14-15 palabras y ni clavesParecidas ni clavesParecidasLargas los unían. Dos claves del
+// mismo organismo que llevan el mismo nombre de programa renombrado son la misma línea (solo para agrupar ediciones de
+// años distintos y mes ±1, como las demás reglas de agrupar).
+const PROGRAMAS = new Set(Object.values(RENOMBRES));
+function mismoPrograma(k1, k2) {
+  const [o1, t1] = k1.split('|'); const [o2, t2] = k2.split('|');
+  if (o1 !== o2 || !t1 || !t2) return false;
+  const b = new Set(t2.split(' '));
+  return t1.split(' ').some((w) => PROGRAMAS.has(w) && b.has(w));
+}
 export function claveLinea(titulo, organismo) {
   const pal = norm(titulo).replace(/[^a-z0-9 ]+/g, ' ').split(' ').map((w) => RENOMBRES[w] || w)
     .filter((w) => w.length > 2 && !VACIAS.has(w) && !/\d/.test(w) && !ROMANOS.test(w) && !/^(primera|segunda|tercera|cuarta|quinta|sexta|septima|octava|novena|decima)$/.test(w));
@@ -214,7 +226,7 @@ export function agrupar(registros) {
     if (unido.has(ki)) continue;
     for (let j = i + 1; j < grupos.length; j++) {
       const [kj, rj] = grupos[j];
-      if (unido.has(kj) || !(clavesParecidas(ki, kj) || clavesParecidasLargas(ki, kj) || mismoSlug(ri, rj))) continue;
+      if (unido.has(kj) || !(clavesParecidas(ki, kj) || clavesParecidasLargas(ki, kj) || mismoPrograma(ki, kj) || mismoSlug(ri, rj))) continue;
       const añosI = new Set(ri.map((r) => r.fecha.slice(0, 4)));
       if (rj.some((r) => añosI.has(r.fecha.slice(0, 4)))) continue;
       if (!rj.some((r) => ri.some((q) => mesCerca(+r.fecha.slice(5, 7), +q.fecha.slice(5, 7))))) continue;
