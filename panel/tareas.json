@@ -2238,8 +2238,8 @@
   "quien": "Claude",
   "prioridad": 49,
   "estado": "pendiente",
-  "fecha": "2026-12-02",
-  "nota": "Revisada el 2/12/2026: no hay ninguna convocatoria de CaixaBank Dualiza abierta ni anunciada (la búsqueda solo trae las bases 2026 de Orientación Activa, cerrada el 02/02/2026, y de Ayudas Dualiza, cerrada el 28/05/2026; la portada de caixabankdualiza.es no se ha podido leer desde la sesión). No se añade nada; volver a mirar a principios de enero de 2027 por la VIII Dualiza-Orienta. 0 ayudas nuevas por ahora."
+  "fecha": "2026-12-05",
+  "nota": "Revisada el 5/12/2026: sigue sin haber ninguna convocatoria de CaixaBank Dualiza abierta ni anunciada; la búsqueda solo trae las bases y FAQ 2026 de Orientación Activa (abrió el 12/01/2026 y cerró el 02/02/2026) y de Ayudas Dualiza (cerrada el 28/05/2026). 0 ayudas nuevas. No hacer antes del 7/01/2027: entonces buscar la VIII Dualiza-Orienta (bases en caixabankdualiza.es/wp-content/uploads/2027/01/) y, si está abierta, añadirla a cache/ayudas_extra.json; las Ayudas Dualiza 2027, hacia abril-mayo. Revisada el 2/12/2026: no hay ninguna convocatoria de CaixaBank Dualiza abierta ni anunciada (la búsqueda solo trae las bases 2026 de Orientación Activa, cerrada el 02/02/2026, y de Ayudas Dualiza, cerrada el 28/05/2026; la portada de caixabankdualiza.es no se ha podido leer desde la sesión). No se añade nada; volver a mirar a principios de enero de 2027 por la VIII Dualiza-Orienta. 0 ayudas nuevas por ahora."
  },
  {
   "id": "inocente-2027-vigilar",
