@@ -3218,5 +3218,15 @@
   "estado": "hecha",
   "fecha": "2026-12-05",
   "nota": "Las ayudas del Gobierno Vasco llegan con organismo «Gobierno Vasco»/«Lanbide»… y las líneas de Open Data llevan el órgano gestor en la clave, así que no se enlazaban. Nuevo lineaODDeAyuda en recolector/historico.js (usado en recolector/index.js): si no hay coincidencia, busca entre las 377 líneas de Open Data por las palabras del título cuando el organismo es «Gobierno Vasco» o aparece en el órgano gestor (Lanbide, eLankidetza…), igual o parecido en el mismo mes ±1; las claves y los ids prev-… no cambian. Simulado con los datos de hoy: 21 ayudas actuales más saldrán como recurrentes (ONEKIN, FP Dual, Bono Social Térmico, HEZIBI, acción humanitaria…), sin cambios en las 120 ya enlazadas; se verá en el recolector de las 05:41."
+ },
+ {
+  "id": "fuente-fundacion-caser",
+  "titulo": "Fuente nueva: Fundación Caser",
+  "detalle": "La Fundación Caser (aseguradora Caser) convoca cada año dos líneas abiertas a toda España, también a Euskadi, sobre dependencia y discapacidad: (1) Premios Dependencia y Sociedad (3 categorías —transformación social, I+D+i y emprendimiento— de 20.000 € cada una, para personas físicas y jurídicas; la edición 2026 se pidió del 11/02 al 25/03/2026, bases oficiales https://www.fundacioncaser.org/sites/default/files/premios/dependencia-y-sociedad/bases-dys-2026.pdf; parece anunciarse también en el BOE sección V-B, p. ej. https://boe.es/boe/dias/2026/02/04/pdfs/BOE-B-2026-3115.pdf, así que puede que boefundaciones ya la recoja: comprobarlo); (2) Programa de Ayudas a la Investigación Sociosanitaria (9ª edición 2026: 5.000-20.000 € por proyecto de un año, plazo del 10/09 al 09/10/2026, cerrado; página oficial https://www.fundacioncaser.org/actividades/ayudas-a-la-investigacion-sociosanitaria, que no pude abrir desde la tarea; datos confirmados en la difusión de la UPV). Ahora no hay ninguna abierta. 2 convocatorias al año, solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 05/12/2026). Qué hacer: en enero-febrero de 2027 buscar las bases de los Premios Dependencia y Sociedad 2027 y, si no llegan ya por boefundaciones, añadirlos a cache/ayudas_extra.json; en septiembre de 2027, las ayudas a la investigación sociosanitaria (10ª edición).",
+  "fuente": "Fundación Caser",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 154,
+  "estado": "pendiente"
  }
 ]

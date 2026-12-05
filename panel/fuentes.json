@@ -743,6 +743,13 @@
    "hacer": "Vigilar la VI edición (agosto-septiembre de 2027) y añadirla a mano a cache/ayudas_extra.json cuando abra.",
    "quien": "Claude",
    "tarea": "fuente-prezero-sumate"
+  },
+  {
+   "nombre": "Fundación Caser: Premios Dependencia y Sociedad y ayudas a la investigación sociosanitaria",
+   "por": "Dos convocatorias anuales sobre dependencia y discapacidad abiertas a toda España (también a Euskadi): premios de 20.000 € (febrero-marzo) y ayudas a proyectos de investigación de 5.000-20.000 € (septiembre-octubre).",
+   "hacer": "Comprobar si los premios ya llegan por boefundaciones; si no, añadir a mano a cache/ayudas_extra.json cada edición cuando abra (premios en febrero de 2027, investigación en septiembre de 2027).",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-caser"
   }
  ]
 }
