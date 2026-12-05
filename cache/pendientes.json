@@ -261,6 +261,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-947109",
+  "h": "7c9e6034b079ea00",
+  "titulo": "KALE DOR kayico: premios A la excelencia ACADéMICA",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-947109-d5899198.txt",
+  "caracteres": 28298,
+  "archivoRevision": "cache/fuentes/bdns-947109-d5899198.txt",
+  "caracteresRevision": 28298
+ },
+ {
   "id": "bdns-947086",
   "h": "c00f47b88109e308",
   "titulo": "Subvenciones para aprender euskera",
@@ -281,6 +292,19 @@
   "caracteres": 366,
   "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteresRevision": 366
+ },
+ {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la inspección técnica y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749,
+  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
+  "caracteresRevision": 1357,
+  "docsCambiados": 0,
+  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -349,19 +373,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-945940",
-  "h": "3ab8875d747a1f17",
-  "titulo": "II Edición Premio Cátedra powerco-UV de la Universitat de València al mejor TFG y TFM sobre investigación, desarrollo",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat de valència (estudi general)",
-  "archivo": "cache/fuentes/bdns-945940-aabbc784.txt",
-  "caracteres": 276796,
-  "archivoRevision": "cache/revision/bdns-945940-aabbc784.txt",
-  "caracteresRevision": 141871,
-  "docsCambiados": 11,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-884152",
   "h": "05cf524b9314f607",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
@@ -371,17 +382,6 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
- },
- {
-  "id": "bdns-913078",
-  "h": "295b9609b073829e",
-  "titulo": "Entregas Dinerarias sin contraprestación destinadas a la rehabilitación residencia-ejercicios",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Sociedad municipal zaragoza vivienda",
-  "archivo": "cache/fuentes/bdns-913078-6480cd9e.txt",
-  "caracteres": 88129,
-  "archivoRevision": "cache/fuentes/bdns-913078-6480cd9e.txt",
-  "caracteresRevision": 88129
  },
  {
   "id": "bdns-915710",
@@ -415,109 +415,6 @@
   "caracteres": 67489,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteresRevision": 67489
- },
- {
-  "id": "bdns-888922",
-  "h": "72a5c368c60eeb4b",
-  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por los productores agrarios arts 24 a 27 Real Decreto Ley 20/",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de administración tributaria",
-  "archivo": "cache/fuentes/bdns-888922-fd71b40c.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-888922-fd71b40c.txt",
-  "caracteresRevision": 204391,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-945749",
-  "h": "bea269a0cbee9403",
-  "titulo": "Concurso de belenes y de la muestra de villancicos. navidad",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de puente genil",
-  "archivo": "cache/fuentes/bdns-945749-ecef9196.txt",
-  "caracteres": 26259,
-  "archivoRevision": "cache/fuentes/bdns-945749-ecef9196.txt",
-  "caracteresRevision": 26259
- },
- {
-  "id": "bdns-934088",
-  "h": "cfaba406d471a5c5",
-  "titulo": "Premio Valores Humanos del Ayuntamiento de Villanubla, Edición",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de villanubla",
-  "archivo": "cache/fuentes/bdns-934088-a89513d8.txt",
-  "caracteres": 11402,
-  "archivoRevision": "cache/fuentes/bdns-934088-a89513d8.txt",
-  "caracteresRevision": 11402
- },
- {
-  "id": "bdns-932151",
-  "h": "2db0b68547c7e9c8",
-  "titulo": "Iv ruta gastronómica - el viso del alcor",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de viso del alcor, el",
-  "archivo": "cache/fuentes/bdns-932151-28de64e3.txt",
-  "caracteres": 1196,
-  "archivoRevision": "cache/fuentes/bdns-932151-28de64e3.txt",
-  "caracteresRevision": 1196
- },
- {
-  "id": "bdns-929151",
-  "h": "7c40a5c837630dae",
-  "titulo": "XXV Premi de Poesia Vicent Andrés Estellés",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de burjassot",
-  "archivo": "cache/fuentes/bdns-929151-60980f88.txt",
-  "caracteres": 36898,
-  "archivoRevision": "cache/fuentes/bdns-929151-60980f88.txt",
-  "caracteresRevision": 36898
- },
- {
-  "id": "bdns-917399",
-  "h": "7551d5fb0d54c5b6",
-  "titulo": "Ayuda compensatoria a empresas armadoras de buques pesqueros por el incremento de costes del combustible provocados por la escalada de su precio",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de pesca",
-  "archivo": "cache/fuentes/bdns-917399-fa62648a.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-917399-fa62648a.txt",
-  "caracteresRevision": 227218,
-  "docsCambiados": 3,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-909227",
-  "h": "84f1e5ee89732eda",
-  "titulo": "Programa volveremos",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de zaragoza",
-  "archivo": "cache/fuentes/bdns-909227-37d66b94.txt",
-  "caracteres": 46153,
-  "archivoRevision": "cache/fuentes/bdns-909227-37d66b94.txt",
-  "caracteresRevision": 46153
- },
- {
-  "id": "bdns-898121",
-  "h": "a92a0d38e5e8f849",
-  "titulo": "Fondo de Impacto Social – Participación en Fondos de Inversión (Art. 12.1. A) Real Decreto-ley 4/, de 26 de junio",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de inclusión",
-  "archivo": "cache/fuentes/bdns-898121-4114359c.txt",
-  "caracteres": 39494,
-  "archivoRevision": "cache/fuentes/bdns-898121-4114359c.txt",
-  "caracteresRevision": 39494
- },
- {
-  "id": "bdns-898069",
-  "h": "5eb1e35d7d773300",
-  "titulo": "Fondo de Impacto Social – Asistencia técnica (Art. 12.1. D) Real Decreto-ley 4/, de 26 de junio,",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de inclusión",
-  "archivo": "cache/fuentes/bdns-898069-84ae36d2.txt",
-  "caracteres": 39494,
-  "archivoRevision": "cache/fuentes/bdns-898069-84ae36d2.txt",
-  "caracteresRevision": 39494
  },
  {
   "id": "bdns-881660",
