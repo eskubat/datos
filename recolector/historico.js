@@ -134,6 +134,16 @@ async function bdnsHistorico() {
   return out;
 }
 
+// Open Data Euskadi: el órgano gestor (manager) es una lista separada por «#» de viceconsejerías y consejeros que
+// cambia de orden y de nombre de un año a otro (reorganización de departamentos), y partía la misma ayuda en grupos de
+// un solo año (tarea historico-organismo-opendata: «investigadores visitantes en Clare Hall», 2023-2026). Para agrupar
+// se usa una clave fija: el organismo autónomo si lo hay (Lanbide, HABE, Emakunde, eLankidetza, OSALAN, IVAP…, cuyo
+// nombre es estable) y si no «Gobierno Vasco». El organismo legible (x.manager) se sigue guardando para mostrarlo.
+export function organismoClaveOD(manager) {
+  const partes = String(manager || '').split('#').map((p) => p.trim()).filter(Boolean);
+  return partes.find((p) => /^(direcci[oó]n|director\/a)\b/i.test(p)) || 'Gobierno Vasco';
+}
+
 async function openDataHistorico() {
   const año = new Date().getFullYear();
   const out = [];
@@ -144,7 +154,8 @@ async function openDataHistorico() {
       for (const x of arr) {
         const t = x.documentName || x.procedureDenomination;
         if (!t || RUIDO.test(t)) continue;
-        out.push({ titulo: frase(t), organismo: x.manager || x.department || 'Gobierno Vasco', ambito: { nivel: 'euskadi', nombre: 'Toda Euskadi' }, fecha: iso(x.procedureStartDate), fin: iso(x.procedureEndDate), url: x.friendlyUrl || x.physicalUrl || '' });
+        const organismo = x.manager || x.department || 'Gobierno Vasco';
+        out.push({ titulo: frase(t), organismo, claveOrganismo: organismoClaveOD(organismo), ambito: { nivel: 'euskadi', nombre: 'Toda Euskadi' }, fecha: iso(x.procedureStartDate), fin: iso(x.procedureEndDate), url: x.friendlyUrl || x.physicalUrl || '' });
       }
       log(`Open Data Euskadi ${y}: ${arr.length}`);
     } catch (e) { log(`Open Data Euskadi ${y}: ${e.message}`); }
@@ -157,7 +168,7 @@ export function agrupar(registros) {
   const g = new Map();
   for (const r of registros) {
     if (!r.fecha) continue;
-    const k = claveLinea(r.titulo, r.organismo);
+    const k = claveLinea(r.titulo, r.claveOrganismo || r.organismo);
     if (k.split('|')[1].split(' ').length < 2) continue;
     if (!g.has(k)) g.set(k, []);
     g.get(k).push(r);
@@ -190,8 +201,11 @@ export function agrupar(registros) {
     const mes = +Object.entries(cuenta).sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0];
     const ultima = rs[rs.length - 1];
     const duraciones = rs.filter((r) => r.fin && r.fecha).map((r) => Math.round((new Date(r.fin) - new Date(r.fecha)) / 864e5)).filter((d) => d > 0 && d < 400);
+    // La clave publicada lleva el organismo de la última edición, como antes (los ids «prev-…» de las previstas, que
+    // usan cache/proximas.json y cache/previstas_ocultas.json, no cambian para las líneas que ya existían)
+    const claveOrg = ultima.claveOrganismo ? norm(ultima.organismo).replace(/[^a-z0-9]+/g, '-') + '|' + clave.split('|')[1] : clave;
     lineas.push({
-      clave,
+      clave: claveOrg,
       titulo: ultima.titulo,
       organismo: ultima.organismo,
       ambito: ultima.ambito,

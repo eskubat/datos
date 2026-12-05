@@ -3013,9 +3013,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 137,
-  "estado": "pendiente",
-  "fecha": "2026-12-04",
-  "nota": "Añadida al cerrar historico-ciencia-lineas."
+  "estado": "hecha",
+  "fecha": "2026-12-05",
+  "nota": "En recolector/historico.js las filas de Open Data se agrupan ahora con una clave de organismo fija (organismoClaveOD: el organismo autónomo si el órgano gestor lo nombra —Lanbide, HABE, Emakunde, eLankidetza, OSALAN, IVAP…— y si no «Gobierno Vasco»); el organismo legible y la clave publicada siguen saliendo de la última edición, así que los ids prev-… de cache/proximas.json no cambian. Simulado sobre las 395 líneas de Open Data de publico/historico.json: 16 líneas partidas por el cambio de órgano gestor (pesca de Pesca a Alimentación, Cultura, Educación, Turismo, Economía Social…) se unen bien y sin uniones falsas, y el caso de Clare Hall 2023-2026 sale como una línea; la red de la sesión no llega a Open Data, así que la prueba real es el histórico de GitHub Actions que lanza este push. No añade ayudas nuevas, pero sí más líneas recurrentes y menos previstas repetidas."
  },
  {
   "id": "naen-2027-vigilar",
@@ -3204,5 +3204,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-05",
   "nota": "Añadida al cerrar pes-gobernanza-lineas-faltan. No hacer antes del 12/12/2026."
+ },
+ {
+  "id": "historico-gv-enlazar-actuales",
+  "titulo": "Histórico: enlazar las ayudas actuales del Gobierno Vasco con sus líneas de Open Data",
+  "detalle": "En recolector/index.js las ayudas actuales se buscan en publico/historico.json con claveLinea(título, a.organismo) después de normalizaOrganismo, cuando el organismo de las del Gobierno Vasco ya es «Gobierno Vasco»; las líneas de Open Data tienen en la clave el órgano gestor (viceconsejería#consejero), así que casi nunca se enlazan: de 118 ayudas con «recurrente» en publico/ayudas.json ninguna es del Gobierno Vasco. Propuesta: guardar en cada línea del histórico la clave de grupo (con organismoClaveOD, de la tarea historico-organismo-opendata) y buscar también con ella las ayudas cuyo organismo es Gobierno Vasco o uno de sus organismos autónomos; comprobar que no se pierden previstas que no estén abiertas y que no cambian los ids prev-… de cache/proximas.json.",
+  "fuente": "Histórico",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 153,
+  "estado": "pendiente",
+  "fecha": "2026-12-05",
+  "nota": "Añadida al cerrar historico-organismo-opendata."
  }
 ]
