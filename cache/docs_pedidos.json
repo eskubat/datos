@@ -1228,8 +1228,8 @@
   "botha": [],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2026-12-04",
-  "intentos": 4,
+  "fecha": "2026-12-05",
+  "intentos": 5,
   "probadas": []
  },
  "bdns-899204": {
@@ -1239,12 +1239,12 @@
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-04",
-  "intentos": 2,
+  "fecha": "2026-12-05",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf",
-    "motivo": "no es PDF (text/html, 49146 bytes)"
+    "motivo": "no es PDF (text/html, 41722 bytes)"
    }
   ]
  }
