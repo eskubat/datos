@@ -76,7 +76,7 @@
  },
  {
   "id": "prev-subdireccion-tecnica-de-osalan-direccion-general-de-osalan-area-basica-delegadas",
-  "h": "7120331ba6555292",
+  "h": "d1d24828ec8b1086",
   "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Normativa",
   "mes": 1,
   "años": [
@@ -90,7 +90,7 @@
  },
  {
   "id": "prev-subdireccion-tecnica-de-osalan-direccion-general-de-osalan-area-basica-delegadas",
-  "h": "7120331ba6555292",
+  "h": "d1d24828ec8b1086",
   "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica",
   "mes": 1,
   "años": [
@@ -242,33 +242,6 @@
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-poli-f0c1467d.txt"
  },
  {
-  "id": "prev-viceconsejeria-de-bienestar-consejero-a-de-bienestar-juventud-y-reto-demografico",
-  "h": "508bd99a1edd4321",
-  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
-  "mes": 1,
-  "años": [
-   2023,
-   2024,
-   2025,
-   2026
-  ],
-  "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-bienestar-consejero-a-de-bienestar-ju-0e6e45c3.txt"
- },
- {
-  "id": "prev-viceconsejeria-de-derechos-humanos-memoria-y-convivencia-ayuda-terrorismo-victim",
-  "h": "afaf2a56e31f0b6e",
-  "titulo": "Ayuda a víctimas del terrorismo",
-  "mes": 1,
-  "años": [
-   2023,
-   2024,
-   2026
-  ],
-  "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-derechos-humanos-memoria-y-convivenci-24a51d5e.txt"
- },
- {
   "id": "prev-viceconsejeria-de-bienestar-aes-ayudas-emergencia-social",
   "h": "5339fb3ee26bd460",
   "titulo": "Ayudas de Emergencia Social (AES)",
@@ -292,32 +265,6 @@
   ],
   "organismo": "Lanbide",
   "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-b2e3fc20.txt"
- },
- {
-  "id": "prev-director-a-general-de-lanbide-servicio-publico-vasco-de-empleo-ayudas-conciliaci",
-  "h": "787a4dc97e7a35be",
-  "titulo": "Ayudas a la contratación para la conciliación",
-  "mes": 1,
-  "años": [
-   2024,
-   2025,
-   2026
-  ],
-  "organismo": "Lanbide",
-  "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-bed496c3.txt"
- },
- {
-  "id": "prev-director-a-general-de-lanbide-servicio-publico-vasco-de-empleo-ayudas-discapacid",
-  "h": "5370a70150ecdcf3",
-  "titulo": "Ayudas al fomento del empleo de personas con discapacidad en el mercado ordinario de trabajo",
-  "mes": 1,
-  "años": [
-   2024,
-   2025,
-   2026
-  ],
-  "organismo": "Lanbide",
-  "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-666b82cc.txt"
  },
  {
   "id": "prev-investigacion-e-innovacion-rtd-movilidad-y-transportes-move-empresa-e-industria-",
@@ -392,17 +339,5 @@
   ],
   "organismo": "Gobierno Vasco",
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-politica-universitaria-acciones-ayuda-03a9437e.txt"
- },
- {
-  "id": "prev-viceconsejeria-de-bienestar-asistencia-ayudas-basica-correspondiente-correspondi",
-  "h": "f0acae550430365d",
-  "titulo": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+ de Asistencia Material Básica correspondiente",
-  "mes": 1,
-  "años": [
-   2025,
-   2026
-  ],
-  "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-bienestar-asistencia-ayudas-basica-co-65dd2c2d.txt"
  }
 ]
