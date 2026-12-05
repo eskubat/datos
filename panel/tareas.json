@@ -3061,9 +3061,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 141,
-  "estado": "pendiente",
-  "fecha": "2026-12-04",
-  "nota": "Añadida al cerrar pes-alimentacion-lineas-faltan."
+  "estado": "en_curso",
+  "fecha": "2026-12-05",
+  "nota": "En curso (5/12/2026): la BDNS tiene Ikerbat 2026 (bdns-931855, «Ayudas programa IKERBAT (2026)», Departamento de Alimentación) pero no Berriker, y su título no comparte palabras con el de Berriker de Open Data 2023-2024, así que nunca se unían; recolector/historico.js trata ya IKERBAT como BERRIKER (como EUSKARARTEA/NOLEGA) para que la edición 2026 de Open Data se una a la línea de Berriker. Relevo generacional 2026 no aparece en la BDNS filtrando por País Vasco, y Open Data no se pudo descargar desde GitHub Actions (HTTP 000 a los 120 s); se repite el sondeo con más tiempo para ver su título y si hubo ediciones anteriores. 0 ayudas nuevas abiertas."
  },
  {
   "id": "kultura-ondarea-gazte-saria-vigilar",

@@ -27,7 +27,10 @@ const ROMANOS = /^(?=[ivxlc]+$)c{0,3}(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
 // Programas que cambian de nombre propio y conservan el resto del título (clavesParecidas no une una sola palabra
 // cambiada): «Ayudas de NOLEGA para la euskaldunización del ámbito escolar» (Open Data 2023-2025, nolega) pasa a
 // «Ayudas de EUSKARARTEA …» en 2026 (Orden de 24/08/2026, sin NOLEGA en Open Data 2026; tarea historico-educacion-2026-faltan)
-const RENOMBRES = { euskarartea: 'nolega' };
+// «BERRIKER - Ayudas a la investigación, desarrollo e innovación de los sectores agrícola, forestal y de los productos de
+// la pesca y la acuicultura» (Open Data 2023-2024) pasa a llamarse IKERBAT en 2026 (Orden de 27/08/2026, BOPV 22/09/2026,
+// BDNS 931855; tarea historico-alimentacion-2026-faltan)
+const RENOMBRES = { euskarartea: 'nolega', ikerbat: 'berriker' };
 export function claveLinea(titulo, organismo) {
   const pal = norm(titulo).replace(/[^a-z0-9 ]+/g, ' ').split(' ').map((w) => RENOMBRES[w] || w)
     .filter((w) => w.length > 2 && !VACIAS.has(w) && !/\d/.test(w) && !ROMANOS.test(w) && !/^(primera|segunda|tercera|cuarta|quinta|sexta|septima|octava|novena|decima)$/.test(w));
