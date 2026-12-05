@@ -17,7 +17,7 @@ import * as sgae from './sgae.js';
 import * as mapfre from './mapfre.js';
 import * as aecc from './aecc.js';
 import * as oarsoaldea from './oarsoaldea.js';
-import { claveLinea, clavesParecidas, mesCerca } from './historico.js';
+import { claveLinea, clavesParecidas, mesCerca, esLineaOD, lineaODDeAyuda } from './historico.js';
 import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { vistaRevision, huellasDocs, leerRevisados, guardarRevisados, DIR_REVISION } from './revision.js';
 import { documentacion, quitaRepetidas } from './enlaces.js';
@@ -845,12 +845,14 @@ async function main() {
     // mismo organismo (la convocatoria de este año ha cambiado de nombre: tarea historico-enlazar-renombradas)
     const porOrganismo = new Map();
     for (const l of hist.lineas) { const o = l.clave.split('|')[0]; if (!porOrganismo.has(o)) porOrganismo.set(o, []); porOrganismo.get(o).push(l); }
+    const lineasOD = hist.lineas.filter(esLineaOD);
     for (const a of ayudas) {
       const ks = [...new Set([a.tituloOficial, a.titulo].filter(Boolean).map((t) => claveLinea(t, a.organismo)))];
       ks.forEach((k) => actuales.add(k));
       let l = ks.map((k) => porClave.get(k)).find(Boolean);
       const mesA = +String(a.inicio || a.registrada || '').slice(5, 7);
       if (!l) l = ks.map((k) => (porOrganismo.get(k.split('|')[0]) || []).find((x) => clavesParecidas(k, x.clave) && (!mesA || mesCerca(mesA, x.mes)))).find(Boolean);
+      if (!l) l = lineaODDeAyuda(a.organismo, ks, mesA, lineasOD);
       if (l) { actuales.add(l.clave); a.recurrente = { años: l.años, mes: l.mes }; }
     }
     const ahora = new Date();

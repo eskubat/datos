@@ -175,6 +175,29 @@ export function organismoClaveOD(manager) {
   return partes.find((p) => /^(direcci[oó]n|director\/a)\b/i.test(p)) || 'Gobierno Vasco';
 }
 
+// Las ayudas actuales del Gobierno Vasco llegan con el organismo ya normalizado («Gobierno Vasco», «Lanbide»…), pero
+// las líneas de Open Data llevan en la clave el órgano gestor (viceconsejería#consejero), así que claveLinea(título,
+// organismo) casi nunca coincidía y ninguna ayuda del Gobierno Vasco salía como «recurrente» (tarea
+// historico-gv-enlazar-actuales). Para esas ayudas se buscan además las líneas de Open Data por las palabras del
+// título: el organismo vale si es «Gobierno Vasco» o si su nombre aparece en el órgano gestor de la línea (Lanbide,
+// OSALAN, HABE, Emakunde…). Primero palabras iguales y, si no, parecidas (clavesParecidas) en el mismo mes ±1.
+export function esLineaOD(l) {
+  return !!(l.od || /\/ayuda_subvencion\/\d{4}\//.test(l.url || ''));
+}
+export function lineaODDeAyuda(organismo, claves, mesA, lineasOD) {
+  const org = norm(organismo || '');
+  if (!org) return null;
+  const valen = lineasOD.filter((l) => org === 'gobierno vasco' || norm(l.organismo).includes(org));
+  if (!valen.length) return null;
+  const pal = claves.map((k) => k.split('|')[1]).filter((t) => t && t.split(' ').length >= 2);
+  for (const t of pal) { const l = valen.find((x) => x.clave.split('|')[1] === t); if (l) return l; }
+  for (const t of pal) {
+    const l = valen.find((x) => clavesParecidas('od|' + t, 'od|' + x.clave.split('|')[1]) && (!mesA || mesCerca(mesA, x.mes)));
+    if (l) return l;
+  }
+  return null;
+}
+
 async function openDataHistorico() {
   const año = new Date().getFullYear();
   const out = [];
@@ -250,6 +273,7 @@ export function agrupar(registros) {
     const claveOrg = ultima.claveOrganismo ? norm(ultima.organismo).replace(/[^a-z0-9]+/g, '-') + '|' + clave.split('|')[1] : clave;
     lineas.push({
       clave: claveOrg,
+      ...(ultima.claveOrganismo ? { od: true } : {}),
       titulo: ultima.titulo,
       organismo: ultima.organismo,
       ambito: ultima.ambito,

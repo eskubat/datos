@@ -3215,8 +3215,8 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 153,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-05",
-  "nota": "Añadida al cerrar historico-organismo-opendata."
+  "nota": "Las ayudas del Gobierno Vasco llegan con organismo «Gobierno Vasco»/«Lanbide»… y las líneas de Open Data llevan el órgano gestor en la clave, así que no se enlazaban. Nuevo lineaODDeAyuda en recolector/historico.js (usado en recolector/index.js): si no hay coincidencia, busca entre las 377 líneas de Open Data por las palabras del título cuando el organismo es «Gobierno Vasco» o aparece en el órgano gestor (Lanbide, eLankidetza…), igual o parecido en el mismo mes ±1; las claves y los ids prev-… no cambian. Simulado con los datos de hoy: 21 ayudas actuales más saldrán como recurrentes (ONEKIN, FP Dual, Bono Social Térmico, HEZIBI, acción humanitaria…), sin cambios en las 120 ya enlazadas; se verá en el recolector de las 05:41."
  }
 ]
