@@ -488,5 +488,45 @@
   "parecidaA": "oarso-1223",
   "motivo": "La misma convocatoria 2026 del Ayuntamiento de Lezo (Área de Euskara, Línea H: poner hojas web en euskera) llegada por dos fuentes: bdns-890221 por la BDNS (sede foral de Gipuzkoa) y oarso-1223 por el catálogo de Oarsoaldea; mismas personas jurídicas con domicilio fiscal en Lezo y mismos requisitos, con plazo hasta el 31/12/2026 en las dos.",
   "fecha": "2026-12-02"
+ },
+ "bdns-947086": {
+  "parecidaA": "bog-c2606598-htm",
+  "motivo": "Misma ayuda del Ayuntamiento de Anoeta para cursos de euskera (personas de 16 años o más empadronadas, 80 % de asistencia): bdns-947086 (BDNS) es la convocatoria 2026 con las bases definitivas (A0-B2 al 100 % hasta 900 €, C1-C2 al 80 % hasta 500 €, adelanto por vulnerabilidad); bog-c2606598-htm (BOG 20/10/2026) es el anuncio de información pública de esas bases, con ficha hecha con las bases antiguas (A1-C1).",
+  "fecha": "2026-12-05"
+ },
+ "bog-c2606598-htm": {
+  "parecidaA": "bdns-947086",
+  "motivo": "Misma ayuda del Ayuntamiento de Anoeta para cursos de euskera (personas de 16 años o más empadronadas, 80 % de asistencia): bdns-947086 (BDNS) es la convocatoria 2026 con las bases definitivas (A0-B2 al 100 % hasta 900 €, C1-C2 al 80 % hasta 500 €, adelanto por vulnerabilidad); bog-c2606598-htm (BOG 20/10/2026) es el anuncio de información pública de esas bases, con ficha hecha con las bases antiguas (A1-C1).",
+  "fecha": "2026-12-05"
+ },
+ "bdns-947087": {
+  "parecidaA": "bdns-881317",
+  "motivo": "Misma beca mensual (2 € por hora) del Servicio de Intervención Socioeducativa y Psicosocial de Donostia, las dos por la BDNS: bdns-947087 es la edición 2027 (máx. 1.704 €/1.278 € al año, bases aprobadas aún sin publicar en el BOG) y bdns-881317 la de 2026 (máx. 1.712 €/1.284 €, fin 31/12/2026).",
+  "fecha": "2026-12-05"
+ },
+ "bdns-881317": {
+  "parecidaA": "bdns-947087",
+  "motivo": "Misma beca mensual (2 € por hora) del Servicio de Intervención Socioeducativa y Psicosocial de Donostia, las dos por la BDNS: bdns-947087 es la edición 2027 (máx. 1.704 €/1.278 € al año, bases aprobadas aún sin publicar en el BOG) y bdns-881317 la de 2026 (máx. 1.712 €/1.284 €, fin 31/12/2026).",
+  "fecha": "2026-12-05"
+ },
+ "bdns-881660": {
+  "parecidaA": "cdti-linea-directa-innovacion",
+  "motivo": "Misma Línea Directa de Innovación (LIC) del CDTI con las mismas condiciones y solicitantes: bdns-881660 llega por la BDNS (fichas de 22/07/2025 y 29/01/2026) y cdti-linea-directa-innovacion por el PDF de cdti.es (versión 2026_07).",
+  "fecha": "2026-12-05"
+ },
+ "cdti-linea-directa-innovacion": {
+  "parecidaA": "bdns-881660",
+  "motivo": "Misma Línea Directa de Innovación (LIC) del CDTI con las mismas condiciones y solicitantes: bdns-881660 llega por la BDNS (fichas de 22/07/2025 y 29/01/2026) y cdti-linea-directa-innovacion por el PDF de cdti.es (versión 2026_07).",
+  "fecha": "2026-12-05"
+ },
+ "bdns-881647": {
+  "parecidaA": "cdti-proyectos-id",
+  "motivo": "Mismos Proyectos de I+D del CDTI (préstamo con tramo no reembolsable, presupuesto mínimo 175.000 €): bdns-881647 llega por la BDNS (fichas de 2025-2026 y anexo de la línea Cervera) y cdti-proyectos-id por el PDF de cdti.es (versión 2026_07).",
+  "fecha": "2026-12-05"
+ },
+ "cdti-proyectos-id": {
+  "parecidaA": "bdns-881647",
+  "motivo": "Mismos Proyectos de I+D del CDTI (préstamo con tramo no reembolsable, presupuesto mínimo 175.000 €): bdns-881647 llega por la BDNS (fichas de 2025-2026 y anexo de la línea Cervera) y cdti-proyectos-id por el PDF de cdti.es (versión 2026_07).",
+  "fecha": "2026-12-05"
  }
 }

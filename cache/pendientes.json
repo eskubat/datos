@@ -33,17 +33,6 @@
   "caracteresRevision": 233884
  },
  {
-  "id": "bdns-946920",
-  "h": "ac9f4c1e8acf6d5d",
-  "titulo": "Convocatoria de la subvención a asociaciones, clubes deportivos y juntas administrativas del término municipal por la realización de acciones",
-  "organismoSugerido": "ayto-berantevilla",
-  "organismoFuente": "Ayuntamiento de berantevilla",
-  "archivo": "cache/fuentes/bdns-946920-00b9a5f9.txt",
-  "caracteres": 23740,
-  "archivoRevision": "cache/fuentes/bdns-946920-00b9a5f9.txt",
-  "caracteresRevision": 23740
- },
- {
   "id": "extra-euskadi-adherencia-copago-2026",
   "h": "860cd86bb89f5d6b",
   "titulo": "Ayudas para la adherencia a los tratamientos médicos (devolución del copago farmacéutico)",
@@ -53,30 +42,6 @@
   "caracteres": 119640,
   "archivoRevision": "cache/fuentes/extra-euskadi-adherencia-copago-2026-25963974.txt",
   "caracteresRevision": 119640
- },
- {
-  "id": "bdns-944928",
-  "h": "291adeecb3ff1e68",
-  "titulo": "Subvenciones a deportistas individuales de alto nivel",
-  "organismoSugerido": "ayto-elgoibar",
-  "organismoFuente": "Ayuntamiento de elgoibar",
-  "archivo": "cache/fuentes/bdns-944928-e8cb9f5d.txt",
-  "caracteres": 158593,
-  "archivoRevision": "cache/revision/bdns-944928-e8cb9f5d.txt",
-  "caracteresRevision": 4709,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
- },
- {
-  "id": "extra-tabakalera-audiogile-berriak-2027",
-  "h": "20779bb458f84299",
-  "titulo": "Audiogile Berriak. Convocatoria de proyectos de ficción sonora de Tabakalera y EITB",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Tabakalera",
-  "archivo": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
-  "caracteres": 54674,
-  "archivoRevision": "cache/fuentes/extra-tabakalera-audiogile-berriak-2027-b1a6b8f4.txt",
-  "caracteresRevision": 54674
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -169,17 +134,6 @@
   "caracteresRevision": 66242,
   "docsCambiados": 10,
   "docsSinCambios": 0
- },
- {
-  "id": "bdns-946994",
-  "h": "ba9051bd75cd0b21",
-  "titulo": "Subvenciones para actividades arqueológicas y paleontológicas",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-946994-0a6e5db4.txt",
-  "caracteres": 205089,
-  "archivoRevision": "cache/fuentes/bdns-946994-0a6e5db4.txt",
-  "caracteresRevision": 205089
  },
  {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
@@ -318,17 +272,6 @@
   "caracteresRevision": 198341
  },
  {
-  "id": "bdns-947051",
-  "h": "b473ccd62c2529c3",
-  "titulo": "Segunda convocatoria de subvenciones para proyectos de empleo protegido",
-  "organismoSugerido": "ayto-galdakao",
-  "organismoFuente": "Ayuntamiento de galdakao",
-  "archivo": "cache/fuentes/bdns-947051-b993c1fe.txt",
-  "caracteres": 157886,
-  "archivoRevision": "cache/fuentes/bdns-947051-b993c1fe.txt",
-  "caracteresRevision": 157886
- },
- {
   "id": "bdns-945007",
   "h": "dc2fc49f6b2a8ea4",
   "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
@@ -338,30 +281,6 @@
   "caracteres": 366,
   "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteresRevision": 366
- },
- {
-  "id": "bdns-944276",
-  "h": "17937e6ecad385d5",
-  "titulo": "Subvenciones para la selección de entidades que ejecuten los proyectos de Empleo-Formación",
-  "organismoSugerido": "ayto-basauri",
-  "organismoFuente": "Ayuntamiento de basauri",
-  "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
-  "caracteres": 91661,
-  "archivoRevision": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
-  "caracteresRevision": 91661
- },
- {
-  "id": "bdns-942787",
-  "h": "f3d565444dc23520",
-  "titulo": "Subvenciones para la ITE y la rehabilitación de edificios",
-  "organismoSugerido": "ayto-errenteria",
-  "organismoFuente": "Ayuntamiento de errenteria",
-  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteres": 147749,
-  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
-  "caracteresRevision": 1357,
-  "docsCambiados": 0,
-  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -384,28 +303,6 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
- },
- {
-  "id": "prest-vitoria-bonificaciones-energia",
-  "h": "a11daccb70d2b200",
-  "titulo": "Bonificaciones fiscales por placas solares (IBI) y vehículos de bajas emisiones (impuesto de circulación)",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
-  "caracteres": 73099,
-  "archivoRevision": "cache/fuentes/prest-vitoria-bonificaciones-energia-0bcd8a1e.txt",
-  "caracteresRevision": 73099
- },
- {
-  "id": "bdns-946915",
-  "h": "f0af0df61b24e78d",
-  "titulo": "XII Premios iiama a la mejor Tesis Doctoral y a los mejores Trabajos Académicos en Ingeniería del Agua",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat politècnica de valència",
-  "archivo": "cache/fuentes/bdns-946915-57e3c9fc.txt",
-  "caracteres": 20731,
-  "archivoRevision": "cache/fuentes/bdns-946915-57e3c9fc.txt",
-  "caracteresRevision": 20731
  },
  {
   "id": "bdns-890304",
@@ -476,30 +373,6 @@
   "caracteresRevision": 19179
  },
  {
-  "id": "bdns-886334",
-  "h": "545ab2df0cd78fd6",
-  "titulo": "Subvenciones a los seguros agrícolas, ganaderos y forestales comprendidos en el 47º Plan de Seguros Agrarios Combinados",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Entidad estatal de seguros agrarios - enesa",
-  "archivo": "cache/fuentes/bdns-886334-a2955b0c.txt",
-  "caracteres": 206524,
-  "archivoRevision": "cache/revision/bdns-886334-a2955b0c.txt",
-  "caracteresRevision": 59804,
-  "docsCambiados": 3,
-  "docsSinCambios": 0
- },
- {
-  "id": "extra-ace-pice-visitantes-2027",
-  "h": "082327c40fa55779",
-  "titulo": "Programa para la Internacionalización de la Cultura Española (PICE): Visitantes",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Acción Cultural Española (AC/E)",
-  "archivo": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
-  "caracteres": 131545,
-  "archivoRevision": "cache/fuentes/extra-ace-pice-visitantes-2027-ceeba1a3.txt",
-  "caracteresRevision": 131545
- },
- {
   "id": "bdns-913078",
   "h": "295b9609b073829e",
   "titulo": "Entregas Dinerarias sin contraprestación destinadas a la rehabilitación residencia-ejercicios",
@@ -520,19 +393,6 @@
   "caracteres": 27977,
   "archivoRevision": "cache/fuentes/bdns-915710-e2667027.txt",
   "caracteresRevision": 27977
- },
- {
-  "id": "bdns-915204",
-  "h": "b8e281518720cd17",
-  "titulo": "Subvenciones del artículo 6 del Real Decreto-ley 4/, de 15 de marzo",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
-  "archivo": "cache/fuentes/bdns-915204-03c4e12d.txt",
-  "caracteres": 177942,
-  "archivoRevision": "cache/revision/bdns-915204-03c4e12d.txt",
-  "caracteresRevision": 47292,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
  },
  {
   "id": "bdns-915163",
@@ -566,19 +426,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/revision/bdns-888922-fd71b40c.txt",
   "caracteresRevision": 204391,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-946956",
-  "h": "b5d38e2dc211ac34",
-  "titulo": "Programa de becas de prácticas para nacionales españoles Másteres ED y CEI",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Subsecretaría de asuntos exteriores, unión europea y cooperación",
-  "archivo": "cache/fuentes/bdns-946956-13d05022.txt",
-  "caracteres": 66717,
-  "archivoRevision": "cache/revision/bdns-946956-13d05022.txt",
-  "caracteresRevision": 39563,
   "docsCambiados": 2,
   "docsSinCambios": 0
  },
@@ -627,17 +474,6 @@
   "caracteresRevision": 36898
  },
  {
-  "id": "bdns-918921",
-  "h": "3d4d1daa975fb018",
-  "titulo": "Convocatoria de expresiones de interés correspondiente al de ayudas para las Infraestructuras Científicas y Técnicas Singulares en el marco",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de investigación",
-  "archivo": "cache/fuentes/bdns-918921-d3698767.txt",
-  "caracteres": 168913,
-  "archivoRevision": "cache/fuentes/bdns-918921-d3698767.txt",
-  "caracteresRevision": 168913
- },
- {
   "id": "bdns-917399",
   "h": "7551d5fb0d54c5b6",
   "titulo": "Ayuda compensatoria a empresas armadoras de buques pesqueros por el incremento de costes del combustible provocados por la escalada de su precio",
@@ -684,19 +520,6 @@
   "caracteresRevision": 39494
  },
  {
-  "id": "bdns-893084",
-  "h": "74b4696ac68ec082",
-  "titulo": "Línea de ayuda a infraestructuras de ensayo y experimentación (liee)",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
-  "archivo": "cache/fuentes/bdns-893084-b41e63f7.txt",
-  "caracteres": 299999,
-  "archivoRevision": "cache/revision/bdns-893084-b41e63f7.txt",
-  "caracteresRevision": 107922,
-  "docsCambiados": 4,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-881660",
   "h": "8e1cce914930221c",
   "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
@@ -710,19 +533,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "bdns-881649",
-  "h": "d52a3e3663082526",
-  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
-  "organismoSugerido": "estado-cdti",
-  "organismoFuente": "Centro para el desarrollo tecnológico y la innovación e.p.e",
-  "archivo": "cache/fuentes/bdns-881649-8f38e8ed.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-881649-8f38e8ed.txt",
-  "caracteresRevision": 209568,
-  "docsCambiados": 5,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-881647",
   "h": "3e8ec49d164fa31b",
   "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
@@ -732,16 +542,5 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "prest-estado-fundae-formacion-bonificada",
-  "h": "c5f93fcf283dd0e9",
-  "titulo": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
-  "caracteres": 8783,
-  "archivoRevision": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
-  "caracteresRevision": 8783
  }
 ]
