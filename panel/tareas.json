@@ -3110,8 +3110,8 @@
   "quien": "Claude",
   "prioridad": 145,
   "estado": "pendiente",
-  "fecha": "2026-12-04",
-  "nota": "Añadida desde pes-salud-lineas-faltan."
+  "fecha": "2026-12-05",
+  "nota": "Revisada el 5/12/2026: en el BOPV no aparece todavía la orden 2026 de becas para la formación de profesionales sanitarios (las anteriores salieron en septiembre de 2023, 2024 y 2025), ni las de participación ciudadana en salud o medicina familiar y comunitaria; lo último del consejero de Salud son las ayudas THCS «Better care closer to home» (BOPV 13/11/2026), solo para proyectos ya seleccionados, que no se publican. Las rotaciones externas de residentes ya están en publico/historico.json (2024-2026, previstas en septiembre) desde la clave estable de Open Data, así que esa parte no necesita cambios. 0 ayudas nuevas; volver a mirar el BOPV desde el 5/01/2027."
  },
  {
   "id": "ordenanzas-fiscales-cortadas",
