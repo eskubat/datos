@@ -3049,9 +3049,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 140,
-  "estado": "pendiente",
-  "fecha": "2026-12-04",
-  "nota": "Añadida al cerrar pes-educacion-lineas-faltan."
+  "estado": "hecha",
+  "fecha": "2026-12-05",
+  "nota": "Sondeo de Open Data Euskadi 2024-2026 desde GitHub Actions (5/12): las cuatro órdenes de 2026 están en Open Data, pero no se unían a sus ediciones anteriores porque cambiaron de título: maquinaria FP ya estaba enlazada tras historico-organismo-opendata; «ámbitos estratégicos… 6º Plan Vasco de FP» pasa a «…Estrategia FP Euskadi 2030», «Programa Ulibarri. Renovaciones» pasa a «Proyectos de Gestión Lingüística» y NOLEGA pasa a EUSKARARTEA. En recolector/historico.js agrupar() une ahora también las ediciones con el mismo nombre corto de Open Data (/ayuda_subvencion/<año>/<nombre>/, p. ej. actpvfp y ulibarri_jarrai) o con casi todas las palabras del título más corto (8 o más y el 85 %, solo para años distintos y mismo mes ±1), y claveLinea trata EUSKARARTEA como NOLEGA; probado sin uniones nuevas falsas entre las 1.839 líneas actuales. El push regenera publico/historico.json (workflow Histórico semanal): las tres líneas deberían salir con 2026 y anunciarse como previstas para 2027; 0 ayudas nuevas abiertas."
  },
  {
   "id": "historico-alimentacion-2026-faltan",

@@ -24,8 +24,12 @@ const log = (m) => console.log(new Date().toISOString().slice(11, 19), m);
 // Clave estable de una línea de ayuda: título sin años, ediciones ni números
 const VACIAS = new Set('de del la las el los y e o u a en para por con al sus su que se ano anos ejercicio convocatoria convocatorias curso edicion bases reguladoras extracto'.split(' '));
 const ROMANOS = /^(?=[ivxlc]+$)c{0,3}(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
+// Programas que cambian de nombre propio y conservan el resto del título (clavesParecidas no une una sola palabra
+// cambiada): «Ayudas de NOLEGA para la euskaldunización del ámbito escolar» (Open Data 2023-2025, nolega) pasa a
+// «Ayudas de EUSKARARTEA …» en 2026 (Orden de 24/08/2026, sin NOLEGA en Open Data 2026; tarea historico-educacion-2026-faltan)
+const RENOMBRES = { euskarartea: 'nolega' };
 export function claveLinea(titulo, organismo) {
-  const pal = norm(titulo).replace(/[^a-z0-9 ]+/g, ' ').split(' ')
+  const pal = norm(titulo).replace(/[^a-z0-9 ]+/g, ' ').split(' ').map((w) => RENOMBRES[w] || w)
     .filter((w) => w.length > 2 && !VACIAS.has(w) && !/\d/.test(w) && !ROMANOS.test(w) && !/^(primera|segunda|tercera|cuarta|quinta|sexta|septima|octava|novena|decima)$/.test(w));
   return norm(organismo).replace(/[^a-z0-9]+/g, '-') + '|' + [...new Set(pal)].sort().join(' ');
 }
@@ -72,6 +76,18 @@ export function clavesParecidas(k1, k2) {
   const parecido = comunes / (a.size + b.size - comunes);
   if (menor >= 3 && comunes === menor && parecido >= 0.5) return true;
   return comunes >= 3 && parecido >= 0.75;
+}
+// Solo para agrupar ediciones (años distintos y mismo mes ±1), no para enlazar las ayudas actuales: títulos largos que
+// solo cambian el nombre del plan (tarea historico-educacion-2026-faltan: «ámbitos estratégicos en el despliegue del
+// 6º Plan Vasco de la FP y el Plan de Transformación Digital…» en 2025 y «…de la Estrategia FP Euskadi 2030…» en 2026,
+// 15 palabras comunes de 17 y 21). Casi todas las palabras del más corto están en el otro. En clavesParecidas uniría
+// líneas hermanas del mismo año («dotación» y «renovación de fondos de bibliotecas…»), que aquí separa el año.
+function clavesParecidasLargas(k1, k2) {
+  const [o1, t1] = k1.split('|'); const [o2, t2] = k2.split('|');
+  if (o1 !== o2 || !t1 || !t2) return false;
+  const a = new Set(t1.split(' ')); const b = new Set(t2.split(' '));
+  const comunes = [...a].filter((w) => b.has(w)).length;
+  return comunes >= 8 && comunes / Math.min(a.size, b.size) >= 0.85;
 }
 export const mesCerca = (m1, m2) => { const d = Math.abs(m1 - m2); return Math.min(d, 12 - d) <= 1; };
 
@@ -155,12 +171,25 @@ async function openDataHistorico() {
         const t = x.documentName || x.procedureDenomination;
         if (!t || RUIDO.test(t)) continue;
         const organismo = x.manager || x.department || 'Gobierno Vasco';
-        out.push({ titulo: frase(t), organismo, claveOrganismo: organismoClaveOD(organismo), ambito: { nivel: 'euskadi', nombre: 'Toda Euskadi' }, fecha: iso(x.procedureStartDate), fin: iso(x.procedureEndDate), url: x.friendlyUrl || x.physicalUrl || '' });
+        const slug = ((x.friendlyUrl || x.physicalUrl || '').match(/\/ayuda_subvencion\/\d{4}\/([^/]+)\//) || [])[1] || '';
+        out.push({ titulo: frase(t), organismo, claveOrganismo: organismoClaveOD(organismo), slugOD: slug, ambito: { nivel: 'euskadi', nombre: 'Toda Euskadi' }, fecha: iso(x.procedureStartDate), fin: iso(x.procedureEndDate), url: x.friendlyUrl || x.physicalUrl || '' });
       }
       log(`Open Data Euskadi ${y}: ${arr.length}`);
     } catch (e) { log(`Open Data Euskadi ${y}: ${e.message}`); }
   }
   return out;
+}
+
+// Open Data Euskadi publica cada edición en /ayuda_subvencion/<año>/<nombre corto>/ y el nombre corto se mantiene
+// aunque cambie el título (tarea historico-educacion-2026-faltan: «Programa Ulibarri 2025-2026. Renovaciones» y
+// «Proyectos de Gestión Lingüística 2026-2027» son los dos ulibarri_jarrai). Dos grupos con el mismo nombre corto
+// (de 5 letras o más, para no unir genéricos) y el mismo organismo son la misma línea.
+function mismoSlug(ri, rj) {
+  const sl = (rs) => new Set(rs.map((r) => r.slugOD).filter((x) => x && x.length >= 5));
+  const a = sl(ri); if (!a.size) return false;
+  const org = (rs) => new Set(rs.map((r) => norm(r.claveOrganismo || r.organismo)));
+  const oa = org(ri);
+  return [...sl(rj)].some((x) => a.has(x)) && [...org(rj)].some((o) => oa.has(o));
 }
 
 // Agrupa por línea de ayuda y se queda con las que aparecen en 2 o más años distintos
@@ -182,7 +211,7 @@ export function agrupar(registros) {
     if (unido.has(ki)) continue;
     for (let j = i + 1; j < grupos.length; j++) {
       const [kj, rj] = grupos[j];
-      if (unido.has(kj) || !clavesParecidas(ki, kj)) continue;
+      if (unido.has(kj) || !(clavesParecidas(ki, kj) || clavesParecidasLargas(ki, kj) || mismoSlug(ri, rj))) continue;
       const añosI = new Set(ri.map((r) => r.fecha.slice(0, 4)));
       if (rj.some((r) => añosI.has(r.fecha.slice(0, 4)))) continue;
       if (!rj.some((r) => ri.some((q) => mesCerca(+r.fecha.slice(5, 7), +q.fecha.slice(5, 7))))) continue;
