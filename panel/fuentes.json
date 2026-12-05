@@ -593,9 +593,9 @@
   {
    "nombre": "European Youth Foundation (Consejo de Europa): subvenciones a ONG juveniles",
    "por": "Subvenciones a asociaciones juveniles para actividades y proyectos internacionales (hasta 60.000 €); dos plazos al año (1 de abril y 1 de octubre) y no llegan por el portal de la UE.",
-   "hacer": "Confirmar en las bases que las ONG de España son elegibles y publicar la convocatoria del 1/04/2027 en cache/ayudas_extra.json cuando salga.",
+   "hacer": "Elegibilidad de ONG de España confirmada; la convocatoria especial de Ucrania 2027.C7.A ya está en cache/ayudas_extra.json. Publicar las convocatorias para 2028 (plazo del 1/04/2027) cuando salgan.",
    "quien": "Claude",
-   "tarea": "fuente-european-youth-foundation"
+   "tarea": "eyf-2028-vigilar"
   },
   {
    "nombre": "Basque Team Fundazioa: becas a deportistas y ayudas a clubes de alto nivel",

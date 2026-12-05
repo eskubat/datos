@@ -1973,9 +1973,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 40,
-  "estado": "pendiente",
-  "fecha": "2026-12-02",
-  "nota": "Revisada el 2/12/2026: no hay ninguna convocatoria de la European Youth Foundation abierta. Las últimas (2027.C1.A, 2027.C2.B y las del 1/10/2026, hasta 25.000 € por actividad) ya cerraron y no se ha publicado aún la del 1/04/2027 (la página de convocatorias de coe.int sigue sin dejarse leer). Las bases confirman que pueden pedirla ONG con sede en cualquiera de los 46 Estados del Consejo de Europa, España incluida, registradas en support4youth.coe.int y con socios en otros 3 países. Sigue pendiente hasta que salga la convocatoria de 2028; 0 ayudas nuevas por ahora."
+  "estado": "hecha",
+  "fecha": "2026-12-05",
+  "nota": "Revisada el 5/12/2026: aunque las convocatorias ordinarias de 2027 ya cerraron, la European Youth Foundation tiene abierta la convocatoria especial 2027.C7.A de actividades internacionales puntuales con jóvenes de Ucrania (hasta 25.000 € por actividad, unas seis ayudas, plazo hasta el 15/02/2027 a las 17:00 CET; bases https://rm.coe.int/call-ukraine-2027/48802eec1d). Añadida a cache/ayudas_extra.json (1 ayuda nueva, organismo «Consejo de Europa - Fundación Europea de la Juventud (EYF)», que no está en recolector/organismos.js). La página de convocatorias de coe.int sigue sin dejarse leer y las convocatorias son pocas (2-3 al año), así que no hace falta lector: la vigilancia de la del 1/04/2027 queda en la tarea eyf-2028-vigilar."
  },
  {
   "id": "vital-erasmus-fp-2026-27",
@@ -3228,5 +3228,17 @@
   "quien": "Claude",
   "prioridad": 154,
   "estado": "pendiente"
+ },
+ {
+  "id": "eyf-2028-vigilar",
+  "titulo": "Publicar las convocatorias de la European Youth Foundation para 2028 (plazo del 1/04/2027) cuando salgan",
+  "detalle": "La European Youth Foundation (Consejo de Europa) abre cada año convocatorias con plazo el 1 de abril y el 1 de octubre para actividades del año siguiente (one-off hasta 25.000 €, proyectos a largo plazo hasta 60.000 €), además de convocatorias especiales como la de Ucrania (2027.C7.A, ya en cache/ayudas_extra.json). Buscar con WebSearch las bases de las convocatorias 2028 en rm.coe.int (la página https://www.coe.int/web/european-youth-foundation/calls no se deja leer) y, si están abiertas, añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md con organismo «Consejo de Europa - Fundación Europea de la Juventud (EYF)», ámbito ue y para [\"asociacion\"]. Proponer también la entrada del organismo para recolector/organismos.js. No hacer antes del 15/01/2027.",
+  "fuente": "European Youth Foundation (Consejo de Europa)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 155,
+  "estado": "pendiente",
+  "fecha": "2026-12-05",
+  "nota": "Añadida al cerrar fuente-european-youth-foundation. No hacer antes del 15/01/2027."
  }
 ]
