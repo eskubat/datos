@@ -2988,9 +2988,9 @@
   "fuente": "Gobierno Vasco · plan estratégico de subvenciones",
   "seccion": "fuentes",
   "quien": "Claude",
-  "estado": "pendiente",
-  "fecha": "2026-12-03",
-  "nota": "Añadida desde pes-resto-departamentos.",
+  "estado": "hecha",
+  "fecha": "2026-12-05",
+  "nota": "Ninguna de las tres líneas está abierta hoy. Premios Open Data Euskadi: el Consejo de Gobierno dio cuenta el 1/12/2026 de la 6.ª edición (34.500 €, 9 premios en modalidades de ideas y reutilizaciones), pero la orden aún no está en el BOPV ni en opendata.euskadi.eus, así que no hay plazo que publicar (la 5.ª, de 2024, entró por BOPV con 50 días hábiles). Premios Elkarlan: la última convocatoria es la de 2025 (orden de 28/07/2025, resuelta el 14/11/2025) y no hay convocatoria 2026; UNICO Edificios (ITC2024) terminó, con actuaciones hasta el 31/12/2024. No se añade nada; nueva tarea open-data-euskadi-2026-publicar para comprobar que entra la 6.ª edición.",
   "prioridad": 135
  },
  {
@@ -3192,5 +3192,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-05",
   "nota": "Añadida al cerrar pes-hacienda-lineas-faltan. Volver a mirar desde el 12/12/2026."
+ },
+ {
+  "id": "open-data-euskadi-2026-publicar",
+  "titulo": "Comprobar que entran los Premios Open Data Euskadi 2026 (6.ª edición) cuando salga su orden en el BOPV",
+  "detalle": "El Consejo de Gobierno dio cuenta el 1/12/2026 de la convocatoria de la 6.ª edición de los premios Open Data Euskadi (Departamento de Gobernanza, Administración Digital y Autogobierno; 34.500 €: modalidad de ideas con 6 premios de 3.000 y 1.500 € en tres categorías, y modalidad de reutilizaciones con 8.000 € en servicios web y 8.000 y 5.000 € en general; https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/el-gobierno-vasco-pone-marcha-sexta-edicion-premios-open-data-euskadi-consejo-gobierno-01-12-2026/). El 5/12/2026 la orden aún no estaba en el BOPV. Desde el 12/12/2026, buscar la orden en el BOPV y en https://opendata.euskadi.eus/concursos-open-data/-/concurso-de-ideas/; si está publicada con el plazo abierto y no ha llegado por el recolector (euskadi.eus o BDNS), añadirla a cache/ayudas_extra.json según docs/RESUMIR.md (una ficha por modalidad si tienen trámites distintos) y mirar por qué no llegó. Mirar a la vez si hay convocatoria 2026 o 2027 de los Premios Elkarlan (https://www.euskadi.eus/gobierno-vasco/-/premios-elkarlan/; la de 2025 salió por orden de 28/07/2025).",
+  "fuente": "Gobierno Vasco (Gobernanza, Administración Digital y Autogobierno)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 152,
+  "estado": "pendiente",
+  "fecha": "2026-12-05",
+  "nota": "Añadida al cerrar pes-gobernanza-lineas-faltan. No hacer antes del 12/12/2026."
  }
 ]
