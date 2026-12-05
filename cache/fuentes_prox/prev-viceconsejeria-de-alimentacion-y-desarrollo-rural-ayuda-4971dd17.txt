@@ -74,472 +74,313 @@ A continuación, verá una pantalla que le indica que el envío ya ha sido reali
 Posteriormente, podrá continuar con la tramitación y realizar el seguimiento de su expediente a través de Mi carpeta.
 Medios de identificación electrónica admitidos
 
-### Manual de uso de la aplicación Registro Telemático de Terceros (PDF, 944 KB): https://www.euskadi.eus/contenidos/informacion/regtelter_infor/es_rtt/adjuntos/manual_uso_RTT.pdf
-Manual de usuario para la aplicación Registro
-Telemático de Terceros
-Fecha: 28 Enero 2025
-EUSKO JAURLARITZA / GOBIERNO VASCO
-Departamento de Hacienda y Finanzas
-C/ Donostia-San Sebastián, 1
-01010 VITORIA-GASTEIZ
-Tel.: 945 01 89 95
-www.euskadi.eus
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Contenido
-Índice
-Página
-1
-Introducción
-3
-2
-Acceso a la Aplicación
-4
-3
-Opciones comunes a todas las pantallas
-7
-Opción <Imprimir mis datos=
-7
-Ver y/o Modificar los Datos Bancarios
-9
-3.1
-4
-5
-4.1
-Botón <Modificar mis datos=
-9
-4.2
-Botón <Confirmar mis datos=
-11
-4.2.1.
-Formato de datos correcto y campos obligatorios completados
-11
-4.2.2.
-Formato de datos NO correcto o campos obligatorios incompletos
-13
-Alta de los Datos Bancarios
-Manual de usuario para la aplicación Registro Telemático de Terceros
-15
-OGASUN ETA FINANTZA
-SAILA
-1
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Introducción
-En el presente documento, se ha desarrollado un manual de usuario sobre la aplicación <Registro
-Telemático de Terceros=, detallando el funcionamiento de la misma y los aspectos más destacados
-sobre su uso.
-Se explica el proceso que deberán seguir los usuarios para ver, modificar o dar de alta sus datos
-bancarios para la gestión de pagos de la Administración de la CAE y sus Organismos Autónomos.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-2
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Acceso a la Aplicación
-Para acceder a la aplicación <Registro Telemático de Terceros=, que permite ver, modificar o dar de alta
-los datos bancarios para la gestión de pagos de la Administración de la CAE y sus Organismos
-Autónomos, el usuario deberá introducir la tarjeta de certificación en el lector de tarjetas, conectarse a
-www.euskadi.eus y:
-1.- Entrar por el menú
-Gobierno Vasco
-Departamento de Hacienda y Finanzas
-Autorizaciones y otros trámites
-Alta/Modificación de datos de terceros
-Canal telemático
-2.- A este punto también se llega directamente desde la URL https://www.euskadi.eus/web01s2oga/es/contenidos/informacion/regtelter_infor/es_rtt/index.shtml
-IMPORTANTE: Se debe introducir la tarjeta de certificación en el lector de tarjetas ANTES de pinchar
-sobre el botón <Acceso con certificado digital=, de lo contrario puede que no se detecte correctamente la
-tarjeta.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Pinchando sobre el botón <Acceso con certificado digital=, dependiendo del tipo de certificado utilizado,
-se mostrará una u otra pantalla. Por ejemplo, para tarjetas de Izenpe, se mostrará una pantalla similar a
-la siguiente:
-Pulsar sobre la opción correspondiente. A continuación, dependiendo del tipo de certificado puede salir
-una pantalla donde debe elegir el certificado correspondiente a la tarjeta introducida en el lector:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Y continúa:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-3
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Opciones comunes a todas las pantallas
-3.1. Opción <Imprimir mis datos=
-En cualquier momento el usuario puede imprimir a un fichero PDF toda la información de la pantalla.
-Para ello deberá pulsar el botón <Imprimir mis datos= que se encuentra en la parte inferior de la pantalla.
-Se obtendrá un fichero PDF:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Al modificar o dar de alta algún dato bancario desde esta aplicación, la entidad financiera valida los
-datos.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-4. Ver y/o Modificar los Datos Bancarios
-En el caso de que el registro de datos para la gestión de pagos de la Administración de la CAE y sus
-Organismos Autónomos disponga de los datos de alguna cuenta del usuario conectado, se le mostrarán
-dichos datos al usuario.
-Ejemplo cuando la administración dispone de los datos bancarios para el usuario conectado:
-4.1. Botón <Editar mis datos=
-Inicialmente, todos los datos de la pantalla aparecen deshabilitados. Si se desea modificar algún dato, se
-debe pulsar el botón <Editar mis datos=, en cuyo momento se habilitarán los datos para su modificación:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-INFORMACIÓN DEL REGISTRO
-En este recuadro se mostrarán los mensajes sobre el estado en el que se encuentra el registro de la
-cuenta. En caso de que se detecte algún error en los datos modificados, también se indicará en este
-apartado.
-DATOS PERSONALES
-Los Datos Personales NO se pueden modificar, ya que se cogen de la tarjeta de certificación que esté
-usando el usuario.
-DATOS DE CONTACTO
-En los Datos de Contacto, el campo <Provincia= se calcula automáticamente partiendo del código postal.
-Si en el campo <País (sólo si es en el extranjero)=, se indica un país distinto a España, la provincia se
-dejará vacía.
-Al introducir o modificar el campo <e-mail= o <Móvil=, se debe introducir también su confirmación en el
-campo correspondiente. Los valores <e-mail= y <Confirmación e-mail= deben ser idénticos, al igual que los
-valores <Móvil= y <Confirmación Móvil=.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-DATOS BANCARIOS
-El Banco se debe introducir manualmente los 4 dígitos del banco. IMPORTANTE: Si no es un banco que
-se encuentre adherido, deberán incluir un certificado bancario de titularidad.
-4.2. Botón <Confirmar mis datos=
-Una vez de que el tercero haya modificado los datos deseados, deberá pulsar el botón <Confirmar mis
-datos=, en cuyo momento se comprobará si los datos introducidos en pantalla cumplen el formato
-correcto y si se han introducido todos los datos obligatorios.
-4.2.1.
-Formato de datos correcto y campos obligatorios completados
-Si el formato de los datos es correcto y se han introducido todos los campos obligatorios, se comprobará
-la veracidad de los datos bancarios. Este proceso tardará unos segundos:
-Una vez verificados los datos bancarios, se indicará al tercero el resultado en el apartado
-INFORMACIÓN DEL REGISTRO. Si los datos bancarios son correctos y el tercero es el titular de la
-cuenta, se mostrará el mensaje <Los datos se han registrado correctamente=.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-NNNNNNNNL
-NN
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-APELLIDOS NOMBRE
-NNNNNNNNN
-En caso de que el tercero no sea el titular de la cuenta, se mostrará el mensaje <Los datos bancarios
-NO son correctos=:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-NNNNNNNNL
-NN
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-APELLIDOS NOMBRE
-NNNNNNNNN
-4.2.2.
-Formato de datos NO correcto o campos obligatorios incompletos
-Si al pulsar en <Confirmar mis datos=, el formato de los datos introducidos NO es correcto o NO se han
-introducido todos los campos obligatorios, se indicará en el apartado INFORMACIÓN DEL REGISTRO,
-los errores detectados, y NO SE PROCEDERÁ A VALIDAR LA CUENTA NI A GUARDARLA HASTA
-QUE EL TERCERO SOLUCIONE LOS ERRORES Y VUELVA A PULSAR EN <Confirmar mis datos=.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-NNNNNNNNL
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-APELLIDOS NOMBRE
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-5. Alta de los Datos Bancarios
-En el caso de que el registro de terceros para la gestión de pagos de la Administración de la CAE y sus
-Organismos Autónomos NO disponga de datos para el usuario conectado, se le mostrará una pantalla
-donde podrá dar de alta sus datos:
-Los únicos datos que aparecen rellenos y que NO se pueden modificar, son los Datos Personales, ya
-que se cogen del certificado digital que esté utilizando el usuario. Para completar el resto de datos, se
-pueden seguir las mismas explicaciones dadas para la Modificación de datos bancarios.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-
-### Beneficiarios ayudas FEMP - Información adicional: https://www.euskadi.eus/informacion-adicional-a-los-beneficiarios-de-las-ayudas-al-sector-pesquero-y-de-la-acuicultura-del-programa-femp/web01-a2arraku/es/
-Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca
-Pesca y Acuicultura
-Subsanación de las resoluciones de concesión de ayuda y que se utilizan como Documento que Establece las Condiciones de Ayuda (DECA)
-Normas de cumplimiento:
-Reglamento (UE) nº 1303/2013 de Disposiciones Comunes
-Reglamento (UE) nº 508/2014 FEMP
-Programa Operativo FEMP para España
-Criterios de selección para la concesión de ayudas en el marco del Programa Operativo del FEMP
-Ley 38/2013 General de Subvenciones
-Decreto Legislativo 1/1997, de 11 de noviembre, por el que se aprueba el Texto Refundido de la Ley de Principios Ordenadores de la Hacienda General del País Vasco
-Norma de bases y convocatoria de ayuda correspondiente
-Contabilidad separada. Obligación de mantener un sistema de contabilidad separada o un código contable adecuado para todas las inversiones y gastos relacionados con la inversión financiada en cada convocatoria, con el objetivo de que puedan realizarse los controles que establezca la normativa y en concreto al objeto de facilitar la pista de auditoria, de acuerdo con el artículo 125 del Reglamento (UE) nº 1303/2013
-Mantenimiento de la condición de beneficiario. El beneficiario deberá seguir cumpliendo las condiciones previstas en el art. 10 del Reglamento FEMP:
-Después de presentar la solicitud
-Durante todo el periodo de ejecución de la operación
-Y durante los 5 años siguientes al pago final al beneficiario
-En el caso de tratarse de ayudas según lo dispuesto en el Título V, cap. 1 del Reglamento FEMP, el beneficiario de la ayuda no podrá transferir el buque objeto de la ayuda fuera de la UE durante al menos los cinco años siguientes al pago. En el caso de que el buque fuera transferido antes de que hubieran transcurrido los cinco años, se le aplicará una prorrata temporis en relación al tiempo transcurrido (art.25 del Reglamento FEMP).
-Durabilidad de las operaciones. De acuerdo con el art. 71 del Reglamento de Disposiciones Comunes. En caso de inversiones en infraestructuras o inversiones productivas, deberá reembolsarse la contribución del FEMP si, en los 5 años (3 en el caso de mantenimiento de inversiones o puestos de trabajo creados por PYMES) siguientes al pago final (o en el plazo establecido por las normas de ayudas de estado, de ser aplicables), se produce:
-El cese o la relocalización de la actividad productiva fuera de la zona del programa o
-Un cambio en la propiedad de un elemento de infraestructura que proporcione una ventaja indebida o
-Un cambio sustancial que afecte a la naturaleza, objetivos o condiciones de ejecución de la operación.
-En caso de inversiones en infraestructuras o inversiones productivas, deberá reembolsarse la contribución del FEMP si, en los 10 años siguientes al pago final al beneficiario, la actividad productiva se somete a una relocalización fuera de la Unión, excepto si el beneficiario sea una PYME
-Mantenimiento y disponibilidad de la documentación. Independiente del sistema establecido para la justificación de la subvención, deberán mantenerse a disposición de la Comisión Europea y del Tribunal de Cuentas Europeo, los documentos justificativos (formato papel o electrónico) durante un plazo de dos años a partir del 31 de diciembre siguiente a la presentación de las cuentas en las que estén incluidos los gastos de la operación una vez concluida.
-Medidas antifraude. Se informará de la posibilidad de comunicar al Servicio Nacional de Coordinación Antifraude (SNCA) los hechos que pudieran ser constitutivos de fraude o irregularidad, a través de su canal de denuncia: http://www.igae.pap.minhafp.gob.es/sitios/igae/esS/snca/Paginas/inicio.aspx
-Información, comunicación y visibilidad. La aceptación de la ayuda implica la aceptación de su inclusión en una lista pública de operaciones, que será objeto de publicación electrónica por la Autoridad de Gestión según lo previsto en el artículo 115.2 y el Anexo XII 1. del Reglamento (UE) 1303/2013.
-
-### Boletín Oficial del País Vasco: https://www.euskadi.eus/bopv
-Boletín Oficial del País Vasco
-Sede electrónica
-Consulta
-Consulta simple
-Servicios
-Solicitar una publicación
-Consulta avanzada
-Textos consolidados
-Difusión selectiva
-Verificación Boletín Electrónico
-Último boletín RSS
-Sumario n.º
-218, viernes 13 de noviembre de 2026
-Otros formatos:
-PDF
-(227 KB - 4 Pág.)
-EPUB
-(107 KB)
-Texto bilingüe
-AUTORIDADES Y PERSONAL
-Nombramientos, situaciones e incidencias
-LEHENDAKARITZA
-DECRETO 189/2026, de 10 de noviembre, por el que se cesa a la delegada de Euskadi en Argentina y Uruguay.
-4828
-OSAKIDETZA-SERVICIO VASCO DE SALUD
-RESOLUCIÓN 4294/2026, de 7 de septiembre, del director gerente de la Organización Sanitaria Integrada Bilbao-Basurto, por la que se cesa, a petición propia, a la subdirectora médica, en la Organización Sanitaria Integrada Bilbao-Basurto de Osakidetza-Servicio vasco de salud.
-4829
-RESOLUCIÓN 4369/2026, de 21 de septiembre, del director gerente de la Organización Sanitaria Integrada Bilbao-Basurto, por la que se nombra, mediante libre designación, a una jefa de Grupo Administración (UGS) en la Organización Sanitaria Integrada Bilbao-Basurto de Osakidetza-Servicio vasco de salud.
-4830
-RESOLUCIÓN 4370/2026, de 21 de septiembre, del director gerente de la Organización Sanitaria Integrada Bilbao-Basurto, por la que se nombra, mediante libre designación, a una jefa de Grupo Administración (UGS) en la Organización Sanitaria Integrada Bilbao-Basurto de Osakidetza-Servicio vasco de salud.
-4831
-UNIVERSIDAD DEL PAÍS VASCO
-RESOLUCIÓN de 28 de octubre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra catedrático de Universidad, cuyo concurso de acceso a plazas de cuerpos de funcionarios docentes universitarios fue convocado por Resolución de 4 de marzo de 2026 (BOPV de 12-03-2026 y BOE de 13-03-2026).
-4832
-RESOLUCIÓN de 29 de octubre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora titular de Universidad, cuyo concurso de acceso a plazas de cuerpos de funcionarios docentes universitarios fue convocado por Resolución de 12 de febrero de 2026 (BOPV de 19-02-2026) y Resolución de 16 de febrero de 2026 (BOE de 23-02-2026).
-4833
-Oposiciones y concursos
-DEPARTAMENTO DE SEGURIDAD
-RESOLUCIÓN de 30 de octubre de 2026, del viceconsejero de Seguridad, por la que se anuncia la fecha de colocación, en el portal Gurenet, de la Resolución de 30 de octubre de 2026, dictada en el procedimiento de provisión de puestos de trabajo, por los sistemas de libre designación y de concurso de méritos específicos y generales de la Ertzaintza.
-4834
-RESOLUCIÓN 4258/2026, de 2 de septiembre, del director gerente de la Organización Sanitaria Integrada Bilbao-Basurto, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de Enfermería de la Unidad Asistencial Revilla 3 (Hospitalización Respiratorio y Enfermedades Infecciosas) en la Organización Sanitaria Integrada Bilbao-Basurto de Osakidetza-Servicio vasco de salud.
-4835
-RESOLUCIÓN 4259/2026, de 2 de septiembre, del director gerente de la Organización Sanitaria Integrada Bilbao-Basurto, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de Guardia en la Organización Sanitaria Integrada Bilbao-Basurto de Osakidetza-Servicio vasco de salud.
-4836
-RESOLUCIÓN 4260/2026, de 2 de septiembre, del director gerente de la Organización Sanitaria Integrada Bilbao-Basurto, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de Enfermería del Hospital de Día Quirúrgico (UCSI-URPA) en la Organización Sanitaria Integrada Bilbao-Basurto de Osakidetza-Servicio vasco de salud.
-4837
-RESOLUCIÓN 4261/2026, de 2 de septiembre, del director gerente de la Organización Sanitaria Integrada Bilbao-Basurto, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de Cuidados en la Organización Sanitaria Integrada Bilbao-Basurto de Osakidetza-Servicio vasco de salud.
-4838
+### ORDEN de 26 de mayo de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se aprueban, para el año 2026, las bases de la convocatoria de ayudas al sector pesquero y acuícola de la Comunidad Autónoma del País Vasco.: https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/06/2602555a.pdf
 OTRAS DISPOSICIONES
-DEPARTAMENTO DE INDUSTRIA, TRANSICIÓN ENERGÉTICA Y SOSTENIBILIDAD
-RESOLUCIÓN de 29 de octubre de 2026, del delegado territorial de Industria, Transición Energética y Sostenibilidad de Álava, por la que se otorga autorización administrativa previa y autorización administrativa de construcción para la hibridación de cogeneración existente con parque solar y almacenamiento de baterías «Coalsema», en el término municipal de Berantevilla (Álava), y promovido por Compañía Alavesa de Secado de Madera, S.A.
-4839
-RESOLUCIÓN de 5 de noviembre de 2026, del director de Juego y Espectáculos, por la que se nombra a las personas integrantes de la Comisión de Valoración para la concesión de subvenciones a las entidades sin ánimo de lucro, para la realización de actividades de información y prevención universal del juego patológico.
-4840
-DEPARTAMENTO DE EDUCACIÓN
-ORDEN de 9 de octubre de 2026, de la consejera de Educación, por la que se extingue la autorización del Centro Privado de Educación Infantil, Primaria y Secundaria «La Anunciata» de Donostia / San Sebastián (Gipuzkoa), por cese de actividad.
-4841
-ORDEN de 19 de octubre de 2026, de la consejera de Educación, por la que se modifica la autorización del Centro Privado de Educación Secundaria «Ibaiondo» de Leioa (Bizkaia).
-4842
-DEPARTAMENTO DE VIVIENDA Y AGENDA URBANA
-ORDEN de 3 de noviembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se inicia el procedimiento de adjudicación de 19 alojamientos dotacionales, en el municipio de Eibar, en la calle Bittor Sarasketa.
-4843
-ORDEN de 28 de octubre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se inicia el procedimiento de declaración del municipio de Santurtzi como zona de mercado residencial tensionado.
-4844
-DEPARTAMENTO DE SALUD
-ORDEN de 30 de octubre de 2026, del consejero de Salud, por la que se aprueban las bases reguladoras de concesión de ayudas y se realiza la convocatoria de las ayudas a los proyectos de I+D con participación vasca seleccionados en la convocatoria internacional competitiva Call for transnational proposals 2025 – «Better care closer to home: Enhancing primary and community care», en el marco del partenariado europeo de transformación de sistemas de salud «European Partnership on Transforming Heatlh and Care System (THCS)», promovido por la Unión Europea dentro del Programa Marco Horizonte Europa (Acuerdo de subvención N.º: 101095654), de la Fundación Vasca de Innovación e Investigación Sanitarias, Bioef.
-4845
-DEPARTAMENTO DE TURISMO, COMERCIO Y CONSUMO
-RESOLUCIÓN de 5 de noviembre de 2026, de la directora de Kontsumobide-Instituto Vasco de Consumo, de corrección de errores de la Resolución de 9 de octubre de 2026, por la que se designan los miembros de la Comisión de Valoración de las ayudas destinadas a las organizaciones de personas consumidoras, en el ejercicio 2026.
-4846
 DEPARTAMENTO DE ALIMENTACIÓN, DESARROLLO RURAL, AGRICULTURA Y PESCA
-ORDEN de 20 de octubre de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se convocan ayudas, acogidas al régimen de minimis, para la realización de eventos sociales que dinamicen el medio rural y litoral de la Comunidad Autónoma del País Vasco, para el año 2026.
-4847
-ORDEN de 3 de noviembre de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se aprueban las bases y se convocan, para el ejercicio 2026, las ayudas a las agrupaciones de personas productoras agrarias y forestales, previstas en el PEPAC (2023-2027).
-4848
-SPRI-AGENCIA VASCA DE DESARROLLO EMPRESARIAL
-RESOLUCIÓN de 5 de noviembre de 2026, de la directora de internacionalización de SPRI-Agencia Vasca de Desarrollo Empresarial, por la que se modifican las resoluciones de 29 de julio de 2021, 27 de julio de 2022, 9 de junio de 2023 y 24 de septiembre de 2024, por las que se aprobaron las bases reguladoras y la convocatoria del programa «Gauzatu Internacional».
-4849
-ANUNCIOS
-Otros anuncios oficiales
-DEPARTAMENTO DE ECONOMÍA, TRABAJO Y EMPLEO
-ANUNCIO de 26 de octubre de 2026,, por el que se notifica la Resolución de 19 de septiembre de 2026, de la directora de Trabajo y Seguridad Social, dictada en el expediente sancionador número 01/2026/93.
-4850
-ANUNCIO por el que se notifican resoluciones de solicitudes de aplazamiento y fraccionamiento del pago de sanciones dictadas en expedientes por infracción a las normas de tráfico, circulación y seguridad vial.
-4851
-ANUNCIO por el que se notifican resoluciones del director de Coordinación de Seguridad, incoatorias de varios expedientes sancionadores, con relación a infracciones de la Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana (LOPSC).
-4852
-ANUNCIO por el que se notifica la Orden de 8 de octubre de 2026, del consejero de Seguridad, por la que se declara al reclamante desistido de la reclamación patrimonial por responsabilidad patrimonial de la Administración y se procede al archivo del expediente.
-4853
-ANUNCIO de 19 de octubre de 2026, de la delegada territorial de Vivienda de Bizkaia, relativo a notificaciones de expedientes del Registro de Solicitantes de Vivienda Protegida y Alojamientos Dotacionales y del derecho subjetivo de acceso a una vivienda.
-4854
-DEPARTAMENTO DE BIENESTAR, JUVENTUD Y RETO DEMOGRÁFICO
-ANUNCIO de 26 de octubre de 2026, del director de Infancia, Adolescencia y Familias, por el que se notifican requerimientos de documentación relativos a expedientes del Registro de Parejas de Hecho de la Comunidad Autónoma del País Vasco.
-4855
-ANUNCIO de 2 de noviembre de 2026, de la directora de Apoyos para la Vida Plena, por el que se notifican requerimientos de subsanación, recursos y resoluciones administrativas.
-4856
-AGENCIA VASCA DEL AGUA
-ANUNCIO por el que se publica resolución de concesión administrativa para un aprovechamiento de aguas, en el término municipal de Azkoitia (Gipuzkoa).
-4857
-Anuncios particulares
-TÚ PINTAS MUCHO, S. COOP. PEQUEÑA DE INICIATIVA SOCIAL
-ANUNCIO relativo al acuerdo de disolución, nombramiento de liquidadora y liquidación de la sociedad cooperativa Tú Pintas Mucho, S. Coop. Pequeña de Iniciativa Social.
-4858
-Sumario
-ANUNCIOS
-Información general
-Características
-Cómo utilizar el servicio de consulta
-Cómo utilizar el servicio de difusión selectiva
-Cómo utilizar el servicio de verificación de boletín electrónico
-Cómo realizar una solicitud de publicación
-Datos personales. Derecho al olvido
-Preguntas frecuentes
-
-### Boletín Oficial de Bizkaia: http://apps.bizkaia.eus/BT00/
-bizkaia.eus - Boletín Oficial de Bizkaia
-Oharra
-Orrialdea zaharkituta dago.
-Orriaren uneko bertsiora joateko, sakatu "Bertsio berrira joan" botoia.
-Aviso
-La página está obsoleta.
-Para ir a la versión actual de la página, pulse sobre el botón "Ir a nueva versión".
-
-### Boletín Oficial del Estado: http://www.boe.es/
-BOE.es - Agencia Estatal Boletín Oficial del Estado
-Agencia Estatal Boletín Oficial del Estado
-Ir a contenido
-Consultar el diario oficial BOE
-Idioma actual:
-Castellano / es
-Puede seleccionar otro idioma:
-es / Castellano
-ca / Català
-gl / Galego
-eu / Euskara
-va / Valencià
-en / English
-fr / Français
-Mi BOE Desconectado.
-Pulse para acceder al servicio 'Mi BOE'
-Diarios Oficiales
-BOE
-BORME
-Otros diarios oficiales
-Información Jurídica
-Todo el Derecho
-Biblioteca Jurídica Digital
-Otros servicios
-Notificaciones
-Edictos judiciales
-Portal de subastas
-Anunciantes
-Datos abiertos
-Boletín Oficial del Estado
-Último BOE
-Buscar en BOE
-Calendario
-Boletín Oficial del Registro Mercantil
-Último BORME
-Buscar en BORME
-Calendario
-Unión Europea (DOUE)
-Boletines autonómicos
-Boletines provinciales
-Todo el Derecho
-Todo el Derecho
-Legislación
-Tribunal Constitucional
-Jurisprudencia (CENDOJ)
-Doctrina de la Fiscalía
-Derechos fundamentales
-Dictámenes del Consejo de Estado
-Abogacía del Estado
-Derecho de la Unión Europea
-Colección histórica: Gazeta (1661-1959)
-Más búsquedas
-Publicaciones jurídicas para descargar
-de forma libre y gratuita:
-Libros jurídicos electrónicos
-Códigos electrónicos
-Códigos electrónicos universitarios
-Material de oposiciones
-Anuarios y revistas
-La Editorial del BOE
-La Librería del BOE
-Otros servicios
-Notificaciones
-Anunciantes
-Datos abiertos
-Transparencia
-Información institucional, organizativa y de planificación
-Información de relevancia jurídica
-Información económica, presupuestaria y estadística
-Información patrimonial
-Contactar
-Sobre la sede electrónica
-Mapa
-Protección de datos
-Sistema Interno de Información
-Tutoriales
-Empleo en la AEBOE
-Avda. de Manoteras, 54 - 28050 Madrid
-
-### Itsasoratu 2026: https://www.euskadi.eus/servicios/1051109/web01-a2arraku/es/
-Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca
-Pesca y Acuicultura
-Descripción
-Objeto
-Posibilitar estancias formativas de estudiantes de ciclos formativos náutico-pesqueros en buques pesqueros.
-Promover la práctica formativa en la realidad del sector de la pesca, facilitando que las empresas navieras pesqueras embarquen a estudiantes de ciclos formativos náutico-pesqueros mediante el apoyo económico por los gastos ocasionados en cada período de embarque.
-Dotación presupuestaria
-105.000 €
-Prestación económica
-Los recursos económicos destinados a financiar las ayudas contempladas en esta Orden procederán exclusivamente de los créditos establecidos al efecto en los Presupuestos Generales de la Comunidad Autónoma del País Vasco, que, para el ejercicio 2025, ascienden a la cantidad de 105.000 euros.
-Es subvencionable la estancia formativa en un buque pesquero de estudiantes de primer curso de ciclos formativos náutico-pesqueros durante un período equivalente a una marea, es decir, entre 20 o 30 días.
-Los gastos y cuantías subvencionables son los que siguen:
-a) Los gastos derivados de cubrir la gratificación que la empresa debe aportar a cada estudiante, que es una cantidad fija por cada estudiante y periodo de embarque: 1.080 euros.
-b) Gastos derivados de alta en la Seguridad Social, que deberá garantizar la empresa pesquera para que cada estudiante esté cubierto durante toda su estancia por Contingencias Comunes y Accidentes de trabajo.
-c) Los gastos derivados de la tutela y monitorización de cada estudiante a bordo del buque pesquero en el que lleve a cabo su estancia formativa, así como de su manutención y del control y supervisión de las tareas que puedan desarrollar a bordo durante dicho periodo. La cuantía es una cantidad alzada de 3.600 euros por cada estancia formativa. En el supuesto de que la persona que se embarque sea una mujer, esta cantidad será incrementada en 1.000 euros.
-d) Los gastos de equipos y ropa de trabajo. La cuantía de la ayuda para financiación de estos gastos es una cantidad alzada de 250 euros por cada estudiante que realiza la estancia formativa.
-A quién va dirigido
-Personas físicas o jurídicas con vecindad administrativa o sede social en la Comunidad Autónoma del País Vasco y que reúnan los siguientes requisitos:
-Requisitos:
-Estar al corriente del pago de las obligaciones tributarias y con la Seguridad Social. Este requisito lo será tanto para acceder a la condición de beneficiaria como para mantenerse en ella hasta la liquidación de la subvención concedida y por tanto, se verificará su cumplimiento tanto en el momento de concesión como al de realizar los pagos.
-Que la persona física o jurídica privada que sea beneficiaria de la subvención no tenga la consideración de empresa en crisis, de acuerdo con la definición establecida en las Directrices sobre ayudas estatales de salvamento y de reestructuración de empresas no financieras en crisis (2014/C 249/01).
-Hallarse al corriente de pago de obligaciones por cantidades determinadas en un procedimiento de reintegro o sancionador en el marco de ayudas o subvenciones concedidas por la Administración de la CAE y entes de ella dependientes. Se considerará que se encuentran al corriente en el pago de esas obligaciones cuando las deudas estén aplazadas, fraccionadas, y, además, se haya constituido garantía que cubra la totalidad de la deuda, intereses y gastos incluidos.
-No encontrarse sancionada penal ni administrativamente con la pérdida de la posibilidad de obtención de subvenciones o ayudas públicas, ni hallarse incursa en prohibición legal alguna que la inhabilite para ello, con inclusión de las que se hayan producido por discriminación de sexo, de conformidad con lo dispuesto en la Disposición Final Sexta de la Ley 4/2005, de 18 de febrero, para la Igualdad de Mujeres y Hombres.
-No haber solicitado la declaración de concurso, no haber sido declarada insolvente en cualquier procedimiento, no hallarse declarada en concurso, salvo que en este haya adquirido la eficacia un convenio, no estar sujeta a intervención judicial o no haber sido inhabilitada conforme a la Ley 22/2003, de 9 de julio, Concursal, sin que haya concluido el período de inhabilitación fijado en la sentencia de calificación del concurso.
-No haber sido sancionada, mediante resolución firme, con la pérdida de la posibilidad de obtener subvenciones, o por delitos de prevaricación, cohecho, malversación de caudales
+2555
+ORDEN de 26 de mayo de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura
+y Pesca, por la que se aprueban, para el año 2026, las bases de la convocatoria de ayudas al
+sector pesquero y acuícola de la Comunidad Autónoma del País Vasco.
+La Política Pesquera Común (en adelante, PPC) de la Unión Europea tiene como uno de sus
+objetivos esenciales el de potenciar una flota profesional, económicamente rentable, que garantice una explotación sostenible de los recursos biológicos marinos, y permita un aprovechamiento
+óptimo sin poner en riesgo el equilibrio biológico de las poblaciones explotadas y la integridad del
+medio físico. En este sentido, el Reglamento (UE) n.º 1380/2013 del Parlamento Europeo y del
+Consejo, de 11 de diciembre de 2013, establece el marco normativo sobre la PPC, su ámbito de
+aplicación, sus objetivos y los principios de buena gobernanza.
+Como uno de los pilares de la nueva PPC, en el Reglamento (UE) n.º 508/2014, del Parlamento
+Europeo y del Consejo, de 15 de mayo de 2014, relativo al Fondo Europeo Marítimo y de Pesca
+(FEMP), se establecieron las medidas financieras de la Unión para la aplicación de la PPC, de las
+medidas relativas al Derecho del Mar, del desarrollo sostenible de las zonas pesqueras y acuícolas y de la pesca interior, así como de la Política Marítima integrada, y en sus artículos 33 y 34 se
+establecieron las ayudas a la paralización, definitiva y temporal, de la actividad pesquera.
+Mediante el Reglamento (UE) 2021/1139, del Parlamento Europeo y del Consejo, de 7 de julio
+de 2021, se estableció el Fondo Europeo Marítimo, de Pesca y de Acuicultura y se modificó el
+Reglamento (UE) 2017/1004 (Reglamento FEMPA). Así, se estableció el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA) para el periodo comprendido entre el 1 de enero de 2021
+y el 31 de diciembre de 2027, y estableció las prioridades del fondo, su presupuesto y las normas
+específicas para la concesión de financiación de la Unión, que complementan las normas generales aplicables al FEMPA con arreglo al Reglamento (UE) 2021/1060 del Parlamento Europeo y
+del Consejo, de 24 de junio de 2021, por el que se establecen las disposiciones comunes relativas
+al Fondo Europeo de Desarrollo Regional, al Fondo Social Europeo Plus, al Fondo de Cohesión,
+al Fondo de Transición Justa y al Fondo Europeo Marítimo, de Pesca y de Acuicultura, así como
+las normas financieras para dichos Fondos y para el Fondo de Asilo, Migración e Integración, el
+Fondo de Seguridad Interior y el Instrumento de Apoyo Financiero a la Gestión de Fronteras y la
+Política de Visados.
+El FEMPA contribuirá a la aplicación de la PPC y de la política marítima de la Unión, y tendrá las
+siguientes prioridades: (1) fomentar la pesca sostenible y la recuperación y conservación de los
+recursos biológicos acuáticos; (2) fomentar las actividades sostenibles de acuicultura, así como la
+transformación y comercialización de productos de la pesca y la acuicultura, contribuyendo así a
+la seguridad alimentaria en la Unión; (3) permitir una economía azul sostenible en las zonas costeras, insulares e interiores, y fomentar el desarrollo de las comunidades pesqueras y acuícolas; y
+(4) reforzar la gobernanza internacional de los océanos y permitir que los mares y océanos sean
+seguros, protegidos, limpios y estén gestionados de manera sostenible. Así, el apoyo en el marco
+del FEMPA contribuirá a la consecución de los objetivos medioambientales y de mitigación del
+cambio climático, y de adaptación a este de la Unión.
+Procede mencionar, asimismo, que el Ministerio de Agricultura, Pesca y Alimentación ha publicado unos criterios de selección para la concesión de ayudas del programa del Fondo Europeo
+Marítimo, de Pesca y de Acuicultura, en línea con lo indicado en el Reglamento (UE, EURATOM)
+2018/1046 (Reglamento Financiero), el Reglamento (UE) 2021/1060 de Disposiciones Comunes,
+y el Reglamento FEMPA, con el objetivo de garantizar la mejor aplicación posible de la financiación de la Unión.
+Así pues, a través de la presente Orden se procede a abrir el plazo de presentación de solicitudes de ayudas previstas en el Reglamento FEMPA, en atención al principio de aplicación directa
+y obligatoria en toda la Unión Europea de los Reglamentos comunitarios, que no necesitan de
+transposición en los Estados miembros, dando continuidad a la Orden de 8 de octubre de 2025 de
+la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se aprueban, para
+el año 2025, las bases de la convocatoria de ayudas al sector pesquero y acuícola de la Comunidad Autónoma del País Vasco.
+Por otra parte, quedan fuera de esta orden las ayudas a las organizaciones de productores
+de la pesca y de la acuicultura (OPP) del País Vasco que se convocarán mediante Orden de la
+consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, en el marco de lo dispuesto en
+el Reglamento (UE) n.º 1379/2013 del Parlamento Europeo y del Consejo, de 11 de diciembre
+de 2013, por el que se establece la organización común de mercados en el sector de los productos de la pesca y de la acuicultura, se modifican los Reglamentos (CE) n.º 1184/2006 y (CE)
+n.º 1224/2009 del Consejo y se deroga el Reglamento (CE) n.º 104/2000 del Consejo, y disposiciones concordantes (Reglamento OCM).
+Estas ayudas se encuentran previstas en el Plan Estratégico de Subvenciones del Departamento de Alimentación, Desarrollo Rural Agricultura y Pesca para los ejercicios 2026, 2027 y
+2028, aprobado por Orden de 4 de marzo de 2026 de la consejera de Alimentación, Desarrollo
+Rural Agricultura y Pesca. El Plan está disponible en la siguiente dirección:
+https://www.euskadi.eus/gobierno-vasco/-/plan-estrategico-subvenciones-del-departamento-de-alimentacion-desarrollo-rural-agricultura-y-pesca-2026-2028/
+En aplicación de lo dispuesto en el artículo 26.4 de la Ley 7/1981, de 30 de junio, de Gobierno,
+los consejeros y consejeras, sin menoscabo de las competencias que les corresponden como
+miembros del Gobierno, están investidos, entre otras, de la atribución de dictar disposiciones
+administrativas generales y resoluciones en materias de su Departamento.
+RESUELVO:
+Artículo único.– Convocatoria.
+Convocar y aprobar, para el ejercicio 2026, las bases reguladoras de las ayudas al sector
+pesquero y acuícola de la Comunidad Autónoma del País Vasco, que figuran en el Anexo a la
+presente Orden.
+DISPOSICIÓN FINAL PRIMERA.– Recursos.
+Contra la presente Orden, que agota la vía administrativa, podrá interponerse recurso de reposición ante la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca en el plazo de un
+mes, o directamente recurso contencioso-administrativo ante la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia del País Vasco en el plazo de dos meses, a contar desde
+el día siguiente al de su publicación en el Boletín Oficial del País Vasco.
+DISPOSICIÓN FINAL SEGUNDA.– Efectos.
+La presente Orden surtirá efectos desde el día siguiente al de su publicación en el Boletín Oficial del País Vasco.
+En Vitoria-Gasteiz, a 26 de mayo de 2026.
+La consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca,
+AMAYA BARREDO MARTÍN.
+ANEXO
+BASES
+Base 1.– Objeto.
+1.– El objeto de estas bases es aprobar las normas reguladoras de las ayudas al sector pesquero y acuícola de la Comunidad Autónoma del País Vasco, previstas en el Reglamento (UE)
+2021/1139, del Parlamento Europeo y del Consejo, de 7 de julio de 2021, por el que se establece
+el Fondo Europeo Marítimo, de Pesca y de Acuicultura para el periodo comprendido entre el 1 de
+enero de 2021 y el 31 de diciembre de 2027, y se modifica el Reglamento (UE) 2017/1004 (en
+adelante, Reglamento FEMPA).
+2.– El porcentaje máximo de intensidad de la ayuda será el 50 % del gasto subvencionable total
+de la operación conforme al artículo 41 del Reglamento FEMPA. No obstante, en el Anexo II de
+las presentes bases se establecen los porcentajes máximos de intensidad de ayuda por objetivo
+específico y tipo de actividad en función de la categoría de la operación a financiar.
+Base 2.– Definiciones.
+1.– Actividad pesquera. Buscar pescado, largar, calar, remolcar o halar un arte de pesca, subir
+capturas a bordo, transbordar, llevar a bordo, transformar a bordo, trasladar, enjaular, engordar y
+desembarcar pescado y productos de la pesca.
+2.– Acuicultura. La cría o el cultivo de organismos acuáticos con técnicas encaminadas a
+aumentar la producción de los organismos en cuestión por encima de las capacidades naturales
+del medio; dichos organismos son, a lo largo de toda la fase de cría o cultivo y hasta el momento
+de su recogida, propiedad de una persona física o jurídica.
+3.– Armadores/as y propietarios/as de buques. Es el propietario o propietaria registrado de un
+buque, a no ser que el buque haya sido arrendado, total o parcialmente, por una persona física
+o jurídica distinta de la persona propietaria registrado, en tal caso se considera armador al arrendatario que ha asumido la gestión náutica del buque. Está obligado, en caso de arrendamiento, a
+mantener las condiciones de arrendamiento durante el periodo de suspensión temporal, pudiendo
+considerarse propietario del buque a efectos del artículo 21.5 del Reglamento FEMPA.
+4.– Buque activo. Aquellos que están en situación de alta, provisional o definitiva, en el Registro
+General de la Flota Pesquera.
+5.– Consejos consultivos. Estarán compuestos por organizaciones que representen al sector
+pesquero y, cuando proceda, a los operadores acuícolas, representantes de los sectores de la
+transformación y la comercialización, y otros grupos interesados afectados por la PPC, como pueden ser organizaciones medioambientales y agrupaciones de consumidores.
+A nivel local, se entenderán como consejos consultivos a: entidades de cogestión pesquera
+participativa territorializada de carácter local que incorporan a la administración pesquera competente, el sector pesquero representativo (principalmente cofradías), el propio sector pesquero de
+la zona, universidades, centros de investigación y la sociedad civil, con objeto de conformar una
+red de colaboración para el diseño, implantación y el seguimiento de la gestión pesquera local
+basada en el conocimiento, teniendo en cuenta también los planes socioeconómicos.
+6.– Economía azul sostenible. Todas las actividades económicas sectoriales e intersectoriales en todo el mercado único relacionadas con los océanos, los mares, las costas y las aguas
+interiores, que cubran las regiones insulares y ultraperiféricas de la Unión y los países sin litoral,
+incluidos los sectores emergentes y los bienes y servicios no de mercado, destinadas a garantizar
+la sostenibilidad medioambiental, social y económica a largo plazo y que sean coherentes con los
+Objetivos de Desarrollo Sostenible (ODS), y en particular con el ODS número 14, y con la legislación medioambiental de la Unión.
+7.– Lugar de desembarque. Un lugar distinto de los puertos marítimos, tal como se define en el
+artículo 2.16, del Reglamento (UE) 2017/352 del Parlamento Europeo y del Consejo, reconocido
+oficialmente por un Estado miembro, cuyo uso no se limita a la persona propietaria y que se utiliza
+principalmente para desembarcar buques de pesca costera artesanal.
+8.– Operación. a) Un proyecto, contrato, acción o grupo de proyectos seleccionados en el
+marco de los programas de que se trate; b) en el contexto de los instrumentos financieros, una
+contribución de un programa a un instrumento financiero y el posterior apoyo financiero prestado
+a los perceptores finales por dicho instrumento financiero.
+9.– Operación completada. Aquella que ha sido físicamente completada o se ha ejecutado
+íntegramente, y con respecto a la cual las personas beneficiarias han abonado todos los pagos
+relacionados y han percibido la correspondiente contribución pública.
+10.– Operadores del sector. La persona física o jurídica que explota o posee una empresa
+dedicada a una actividad vinculada a cualquiera de las fases de las cadenas de producción, transformación, comercialización y distribución de productos de la pesca y de la acuicultura.
+11.– Pesca costera artesanal. Son las actividades pesqueras practicadas por: a) buques de
+pesca marítima o de pesca interior, de eslora total inferior a 12 metros que no utilicen los artes de
+pesca de arrastre mencionados en el artículo 2.1, del Reglamento (CE) n.º 1967/2006 del Consejo; b) pescadores a pie, incluidos los mariscadores.
+12.– Tripulantes. El conjunto del personal embarcado y enrolado que presta servicios profesionales a bordo de los buques de pesca y sus auxiliares.
+13.– Transformación. Cualquier acción que altere sustancialmente el producto inicial, incluido el
+tratamiento térmico, el ahumado, el curado, la maduración, el secado, el marinado, la extracción,
+la extrusión o una combinación de esos procedimientos.
+Base 3.– Inadmisibilidad de solicitudes.
+1.– Serán inadmisibles las solicitudes de ayuda presentadas por las personas operadoras respecto de los cuales la autoridad competente haya comprobado que:
+a) Han cometido infracciones graves con arreglo al artículo 42 del Reglamento (CE) n.º 1005/2008
+del Consejo o al artículo 90 del Reglamento (CE) n.º 1224/2009, o con arreglo a otros actos legislativos adoptados por el Parlamento Europeo y por el Consejo en el marco de la PPC.
+b) Han estado involucrados en la explotación, gestión o propiedad de algún buque pesquero
+incluido en la lista de buques INDNR de la Unión según dispone el artículo 40.3, del Reglamento
+(CE) n.º 1005/2008, o de algún buque con pabellón de países considerados terceros países no
+cooperantes según se establece en el artículo 33 de dicho Reglamento.
+c) Han cometido alguno de los delitos medioambientales establecidos en los artículos 3 y 4 de
+la Directiva 2008/99/CE del Parlamento Europeo y del Consejo, en caso de que la solicitud de
+ayudas se presente con arreglo al artículo 27 del Reglamento FEMPA.
+2.– Si cualquiera de las situaciones a que se hace referencia en el apartado 1 de la presente
+Base se produce durante el periodo comprendido entre la presentación de la solicitud de ayudas
+y los cinco años siguientes a la realización del pago final, se recuperará del operador el apoyo
+concedido por el FEMPA en respuesta a dicha solicitud, de conformidad con el artículo 44 del
+Reglamento FEMPA, y el artículo 103 del Reglamento (UE) 2021/1060.
+3.– Serán inadmisibles las solicitudes de ayuda presentadas por operadores respecto de los
+cuales la autoridad competente correspondiente haya determinado, mediante resolución definitiva, que han cometido fraude, tal como se define en el artículo 3 de la Directiva (UE) 2017/1371,
+en el contexto del FEMP o del FEMPA.
+4.– Los operadores que presenten una solicitud de ayuda en el marco del FEMPA aportarán
+una declaración firmada en la que confirmen que no se encuentran en ninguna de las situaciones enumeradas en los apartados 1 y 3 de la presente Base. La Administración se cerciorará de
+la veracidad de la declaración antes de aprobar la solicitud, a tenor de la información disponible
+en los registros nacionales de infracciones a que se refiere el artículo 93 del Reglamento (CE)
+n.º 1224/2009 o cualesquiera otros datos disponibles.
+Base 4.– Operaciones o gastos no subvencionables.
+De acuerdo con lo dispuesto en el artículo 13 del Reglamento FEMPA, las siguientes operaciones o gastos no podrán optar a ayudas con cargo al FEMPA:
+a) Las operaciones que aumenten la capacidad pesquera de un buque de pesca, salvo disposición en contrario del artículo 19 del Reglamento FEMPA.
+b) La adquisición de equipos que aumenten la capacidad de un buque de pesca para detectar
+pescado.
+c) La construcción y la adquisición de buques de pesca o la importación de buques de pesca,
+salvo disposición en contrario del artículo 17 del Reglamento FEMPA.
+d) La transferencia de buques de pesca a terceros países o su reabanderamiento con pabellón
+de terceros países, incluso a través de la creación de empresas conjuntas con socios de terceros
+países.
+e) La pesca exploratoria.
+f) La transferencia de la propiedad de una empresa.
+g) La repoblación directa, a menos que esté expresamente prevista como medida de reintroducción u otras medidas de conservación en un acto jurídico de la Unión o en caso de repoblación
+experimental.
+h) La construcción de nuevos puertos o lonjas, con excepción de los nuevos lugares de
+desembarque.
+i) Los mecanismos de intervención del mercado destinados a retirar del mercado de manera
+temporal o permanente productos de la pesca o de la acuicultura con vistas a reducir la oferta, a
+fin de evitar la caída de precios o de incrementar los precios, salvo disposición en contrario del
+artículo 26.2, del Reglamento FEMPA.
+j) Las inversiones a bordo de buques pesqueros necesarias para cumplir los requisitos del Derecho de la Unión en vigor en el momento de la presentación de la solicitud de ayudas, incluidos los
+requisitos derivados de las obligaciones asumidas por la Unión en el contexto de las organizaciones regionales de ordenación pesquera, salvo disposición en contrario del artículo 22 del FEMPA.
+k) Las inversiones a bordo de buques pesqueros que hayan llevado a cabo actividades pesqueras en el mar durante menos de 60 días en los dos ejercicios fiscales anteriores al año de
+presentación de la solicitud de apoyo.
+l) La sustitución o modernización de un motor principal o auxiliar en un buque de pesca, salvo
+disposición en contrario del artículo 18 del Reglamento FEMPA.
+Base 5.– Requisitos generales de las inversiones o gastos subvencionables.
+1.– Las inversiones y gastos subvencionables deben realizarse en el ámbito territorial de la
+Comunidad Autónoma del País Vasco, o en buques pesqueros con puerto base en la misma,
+debiéndose iniciar en el año 2026 y finalizar con anterioridad al 31 de diciembre de 2028.
+2.– Las inversiones y gastos subvencionables no podrán haber concluido materialmente ni
+haber sido ejecutadas en su integridad antes del momento de presentar la solicitud de ayuda. Para
+comprobar este extremo, se realizará una comprobación in situ para verificar que los proyectos
+para los cuales se solicita la ayuda no han concluido, levantando acta previa o de no conclusión
+en caso de inversiones materiales; en el caso de inversiones no materiales, la comprobación se
+realizará en el momento de la justificación final mediante la comprobación de la fecha de las facturas correspondientes. En aquellos supuestos en los que el objeto de la inspección no se encuentre
+localizado dentro de la Comunidad Autónoma del País Vasco, se aceptará como acta previa el
+informe realizado por una sociedad de clasificación reconocida o certificado de empresa auditora.
+No serán subvencionables en ningún caso los costes del mantenimiento programado o preventivo de cualquier parte de los equipos que mantengan en funcionamiento un aparato. Tampoco
+serán subvencionables los gastos originados por una mera reposición de anteriores, salvo que
+la nueva adquisición corresponda a inversiones distintas a las anteriores, bien por la tecnología
+utilizada o por su rendimiento.
+3.– Requisitos en materia medioambiental para inversiones materiales:
+a) Las inversiones materiales que se encuentren fuera de suelos urbanos y urbanizables ordenados o sectorizados deberán estar georreferenciadas para poder apreciar sus impactos sobre
+zonas con características o requerimientos ambientales específicos. Si la instalación o actuación
+es móvil, se concretará su rango geográfico de movilidad. Este requerimiento no se aplica a inversiones de dotación o mejora de equipos en embarcaciones o vehículos.
+b) En caso de que el proyecto responda a la definición del artículo 5.3.b) de la Ley 21/2013, de
+9 de diciembre, de evaluación ambiental, y esté incluido en alguno de los supuestos de evaluación
+de impacto ambiental que prevé el artículo 7 de dicha ley, y el artículo 7.1.a).1) de la Ley 20/2009,
+de 4 de diciembre, de prevención y control ambiental de las actividades, las personas promotoras
+deberán disponer, en el plazo de justificación, de la declaración de impacto ambiental (DIA) del
+proyecto favorable a su ejecución o del informe de impacto ambiental favorable al proyecto, según
+se trate de evaluación de impacto ambiental ordinaria o simplificada, respectivamente.
+c) Los proyectos que incluyan actuaciones dentro del ámbito de aplicación del Real
+Decreto 79/2019, de 22 de febrero, por el que se regula el informe de compatibilidad y se establecen los criterios de compatibilidad con las estrategias marinas (infraestructuras portuarias, de
+defensa de la costa, regeneración de playas, dragados y vertidos, energías renovables, arrecifes
+artificiales y acuicultura marina, entre otras), deben disponer del informe de compatibilidad, que
+se acreditará con la correspondiente autorización en el plazo de presentación de las solicitudes.
+En proyectos sometidos a la evaluación de impacto ambiental (EIA), la acreditación del cumplimiento de la evaluación permitirá considerar justificado este requisito.
+d) En caso de operaciones materiales que supongan interacciones en espacios de Red Natura
+2000, áreas marinas protegidas u otros espacios naturales protegidos, las actuaciones deben
+ajustarse a la normativa medioambiental vigente.
+En el caso de espacios en la Red Natura 2000, no será exigible la conformidad con el artículo 6.3
+de la Directiva 92/43/CEE del Consejo, de 21 de mayo de 1992, relativa a la conservación de hábitats naturales de fauna y flora silvestre, en el caso de operaciones materiales que se emplacen
+sobre suelo urbano o urbanizable ordenado o sectorizado. En proyectos sometidos a la evaluación
+de impacto ambiental (EIA), la acreditación del cumplimiento de la evaluación permitirá considerar
+justificada tal condición.
+e) En el caso de actuaciones que supongan modificaciones hidro morfológicas de las masas
+de agua, las actuaciones cumplirán lo dispuesto en el Real Decreto 907/2007, de 6 de julio, por el
+que se aprueba el Reglamento de la Planificación Hidrológica.
+f) En el caso de inversiones en creación o ampliación de instalaciones, deben cumplirse los
+requisitos establecidos en los procedimientos de autorización en materia de recogida y gestión de
+desechos orgánicos generados.
+g) En el caso de construcciones, el proyecto será compatible con las normas y directrices de los
+espacios naturales, el paisaje y el patrimonio cultural que sean de aplicación.
+h) Para actuaciones de conservación, divulgación o puesta en valor de elementos del patrimonio cultural, debe cumplirse lo dispuesto en la normativa en materia de patrimonio.
+i) En el caso de actuaciones sobre el dominio público hidráulico, dominio público marítimo-terrestre, las correspondientes zonas de servidumbre o de policía, montes de utilidad pública o vías
+pecuarias, se dispondrá de la preceptiva autorización o concesión del organismo competente
+antes de iniciar las actuaciones.
+j) En el caso de proyectos que requieren la realización de obra, al menos el 70 % (en peso)
+de los residuos de construcción y demolición no peligrosos (excluyendo el material natural mencionado en la categoría 17 05 04 en el Listado europeo de residuos establecido por la Decisión
+2000/532/EC) generados en la ejecución del proyecto se prepararán para su reutilización, reciclaje o recuperación de otros materiales, incluidas las operaciones de relleno que utilicen residuos
+para sustituir otros materiales, de acuerdo con la jerarquía de residuos y el Protocolo de gestión
+de residuos de construcción y demolición de la UE.
+k) En infraestructuras cuya vida útil sea como mínimo de cinco años, se asegurará la protección
+o defensa contra el cambio climático de las inversiones mediante informe de técnico competente.
+Base 6.– Transferencia o cambio de pabellón de buques pesqueros.
+Cuando se conceda apoyo, en el marco de la prioridad 1 del FEMPA, con respecto a un buque
+de pesca de la Unión, dicho buque no podrá ser transferido fuera de la Unión, ni reabanderado con
+pabellón de fuera de la Unión, durante al menos cinco años desde el pago final de la operación
+apoyada.
+Base 7.– Personas beneficiarias.
+1.– Podrán ser beneficiarias de las ayudas convocadas estas bases, en función de la modalidad
+de ayuda, las personas físicas y jurídicas, las comunidades de bienes, las organizaciones de productores del sector pesquero, las cofradías de pescadores y sus federaciones, y los organismos
+científicos o técnicos que contraten, financien o realicen las inversiones y gastos que se consideren subvencionables.
+Asimismo, podrán ser beneficiarias las agrupaciones de personas físicas o jurídicas privadas
+sin personalidad jurídica, siempre que en ninguno de sus miembros concurra causa legal que lo
+inhabilite para ello. Estas agrupaciones no podrán disolverse hasta que haya transcurrido el plazo
+de prescripción previsto en artículo 43 de la Ley 20/2023, de 21 de diciembre, Reguladora del
+Régimen de Subvenciones.
+De conformidad con lo dispuesto en el artículo 11.4 de la Ley 20/2023, de 21 de diciembre,
+Reguladora del Régimen de Subvenciones, cuando se trate de agrupaciones de personas físicas
+o jurídicas, públicas o privadas sin personalidad, deberán hacerse constar expresamente, tanto en
+la solicitud como en la resolución de concesión, los compromisos de ejecución asumidos por cada
+miembro de la agrupación, así como el importe de subvención a aplicar por cada uno de ellos, que
+tendrán igualmente la consideración de beneficiarios. En cualquier caso, deberá nombrarse un
+representante o apoderado único con poderes bastantes para cumplir las obligaciones que, como
+persona beneficiaria, corresponden a la agrupación. No podrá disolverse la agrupación hasta que
+haya transcurrido el plazo de prescripción previsto legalmente de los derechos de la Hacienda
+General del País Vasco.
+2.– De acuerdo con el artículo 198 del Reglamento (UE, Euratom) n.º 2018/1046, y en los casos
+no exceptuados, la persona beneficiaria deberá:
+a) Disponer de fuentes de financiación estables y suficientes para mantener su actividad durante
+todo el periodo subvencionado, así como para participar en su financiación (capacidad financiera).
+b) Disponer de las competencias y cualificaciones profesionales requeridas para llevar a cabo
+la acción o el programa de trabajo propuestos (capacidad operativa).
+3.– Será requisito de acceso que la persona o entidad solicitante no se encuentre sujeta a una
+orden de recuperación de ayudas pendiente tras una decisión previa de la Comisión Europea que
+haya declarado una ayuda ilegal e incompatible con el mercado interior.
+4.– En ningún caso podrán obtener la condición de personas beneficiarias de las ayudas entes
+locales o forales de la Comunidad Autónoma de Euskadi respecto a proyectos relativos a competencias propias de dichos entes.
+Base 8.– Requisitos generales y prohibiciones para la adquisición de la condición de persona
+beneficiaria.
+1.– Para obtener la condición de persona beneficiaria, además de los requisitos y condiciones
+particulares y específicos que se establezcan en cada modalidad de ayuda que se recoge en las
+presentes bases, se deberán cumplir los siguientes y además, no incurrir en las prohibiciones
+indicadas en el artículo 13 de la Ley 20/2023, de 21 de diciembre, Reguladora del Régimen de
+Subvenciones:
+a) En el supuesto de personas físicas, estas deberán haber tenido vecindad administrativa en
+la Comunidad Autónoma del País Vasco durante un periodo mínimo ininterrumpido de un año (365
+días) anterior a la solicitud de ayuda, salvo lo establecido en cada línea de ayuda.
+b) En el supuesto de personas jurídicas, su sede social deberá radicar en el ámbito territorial de
+la Comunidad Autónoma del País Vasco.
+c) Las personas solicitantes deberán estar al corriente de las obligaciones tributarias y con la
+Seguridad Social, conforme a la Orden de 13 de febrero de 2023, del consejero de Economía y
+Hacienda, sobre acreditación del cumplimiento de obligaciones tributarias y frente a la Seguridad Social, así como de las relativas al reintegro de subvenciones, en el marco de las ayudas y
+subvenciones que se otorguen con cargo a los Presupuestos Generales de Euskadi. En el caso
+de que la persona solicitante sea una Comunidad de Bienes o una Sociedad Civil, este requisito
+deberá cumplirse tanto por la propia entidad como por todos y cada uno de sus comuneros o
+socios, respectivamente. El incumplimiento de este requisito por cualquiera de los comuneros o
+socios dará lugar a la denegación de la ayuda.
+d) Hallarse al corriente en el pago de obligaciones por reintegro de subvenciones concedidas
+por la Administración de la Comunidad Autónoma del País Vasco y cualquiera de las entidades pertenecientes al sector público de la Comunidad Autónoma de Euskadi, conforme a la Orden de 13
+de febrero de 2023, del consejero de Economía y Hacienda, sobre acreditación del cumplimiento
+de obligaciones tributarias y frente a la Seguridad Social, así como de las relativas al reintegro
+de subvenciones, en el marco de las ayudas y subvenciones que se otorguen con cargo a los
+Presupuestos Generales de Euskadi. Se considerará que las personas o entidades solicitantes o
+beneficiarias se encuentran al corriente en el pago de obligaciones por reintegro de subvenciones
+cuando no tengan deudas frente a cualquiera de las entidades pertenecientes al sector público de
+la Comunidad Autónoma de Euskadi por reintegros de subvenciones en periodo ejecutivo o, en el
+caso de personas o entidades contra las que no proceda la
