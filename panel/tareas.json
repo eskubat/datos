@@ -3061,9 +3061,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 141,
-  "estado": "en_curso",
+  "estado": "hecha",
   "fecha": "2026-12-05",
-  "nota": "En curso (5/12/2026): la BDNS tiene Ikerbat 2026 (bdns-931855, «Ayudas programa IKERBAT (2026)», Departamento de Alimentación) pero no Berriker, y su título no comparte palabras con el de Berriker de Open Data 2023-2024, así que nunca se unían; recolector/historico.js trata ya IKERBAT como BERRIKER (como EUSKARARTEA/NOLEGA) para que la edición 2026 de Open Data se una a la línea de Berriker. Relevo generacional 2026 no aparece en la BDNS filtrando por País Vasco, y Open Data no se pudo descargar desde GitHub Actions (HTTP 000 a los 120 s); se repite el sondeo con más tiempo para ver su título y si hubo ediciones anteriores. 0 ayudas nuevas abiertas."
+  "nota": "Las dos órdenes están en Open Data 2026 (IKERBAT 23/09-22/10; Relevo generacional en dos líneas, cesión de explotaciones y espacios test agrarios, 01/07-30/09). IKERBAT no se unía a BERRIKER 2023-2024 porque, aun cambiando el nombre, el resto del título solo comparte 9 de 14-15 palabras: recolector/historico.js une ahora las claves del mismo organismo con el mismo programa renombrado (mismoPrograma) y la línea de Berriker pasa a tener 2023, 2024 y 2026 con la misma clave. El relevo generacional no tiene ediciones en Open Data 2023-2025 ni en la BDNS, así que es nuevo en 2026 y entrará solo en el histórico cuando salga la edición de 2027; 0 ayudas nuevas abiertas."
  },
  {
   "id": "kultura-ondarea-gazte-saria-vigilar",
