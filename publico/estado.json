@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-05T01:53:05.840Z",
+  "generado": "2026-12-05T02:13:47.765Z",
   "total": 564,
   "porAmbito": {
     "municipio": 222,
@@ -14,13 +14,13 @@
     "proxima": 58,
     "sinfecha": 54
   },
-  "previstas": 802,
+  "previstas": 808,
   "fuentes": {
     "euskadi": {
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 125,
-      "segundos": 35,
+      "segundos": 43,
       "erroresFicha": 0,
       "leidos": 125,
       "nuevas": 65,
@@ -40,13 +40,13 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 56,
-      "bytes": 9641080
+      "bytes": 9642437
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 145,
-      "segundos": 20,
+      "segundos": 19,
       "erroresFicha": 0,
       "leidos": 145,
       "nuevas": 47,
@@ -59,27 +59,27 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1312,
-      "segundos": 245,
+      "segundos": 230,
       "erroresFicha": 0,
       "leidos": 1312,
       "nuevas": 312,
       "duplicadas": 6,
       "unidas": 6,
-      "descargas": 1785,
+      "descargas": 1807,
       "bytes": 18474089
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 166,
-      "segundos": 6,
+      "segundos": 10,
       "erroresFicha": 0,
       "leidos": 166,
       "nuevas": 36,
       "duplicadas": 108,
       "unidas": 105,
-      "descargas": 6,
-      "bytes": 499282
+      "descargas": 17,
+      "bytes": 2680096
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
@@ -92,13 +92,13 @@
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 33,
-      "bytes": 8295484
+      "bytes": 8285864
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 0,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -118,7 +118,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197871
+      "bytes": 197544
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
@@ -150,14 +150,14 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 98,
+      "segundos": 135,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 36,
-      "bytes": 7523746
+      "bytes": 7534176
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
@@ -196,7 +196,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1182268
+      "bytes": 1182289
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",

@@ -1,27 +1,120 @@
 [
  {
+  "id": "prev-investigacion-e-innovacion-rtd-educacion-y-cultura-eac-becas-cog-consejo-consoli",
+  "h": "c48961cc469b94f6",
+  "titulo": "ERC. Consejo Europeo de Investigación: becas de consolidación",
+  "mes": 12,
+  "años": [
+   2023,
+   2024
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-investigacion-e-innovacion-rtd-educacion-y-cultura-eac--478e66df.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-politicas-educativas-consejero-a-de-educacion-ayudas-cero-corp",
+  "h": "2c6aedb340de49fd",
+  "titulo": "Ayudas económicas a las Corporaciones Locales titulares de Escuelas Infantiles de cero a tres años",
+  "mes": 12,
+  "años": [
+   2023,
+   2024,
+   2025
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-politicas-educativas-consejero-a-de-e-69b6a5c7.txt"
+ },
+ {
+  "id": "prev-comunicacion-comm-investigacion-e-innovacion-rtd-empresa-e-industria-entr-cohesi",
+  "h": "57929ead762ccf16",
+  "titulo": "Imreg--infome. Programa de Medidas de información para la política de cohesión de la UE",
+  "mes": 12,
+  "años": [
+   2023,
+   2024
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-comunicacion-comm-investigacion-e-innovacion-rtd-empres-220cc30e.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-politica-universitaria-aplicada-ayudas-basica-investigacion-pe",
+  "h": "20c16c43389c0bf3",
+  "titulo": "Ayudas para la realización de Proyectos de Investigación Básica y/o Aplicada",
+  "mes": 12,
+  "años": [
+   2023,
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-politica-universitaria-aplicada-ayuda-ec5fb927.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-administracion-y-servicios-consejero-a-de-educacion-alumnado-a",
+  "h": "bae2609d279eb3b7",
+  "titulo": "Asignaciones individualizadas de transporte escolar del alumnado de los centros docentes públicos no universitarios de la Comunidad Autónoma",
+  "mes": 12,
+  "años": [
+   2024,
+   2025
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-administracion-y-servicios-consejero--a96b6956.txt"
+ },
+ {
   "id": "prev-direccion-general-de-osalan-subdireccion-de-planificacion-de-osalan-actividades-",
-  "h": "64d734f806b7cfc8",
+  "h": "af187b592380bc3d",
   "titulo": "Subvención para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales",
   "mes": 12,
   "años": [
    2023,
+   2024,
    2025
   ],
   "organismo": "Osalan",
   "archivo": "cache/fuentes_prox/prev-direccion-general-de-osalan-subdireccion-de-planificaci-e97972fc.txt"
  },
  {
-  "id": "prev-viceconsejeria-de-pesca-puertos-y-litoral-ayudas-conocimiento-impulso-investigac",
-  "h": "f9d02c9b2140c1b4",
+  "id": "prev-subdireccion-tecnica-de-osalan-direccion-general-de-osalan-area-basica-delegadas",
+  "h": "d1d24828ec8b1086",
+  "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Normativa",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "organismo": "Osalan",
+  "archivo": "cache/fuentes_prox/prev-subdireccion-tecnica-de-osalan-direccion-general-de-osa-21dda410.txt"
+ },
+ {
+  "id": "prev-subdireccion-tecnica-de-osalan-direccion-general-de-osalan-area-basica-delegadas",
+  "h": "d1d24828ec8b1086",
+  "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "organismo": "Osalan",
+  "archivo": "cache/fuentes_prox/prev-subdireccion-tecnica-de-osalan-direccion-general-de-osa-21dda410.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-alimentacion-y-desarrollo-rural-ayudas-conocimiento-impulso-in",
+  "h": "b0b11154d5ebae4e",
   "titulo": "Ayudas al impulso a la investigación y a la mejora del conocimiento",
   "mes": 1,
   "años": [
    2023,
-   2025
+   2024,
+   2025,
+   2026
   ],
   "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-pesca-puertos-y-litoral-ayudas-conoci-96c5067f.txt"
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-alimentacion-y-desarrollo-rural-ayuda-4971dd17.txt"
  },
  {
   "id": "prev-consejero-a-de-educacion-viceconsejeria-de-formacion-profesional-acreditacion-ac",
@@ -49,16 +142,29 @@
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-juventud-y-reto-demografico-actividad-1a0a2d51.txt"
  },
  {
-  "id": "prev-consejero-a-de-justicia-y-derechos-humanos-viceconsejeria-de-bienestar-ayudas-se",
-  "h": "0b781789114f0bb1",
+  "id": "prev-viceconsejeria-de-bienestar-ayudas-sector-tercer",
+  "h": "d1b76ff974cf890c",
   "titulo": "Ayudas para el Tercer Sector",
+  "mes": 1,
+  "años": [
+   2023,
+   2025,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-bienestar-ayudas-sector-tercer-8727b56e.txt"
+ },
+ {
+  "id": "prev-educacion-y-cultura-eac-investigacion-e-innovacion-rtd-empresa-e-industria-entr-",
+  "h": "8c5ccc8102517865",
+  "titulo": "MSCA. Acciones Marie Sklodowska Curie: ayuda para intercambios de personal",
   "mes": 1,
   "años": [
    2023,
    2025
   ],
   "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-consejero-a-de-justicia-y-derechos-humanos-viceconsejer-74c38788.txt"
+  "archivo": "cache/fuentes_prox/prev-educacion-y-cultura-eac-investigacion-e-innovacion-rtd--21a571da.txt"
  },
  {
   "id": "prev-consejero-a-de-educacion-viceconsejeria-de-politica-universitaria-ayudas-caracte",
@@ -73,16 +179,69 @@
   "archivo": "cache/fuentes_prox/prev-consejero-a-de-educacion-viceconsejeria-de-politica-uni-91dc3ff7.txt"
  },
  {
-  "id": "prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-politica-linguistica-cinemato",
-  "h": "1f9b4c951c36ec07",
+  "id": "prev-viceconsejeria-de-politica-universitaria-viceconsejeria-de-ciencia-e-innovacion-",
+  "h": "a3492331361bbeab",
+  "titulo": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge",
+  "mes": 1,
+  "años": [
+   2023,
+   2025,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-politica-universitaria-viceconsejeria-f8df7edb.txt"
+ },
+ {
+  "id": "prev-consejero-a-de-cultura-y-politica-linguistica-viceconsejeria-de-cultura-cinemato",
+  "h": "fbf7d6ebcbd21955",
   "titulo": "Subvenciones a la creación cultural: guiones cinematográficos",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-consejero-a-de-cultura-y-politica-linguistica-viceconse-26bdd03e.txt"
+ },
+ {
+  "id": "prev-consejero-a-de-cultura-y-politica-linguistica-viceconsejeria-de-cultura-creacion",
+  "h": "2f930b3e3a282734",
+  "titulo": "Subvenciones a la creación cultural",
   "mes": 1,
   "años": [
    2023,
    2024
   ],
   "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-poli-a8f76db7.txt"
+  "archivo": "cache/fuentes_prox/prev-consejero-a-de-cultura-y-politica-linguistica-viceconse-63ec467b.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-politica-linguistica-coreogra",
+  "h": "178b279eacfe755c",
+  "titulo": "Subvenciones a la creación cultural: Creación coreográfica",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-poli-f0c1467d.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-bienestar-consejero-a-de-bienestar-juventud-y-reto-demografico",
+  "h": "508bd99a1edd4321",
+  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-bienestar-consejero-a-de-bienestar-ju-0e6e45c3.txt"
  },
  {
   "id": "prev-viceconsejeria-de-derechos-humanos-memoria-y-convivencia-ayuda-terrorismo-victim",
@@ -149,33 +308,21 @@
   "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-666b82cc.txt"
  },
  {
-  "id": "prev-viceconsejeria-de-promocion-industrial-consejero-a-de-industria-transicion-energ",
-  "h": "59d144ecc346e06b",
-  "titulo": "Programa Clúster: Ayudas de apoyo a las organizaciones dinamizadoras de clústeres de la Comunidad Autónoma del País Vasco",
-  "mes": 1,
-  "años": [
-   2024,
-   2026
-  ],
-  "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-promocion-industrial-consejero-a-de-i-7d960428.txt"
- },
- {
-  "id": "prev-viceconsejeria-de-promocion-industrial-consejero-a-de-industria-transicion-energ",
-  "h": "59d144ecc346e06b",
-  "titulo": "Programa Gauzatu Industria",
+  "id": "prev-investigacion-e-innovacion-rtd-movilidad-y-transportes-move-empresa-e-industria-",
+  "h": "79870be1dbceabbb",
+  "titulo": "CEF. Mecanismo Conectando Europa: apartado de Transportes",
   "mes": 1,
   "años": [
    2024,
    2025
   ],
   "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-promocion-industrial-consejero-a-de-i-7d960428.txt"
+  "archivo": "cache/fuentes_prox/prev-investigacion-e-innovacion-rtd-movilidad-y-transportes--ca97ed3e.txt"
  },
  {
-  "id": "prev-viceconsejeria-de-bienestar-consejero-a-de-bienestar-juventud-y-reto-demografico",
-  "h": "4e2358ed30396927",
-  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
+  "id": "prev-viceconsejeria-de-promocion-industrial-consejero-a-de-industria-transicion-energ",
+  "h": "fc2063ee1684aa16",
+  "titulo": "Programa Clúster: Ayudas de apoyo a las organizaciones dinamizadoras de clústeres de la Comunidad Autónoma del País Vasco",
   "mes": 1,
   "años": [
    2024,
@@ -183,7 +330,56 @@
    2026
   ],
   "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-bienestar-consejero-a-de-bienestar-ju-0e6e45c3.txt"
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-promocion-industrial-consejero-a-de-i-7d960428.txt"
+ },
+ {
+  "id": "prev-empleo-asuntos-sociales-e-inclusion-empl-sanidad-y-consumidores-sanco-educacion-",
+  "h": "188967de4f0cf30e",
+  "titulo": "ESC, vthpa: cuerpo Europeo de Solidaridad, vthpa: Equipos de Voluntariado en Áreas Prioritarias de Salud",
+  "mes": 1,
+  "años": [
+   2024,
+   2025
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-empleo-asuntos-sociales-e-inclusion-empl-sanidad-y-cons-b21cf9f1.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-tecnologia-innovacion-y-transformacion-digital-ayudas-base-cre",
+  "h": "f3ba5a3b0f69e286",
+  "titulo": "Modificación de las Ordenes de ayudas consistentes en anticipos reintegrables destinadas a impulsar la creación y desarrollo de PYMES de base",
+  "mes": 1,
+  "años": [
+   2024,
+   2025,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-tecnologia-innovacion-y-transformacio-0c0bfd41.txt"
+ },
+ {
+  "id": "prev-educacion-y-cultura-eac-empresa-e-industria-entr-investigacion-e-innovacion-rtd-",
+  "h": "168271a2ef0dd87b",
+  "titulo": "Indusac: convocatoria para investigadores/as y estudiantes",
+  "mes": 1,
+  "años": [
+   2024,
+   2025
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-educacion-y-cultura-eac-empresa-e-industria-entr-invest-07435ff3.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-politica-universitaria-acciones-ayudas-cargo-empresa-fondos-in",
+  "h": "472c70f5c7cc3e91",
+  "titulo": "Ayudas a la Investigación e Innovación Tecnológica",
+  "mes": 1,
+  "años": [
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-politica-universitaria-acciones-ayuda-03a9437e.txt"
  },
  {
   "id": "prev-viceconsejeria-de-bienestar-asistencia-ayudas-basica-correspondiente-correspondi",
