@@ -2621,7 +2621,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 104,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "fecha": "2026-12-06",
+  "nota": "Revisada el 6/12/2026: no hay ninguna convocatoria de la Fundación CRIS contra el cáncer abierta ni anunciada para 2027; la búsqueda solo trae las bases 2026 (Excellence, Emerging Leader, Translational Physician, Real-Life Trials, cerradas), que según las copias de los institutos abrieron hacia marzo-abril y cerraron a principios de mayo, y el GRF-CRIS Clinical Scientist (1/01-28/02), que es para trabajar en el Gustave Roussy (Francia) y no se publicaría. La página de programas de criscancer.org no se ha podido abrir desde la sesión. 0 ayudas nuevas; no hacer antes del 1/03/2027: entonces buscar las bases 2027 en criscancer.org/programas/2027/ y añadir a cache/ayudas_extra.json las que estén abiertas (unas 4)."
  },
  {
   "id": "fuente-fundacion-rafael-del-pino",
