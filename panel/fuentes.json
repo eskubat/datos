@@ -750,6 +750,13 @@
    "hacer": "Comprobar si los premios ya llegan por boefundaciones; si no, añadir a mano a cache/ayudas_extra.json cada edición cuando abra (premios en febrero de 2027, investigación en septiembre de 2027).",
    "quien": "Claude",
    "tarea": "fuente-fundacion-caser"
+  },
+  {
+   "nombre": "Fundación Botín: Becas de Arte y Beca de Comisariado",
+   "por": "Becas de Arte anuales abiertas a artistas de cualquier nacionalidad (también de Euskadi): 6 becas de 23.000 € (enero-mayo); y una beca de comisariado.",
+   "hacer": "Añadir a mano a cache/ayudas_extra.json cada edición cuando abra (Becas de Arte 2027 hacia finales de enero de 2027), si no llega por boefundaciones.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-botin"
   }
  ]
 }

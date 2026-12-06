@@ -3244,5 +3244,16 @@
   "estado": "pendiente",
   "fecha": "2026-12-05",
   "nota": "Añadida al cerrar fuente-european-youth-foundation. No hacer antes del 15/01/2027."
+ },
+ {
+  "id": "fuente-fundacion-botin",
+  "titulo": "Fuente nueva: Fundación Botín",
+  "detalle": "La Fundación Botín (Santander) convoca cada año las Becas de Arte (artes plásticas): 6 becas de 23.000 € y nueve meses, cinco abiertas a artistas de cualquier nacionalidad y edad (también de Euskadi) y una para menores de 30 españoles o con 5 años de residencia en España que se vayan a formar fuera. La edición 2026 se anunció el 28/01/2026 y se pidió hasta el 8/05/2026 (cerrada); bases oficiales https://fundacionbotin.org/wp-content/uploads/2026/01/Bases-AAPP-Esp-2026.pdf, página https://fundacionbotin.org/en/grants-and-calls-for-applications/plastic-arts-grants/ y https://www.centrobotin.org/en/grants/. También publica una Beca de Comisariado (bases 2026-2027 en https://fundacionbotin.org/wp-content/uploads/2026/01/Bases-Beca-Comisariado-2026-2027.pdf, sin comprobar requisitos ni plazo). Ahora no hay ninguna abierta; 1-2 convocatorias al año, solo páginas y PDF, sin datos abiertos. Sus becas universitarias son solo para Cantabria (no entran). Encontrada por búsqueda web (Explorador, 06/12/2026). Qué hacer: a finales de enero de 2027 buscar las bases de las Becas de Arte 2027 (y la de comisariado) y, si no llegan por boefundaciones, añadirlas a cache/ayudas_extra.json.",
+  "fuente": "Fundación Botín",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 156,
+  "estado": "pendiente",
+  "fecha": "2026-12-06"
  }
 ]
