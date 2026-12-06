@@ -2261,9 +2261,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 30,
-  "estado": "pendiente",
-  "fecha": "2026-12-02",
-  "nota": "Revisada el 2/12/2026: la página oficial sigue diciendo «The call for 2026 is closed», sin fechas ni formulario, aunque ya enlaza las bases de la III edición (no se han podido leer: el PDF no se deja descargar desde la sesión). La búsqueda no encuentra ningún anuncio de apertura de la III. No se añade nada; volver a mirar desde el 9/12/2026 (la II abrió el 25/11/2025)."
+  "estado": "hecha",
+  "fecha": "2026-12-06",
+  "nota": "Revisada el 6/12/2026 (noche): ya se leen las bases de la III Convocatoria Santander Ayuda (educación para la infancia y adolescencia vulnerable; entidades sin ánimo de lucro con 2 ejercicios de actividad, hasta 20.000 € por proyecto, 200.000 € en total, solicitud en portalconvocatorias.fundacionbancosantander.com) y el plazo fue del 20/10/2026 al 19/11/2026, así que está cerrada y no se añade. 0 ayudas nuevas y sin cambios de código; la IV edición queda vigilada en la tarea santander-ayuda-iv-2027-vigilar (desde el 1/10/2027)."
  },
  {
   "quien": "Claude",
@@ -3256,5 +3256,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-06",
   "nota": "Revisada el 6/12/2026 a las 20:45: la Beca de Comisariado y Gestión de Museos 2026-2027 (hasta 30.000 €, 22-40 años, nacionalidad española o 5 años de residencia) se pidió del 28/01 al 27/04/2026 y está cerrada (https://www.centrobotin.org/en/beca/becas-de-comisariado-y-gestion-de-museos-2026-2027/); las Becas de Arte 2026 también. 0 ayudas nuevas; no volver a mirar antes de finales de enero de 2027, cuando se esperan las dos convocatorias 2027."
+ },
+ {
+  "id": "santander-ayuda-iv-2027-vigilar",
+  "titulo": "Publicar la IV convocatoria de Santander Ayuda (Fundación Banco Santander) cuando abra (octubre de 2027)",
+  "detalle": "La III edición (proyectos educativos para niños y adolescentes de 0 a 18 años en riesgo de pobreza o exclusión; entidades privadas sin ánimo de lucro domiciliadas en España con al menos dos ejercicios de actividad; hasta 20.000 € por proyecto) se pidió del 20/10/2026 al 19/11/2026 en https://portalconvocatorias.fundacionbancosantander.com/; las bases se publican en fundacionbancosantander.com/content/dam/fundacion-banco-santander/es/documentos-/accion-social/santander-ayuda/<año>/. Desde el 1/10/2027 buscar las bases de la IV (carpeta 2028) y, si el plazo está abierto, añadirla a cache/ayudas_extra.json siguiendo docs/RESUMIR.md. No hacer antes del 1/10/2027.",
+  "fuente": "Fundación Banco Santander",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 157,
+  "estado": "pendiente",
+  "fecha": "2026-12-06",
+  "nota": "Añadida al cerrar santander-ayuda-iii-vigilar. No hacer antes del 1/10/2027."
  }
 ]
