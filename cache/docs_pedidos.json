@@ -1239,12 +1239,12 @@
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-05",
-  "intentos": 3,
+  "fecha": "2026-12-06",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/02/II-6255_cas.pdf",
-    "motivo": "no es PDF (text/html, 42130 bytes)"
+    "motivo": "no es PDF (text/html, 48002 bytes)"
    }
   ]
  }
