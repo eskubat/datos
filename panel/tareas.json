@@ -3229,7 +3229,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 154,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "fecha": "2026-12-06",
+  "nota": "Revisada el 6/12/2026: la Fundación Caser anuncia los Premios Dependencia y Sociedad en el BOE (sección V-B) todos los años en enero-febrero (BOE-B-2019-2893, 2020-551, 2022-821, 2023-1524, 2024-1318, 2025-1765, 2026-3115), así que el lector de fundaciones del BOE debería recoger la edición 2027 si el anuncio trae un plazo reconocible; no se pudo abrir el anuncio desde la sesión para comprobarlo. Nada abierto hoy (0 ayudas nuevas). No hacer antes del 15/02/2027: entonces mirar si boefundaciones publicó los premios 2027 y, si no, añadirlos a cache/ayudas_extra.json; en septiembre de 2027, las ayudas a la investigación sociosanitaria."
  },
  {
   "id": "eyf-2028-vigilar",
