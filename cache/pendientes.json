@@ -77,6 +77,17 @@
   "caracteresRevision": 1723
  },
  {
+  "id": "bdns-947162",
+  "h": "53621dcb9b8badbe",
+  "titulo": "Subvenciones destinadas al pago de los tratamientos de estimulación e intervención temprana para promover el bienestar social de los/as niños/as",
+  "organismoSugerido": "ayto-bermeo",
+  "organismoFuente": "Ayuntamiento de bermeo",
+  "archivo": "cache/fuentes/bdns-947162-8cc1ed70.txt",
+  "caracteres": 18279,
+  "archivoRevision": "cache/fuentes/bdns-947162-8cc1ed70.txt",
+  "caracteresRevision": 18279
+ },
+ {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
   "h": "48d33c5a11f774e7",
   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
@@ -316,6 +327,30 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
+ },
+ {
+  "id": "extra-bbva-iniciativa-solidaria-jga-2027",
+  "h": "ec322985d8e50e3d",
+  "titulo": "Iniciativa Solidaria Junta General de Accionistas BBVA",
+  "organismoSugerido": "estado",
+  "organismoFuente": "BBVA",
+  "archivo": "cache/fuentes/extra-bbva-iniciativa-solidaria-jga-2027-83889a5b.txt",
+  "caracteres": 32714,
+  "archivoRevision": "cache/fuentes/extra-bbva-iniciativa-solidaria-jga-2027-83889a5b.txt",
+  "caracteresRevision": 32714
+ },
+ {
+  "id": "bdns-946956",
+  "h": "4b79b244eb4221d9",
+  "titulo": "Programa de becas de prácticas para nacionales españoles Másteres ED y CEI",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Subsecretaría de asuntos exteriores, unión europea y cooperación",
+  "archivo": "cache/fuentes/bdns-946956-13d05022.txt",
+  "caracteres": 69835,
+  "archivoRevision": "cache/revision/bdns-946956-13d05022.txt",
+  "caracteresRevision": 3468,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "bdns-890304",

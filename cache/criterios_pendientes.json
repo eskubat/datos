@@ -1,1 +1,102 @@
-[]
+[
+ {
+  "id": "bdns-942867",
+  "h": "87093398407940f3",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-942867-b8c1ff89.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-932807",
+  "h": "6c5b1a38df61d3d4",
+  "titulo": "Programa IAtecUV de incubación de empresas de inteligencia artificial",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-932807-9d75d351.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-bbva-iniciativa-solidaria-jga-2027",
+  "h": "8327d7f0d00a9946",
+  "titulo": "Iniciativa Solidaria Junta General de Accionistas BBVA",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "energia",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/extra-bbva-iniciativa-solidaria-jga-2027-83889a5b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-934005",
+  "h": "badeec78035f971a",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946956",
+  "h": "4c7bf68654005588",
+  "titulo": "Programa de becas de prácticas para nacionales españoles Másteres ED y CEI",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-946956-13d05022.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947162",
+  "h": "d659a40c9864c990",
+  "titulo": "Subvenciones destinadas al pago de los tratamientos de estimulación e intervención temprana para promover el bienestar social de los/as niños/as",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-947162-8cc1ed70.txt",
+  "revisar": false
+ }
+]
