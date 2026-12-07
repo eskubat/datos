@@ -55,6 +55,17 @@
   "caracteresRevision": 1778
  },
  {
+  "id": "bdns-947162",
+  "h": "53621dcb9b8badbe",
+  "titulo": "Subvenciones destinadas al pago de los tratamientos de estimulación e intervención temprana para promover el bienestar social de los/as niños/as",
+  "organismoSugerido": "ayto-bermeo",
+  "organismoFuente": "Ayuntamiento de bermeo",
+  "archivo": "cache/fuentes/bdns-947162-8cc1ed70.txt",
+  "caracteres": 18279,
+  "archivoRevision": "cache/fuentes/bdns-947162-8cc1ed70.txt",
+  "caracteresRevision": 18279
+ },
+ {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -77,17 +88,6 @@
   "caracteresRevision": 1723
  },
  {
-  "id": "bdns-947162",
-  "h": "53621dcb9b8badbe",
-  "titulo": "Subvenciones destinadas al pago de los tratamientos de estimulación e intervención temprana para promover el bienestar social de los/as niños/as",
-  "organismoSugerido": "ayto-bermeo",
-  "organismoFuente": "Ayuntamiento de bermeo",
-  "archivo": "cache/fuentes/bdns-947162-8cc1ed70.txt",
-  "caracteres": 18279,
-  "archivoRevision": "cache/fuentes/bdns-947162-8cc1ed70.txt",
-  "caracteresRevision": 18279
- },
- {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
   "h": "48d33c5a11f774e7",
   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
@@ -99,6 +99,19 @@
   "caracteresRevision": 202761,
   "docsCambiados": 7,
   "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-945358",
+  "h": "c9a5e6d8a2ff6631",
+  "titulo": "Subvenciones para actividades culturales previstas",
+  "organismoSugerido": "ayto-oiartzun",
+  "organismoFuente": "Ayuntamiento de oiartzun",
+  "archivo": "cache/fuentes/bdns-945358-ac016497.txt",
+  "caracteres": 100293,
+  "archivoRevision": "cache/revision/bdns-945358-ac016497.txt",
+  "caracteresRevision": 9352,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
@@ -132,6 +145,19 @@
   "caracteres": 36508,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 36508
+ },
+ {
+  "id": "bdns-945330",
+  "h": "21f332d31b9d65d8",
+  "titulo": "Subvenciones para el aprendizaje del euskara",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-945330-6654f0ed.txt",
+  "caracteres": 207123,
+  "archivoRevision": "cache/revision/bdns-945330-6654f0ed.txt",
+  "caracteresRevision": 98766,
+  "docsCambiados": 3,
+  "docsSinCambios": 4
  },
  {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
