@@ -2253,6 +2253,23 @@
   ]
  },
  {
+  "id": "fund-bbva",
+  "nombre": "Fundación BBVA",
+  "alias": [
+   "fundacion bbva",
+   "bbva fundazioa",
+   "fundacion banco bilbao vizcaya argentaria"
+  ]
+ },
+ {
+  "id": "bbva",
+  "nombre": "BBVA (Banco Bilbao Vizcaya Argentaria)",
+  "alias": [
+   "bbva",
+   "banco bilbao vizcaya argentaria"
+  ]
+ },
+ {
   "id": "fund-fundame",
   "nombre": "Fundación Alfonso Martín Escudero (FUNDAME)",
   "alias": [

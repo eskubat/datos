@@ -3277,8 +3277,8 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 158,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2026-12-08",
-  "nota": "Añadida por el Revisor de datos al redactar la ficha de la Iniciativa Solidaria JGA 2027."
+  "nota": "Añadidas en recolector/organismos.js dos entradas privadas: «bbva» (BBVA, alias bbva y Banco Bilbao Vizcaya Argentaria) y «fund-bbva» (Fundación BBVA, entidad distinta, colocada antes para que «Fundación BBVA» no caiga en el banco); regenerado cache/organismos.json. La Iniciativa Solidaria JGA 2027 pasa de «Gobierno de España» a BBVA (organismo_id de su ficha en cache/resumenes.json), marcada como privada; se verá en la app tras el recolector de las 05:41. 0 ayudas nuevas."
  }
 ]

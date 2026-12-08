@@ -71,6 +71,10 @@ const FUNDACIONES = [
   ['fund-ama', 'Fundación A.M.A.', 'Fundación A.M.A.', 'A.M.A. Fundazioa', ['fundacion a.m.a', 'fundacion a m a', 'fundacion ama', 'a.m.a. fundazioa']],
   // Fundación de Grupo Catalana Occidente (tarea fuente-fundacion-occident): becas de grado, premios de investigación y convocatoria EcoSocial Jesús Serra
   ['fund-occident', 'Fundación Occident', 'Fundación Occident', 'Occident Fundazioa', ['fundacion occident', 'fundacio occident', 'occident fundazioa', 'fundacion jesus serra']],
+  // Fundación BBVA (Becas Leonardo…): entidad distinta del banco; va antes que «bbva» para que su alias gane (tarea organismo-bbva)
+  ['fund-bbva', 'Fundación BBVA', 'Fundación BBVA', 'BBVA Fundazioa', ['fundacion bbva', 'bbva fundazioa', 'fundacion banco bilbao vizcaya argentaria']],
+  // Banco privado (tarea organismo-bbva): Iniciativa Solidaria de la Junta General de Accionistas, Convocatoria Solidaria BBVA Futuro…
+  ['bbva', 'BBVA', 'BBVA (Banco Bilbao Vizcaya Argentaria)', 'BBVA', ['bbva', 'banco bilbao vizcaya argentaria']],
   // Fundación privada (tarea fuente-fundame): becas posdoctorales en el extranjero
   ['fund-fundame', 'Fundación Alfonso Martín Escudero', 'Fundación Alfonso Martín Escudero (FUNDAME)', 'Alfonso Martín Escudero Fundazioa', ['fundacion alfonso martin escudero', 'alfonso martin escudero', 'fundame']],
   // Universidad privada (tarea fuente-deusto): sus becas propias no son ayudas públicas
