@@ -1,1 +1,94 @@
-[]
+[
+ {
+  "id": "bdns-942867",
+  "h": "93e50c2f851c5f8c",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-942867-b8c1ff89.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-941291",
+  "h": "407de475c7ff0efa",
+  "titulo": "Premios del certamen de teatro aficionado Ana María Vidal de Brunete",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947239",
+  "h": "8072bc8e91477577",
+  "titulo": "Selección de participantes para programas intensivos combinados (blended intensive programmes/bips) en otras instituciones socias durante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-947239-dfb27598.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-arrantzataakuikulturarene",
+  "h": "61ce1210cb07062a",
+  "titulo": "FEMPA. Fondo Europeo Marítimo de Pesca y Acuicultura: la UE augura financiación más ágil para reposición",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-arrantzataakuikulturarene-8a5e065e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ikerketagauaunibertsitate",
+  "h": "1a99a624cb6050fb",
+  "titulo": "La Noche Europea de los Investigadores y la iniciativa Investigadores en las escuelas son proyectos financiados por las Acciones Marie",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ikerketagauaunibertsitate-511db1be.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "87c8ba3b3b032c48",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947238",
+  "h": "f0ed3660a6dd0da9",
+  "titulo": "Vi convocatoria de poesía de la plataforma interactua - universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-947238-2e1bc19f.txt",
+  "revisar": false
+ }
+]
