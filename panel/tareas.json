@@ -3280,5 +3280,27 @@
   "estado": "hecha",
   "fecha": "2026-12-08",
   "nota": "Añadidas en recolector/organismos.js dos entradas privadas: «bbva» (BBVA, alias bbva y Banco Bilbao Vizcaya Argentaria) y «fund-bbva» (Fundación BBVA, entidad distinta, colocada antes para que «Fundación BBVA» no caiga en el banco); regenerado cache/organismos.json. La Iniciativa Solidaria JGA 2027 pasa de «Gobierno de España» a BBVA (organismo_id de su ficha en cache/resumenes.json), marcada como privada; se verá en la app tras el recolector de las 05:41. 0 ayudas nuevas."
+ },
+ {
+  "id": "fuente-vina-ardanza-solidario",
+  "titulo": "Fuente nueva: La Rioja Alta (Viña Ardanza Solidario)",
+  "detalle": "La bodega La Rioja Alta S.A. convoca cada año «Viña Ardanza Solidario» para ONG, fundaciones y asociaciones sin ánimo de lucro con domicilio fiscal en España (también de Euskadi), inscritas en la Coordinadora de ONGD, el Registro de Fundaciones o similar: proyectos agrícolas de cooperación en países de IDH bajo o muy bajo, hasta 70.000 € al año durante 3-4 años (máx. 80 % del coste), un proyecto por entidad. La edición 2026 se pidió del 2/01 al 28/02/2026 (cerrada; bases oficiales https://www.riojalta.com/info/solidario/2026/Bases_y_prioridades_convocatoria_2026_Vina_Ardanza_Solidario.pdf, página https://riojalta.com/en/la-rioja-alta-group/vina-ardanza-solidario). 1 convocatoria al año, solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 08/12/2026, en un listado de convocatorias privadas de CERMI). Qué hacer: a primeros de enero de 2027 buscar las bases 2027 y, si no llegan por boefundaciones, añadirlas a cache/ayudas_extra.json.",
+  "fuente": "La Rioja Alta (Viña Ardanza Solidario)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 158,
+  "estado": "pendiente",
+  "fecha": "2026-12-08"
+ },
+ {
+  "id": "fuente-calala-fondo-mujeres",
+  "titulo": "Fuente nueva: Calala Fondo de Mujeres",
+  "detalle": "Calala Fondo de Mujeres (Barcelona) abre convocatorias para entidades feministas de toda España (también de Euskadi): el Fondo Dalia (anual, para cooperativas, asociaciones y fundaciones de economía social y solidaria feminista con al menos un año de registro; donaciones de hasta 3.000 € o 5.000 € según plantilla; la edición 2025-2026 cerró el 19/12/2025, bases https://calala.org/wp-content/uploads/2025/10/Bases-convocatoria-Fondo-Dalia_2025.pdf, resolución publicada el 30/01/2026) y el proyecto Radix / Roots4Rights con La Coordinadora y Otro Tiempo (subvenciones de 40.000 o 60.000 € a organizaciones feministas y LGTBIQ+; la 2ª convocatoria cerró el 16/03/2026, bases https://calala.org/wp-content/uploads/2025/12/Bases_Radix_R4R_Call2.pdf). Ahora no he visto ninguna abierta (no encontré la edición 2026-2027 del Fondo Dalia). 1-3 convocatorias al año, solo páginas y PDF. Encontrada por búsqueda web (Explorador, 08/12/2026, listado de convocatorias privadas de CERMI). Qué hacer: mirar https://calala.org (programas España) cada pocos meses, sobre todo en otoño (Fondo Dalia), y añadir a cache/ayudas_extra.json las abiertas a entidades de Euskadi.",
+  "fuente": "Calala Fondo de Mujeres",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 159,
+  "estado": "pendiente",
+  "fecha": "2026-12-08"
  }
 ]

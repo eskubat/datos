@@ -757,6 +757,20 @@
    "hacer": "Añadir a mano a cache/ayudas_extra.json cada edición cuando abra (Becas de Arte 2027 hacia finales de enero de 2027), si no llega por boefundaciones.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-botin"
+  },
+  {
+   "nombre": "La Rioja Alta: Viña Ardanza Solidario (cooperación agrícola)",
+   "por": "Convocatoria anual para ONG y fundaciones con domicilio fiscal en España (también vascas): proyectos agrícolas de cooperación de hasta 70.000 € al año durante 3-4 años (enero-febrero).",
+   "hacer": "Añadir a mano a cache/ayudas_extra.json cada edición cuando abra (la de 2027, hacia el 2 de enero), si no llega por boefundaciones.",
+   "quien": "Claude",
+   "tarea": "fuente-vina-ardanza-solidario"
+  },
+  {
+   "nombre": "Calala Fondo de Mujeres: Fondo Dalia y Radix",
+   "por": "Convocatorias para entidades feministas de toda España (también vascas): Fondo Dalia (donaciones de 3.000-5.000 € a economía social feminista, otoño) y Radix (40.000-60.000 € a organizaciones feministas y LGTBIQ+).",
+   "hacer": "Mirar calala.org cada pocos meses y añadir a mano a cache/ayudas_extra.json las convocatorias abiertas a entidades de Euskadi.",
+   "quien": "Claude",
+   "tarea": "fuente-calala-fondo-mujeres"
   }
  ]
 }
