@@ -3268,5 +3268,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-06",
   "nota": "Añadida al cerrar santander-ayuda-iii-vigilar. No hacer antes del 1/10/2027."
+ },
+ {
+  "id": "organismo-bbva",
+  "titulo": "Añadir BBVA como organismo propio",
+  "detalle": "La Iniciativa Solidaria JGA 2027 de BBVA (extra-bbva-iniciativa-solidaria-jga-2027, hasta el 23/12/2026) se ha publicado con el organismo «estado» (Gobierno de España) porque BBVA no está en la tabla maestra. Añadir en recolector/organismos.js una entrada privada {id: \"fund-bbva\" o \"bbva\", nombre: \"BBVA\", alias: [\"BBVA\", \"Banco Bilbao Vizcaya Argentaria\"]} (marcada como privada, como las fundaciones) y reasignar esa ayuda; servirá también para la Convocatoria Solidaria BBVA Futuro y otras de BBVA. Ojo: la Fundación BBVA (Becas Leonardo) es una entidad distinta.",
+  "fuente": "BBVA",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 158,
+  "estado": "pendiente",
+  "fecha": "2026-12-08",
+  "nota": "Añadida por el Revisor de datos al redactar la ficha de la Iniciativa Solidaria JGA 2027."
  }
 ]
