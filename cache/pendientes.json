@@ -90,6 +90,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "bog-c2607919-htm",
+  "h": "679c920a50cfd761",
+  "titulo": "Premio \"Ideas innovadoras en fiscalidad de los centros educativos guipuzcoanos de enseñanza no universitaria",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/bog-c2607919-htm-c3b2f55f.txt",
+  "caracteres": 37223,
+  "archivoRevision": "cache/fuentes/bog-c2607919-htm-c3b2f55f.txt",
+  "caracteresRevision": 37223
+ },
+ {
   "id": "ue-crea-media-2027-tvonline-3",
   "h": "edb329094bf69b46",
   "titulo": "TV and online content Fiction projects",
@@ -110,6 +121,19 @@
   "caracteres": 6324,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
   "caracteresRevision": 6324
+ },
+ {
+  "id": "vg-ayudas-economicas-a-la-contratacion-laboral-en-vitoria-gasteiz-2447885",
+  "h": "e1e4c9969f4702f3",
+  "titulo": "Ayudas económicas a la contratación laboral",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
+  "archivo": "cache/fuentes/vg-ayudas-economicas-a-la-contratacion-laboral-en-vitoria-ga-648a8b4b.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/vg-ayudas-economicas-a-la-contratacion-laboral-en-vitoria-ga-648a8b4b.txt",
+  "caracteresRevision": 71810,
+  "docsCambiados": 8,
+  "docsSinCambios": 0
  },
  {
   "id": "ara-01362004",
@@ -219,7 +243,7 @@
   "h": "13d343fcb1118961",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
   "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "organismoFuente": "Lanbide - Servicio Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
   "caracteres": 300000,
   "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-hezibi-empresa-weblan00-content-es-7b774280.txt",
@@ -281,6 +305,19 @@
   "caracteres": 366,
   "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
   "caracteresRevision": 366
+ },
+ {
+  "id": "bdns-944276",
+  "h": "d517e947b0332778",
+  "titulo": "Subvenciones para la selección de entidades que ejecuten los proyectos de Empleo-Formación",
+  "organismoSugerido": "ayto-basauri",
+  "organismoFuente": "Ayuntamiento de basauri",
+  "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
+  "caracteres": 85483,
+  "archivoRevision": "cache/revision/bdns-944276-ea5d2bfa.txt",
+  "caracteresRevision": 252,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-942787",
@@ -360,6 +397,17 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "aecc-biologia-medicina-prevencion-aecc-2027",
+  "h": "988dc0be301753a2",
+  "titulo": "Biología y Medicina de la Prevención AECC",
+  "organismoSugerido": "fund-aecc",
+  "organismoFuente": "Asociación Española Contra el Cáncer",
+  "archivo": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
+  "caracteres": 2031,
+  "archivoRevision": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
+  "caracteresRevision": 2031
  },
  {
   "id": "bdns-884152",

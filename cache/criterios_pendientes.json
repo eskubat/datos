@@ -1,1 +1,81 @@
-[]
+[
+ {
+  "id": "bdns-941291",
+  "h": "407de475c7ff0efa",
+  "titulo": "Premios del certamen de teatro aficionado Ana María Vidal de Brunete",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-879133",
+  "h": "3f22c696621685d7",
+  "titulo": "Subvenciones para contratar apoyo en el hogar",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-879133-521909ad.txt",
+  "revisar": true
+ },
+ {
+  "id": "aecc-biologia-medicina-prevencion-aecc-2027",
+  "h": "2e4ddf659cfa7aa9",
+  "titulo": "Biología y Medicina de la Prevención AECC",
+  "para": [
+   "particular",
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bog-c2607919-htm",
+  "h": "c4d1eae436519737",
+  "titulo": "Premio \"Ideas innovadoras en fiscalidad de los centros educativos guipuzcoanos de enseñanza no universitaria",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bog-c2607919-htm-c3b2f55f.txt",
+  "revisar": false
+ },
+ {
+  "id": "vg-ayudas-economicas-a-la-contratacion-laboral-en-vitoria-gasteiz-2447885",
+  "h": "980afad47498631e",
+  "titulo": "Ayudas económicas a la contratación laboral",
+  "para": [],
+  "temas": [
+   "empleo",
+   "cultura",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/vg-ayudas-economicas-a-la-contratacion-laboral-en-vitoria-ga-648a8b4b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944276",
+  "h": "2a2ab3270175a7f4",
+  "titulo": "Subvenciones para la selección de entidades que ejecuten los proyectos de Empleo-Formación",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
+  "revisar": true
+ }
+]
