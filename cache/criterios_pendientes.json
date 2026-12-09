@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "id": "aecc-biologia-medicina-prevencion-aecc-2027",
+  "h": "5c992195c0099ac4",
+  "titulo": "Ayudas a la investigación en biología y medicina de la prevención del cáncer",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944276",
+  "h": "2d5db1a78abce5a2",
+  "titulo": "Subvenciones a entidades sociales para gestionar proyectos de empleo-formación",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
+  "revisar": true
+ }
+]
