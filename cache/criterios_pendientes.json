@@ -1,1 +1,189 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es",
+  "h": "72922de8a3386660",
+  "titulo": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "empleo",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es-9f1f310b.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-concm-2026-weblan01-content-es",
+  "h": "6178cee750c8c3f4",
+  "titulo": "Ayudas a la contratación para la conciliación",
+  "para": [
+   "particular",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-concm-2026-weblan01-content-es-9b14a586.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es",
+  "h": "4394b41b0a44ea61",
+  "titulo": "Ayudas al fomento del empleo de personas con discapacidad en el mercado ordinario de trabajo",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es-203300b1.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan01-content-es",
+  "h": "0de3035e3c8c1027",
+  "titulo": "HEZIBI-Centros de formación. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "empleo",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan-b055df71.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
+  "h": "0cec4783ae3ee24c",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-morrokotudak-c-weblan01-content-es",
+  "h": "815b10f20eac3539",
+  "titulo": "Ayudas para financiar la formación y contratación de mujeres y hombres desempleados en ámbitos masculinizados y feminizados (morrokotudak)",
+  "para": [
+   "empresa",
+   "particular",
+   "autonomo",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "empleo",
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-morrokotudak-c-weblan01-content-es-b9859f63.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
+  "h": "0b62c3c1a82290ca",
+  "titulo": "Ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2022-sintel-2022-weblan01-content-es",
+  "h": "8ef5b800dd16e488",
+  "titulo": "Ayudas especiales para las personas trabajadoras desempleadas afectadas por los expedientes de regulación de empleo 76/",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2022-sintel-2022-weblan01-content-es-f3e87916.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2022-ingreso-minimo-vital-imv-weblan01-content-es",
+  "h": "199ea392b835fa0e",
+  "titulo": "Ingreso Mínimo Vital - IMV",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2022-ingreso-minimo-vital-imv-weblan01--df256108.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es",
+  "h": "72d216985c9fce00",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "estudios",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es-3cfdb23e.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es",
+  "h": "a6399c8d10137436",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "estudios",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es-b767cedf.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2016-renta-de-garantia-de-ingresos-rgi-weblan01-content-es",
+  "h": "b85774670b2b6b5f",
+  "titulo": "Renta de garantía de ingresos - RGI",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2016-renta-de-garantia-de-ingresos-rgi--aef2471b.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-cuots-2026-weblan01-content-es",
+  "h": "a31568e0e54bc338",
+  "titulo": "Subvenciones consistentes en el abono de cuotas a la Seguridad Social a las personas perceptoras de la prestación por desempleo en su modalidad",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-cuots-2026-weblan01-content-es-1f7fc4e7.txt",
+  "revisar": false
+ }
+]
