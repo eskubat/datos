@@ -553,5 +553,21 @@
    "ORDENANZA FISCAL REGULADORA DEL IMPUESTO SOBRE BIENES INMUEBLES",
    "ORDENANZA FISCAL REGULADORA DEL IMPUESTO SOBRE VEHÍCULOS DE TRACCIÓN MECÁNICA"
   ]
+ },
+ {
+  "id": "prest-ue-eures-tms",
+  "titulo": "EURES Targeted Mobility Scheme (TMS): ayuda para trabajar o hacer prácticas en otro país de la UE",
+  "url": "https://eures.europa.eu/eures-services/eures-targeted-mobility-scheme-tms_es",
+  "fuente": "eures.europa.eu",
+  "organismo": "Unión Europea",
+  "ambito": {
+   "nivel": "ue"
+  },
+  "resumen": "Programa de apoyo de los servicios públicos de empleo europeos (red EURES) para quien busca un empleo, un aprendizaje o unas prácticas en otro país de la UE, Noruega o Islandia: financia cursos de idiomas, el reconocimiento de cualificaciones y gastos de viaje y estancia. Las pymes que contratan a alguien de otro país (contrato de al menos 6 meses, o 3 meses en prácticas) pueden recibir ayuda para parte de los costes de formación e integración. Se pide a través de los proyectos TMS en curso (servicios de empleo de Suecia, Alemania e Italia) o de un consejero EURES; la página oficial no indica plazo.",
+  "dirigido": "Personas demandantes de empleo de 18 años o más, nacionales o residentes legales en la UE, Noruega o Islandia; y empresas establecidas en esos países que ofrezcan el contrato",
+  "para": [
+   "particular",
+   "empresa"
+  ]
  }
 ]

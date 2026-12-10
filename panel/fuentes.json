@@ -771,6 +771,13 @@
    "hacer": "Mirar calala.org cada pocos meses y añadir a mano a cache/ayudas_extra.json las convocatorias abiertas a entidades de Euskadi.",
    "quien": "Claude",
    "tarea": "fuente-calala-fondo-mujeres"
+  },
+  {
+   "nombre": "Plataforma ONE (Oficina Nacional de Emprendimiento): convocatorias privadas y apoyo público para emprender",
+   "por": "Catálogo estatal de ayudas y convocatorias para emprendedores y startups; unas 24 convocatorias privadas abiertas (premios EmprendeXXI, +50 Emprende, aceleradoras…) y pabellones de ICEX y Red.es que no llegan por la BDNS.",
+   "hacer": "Leer https://one.gob.es/es/convocatorias-privadas (y apoyo público) y añadir las convocatorias con plazo abierto y dinero o premio, sin repetir las que ya llegan por la BDNS.",
+   "quien": "Claude",
+   "tarea": "fuente-plataforma-one"
   }
  ]
 }

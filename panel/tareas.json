@@ -3303,5 +3303,16 @@
   "estado": "pendiente",
   "fecha": "2026-12-08",
   "nota": "Revisada el 8/12/2026 (las demás tareas del plan tienen fecha de espera posterior a hoy): la edición 2026-2027 del Fondo Dalia sigue sin publicarse (la página de la 2025-2026 la da por cerrada el 19/12/2025 y el artículo de Calala del 12/08/2026 no anuncia fechas) y no se ve ninguna convocatoria Radix abierta. Las dos últimas ediciones abrieron en diciembre de 2024 y en octubre de 2025, así que puede salir en cualquier momento. 0 ayudas nuevas y sin cambios de código; no volver a mirar antes del 21/12/2026."
+ },
+ {
+  "id": "fuente-plataforma-one",
+  "titulo": "Fuente nueva: Plataforma ONE (Oficina Nacional de Emprendimiento)",
+  "detalle": "La Plataforma ONE del Gobierno de España (Oficina Nacional de Emprendimiento, con ENISA) tiene un catálogo de «Ayudas y convocatorias» para personas emprendedoras y startups con cinco categorías: ayudas públicas, capital riesgo público, convocatorias privadas, apoyo público (pabellones de ICEX y Red.es en ferias como 4YFN 2027 o eMerge Americas 2027) y préstamos públicos. Hoy la sección de convocatorias privadas (https://one.gob.es/es/convocatorias-privadas) muestra 24 resultados en 4 páginas, casi todas de ámbito estatal y abiertas desde Euskadi, que no nos llegan por la BDNS: Premios +50 Emprende (Generación SAVIA), 20.ª edición de los Premios EmprendeXXI de CaixaBank y ENISA (según la prensa, cierra el 22/01/2027, con un premio territorial de 6.000 € por comunidad), Programa de Aceleración Senior de MentorDay, aceleradora Æver de energías verdes, Desafío Industrial de POLO positivo, Startup School 2027… Cada ficha (p. ej. https://one.gob.es/en/aid-and-calls/emprendexxi-awards-19th-edition) da entidad, plazo de presentación, ámbito geográfico y enlace de inscripción. Solo páginas web (no he visto API ni RSS). Las ayudas públicas del catálogo (Neotec, ayudas autonómicas…) ya nos llegan por la BDNS o son de otras comunidades: interesan sobre todo las convocatorias privadas y el apoyo público. Ojo: los programas de aceleración sin dinero ni premio pueden quedar fuera del alcance; aplicar la regla de ayudas muy parecidas. Encontrada por búsqueda web (Explorador, 10/12/2026) al buscar los Premios EmprendeXXI.",
+  "fuente": "Plataforma ONE (Oficina Nacional de Emprendimiento)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 30,
+  "estado": "pendiente",
+  "fecha": "2026-12-10"
  }
 ]
