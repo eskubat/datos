@@ -3312,7 +3312,8 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 30,
-  "estado": "pendiente",
-  "fecha": "2026-12-10"
+  "estado": "bloqueada",
+  "fecha": "2026-12-10",
+  "nota": "No he podido ver el catálogo de one.gob.es: la red de la sesión rechaza el dominio (proxy 403) y WebFetch pide un permiso que nadie responde en las pasadas programadas; la búsqueda web no devuelve el listado de convocatorias privadas. Sin ver el HTML no escribo el lector a ciegas; sin cambios de código y 0 ayudas nuevas por ahora. Desbloquear permitiendo one.gob.es (cuestión manual-fuente-plataforma-one en «Para ti»)."
  }
 ]
