@@ -1036,12 +1036,10 @@
   "botha": [],
   "urls": [],
   "nota": "El documento descargado antes (2026_069_01766_C) era otro: premios de economía circular. Falta el texto de las bases con las cuantías.",
-  "probadas": [
-   {
-    "url": "https://www.araba.eus/botha/Boletines/2026/129/2026_129_03170_C.pdf",
-    "motivo": "red: fetch failed"
-   }
-  ]
+  "probadas": [],
+  "estado": "ok",
+  "url": "https://www.araba.eus/botha/Boletines/2026/139/2026_139_03429_C.pdf",
+  "fecha": "2026-12-10"
  },
  "bob-bob-2026a219-ii-6013-": {
   "titulo": "Bases reguladoras específicas de subvenciones para la emancipación de personas jóvenes de Santurtzi (convocatoria 2026, BOB 13/11/2026, II-6013)",
