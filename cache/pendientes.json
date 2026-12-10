@@ -1,38 +1,5 @@
 [
  {
-  "id": "bdns-944124",
-  "h": "eb11b96431e9f018",
-  "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 717/",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/bdns-944124-a84cc8bd.txt",
-  "caracteres": 233884,
-  "archivoRevision": "cache/fuentes/bdns-944124-a84cc8bd.txt",
-  "caracteresRevision": 233884
- },
- {
-  "id": "bdns-944123",
-  "h": "c981f13eff6eb826",
-  "titulo": "Programa de Ayudas ONEKIN, . REG (UE) 1408/",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/bdns-944123-c94206df.txt",
-  "caracteres": 233884,
-  "archivoRevision": "cache/fuentes/bdns-944123-c94206df.txt",
-  "caracteresRevision": 233884
- },
- {
-  "id": "bdns-944122",
-  "h": "c36b3f1d0ce6c935",
-  "titulo": "Programa de Ayudas ONEKIN Reg. (UE) /2831",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/bdns-944122-7a3e8321.txt",
-  "caracteres": 233884,
-  "archivoRevision": "cache/fuentes/bdns-944122-7a3e8321.txt",
-  "caracteresRevision": 233884
- },
- {
   "id": "extra-euskadi-adherencia-copago-2026",
   "h": "860cd86bb89f5d6b",
   "titulo": "Ayudas para la adherencia a los tratamientos médicos (devolución del copago farmacéutico)",
@@ -77,6 +44,19 @@
   "caracteresRevision": 300000
  },
  {
+  "id": "bdns-879086",
+  "h": "55e575650ee4c213",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "caracteres": 128191,
+  "archivoRevision": "cache/revision/bdns-879086-6d9c89e9.txt",
+  "caracteresRevision": 9731,
+  "docsCambiados": 1,
+  "docsSinCambios": 6
+ },
+ {
   "id": "oarso-1223",
   "h": "637f06e7ae0261fa",
   "titulo": "Subvenciones para poner páginas web en euskera",
@@ -112,6 +92,19 @@
   "caracteresRevision": 69582
  },
  {
+  "id": "ara-01122002",
+  "h": "4a8a5bf5acfa26f2",
+  "titulo": "Ayudas forestales",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01122002-f280766c.txt",
+  "caracteres": 57716,
+  "archivoRevision": "cache/revision/ara-01122002-f280766c.txt",
+  "caracteresRevision": 12875,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
   "id": "ue-crea-media-2027-tvonline-3",
   "h": "edb329094bf69b46",
   "titulo": "TV and online content Fiction projects",
@@ -143,6 +136,19 @@
   "caracteres": 36508,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 36508
+ },
+ {
+  "id": "bdns-945552",
+  "h": "ffe70c197bc09f0b",
+  "titulo": "Subvención para la realización de acciones para la promoción de la movilidad activa y autónoma en los desplazamientos al colegio. Curso escolar",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
+  "archivo": "cache/fuentes/bdns-945552-0260b79d.txt",
+  "caracteres": 95754,
+  "archivoRevision": "cache/revision/bdns-945552-0260b79d.txt",
+  "caracteresRevision": 3181,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "vg--los-centros-educativos-que-participan-en-programas-educativos-2509532",
