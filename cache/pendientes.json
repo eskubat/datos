@@ -47,16 +47,14 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es",
-  "h": "c2bc3d8631568dda",
+  "h": "7a9163b4f0788e9e",
   "titulo": "Ayudas al fomento del empleo de personas con discapacidad en el mercado ordinario de trabajo",
   "organismoSugerido": "lanbide",
   "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es-203300b1.txt",
   "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es-203300b1.txt",
-  "caracteresRevision": 193806,
-  "docsCambiados": 9,
-  "docsSinCambios": 0
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es-203300b1.txt",
+  "caracteresRevision": 300000
  },
  {
   "id": "eus-ayuda-subvencion-2026-hezibi-centros-de-formacion-weblan01-content-es",
@@ -261,14 +259,14 @@
  },
  {
   "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
-  "h": "255d390cfd0e2544",
+  "h": "2fe935b5cf366a49",
   "titulo": "Ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral",
   "organismoSugerido": "lanbide",
   "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
-  "caracteres": 300000,
+  "caracteres": 299999,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
-  "caracteresRevision": 300000
+  "caracteresRevision": 299999
  },
  {
   "id": "bdns-942548",
@@ -490,6 +488,17 @@
   "caracteres": 174897,
   "archivoRevision": "cache/fuentes/bdns-940546-b5f83570.txt",
   "caracteresRevision": 174897
+ },
+ {
+  "id": "bdns-923970",
+  "h": "8d6f35186c59dc7c",
+  "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide-servicio vasco de empleo",
+  "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "caracteresRevision": 300000
  },
  {
   "id": "botha-2026-131-03265-c-pdf",
