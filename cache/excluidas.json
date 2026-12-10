@@ -528,5 +528,20 @@
   "parecidaA": "bdns-881647",
   "motivo": "Mismos Proyectos de I+D del CDTI (préstamo con tramo no reembolsable, presupuesto mínimo 175.000 €): bdns-881647 llega por la BDNS (fichas de 2025-2026 y anexo de la línea Cervera) y cdti-proyectos-id por el PDF de cdti.es (versión 2026_07).",
   "fecha": "2026-12-05"
+ },
+ "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es": {
+  "parecidaA": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es",
+  "motivo": "Hezibi-Empresas 2026 de Lanbide: mismo título y finalidad que las fichas Hezibi-Empresas 2025 y 2024 (2.000 € por año de contrato de formación en alternancia); se diferencian en el año de la convocatoria.",
+  "fecha": "2026-12-10"
+ },
+ "eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es": {
+  "parecidaA": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
+  "motivo": "Hezibi-Empresas 2025 de Lanbide: mismo título y finalidad que Hezibi-Empresas 2026 y 2024; es la convocatoria del año anterior.",
+  "fecha": "2026-12-10"
+ },
+ "eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es": {
+  "parecidaA": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
+  "motivo": "Hezibi-Empresas 2024 de Lanbide: mismo título y finalidad que Hezibi-Empresas 2026 y 2025; es la convocatoria de hace dos años.",
+  "fecha": "2026-12-10"
  }
 }

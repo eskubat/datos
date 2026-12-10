@@ -1032,19 +1032,16 @@
   ]
  },
  "ara-01122002": {
-  "titulo": "Decreto Foral 40/2026, de 3 de noviembre, de la Diputación Foral de Álava, que aprueba las bases de las ayudas forestales (plan «Ayudas forestales 2027»)",
+  "titulo": "Decreto Foral 40/2026, de 3 de noviembre, de la Diputación Foral de Álava, que aprueba las bases reguladoras del Plan de Ayudas Forestales del Territorio Histórico de Álava (BOTHA de noviembre de 2026), y Acuerdo 810/2026, de 24 de noviembre, de convocatoria anticipada para 2027",
   "botha": [],
   "urls": [],
-  "estado": "ok",
-  "fecha": "2026-12-01",
-  "intentos": 3,
+  "nota": "El documento descargado antes (2026_069_01766_C) era otro: premios de economía circular. Falta el texto de las bases con las cuantías.",
   "probadas": [
    {
     "url": "https://www.araba.eus/botha/Boletines/2026/129/2026_129_03170_C.pdf",
     "motivo": "red: fetch failed"
    }
-  ],
-  "url": "https://www.araba.eus/botha/Boletines/2026/069/2026_069_01766_C.pdf"
+  ]
  },
  "bob-bob-2026a219-ii-6013-": {
   "titulo": "Bases reguladoras específicas de subvenciones para la emancipación de personas jóvenes de Santurtzi (convocatoria 2026, BOB 13/11/2026, II-6013)",
