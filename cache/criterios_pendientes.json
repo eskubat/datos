@@ -1,1 +1,36 @@
-[]
+[
+ {
+  "id": "bdns-938125",
+  "h": "cda5ce2fb81961bf",
+  "titulo": "Premio \" juan valera \" novela",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "revisar": true
+ },
+ {
+  "id": "botha-2026-143-03490-c-pdf",
+  "h": "841be1247230eb66",
+  "titulo": "Orden Foral 298/, de 26 de noviembre: aprobar la convocatoria del concurso del cartel anunciador de las Fiestas",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/botha-2026-143-03490-c-pdf-6b7c6206.txt",
+  "revisar": false
+ },
+ {
+  "id": "botha-2026-143-03462-c-pdf",
+  "h": "46f3955deea2f48c",
+  "titulo": "Concesión de subvenciones de la convocatoria de ayudas para la realización de actividades educativas organizadas en el ámbito escolar, curso 20262027",
+  "para": [],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/botha-2026-143-03462-c-pdf-7a6596d4.txt",
+  "revisar": false
+ }
+]
