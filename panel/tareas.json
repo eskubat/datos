@@ -3315,5 +3315,15 @@
   "estado": "bloqueada",
   "fecha": "2026-12-10",
   "nota": "No he podido ver el catálogo de one.gob.es: la red de la sesión rechaza el dominio (proxy 403) y WebFetch pide un permiso que nadie responde en las pasadas programadas; la búsqueda web no devuelve el listado de convocatorias privadas. Sin ver el HTML no escribo el lector a ciegas; sin cambios de código y 0 ayudas nuevas por ahora. Desbloquear permitiendo one.gob.es (cuestión manual-fuente-plataforma-one en «Para ti»)."
+ },
+ {
+  "id": "fuente-gaztenpresa",
+  "titulo": "Fuente nueva: Gaztenpresa Fundazioa (Laboral Kutxa)",
+  "detalle": "Fundación de LABORAL Kutxa que apoya a personas que quieren emprender en Euskadi y Navarra (y desde 2024 donde haya oficina de LABORAL Kutxa): plan de empresa, financiación con préstamos en condiciones preferentes, formación, mentoring y relevo o transformación a economía social. Es un programa permanente (solicitud continua), no una convocatoria: encaja en cache/prestaciones.json como 1 entrada (quizá 2 si el relevo/transformación se separa). Memoria oficial (https://www.laboralkutxa.com/pdf/es/empresas/gaztenpresa/memoria2025.pdf): 14,5 M€ prestados en 2024, préstamo medio de 53.904 €, 348 empresas creadas en 2024 (Álava 35, Bizkaia 166, Gipuzkoa 75, Nafarroa 36). Folleto: https://www.laboralkutxa.com/pdf/es/empresas/gaztenpresa/folleto-032025.pdf (contacto info@gaztenpresa.org, 900 10 11 43, www.gaztenpresa.org). No he podido abrir www.gaztenpresa.org (WebFetch pide permiso en las pasadas programadas), así que faltan por confirmar en la web oficial los requisitos, el importe máximo y el tipo de interés antes de publicar la ficha. Solo páginas y PDF, sin API. Encontrada por búsqueda web (Explorador, 11/12/2026) al buscar microcréditos para emprender en Euskadi.",
+  "fuente": "Gaztenpresa Fundazioa (Laboral Kutxa)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 70,
+  "estado": "pendiente"
  }
 ]

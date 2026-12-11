@@ -778,6 +778,13 @@
    "hacer": "Leer https://one.gob.es/es/convocatorias-privadas (y apoyo público) y añadir las convocatorias con plazo abierto y dinero o premio, sin repetir las que ya llegan por la BDNS.",
    "quien": "Claude",
    "tarea": "fuente-plataforma-one"
+  },
+  {
+   "nombre": "Gaztenpresa Fundazioa (Laboral Kutxa): préstamos y apoyo para emprender",
+   "por": "Programa permanente para personas emprendedoras de Euskadi y Navarra: financiación (14,5 M€ prestados en 2024, préstamo medio de unos 54.000 €), plan de empresa, formación y mentoring. No sale como convocatoria, así que no llega por la BDNS ni por los boletines.",
+   "hacer": "Confirmar en www.gaztenpresa.org requisitos y condiciones y añadirlo a cache/prestaciones.json como programa permanente.",
+   "quien": "Claude",
+   "tarea": "fuente-gaztenpresa"
   }
  ]
 }
