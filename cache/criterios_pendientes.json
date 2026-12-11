@@ -1,1 +1,358 @@
-[]
+[
+ {
+  "id": "bdns-946122",
+  "h": "5e18973f45e6a06e",
+  "titulo": "Subvenciones para proyectos de igualdad y feminismo",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-946122-b793e9dc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-894356",
+  "h": "0f986749065cec08",
+  "titulo": "Subvenciones para el fomento de las explotaciones agropecuarias del municipio",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-894356-7bcac14a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890382",
+  "h": "b1c947994a459323",
+  "titulo": "Subvenciones para poner en euskera los rótulos de comercios y negocios",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-890382-cacbeda2.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-879086",
+  "h": "325c520e15da6426",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-razas-puras-2027",
+  "h": "041fb6b7ae17f915",
+  "titulo": "Comunicación previa - Ayudas a las asociaciones ganaderas de razas puras de la Comunidad Autónoma del País Vasco",
+  "para": [
+   "autonomo",
+   "asociacion"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-razas-puras-2027-cbf0c507.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947884",
+  "h": "2bec34af241200be",
+  "titulo": "Ayudas para Prácticas externas del alumnado de la universidad miguel hernández de elche",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-947884-2f16e927.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-subvenciones-participacion-actividades-deporte-escolar-2026",
+  "h": "d9e449c9ebba85ef",
+  "titulo": "Subvenciones por la participación en las actividades contenidas en el Programa de Deporte Escolar",
+  "para": [],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/ara-subvenciones-participacion-actividades-deporte-escolar-2-20465e09.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947744",
+  "h": "05018e34106f3af9",
+  "titulo": "Premios a trabajos fin de grado y fin de máster (tfg/tfm) de la cátedra de estudios turísticos pedro zaragoza orts de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-947744-1c3a0c4d.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-947883",
+  "h": "26647e0be93a4a18",
+  "titulo": "Selección de operaciones destinadas a entidades locales en el marco del programa «Tardes con Plan»",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-947883-0480429c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-947800",
+  "h": "cd9cd1da4656f59d",
+  "titulo": "Decreto foral 106/ de 10 de diciembre: bases reguladoras y convocatoria de subvenciones para la consolidación",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-947800-32be69cd.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-947789",
+  "h": "21226d4617146f28",
+  "titulo": "Subvenciones a empresas y asociaciones que en, elaboren productos",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-947789-1ddff3a5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-947759",
+  "h": "7141c7f8ca8f1079",
+  "titulo": "Contribución voluntaria a la Dirección General de la Protección Civil y Operaciones de Ayuda Humanitaria Europeas dgecho para financiación",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-947759-590c56a1.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
+  "h": "4da6573a60f9a244",
+  "titulo": "Ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947878",
+  "h": "c1f9df3687d9a0ff",
+  "titulo": "Decreto de Alcaldía 1150/26, de 9 de diciembre,",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-947878-d3a80544.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944973",
+  "h": "bdf5113087ffc9da",
+  "titulo": "Ayudas para pagar una plaza privada de alojamiento para personas mayores",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-944973-647589b2.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
+  "h": "ad0965c7950699d0",
+  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
+  "para": [],
+  "temas": [
+   "estudios",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-subvenciones-adquisicion-herramientas-para-veredas-2026",
+  "h": "5e6168a4f99e7056",
+  "titulo": "Ayudas para financiar la adquisición de herramientas y equipos de protección individual",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-transporte-intermunicipal-municipios-menores-20000-ha",
+  "h": "3e77da00ecddfbea",
+  "titulo": "Subvenciones destinadas a financiar el transporte intramunicipal y dirigidas a municipios del THA menores de 20.000 habitantes. Convocatoria",
+  "para": [],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-transporte-intermunicipal-municipios-menores-2000-ebb16392.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-reh",
+  "h": "0e11b9c6bc6f6283",
+  "titulo": "Ayudas para rehabilitar y equipar locales de asociaciones y fundaciones",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-inversiones-explotaciones-agrarias-2026",
+  "h": "87b1a84f4eccbf41",
+  "titulo": "Ayudas a las inversiones en explotaciones agrarias",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
+  "h": "20aea4ecafa12402",
+  "titulo": "Becas de investigación “Fuentes Documentales”",
+  "para": [],
+  "temas": [
+   "cultura",
+   "estudios",
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-de-",
+  "h": "1fcf979507342d22",
+  "titulo": "Ayudas para el mantenimiento de asociaciones y fundaciones del ámbito de los servicios sociales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-convocatoria-de-subvenciones-con-destino-a-entidades-locales",
+  "h": "8928f85886882626",
+  "titulo": "Subvención para Entidades locales que lleven a cabo actividades dirigidas a la juventud",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-convocatoria-de-subvenciones-con-destino-a-entidades-loc-bb0adde9.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
+  "h": "d1780a2754448720",
+  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947782",
+  "h": "0afb338a63a19bed",
+  "titulo": "Condiciones para la concesión de subvenciones otorgadas por el CUGC",
+  "para": [
+   "empresa",
+   "particular",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-947782-03d3802d.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-ue-eures-tms",
+  "h": "92d15f778087de19",
+  "titulo": "Eures Targeted Mobility Scheme (TMS): ayuda para trabajar o hacer prácticas en otro país de la UE",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "estudios",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/prest-ue-eures-tms-59dbe102.txt",
+  "revisar": false
+ }
+]
