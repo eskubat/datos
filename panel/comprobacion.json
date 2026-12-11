@@ -1,4 +1,4 @@
 {
- "fecha": "2026-12-10",
- "nota": "El recolector de las 05:41 (run 48487298569, terminado hacia las 07:40) publicó 548 ayudas (439 abiertas, 59 próximas, 50 sin fecha) con las 17 fuentes ok y 0 errores de ficha; ehu, mondragon, boefundaciones y mapfre traen 0 registros igual que ayer porque solo publican con plazo abierto, y desde ayer no se ha cerrado ninguna tarea del plan, así que no hay nada que corregir ni deshacer."
+ "fecha": "2026-12-11",
+ "nota": "El recolector de hoy (run 48727024881, terminado hacia las 07:35) publicó 540 ayudas (427 abiertas, 64 próximas, 49 sin fecha) con las 17 fuentes ok y 0 errores de ficha; ehu, mondragon, boefundaciones y mapfre siguen con 0 registros porque solo publican con plazo abierto, el fallo del run de ayer a las 18:10 fue al instalar poppler-utils (no del código) y desde ayer no se ha cerrado ninguna tarea del plan, así que no hay nada que corregir ni deshacer."
 }
