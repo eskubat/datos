@@ -3324,6 +3324,8 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 70,
-  "estado": "pendiente"
+  "estado": "bloqueada",
+  "fecha": "2026-12-11",
+  "nota": "www.gaztenpresa.org sigue sin poder abrirse desde la sesión (el permiso de WebFetch no se responde y la búsqueda no indexa el sitio); el folleto y la memoria 2025 de laboralkutxa.com solo dicen que acompañan a quien quiere emprender y ayudan a encontrar financiación (préstamo medio 53.904 €), sin requisitos, importe máximo, interés ni forma de solicitud. Además, docs/RESUMIR.md trata los «préstamos a través de bancos» como no_es_ayuda, así que hace falta que el responsable decida si entra (cuestión manual-fuente-gaztenpresa). Sin cambios de código; 0 ayudas nuevas por ahora (1 si se aprueba)."
  }
 ]
