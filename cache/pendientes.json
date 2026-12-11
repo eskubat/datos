@@ -22,6 +22,17 @@
   "caracteresRevision": 1778
  },
  {
+  "id": "bdns-948060",
+  "h": "4287b5ba143dc6ff",
+  "titulo": "Subvención goiztiri",
+  "organismoSugerido": "ayto-barakaldo",
+  "organismoFuente": "Ayuntamiento de barakaldo",
+  "archivo": "cache/fuentes/bdns-948060-6c70f778.txt",
+  "caracteres": 132391,
+  "archivoRevision": "cache/fuentes/bdns-948060-6c70f778.txt",
+  "caracteresRevision": 132391
+ },
+ {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -79,17 +90,6 @@
   "caracteresRevision": 6324
  },
  {
-  "id": "botha-2026-143-03462-c-pdf",
-  "h": "4c3176766d73e4ef",
-  "titulo": "Concesión de subvenciones de la convocatoria de ayudas para la realización de actividades educativas organizadas en el ámbito escolar, curso 20262027",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/botha-2026-143-03462-c-pdf-7a6596d4.txt",
-  "caracteres": 9671,
-  "archivoRevision": "cache/fuentes/botha-2026-143-03462-c-pdf-7a6596d4.txt",
-  "caracteresRevision": 9671
- },
- {
   "id": "ara-01362004",
   "h": "5788d605cf7d3819",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -134,6 +134,17 @@
   "caracteres": 47711,
   "archivoRevision": "cache/fuentes/bdns-942548-835312a3.txt",
   "caracteresRevision": 47711
+ },
+ {
+  "id": "bdns-947991",
+  "h": "49a6f50492dfbd29",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas de para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-947991-071cf507.txt",
+  "caracteres": 144186,
+  "archivoRevision": "cache/fuentes/bdns-947991-071cf507.txt",
+  "caracteresRevision": 144186
  },
  {
   "id": "bdns-947878",
@@ -250,6 +261,50 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-948186",
+  "h": "ecd31f7e1d94ae6f",
+  "titulo": "Congreso banco de alimentos",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-948186-f9e81df1.txt",
+  "caracteres": 22099,
+  "archivoRevision": "cache/fuentes/bdns-948186-f9e81df1.txt",
+  "caracteresRevision": 22099
+ },
+ {
+  "id": "bdns-948183",
+  "h": "ecd31f7e1d94ae6f",
+  "titulo": "Colegio de psicologíA: psikologia kalean",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-948183-c3090d9c.txt",
+  "caracteres": 22099,
+  "archivoRevision": "cache/fuentes/bdns-948183-c3090d9c.txt",
+  "caracteresRevision": 22099
+ },
+ {
+  "id": "bdns-948179",
+  "h": "ecd31f7e1d94ae6f",
+  "titulo": "Hirukide. familia laguntza",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-948179-1f9f5835.txt",
+  "caracteres": 22099,
+  "archivoRevision": "cache/fuentes/bdns-948179-1f9f5835.txt",
+  "caracteresRevision": 22099
+ },
+ {
+  "id": "bdns-947969",
+  "h": "28a3ae2efc16c83b",
+  "titulo": "Bases reguladoras y convocatoria de los bonos para la compra en los establecimientos comerciales",
+  "organismoSugerido": "ayto-irura",
+  "organismoFuente": "Ayuntamiento de irura",
+  "archivo": "cache/fuentes/bdns-947969-0721a79b.txt",
+  "caracteres": 35629,
+  "archivoRevision": "cache/fuentes/bdns-947969-0721a79b.txt",
+  "caracteresRevision": 35629
+ },
+ {
   "id": "bdns-947086",
   "h": "c00f47b88109e308",
   "titulo": "Subvenciones para aprender euskera",
@@ -259,6 +314,19 @@
   "caracteres": 198341,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
   "caracteresRevision": 198341
+ },
+ {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la inspección técnica y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749,
+  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
+  "caracteresRevision": 1357,
+  "docsCambiados": 0,
+  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -292,6 +360,30 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
+ },
+ {
+  "id": "bdns-946915",
+  "h": "2d473b3e76ed4c18",
+  "titulo": "XII Premios iiama a la mejor Tesis Doctoral y a los mejores Trabajos Académicos en Ingeniería del Agua",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat politècnica de valència",
+  "archivo": "cache/fuentes/bdns-946915-57e3c9fc.txt",
+  "caracteres": 21301,
+  "archivoRevision": "cache/revision/bdns-946915-57e3c9fc.txt",
+  "caracteresRevision": 886,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
+  "id": "bdns-947974",
+  "h": "c421900953f743a6",
+  "titulo": "Gavi Contribución Directa",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-947974-868d2df2.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-947974-868d2df2.txt",
+  "caracteresRevision": 300000
  },
  {
   "id": "bdns-890304",
@@ -338,15 +430,15 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-947884",
-  "h": "b8f339b007e04d58",
-  "titulo": "Ayudas para Prácticas externas del alumnado de la universidad miguel hernández de elche",
+  "id": "bdns-948026",
+  "h": "71c159b3cfaa3b24",
+  "titulo": "Becas a mujeres investigadoras originarias de países de áfrica subsahariana para financiar estancias de investigación vinculadas",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad miguel hernández de elche",
-  "archivo": "cache/fuentes/bdns-947884-2f16e927.txt",
-  "caracteres": 68792,
-  "archivoRevision": "cache/fuentes/bdns-947884-2f16e927.txt",
-  "caracteresRevision": 68792
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-948026-3dc82d20.txt",
+  "caracteres": 75800,
+  "archivoRevision": "cache/fuentes/bdns-948026-3dc82d20.txt",
+  "caracteresRevision": 75800
  },
  {
   "id": "bdns-884152",
@@ -358,19 +450,6 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
- },
- {
-  "id": "bdns-947759",
-  "h": "722618b65e261096",
-  "titulo": "Contribución voluntaria a la Dirección General de la Protección Civil y Operaciones de Ayuda Humanitaria Europeas dgecho para financiación",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-947759-590c56a1.txt",
-  "caracteres": 144166,
-  "archivoRevision": "cache/revision/bdns-947759-590c56a1.txt",
-  "caracteresRevision": 8488,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
  },
  {
   "id": "bdns-915710",
@@ -404,6 +483,17 @@
   "caracteres": 67489,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteresRevision": 67489
+ },
+ {
+  "id": "bdns-948002",
+  "h": "f22d89dcc172bd88",
+  "titulo": "Ayudas para actividades de impulso de la construcción industrializada de la vivienda correspondientes",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de agenda urbana y arquitectura",
+  "archivo": "cache/fuentes/bdns-948002-34753ab0.txt",
+  "caracteres": 286020,
+  "archivoRevision": "cache/fuentes/bdns-948002-34753ab0.txt",
+  "caracteresRevision": 286020
  },
  {
   "id": "bdns-881660",
