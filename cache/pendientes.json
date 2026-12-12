@@ -373,6 +373,39 @@
   "caracteresRevision": 300000
  },
  {
+  "id": "extra-sepie-erasmus-2027-fp-movilidad",
+  "h": "b879fa788e675a65",
+  "titulo": "Erasmus+: proyectos de movilidad de Formación Profesional (KA121 y KA122)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Servicio Español para la Internacionalización de la Educación",
+  "archivo": "cache/fuentes/extra-sepie-erasmus-2027-fp-movilidad-730f8a9c.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/extra-sepie-erasmus-2027-fp-movilidad-730f8a9c.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "extra-sepie-erasmus-2027-escolar-movilidad",
+  "h": "1678d66ab7f187f2",
+  "titulo": "Erasmus+: proyectos de movilidad de Educación Escolar (KA121 y KA122)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Servicio Español para la Internacionalización de la Educación",
+  "archivo": "cache/fuentes/extra-sepie-erasmus-2027-escolar-movilidad-e6dcb438.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/extra-sepie-erasmus-2027-escolar-movilidad-e6dcb438.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "extra-sepie-erasmus-2027-adultos-movilidad",
+  "h": "d5e9cf22dc29460a",
+  "titulo": "Erasmus+: proyectos de movilidad de Educación de Personas Adultas (KA121 y KA122)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Servicio Español para la Internacionalización de la Educación",
+  "archivo": "cache/fuentes/extra-sepie-erasmus-2027-adultos-movilidad-b86a504d.txt",
+  "caracteres": 29123,
+  "archivoRevision": "cache/fuentes/extra-sepie-erasmus-2027-adultos-movilidad-b86a504d.txt",
+  "caracteresRevision": 29123
+ },
+ {
   "id": "bdns-884152",
   "h": "05cf524b9314f607",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
