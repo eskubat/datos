@@ -1987,7 +1987,7 @@
   "prioridad": 9,
   "estado": "pendiente",
   "fecha": "2026-12-12",
-  "nota": "Revisada el 12/12/2026 a las 00:30 (antes, el 11/12 a las 23:35 y muchas veces el 10 y 11/12): la búsqueda en fundacionvital.eus trae dos páginas nuevas, «Becas Erasmus FP - Prácticas en empresas» y su «Solicitud», pero la web devuelve error al leerlas; la página «Becas Erasmus FP para prácticas en empresa» sigue siendo del curso 2025/26 y no hay bases 2026-2027. 0 ayudas nuevas y sin cambios de código; volver a mirar esas dos páginas a partir del 14/12/2026."
+  "nota": "Revisada el 12/12/2026 a las 03:30 (antes, a las 00:30 y el 10 y 11/12): la búsqueda solo trae la página de prácticas en empresa (node/7338), que sigue siendo del curso 2025/26 (plazo hasta el 13/02/2026), y las bases 2025-2026; no hay bases 2026-2027. 0 ayudas nuevas y sin cambios de código; volver a mirar a partir del 14/12/2026."
  },
  {
   "id": "fuente-basque-team",
