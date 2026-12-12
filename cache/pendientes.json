@@ -22,17 +22,6 @@
   "caracteresRevision": 1778
  },
  {
-  "id": "bdns-948060",
-  "h": "4287b5ba143dc6ff",
-  "titulo": "Subvención goiztiri",
-  "organismoSugerido": "ayto-barakaldo",
-  "organismoFuente": "Ayuntamiento de barakaldo",
-  "archivo": "cache/fuentes/bdns-948060-6c70f778.txt",
-  "caracteres": 132391,
-  "archivoRevision": "cache/fuentes/bdns-948060-6c70f778.txt",
-  "caracteresRevision": 132391
- },
- {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -261,39 +250,6 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "bdns-948186",
-  "h": "ecd31f7e1d94ae6f",
-  "titulo": "Congreso banco de alimentos",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-948186-f9e81df1.txt",
-  "caracteres": 22099,
-  "archivoRevision": "cache/fuentes/bdns-948186-f9e81df1.txt",
-  "caracteresRevision": 22099
- },
- {
-  "id": "bdns-948183",
-  "h": "ecd31f7e1d94ae6f",
-  "titulo": "Colegio de psicologíA: psikologia kalean",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-948183-c3090d9c.txt",
-  "caracteres": 22099,
-  "archivoRevision": "cache/fuentes/bdns-948183-c3090d9c.txt",
-  "caracteresRevision": 22099
- },
- {
-  "id": "bdns-948179",
-  "h": "ecd31f7e1d94ae6f",
-  "titulo": "Hirukide. familia laguntza",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-948179-1f9f5835.txt",
-  "caracteres": 22099,
-  "archivoRevision": "cache/fuentes/bdns-948179-1f9f5835.txt",
-  "caracteresRevision": 22099
- },
- {
   "id": "bdns-947086",
   "h": "c00f47b88109e308",
   "titulo": "Subvenciones para aprender euskera",
@@ -303,6 +259,19 @@
   "caracteres": 198341,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
   "caracteresRevision": 198341
+ },
+ {
+  "id": "bdns-942787",
+  "h": "f3d565444dc23520",
+  "titulo": "Subvenciones para la inspección técnica y la rehabilitación de edificios",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "caracteres": 147749,
+  "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
+  "caracteresRevision": 1357,
+  "docsCambiados": 0,
+  "docsSinCambios": 9
  },
  {
   "id": "bdns-940546",
@@ -339,36 +308,25 @@
  },
  {
   "id": "bdns-948274",
-  "h": "65cf30f00f84b94a",
+  "h": "1c05a325393013ce",
   "titulo": "Exp. 9691/. - convocatoria para la concesión, en régimen de concurrencia competitiva",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Ayuntamiento de almoradí",
   "archivo": "cache/fuentes/bdns-948274-a110756c.txt",
-  "caracteres": 4190,
+  "caracteres": 39811,
   "archivoRevision": "cache/fuentes/bdns-948274-a110756c.txt",
-  "caracteresRevision": 4190
+  "caracteresRevision": 39811
  },
  {
   "id": "bdns-948272",
-  "h": "65cf30f00f84b94a",
+  "h": "9fbdd5f28e8c3e8d",
   "titulo": "Exp. 9687/. - convocatoria para la concesión, en régimen de concurrencia competitiva",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Ayuntamiento de almoradí",
   "archivo": "cache/fuentes/bdns-948272-9adca914.txt",
-  "caracteres": 4190,
+  "caracteres": 43463,
   "archivoRevision": "cache/fuentes/bdns-948272-9adca914.txt",
-  "caracteresRevision": 4190
- },
- {
-  "id": "bdns-947974",
-  "h": "c421900953f743a6",
-  "titulo": "Gavi Contribución Directa",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-947974-868d2df2.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-947974-868d2df2.txt",
-  "caracteresRevision": 300000
+  "caracteresRevision": 43463
  },
  {
   "id": "bdns-890304",
@@ -413,17 +371,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "bdns-948026",
-  "h": "71c159b3cfaa3b24",
-  "titulo": "Becas a mujeres investigadoras originarias de países de áfrica subsahariana para financiar estancias de investigación vinculadas",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-948026-3dc82d20.txt",
-  "caracteres": 75800,
-  "archivoRevision": "cache/fuentes/bdns-948026-3dc82d20.txt",
-  "caracteresRevision": 75800
  },
  {
   "id": "bdns-884152",
