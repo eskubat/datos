@@ -785,6 +785,13 @@
    "hacer": "Confirmar en www.gaztenpresa.org requisitos y condiciones y añadirlo a cache/prestaciones.json como programa permanente.",
    "quien": "Claude",
    "tarea": "fuente-gaztenpresa"
+  },
+  {
+   "nombre": "SEPIE: convocatoria Erasmus+ para educación escolar, FP, adultos y universidades",
+   "por": "Agencia Nacional de Erasmus+ en educación y formación: movilidad KA1 y asociaciones KA2 para centros educativos, de FP, de adultos, universidades y asociaciones de Euskadi (convocatoria 2027 abierta, plazos 18/02/2027 y 09/03/2027). No llega por la BDNS ni por el Funding & Tenders Portal.",
+   "hacer": "Leer las páginas de convocatoria 2027 del SEPIE (www.sepie.es) y añadir las acciones abiertas a cache/ayudas_extra.json.",
+   "quien": "Claude",
+   "tarea": "fuente-sepie-erasmus"
   }
  ]
 }

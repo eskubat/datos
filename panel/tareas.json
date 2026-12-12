@@ -3337,5 +3337,16 @@
   "quien": "Claude",
   "prioridad": 160,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-sepie-erasmus",
+  "titulo": "Fuente nueva: SEPIE (Erasmus+ educación y formación)",
+  "detalle": "El SEPIE (Servicio Español para la Internacionalización de la Educación) es la Agencia Nacional de Erasmus+ para educación escolar, FP, educación de personas adultas y educación superior. La convocatoria Erasmus+ 2027 se abrió el 18/11/2026 (Guía del Programa 2027) y sus acciones descentralizadas las solicitan en el SEPIE centros educativos, centros de FP, entidades de educación de adultos, universidades y asociaciones de Euskadi: movilidad KA1 (KA121 acreditados, KA122 corta duración, KA131 educación superior) con plazo el 18/02/2027 a las 12:00 (hora de Bruselas), y asociaciones de cooperación KA220 y de pequeña escala KA210 con plazo el 09/03/2027; posible segunda ronda el 05/10/2027 (según https://esduva.uva.es/erasmus-abre-su-convocatoria-de-2027-con-mas-de-5-300-millones-de-euros-y-el-regreso-de-reino-unido-y-suiza/). Aprox. 6-10 convocatorias al año (una por acción y sector). No llegan por la BDNS (a diferencia de Erasmus+ Juventud del INJUVE, BDNS 931806) ni por el Funding & Tenders Portal, que solo trae las acciones centralizadas. Catálogo oficial por sector: https://www.sepie.es/formacion-profesional/convocatoria.html (y las equivalentes de educación escolar, adultos y educación superior); solo páginas y PDF, sin API. Ojo: sepie.es redirige de https a http y la lectura automática de esta pasada no pudo abrirla, así que los plazos están sin confirmar en la página oficial. Encontrada por búsqueda web (Explorador, 12/12/2026). Qué hacer: leer las páginas de convocatoria 2027 del SEPIE y añadir a cache/ayudas_extra.json las acciones abiertas a entidades de Euskadi (para: centros educativos, entidades, asociaciones), con su plazo.",
+  "fuente": "SEPIE (Servicio Español para la Internacionalización de la Educación)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 10,
+  "estado": "pendiente",
+  "fecha": "2026-12-12"
  }
 ]
