@@ -652,5 +652,60 @@
     "para": [
       "asociacion"
     ]
+  },
+  {
+    "id": "extra-sepie-erasmus-2027-fp-movilidad",
+    "titulo": "Erasmus+ 2027: proyectos de movilidad de Formación Profesional (KA121 y KA122)",
+    "url": "http://sepie.es/formacion-profesional/convocatoria.html",
+    "fuente": "sepie.es",
+    "organismo": "Servicio Español para la Internacionalización de la Educación (SEPIE)",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-11-18",
+    "fin": "2027-02-18",
+    "resumen": "Financia estancias en otro país europeo de estudiantes y aprendices de FP (prácticas en empresas o centros) y de su profesorado y personal (formación, observación, docencia), además de expertos invitados. Las organizaciones con acreditación Erasmus piden un proyecto KA121; las demás, un proyecto de corta duración KA122 de 6 a 18 meses. El plazo común de la convocatoria Erasmus+ 2027 (EAC/A11/2026, abierta el 18/11/2026 con la Guía del Programa 2027) termina el 18/02/2027 a las 12:00, hora de Bruselas; la solicitud se presenta con el formulario electrónico de la Comisión Europea ante el SEPIE, que es la Agencia Nacional. Para KA122 de FP puede abrirse además una segunda ronda opcional con plazo el 05/10/2027 si la Agencia Nacional la ofrece.",
+    "dirigido": "Centros y organizaciones que imparten FP inicial o continua, autoridades educativas y empresas u otras organizaciones activas en FP establecidas en España (también en Euskadi); KA121 solo para las que tienen acreditación Erasmus.",
+    "para": [
+      "asociacion",
+      "empresa",
+      "ayuntamiento"
+    ]
+  },
+  {
+    "id": "extra-sepie-erasmus-2027-escolar-movilidad",
+    "titulo": "Erasmus+ 2027: proyectos de movilidad de Educación Escolar (KA121 y KA122)",
+    "url": "http://sepie.es/educacion-escolar/convocatoria.html",
+    "fuente": "sepie.es",
+    "organismo": "Servicio Español para la Internacionalización de la Educación (SEPIE)",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-11-18",
+    "fin": "2027-02-18",
+    "resumen": "Financia estancias en otro país europeo del alumnado (de grupo o de larga duración) y del profesorado y personal de centros escolares (cursos, observación, docencia), además de profesorado en formación y expertos invitados. Las organizaciones con acreditación Erasmus piden un proyecto KA121; las demás, un proyecto de corta duración KA122 de 6 a 18 meses. El plazo común de la convocatoria Erasmus+ 2027 (EAC/A11/2026, abierta el 18/11/2026 con la Guía del Programa 2027) termina el 18/02/2027 a las 12:00, hora de Bruselas; la solicitud se presenta con el formulario electrónico de la Comisión Europea ante el SEPIE, que es la Agencia Nacional.",
+    "dirigido": "Centros de educación infantil, primaria y secundaria y autoridades educativas establecidos en España (también en Euskadi); KA121 solo para los que tienen acreditación Erasmus.",
+    "para": [
+      "asociacion",
+      "ayuntamiento"
+    ]
+  },
+  {
+    "id": "extra-sepie-erasmus-2027-adultos-movilidad",
+    "titulo": "Erasmus+ 2027: proyectos de movilidad de Educación de Personas Adultas (KA121 y KA122)",
+    "url": "http://sepie.es/convocatoria/index.html",
+    "fuente": "sepie.es",
+    "organismo": "Servicio Español para la Internacionalización de la Educación (SEPIE)",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-11-18",
+    "fin": "2027-02-18",
+    "resumen": "Financia estancias en otro país europeo de personas adultas con pocas oportunidades que estudian en centros de educación de adultos y del personal de estas organizaciones (cursos, observación, docencia), además de expertos invitados. Las organizaciones con acreditación Erasmus piden un proyecto KA121; las demás, un proyecto de corta duración KA122 de 6 a 18 meses. El plazo común de la convocatoria Erasmus+ 2027 (EAC/A11/2026, abierta el 18/11/2026 con la Guía del Programa 2027) termina el 18/02/2027 a las 12:00, hora de Bruselas; la solicitud se presenta con el formulario electrónico de la Comisión Europea ante el SEPIE, que es la Agencia Nacional. Para KA122 de adultos puede abrirse además una segunda ronda opcional con plazo el 05/10/2027 si la Agencia Nacional la ofrece.",
+    "dirigido": "Organizaciones que ofrecen educación formal, no formal o informal a personas adultas (centros de educación de adultos, asociaciones, entidades locales) y autoridades educativas establecidas en España (también en Euskadi); KA121 solo para las acreditadas.",
+    "para": [
+      "asociacion",
+      "ayuntamiento"
+    ]
   }
 ]

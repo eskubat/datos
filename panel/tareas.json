@@ -3346,7 +3346,8 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 10,
-  "estado": "pendiente",
-  "fecha": "2026-12-12"
+  "estado": "hecha",
+  "fecha": "2026-12-12",
+  "nota": "sepie.es sigue sin poder leerse de forma automática (redirige de https a http y corta), así que los plazos se han tomado de la convocatoria Erasmus+ 2027 común a toda la UE, confirmados en las agencias nacionales de Irlanda y Finlandia: movilidad KA1 hasta el 18/02/2027 a las 12:00 (Bruselas) y asociaciones KA2 hasta el 09/03/2027. De las 6-10 acciones descentralizadas no teníamos ninguna; se han añadido a cache/ayudas_extra.json las 3 que una entidad vasca puede pedir sola (movilidad KA121/KA122 de FP, Educación Escolar y Educación de Personas Adultas, con la página oficial del SEPIE de cada sector), y se dejan fuera KA210/KA220 (exigen socios de otros países, criterio del 15/11/2026) y KA131 (solo universidades con carta ECHE). Se esperan 3 ayudas nuevas cuando el recolector de las 05:41 descargue las páginas; si no llega a sepie.es, las fichas saldrán con el resumen de la entrada."
  }
 ]
