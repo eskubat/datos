@@ -3206,8 +3206,8 @@
   "quien": "Claude",
   "prioridad": 152,
   "estado": "pendiente",
-  "fecha": "2026-12-05",
-  "nota": "Añadida al cerrar pes-gobernanza-lineas-faltan. No hacer antes del 12/12/2026."
+  "fecha": "2026-12-12",
+  "nota": "Revisada el 12/12/2026: la orden de la 6.ª edición de los premios Open Data Euskadi sigue sin salir en el BOPV; la página del concurso de ideas de opendata.euskadi.eus solo lista hasta la edición de 2024 y la búsqueda solo trae la nota del Consejo de Gobierno del 1/12 y la prensa, sin plazo. Tampoco hay convocatoria 2026 de los Premios Elkarlan. 0 ayudas nuevas y sin cambios de código; volver a mirar desde el 19/12/2026. "
  },
  {
   "id": "historico-gv-enlazar-actuales",
@@ -3327,5 +3327,15 @@
   "estado": "bloqueada",
   "fecha": "2026-12-11",
   "nota": "www.gaztenpresa.org sigue sin poder abrirse desde la sesión (el permiso de WebFetch no se responde y la búsqueda no indexa el sitio); el folleto y la memoria 2025 de laboralkutxa.com solo dicen que acompañan a quien quiere emprender y ayudan a encontrar financiación (préstamo medio 53.904 €), sin requisitos, importe máximo, interés ni forma de solicitud. Además, docs/RESUMIR.md trata los «préstamos a través de bancos» como no_es_ayuda, así que hace falta que el responsable decida si entra (cuestión manual-fuente-gaztenpresa). Sin cambios de código; 0 ayudas nuevas por ahora (1 si se aprueba)."
+ },
+ {
+  "id": "manuel-irujo-justicia-vigilar",
+  "titulo": "Publicar el premio «Manuel de Irujo» de Justicia cuando salga su primera convocatoria",
+  "detalle": "El Decreto 193/2026, de 17 de noviembre (BOPV n.º 230, 1/12/2026, https://www.euskadi.eus/bopv2/datos/2026/12/2605116a.pdf), regula el premio «Manuel de Irujo» de Justicia del Gobierno Vasco: distinción honorífica, reconocimiento público y una cantidad dineraria que fijará la convocatoria; candidaturas de cualquier persona física o jurídica en favor de un tercero, por la sede electrónica, con un plazo no inferior a un mes. La convocatoria anual sale por resolución de la dirección competente en justicia en el BOPV. Visto al revisar open-data-euskadi-2026-publicar. Desde el 15/01/2027, buscar la resolución en el BOPV; si está publicada con el plazo abierto y no ha llegado por el recolector, añadirla a cache/ayudas_extra.json según docs/RESUMIR.md y mirar por qué no llegó.",
+  "fuente": "BOPV (Gobierno Vasco)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 160,
+  "estado": "pendiente"
  }
 ]
