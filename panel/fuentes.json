@@ -792,6 +792,13 @@
    "hacer": "Leer las páginas de convocatoria 2027 del SEPIE (www.sepie.es) y añadir las acciones abiertas a cache/ayudas_extra.json.",
    "quien": "Claude",
    "tarea": "fuente-sepie-erasmus"
+  },
+  {
+   "nombre": "Fundación Aquae: Stockholm Junior Water Prize y premios TFG, TFM y tesis",
+   "por": "Concursos y premios anuales abiertos a toda España: Stockholm Junior Water Prize (alumnado de 15-20 años de ESO, Bachillerato y FP; entrega en marzo) y premios de la Cátedra Aquae-UNED a TFG, TFM y tesis sobre economía del agua (junio-octubre).",
+   "hacer": "Mirar fundacionaquae.org/sjwp y las bases de premios de la cátedra y añadir a mano a cache/ayudas_extra.json las convocatorias abiertas.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-aquae"
   }
  ]
 }

@@ -3349,5 +3349,15 @@
   "estado": "hecha",
   "fecha": "2026-12-12",
   "nota": "sepie.es sigue sin poder leerse de forma automática (redirige de https a http y corta), así que los plazos se han tomado de la convocatoria Erasmus+ 2027 común a toda la UE, confirmados en las agencias nacionales de Irlanda y Finlandia: movilidad KA1 hasta el 18/02/2027 a las 12:00 (Bruselas) y asociaciones KA2 hasta el 09/03/2027. De las 6-10 acciones descentralizadas no teníamos ninguna; se han añadido a cache/ayudas_extra.json las 3 que una entidad vasca puede pedir sola (movilidad KA121/KA122 de FP, Educación Escolar y Educación de Personas Adultas, con la página oficial del SEPIE de cada sector), y se dejan fuera KA210/KA220 (exigen socios de otros países, criterio del 15/11/2026) y KA131 (solo universidades con carta ECHE). Se esperan 3 ayudas nuevas cuando el recolector de las 05:41 descargue las páginas; si no llega a sepie.es, las fichas saldrán con el resumen de la entrada."
+ },
+ {
+  "id": "fuente-fundacion-aquae",
+  "titulo": "Fuente nueva: Fundación Aquae",
+  "detalle": "Fundación Aquae convoca cada año concursos y premios abiertos a toda España (también a Euskadi): el Stockholm Junior Water Prize, fase nacional para alumnado de ESO, Bachillerato y FP de 15 a 20 años de cualquier centro de España (la edición 2026 recibió trabajos hasta el 12/03/2026; bases https://www.fundacionaquae.org/wp-content/uploads/2025/11/bases_concurso_sjwp26.pdf, web https://www.fundacionaquae.org/sjwp/; premio: viaje a la final de Estocolmo, sin dinero), y con la UNED (Cátedra Aquae de Economía del Agua) los premios a TFG, TFM (2.500 €) y tesis doctorales sobre economía del agua, en cualquier universidad (edición 2026 del 19/06 al 01/10/2026, cerrada; bases https://www.fundacionaquae.org/wp-content/uploads/2026/06/bases-convocatoria-premios-tfm-2026.pdf). Ahora no he visto ninguna abierta: las bases del SJWP 2026 salieron en noviembre de 2025, así que la edición 2027 puede publicarse ya. 3-5 convocatorias al año, solo páginas y PDF, sin datos abiertos. Encontrada por búsqueda web (Explorador, 13/12/2026). Qué hacer: mirar https://www.fundacionaquae.org/sjwp/ y las bases de premios de la cátedra (junio) y añadir a cache/ayudas_extra.json las abiertas.",
+  "fuente": "Fundación Aquae",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 161,
+  "estado": "pendiente"
  }
 ]
