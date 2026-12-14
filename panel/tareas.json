@@ -3359,5 +3359,15 @@
   "quien": "Claude",
   "prioridad": 161,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-ferrovial-infraestructuras-sociales",
+  "titulo": "Fuente nueva: Fundación Ferrovial / Ferrovial (Infraestructuras Sociales)",
+  "detalle": "Ferrovial convoca cada año el programa Infraestructuras Sociales: financia hasta 150.000 € por proyecto de agua, saneamiento e infraestructuras en Perú, África subsahariana o la India a ONG sin ánimo de lucro con sede u oficina de coordinación en España (también de Euskadi), con 3 años de antigüedad, cuentas auditadas y utilidad pública (salvo fundaciones). La edición 2026 cerró el 27/05/2026 (bases oficiales https://static.ferrovial.com/wp-content/uploads/2026/04/20111430/bases-infraestructuras-sociales-ot4w-2026.pdf, solicitud por formulario en línea; resolución el 30/09). Ahora no hay ninguna abierta: la edición 2027 debería salir hacia abril de 2027. 1 convocatoria al año, solo PDF, sin datos abiertos. «Juntos Sumamos» no sirve: lo proponen los empleados. Encontrada por búsqueda web (Explorador, 14/12/2026). Qué hacer: vigilar ferrovial.com en abril de 2027 y añadir a cache/ayudas_extra.json la convocatoria cuando publique bases.",
+  "fuente": "Ferrovial",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 162,
+  "estado": "pendiente"
  }
 ]

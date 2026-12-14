@@ -799,6 +799,13 @@
    "hacer": "Mirar fundacionaquae.org/sjwp y las bases de premios de la cátedra y añadir a mano a cache/ayudas_extra.json las convocatorias abiertas.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-aquae"
+  },
+  {
+   "nombre": "Ferrovial: programa Infraestructuras Sociales para ONG",
+   "por": "Convocatoria anual (abril-mayo) abierta a ONG con sede u oficina en España, también vascas: hasta 150.000 € por proyecto de agua y saneamiento en Perú, África subsahariana o la India.",
+   "hacer": "Vigilar ferrovial.com en abril de 2027 y añadir a mano a cache/ayudas_extra.json la convocatoria cuando publique bases.",
+   "quien": "Claude",
+   "tarea": "fuente-ferrovial-infraestructuras-sociales"
   }
  ]
 }
