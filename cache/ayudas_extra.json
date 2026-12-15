@@ -707,5 +707,60 @@
       "asociacion",
       "ayuntamiento"
     ]
+  },
+  {
+    "id": "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027",
+    "titulo": "Convocatoria de Reflexión sobre Retos Sociales 2026-2027",
+    "url": "https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast",
+    "fuente": "El Observatorio Social de la Fundación \"la Caixa\"",
+    "organismo": "Fundación \"la Caixa\"",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-12-01",
+    "fin": "2027-01-14",
+    "resumen": "Apoya proyectos de reflexión, debate e intercambio de ideas sobre los principales retos sociales que aborda la Fundación \"la Caixa\". Aporta un máximo de 10.000 € por proyecto, sin pasar del 75 % del coste total. Las solicitudes se presentan por vía electrónica hasta el 14/01/2027.",
+    "dirigido": "Entidades con sede y actividad en España: asociaciones, fundaciones y otras entidades sin ánimo de lucro, empresas sociales y cooperativas del ámbito social, organizaciones empresariales y sindicales, universidades y centros de investigación, y administraciones públicas.",
+    "para": [
+      "asociacion",
+      "empresa",
+      "ayuntamiento"
+    ]
+  },
+  {
+    "id": "extra-fund-lacaixa-caixaimpulse-innovacion-salud-2027",
+    "titulo": "Convocatoria CaixaImpulse Innovación en Salud 2027",
+    "url": "https://caixaresearch.org/documents/d/caixaresearch/caixaimpulse-health-innovation-call-rules-participation-2027-pdf",
+    "fuente": "CaixaResearch (Fundación \"la Caixa\")",
+    "organismo": "Fundación \"la Caixa\"",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-12-15",
+    "fin": "2027-02-18",
+    "resumen": "Apoya proyectos biomédicos innovadores para validar activos y definir su estrategia de explotación. Financia hasta 700.000 € por proyecto en tres etapas.",
+    "dirigido": "Entidades públicas o sin ánimo de lucro con sede en España o Portugal titulares o cotitulares del activo: universidades, centros de investigación y tecnológicos, hospitales y sus fundaciones.",
+    "para": [
+      "asociacion",
+      "ayuntamiento"
+    ]
+  },
+  {
+    "id": "extra-fund-lacaixa-investigacion-promocion-salud-2027",
+    "titulo": "Convocatoria de Investigación en Promoción de la Salud 2027",
+    "url": "https://caixaresearch.org/documents/d/caixaresearch/healthcare-research-call-2027-rules-participation-pdf",
+    "fuente": "CaixaResearch (Fundación \"la Caixa\")",
+    "organismo": "Fundación \"la Caixa\"",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2027-01-04",
+    "fin": "2027-02-11",
+    "resumen": "Financia investigación para diseñar y evaluar intervenciones de promoción de la salud y prevención de enfermedades, en tres modalidades: estudios piloto, evaluaciones retrospectivas y nuevas intervenciones, que deben hacerse en España o Portugal.",
+    "dirigido": "Organizaciones de investigación sin ánimo de lucro con sede en España o Portugal, solas o en consorcio, con una persona doctora al frente del proyecto.",
+    "para": [
+      "asociacion",
+      "ayuntamiento"
+    ]
   }
 ]
