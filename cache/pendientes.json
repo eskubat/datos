@@ -112,6 +112,17 @@
   "caracteresRevision": 257306
  },
  {
+  "id": "ue-cs-digiwind-ntnu-open-call-2-spring-autumn-2027",
+  "h": "63f5e43f7f5ed938",
+  "titulo": "DigiWind NTNU Open Call 2 – Spring & Autumn",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-cs-digiwind-ntnu-open-call-2-spring-autumn-2027-034e9146.txt",
+  "caracteres": 17389,
+  "archivoRevision": "cache/fuentes/ue-cs-digiwind-ntnu-open-call-2-spring-autumn-2027-034e9146.txt",
+  "caracteresRevision": 17389
+ },
+ {
   "id": "ara-01362004",
   "h": "5788d605cf7d3819",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -159,7 +170,7 @@
  },
  {
   "id": "bdns-942548",
-  "h": "c0338974134d4fef",
+  "h": "2034f33688cdc410",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
   "organismoSugerido": "ayto-amorebieta-etxano",
   "organismoFuente": "Ayuntamiento de amorebieta-etxano",
@@ -294,6 +305,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-948541",
+  "h": "ecd31f7e1d94ae6f",
+  "titulo": "Te atrako teatro: act festival",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-948541-1342204b.txt",
+  "caracteres": 22099,
+  "archivoRevision": "cache/fuentes/bdns-948541-1342204b.txt",
+  "caracteresRevision": 22099
+ },
+ {
   "id": "bdns-948335",
   "h": "7d21d32cd2339baf",
   "titulo": "Ayudas para la contratación de personal en empresas de la comarca de busturialdea",
@@ -314,6 +336,19 @@
   "caracteres": 198341,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
   "caracteresRevision": 198341
+ },
+ {
+  "id": "bdns-944276",
+  "h": "d517e947b0332778",
+  "titulo": "Subvenciones para la selección de entidades que ejecuten los proyectos de Empleo-Formación",
+  "organismoSugerido": "ayto-basauri",
+  "organismoFuente": "Ayuntamiento de basauri",
+  "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
+  "caracteres": 85483,
+  "archivoRevision": "cache/revision/bdns-944276-ea5d2bfa.txt",
+  "caracteresRevision": 252,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-942787",

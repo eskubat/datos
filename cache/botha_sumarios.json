@@ -876,7 +876,13 @@
   "2026-142": [],
   "2026-143": []
  },
- "fallidos": {},
+ "fallidos": {
+  "2026-144": {
+   "intentos": 1,
+   "ultimo": "2026-12-15",
+   "motivo": "red: fetch failed"
+  }
+ },
  "rangos": {
   "2026-134": [
    3276,

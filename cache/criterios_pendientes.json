@@ -1,1 +1,87 @@
-[]
+[
+ {
+  "id": "bdns-941291",
+  "h": "96db27405e37152f",
+  "titulo": "Premios del certamen de teatro aficionado Ana María Vidal de Brunete",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946532",
+  "h": "f1671ce42d6796c1",
+  "titulo": "Premios en metálico del medio maratón Villa de Puente Genil",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-946532-94c14fad.txt",
+  "revisar": true
+ },
+ {
+  "id": "ue-cs-digiwind-ntnu-open-call-2-spring-autumn-2027",
+  "h": "895be8c063c825c2",
+  "titulo": "DigiWind NTNU Open Call 2 – Spring & Autumn",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ue-cs-digiwind-ntnu-open-call-2-spring-autumn-2027-034e9146.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942548",
+  "h": "56ecbcede395e4f3",
+  "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-942548-835312a3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948541",
+  "h": "1d2595f25c69322d",
+  "titulo": "Te atrako teatro: act festival",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-948541-1342204b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944276",
+  "h": "2a2ab3270175a7f4",
+  "titulo": "Subvenciones para la selección de entidades que ejecuten los proyectos de Empleo-Formación",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/bdns-944276-ea5d2bfa.txt",
+  "revisar": true
+ }
+]
