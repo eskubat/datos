@@ -1,1 +1,60 @@
-[]
+[
+ {
+  "id": "bdns-944429",
+  "h": "8cc1e8eb3e87473a",
+  "titulo": "Ayudas a eventos sociales que dinamicen el medio rural",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-944429-b0eda8cc.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-915485",
+  "h": "ecbeb82b29b0cc53",
+  "titulo": "Ayudas al fomento de empleo de personas con discapacidad mercado ordinario",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "empleo",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-915485-0efff517.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-939182",
+  "h": "972c2c0a523de3d6",
+  "titulo": "Proyectos integrales de empleo, form. e inserción (contratos)",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/bdns-939182-9e4a4b3d.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-euskadi-huerfanas-violencia-machista",
+  "h": "51d7e5992fc3254a",
+  "titulo": "Ayuda económica para hijas e hijos huérfanos de víctimas mortales de violencia machista contra las mujeres",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-euskadi-huerfanas-violencia-machista-ac378010.txt",
+  "revisar": false
+ }
+]
