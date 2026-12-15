@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "id": "bdns-948418",
+  "h": "92708d7334d825ce",
+  "titulo": "Subvenciones del área de Igualdad correspondientes",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-948418-9236074e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948635",
+  "h": "24a42ca9732c9cd9",
+  "titulo": "Subvenciones para rehabilitación, consolidación o mejora de eficiencia energética y accesibilidad de edificios residenciales, y adecuación",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/bdns-948635-db3beb48.txt",
+  "revisar": true
+ }
+]
