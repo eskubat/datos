@@ -3369,5 +3369,15 @@
   "quien": "Claude",
   "prioridad": 162,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-leroy-merlin-hogares-dignos",
+  "titulo": "Fuente nueva: Leroy Merlin (Hogares Dignos)",
+  "detalle": "Leroy Merlin España convoca cada año desde 2022 «Hogares Dignos»: ayudas en dinero, materiales y acompañamiento a entidades sin ánimo de lucro con sede en España (también vascas; las asociaciones, de utilidad pública) para reformar espacios donde viven o pernoctan personas mayores, menores, personas con discapacidad o sin hogar. La 5ª edición (2026) repartió 500.000 € entre 30 entidades y cerró el 28/02/2026; la de 2023 fue del 6/02 al 31/03 (bases oficiales https://voluntariado.leroymerlin.es/userfiles/01_%20BASES%20CONVOCATORIA%20HD%202023.pdf). Ahora no hay ninguna abierta: la 6ª edición debería salir hacia enero-febrero de 2027. 1 convocatoria al año, solo páginas y PDF, sin datos abiertos; las páginas corporativas antiguas dan 404, la página de la convocatoria citada en prensa es https://www.leroymerlin.es/universo-de-la-casa/hogares-dignos.html (no he podido abrirla) y las noticias salen en https://voluntariado.leroymerlin.es/leroymerlin/noticias/. Encontrada por búsqueda web (Explorador, 15/12/2026). Qué hacer: vigilar en enero-febrero de 2027 y añadir a cache/ayudas_extra.json la convocatoria cuando publique bases.",
+  "fuente": "Leroy Merlin",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 163,
+  "estado": "pendiente"
  }
 ]

@@ -806,6 +806,13 @@
    "hacer": "Vigilar ferrovial.com en abril de 2027 y añadir a mano a cache/ayudas_extra.json la convocatoria cuando publique bases.",
    "quien": "Claude",
    "tarea": "fuente-ferrovial-infraestructuras-sociales"
+  },
+  {
+   "nombre": "Leroy Merlin: convocatoria Hogares Dignos para entidades sociales",
+   "por": "Convocatoria anual (enero-marzo) abierta a entidades sin ánimo de lucro con sede en España, también vascas: hasta 100.000 € en dinero y materiales para reformar viviendas y centros de personas mayores, menores, con discapacidad o sin hogar.",
+   "hacer": "Vigilar leroymerlin.es en enero-febrero de 2027 y añadir a mano a cache/ayudas_extra.json la convocatoria cuando publique bases.",
+   "quien": "Claude",
+   "tarea": "fuente-leroy-merlin-hogares-dignos"
   }
  ]
 }
