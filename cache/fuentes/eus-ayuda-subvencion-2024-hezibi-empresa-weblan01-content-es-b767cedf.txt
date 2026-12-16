@@ -948,7 +948,7 @@ HEZIBI.
 
 Modificaciones de la acción formativa original: instalaciones, calendarios formativo y laboral
 (fechas-horarios), modalidad de impartición (presencial o mixta).
-
+
  En el supuesto de Centros Formativos acreditados para impartir el correspondiente Certificado de
 Profesionalidad.
 2
@@ -3957,164 +3957,92 @@ cuyo caso se aplicará esta.
 3. A los contratos formativos en alternancia a tiempo parcial les resultarán de
 aplicación las normas de cotización indicadas en esta disposición para los contratos
 formativos en alternancia a tiempo completo.
-
-### Manual de uso de la aplicación Registro Telemático de Terceros (PDF, 944 KB): https://www.lanbide.euskadi.eus/contenidos/informacion/regtelter_infor/es_rtt/adjuntos/manual_uso_RTT.pdf
-Manual de usuario para la aplicación Registro
-Telemático de Terceros
-Fecha: 28 Enero 2025
-EUSKO JAURLARITZA / GOBIERNO VASCO
-Departamento de Hacienda y Finanzas
-C/ Donostia-San Sebastián, 1
-01010 VITORIA-GASTEIZ
-Tel.: 945 01 89 95
-www.euskadi.eus
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Contenido
-Índice
-Página
-1
-Introducción
-3
-2
-Acceso a la Aplicación
-4
-3
-Opciones comunes a todas las pantallas
-7
-Opción <Imprimir mis datos=
-7
-Ver y/o Modificar los Datos Bancarios
-9
-3.1
-4
-5
-4.1
-Botón <Modificar mis datos=
-9
-4.2
-Botón <Confirmar mis datos=
-11
-4.2.1.
-Formato de datos correcto y campos obligatorios completados
-11
-4.2.2.
-Formato de datos NO correcto o campos obligatorios incompletos
-13
-Alta de los Datos Bancarios
-Manual de usuario para la aplicación Registro Telemático de Terceros
-15
-OGASUN ETA FINANTZA
-SAILA
-1
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Introducción
-En el presente documento, se ha desarrollado un manual de usuario sobre la aplicación <Registro
-Telemático de Terceros=, detallando el funcionamiento de la misma y los aspectos más destacados
-sobre su uso.
-Se explica el proceso que deberán seguir los usuarios para ver, modificar o dar de alta sus datos
-bancarios para la gestión de pagos de la Administración de la CAE y sus Organismos Autónomos.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-2
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Acceso a la Aplicación
-Para acceder a la aplicación <Registro Telemático de Terceros=, que permite ver, modificar o dar de alta
-los datos bancarios para la gestión de pagos de la Administración de la CAE y sus Organismos
-Autónomos, el usuario deberá introducir la tarjeta de certificación en el lector de tarjetas, conectarse a
-www.euskadi.eus y:
-1.- Entrar por el menú
-Gobierno Vasco
-Departamento de Hacienda y Finanzas
-Autorizaciones y otros trámites
-Alta/Modificación de datos de terceros
-Canal telemático
-2.- A este punto también se llega directamente desde la URL https://www.euskadi.eus/web01s2oga/es/contenidos/informacion/regtelter_infor/es_rtt/index.shtml
-IMPORTANTE: Se debe introducir la tarjeta de certificación en el lector de tarjetas ANTES de pinchar
-sobre el botón <Acceso con certificado digital=, de lo contrario puede que no se detecte correctamente la
-tarjeta.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Pinchando sobre el botón <Acceso con certificado digital=, dependiendo del tipo de certificado utilizado,
-se mostrará una u otra pantalla. Por ejemplo, para tarjetas de Izenpe, se mostrará una pantalla similar a
-la siguiente:
-Pulsar sobre la opción correspondiente. A continuación, dependiendo del tipo de certificado puede salir
-una pantalla donde debe elegir el certificado correspondiente a la tarjeta introducida en el lector:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Y continúa:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-3
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Opciones comunes a todas las pantallas
-3.1. Opción <Imprimir mis datos=
-En cualquier momento el usuario puede imprimir a un fichero PDF toda la información de la pantalla.
-Para ello deberá pulsar el botón <Imprimir mis datos= que se encuentra en la parte inferior de la pantalla.
-Se obtendrá un fichero PDF:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-Al modificar o dar de alta algún dato bancario desde esta aplicación, la entidad financiera valida los
-datos.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-4. Ver y/o Modificar los Datos Bancarios
-En el caso de que el registro de datos para la gestión de pagos de la Administración de la CAE y sus
-Organismos Autónomos disponga de los datos de alguna cuenta del usuario conectado, se le mostrarán
-dichos datos al usuario.
-Ejemplo cuando la administración dispone de los datos bancarios para el usuario conectado:
-4.1. Botón <Editar mis datos=
-Inicialmente, todos los datos de la pantalla aparecen deshabilitados. Si se desea modificar algún dato, se
-debe pulsar el botón <Editar mis datos=, en cuyo momento se habilitarán los datos para su modificación:
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-INFORMACIÓN DEL REGISTRO
-En este recuadro se mostrarán los mensajes sobre el estado en el que se encuentra el registro de la
-cuenta. En caso de que se detecte algún error en los datos modificados, también se indicará en este
-apartado.
-DATOS PERSONALES
-Los Datos Personales NO se pueden modificar, ya que se cogen de la tarjeta de certificación que esté
-usando el usuario.
-DATOS DE CONTACTO
-En los Datos de Contacto, el campo <Provincia= se calcula automáticamente partiendo del código postal.
-Si en el campo <País (sólo si es en el extranjero)=, se indica un país distinto a España, la provincia se
-dejará vacía.
-Al introducir o modificar el campo <e-mail= o <Móvil=, se debe introducir también su confirmación en el
-campo correspondiente. Los valores <e-mail= y <Confirmación e-mail= deben ser idénticos, al igual que los
-valores <Móvil= y <Confirmación Móvil=.
-Manual de usuario para la aplicación Registro Telemático de Terceros
-OGASUN ETA FINANTZA
-SAILA
-DEPARTAMENTO DE
-HACIENDA Y FINANZAS
-DATOS BANCARIOS
-El Banco se debe introducir manualmente los 4 dígitos del banco. IMPORTANTE: Si no es un banco que
-se encuentre adherido, deberán incluir un certificado bancario de titularidad.
-4.2. Botón <Confirmar mis datos=
-Una vez de que el tercero haya modificado los datos deseados, deberá pulsar el botón <Confirmar mis
-datos=, en cuyo momento se comprobará si los datos introducidos en pantalla cumplen el formato
-correcto y si se han introducido todos los datos obligatorios.
-4.2.1.
-Formato de datos correcto y campos obligatorios compl
+LEGISLACIÓN CONSOLIDADA
+4. A los contratos formativos en alternancia les resultarán de aplicación los
+beneficios en la cotización a la Seguridad Social que, a la entrada en vigor de esta
+disposición, estén establecidos para los contratos para la formación y el aprendizaje.»
+Ocho. Se añade una nueva disposición adicional cuadragésima cuarta, con la siguiente
+redacción:
+«Disposición adicional cuadragésima cuarta. Beneficios en la cotización a la
+Seguridad Social aplicables a los expedientes de regulación temporal de empleo y al
+Mecanismo RED.
+1. Durante la aplicación de los expedientes de regulación temporal de empleo a
+los que se refieren los artículos 47 y 47 bis del texto refundido de la Ley del Estatuto
+de los Trabajadores, las empresas podrán acogerse voluntariamente, siempre y
+cuando concurran las condiciones y requisitos incluidos en esta disposición adicional,
+a las exenciones en la cotización a la Seguridad Social sobre la aportación
+empresarial por contingencias comunes y por conceptos de recaudación conjunta a
+que se refiere el artículo 153.bis, que se indican a continuación:
+a) El 20 por ciento a los expedientes de regulación temporal de empleo por causas
+económicas, técnicas, organizativas o de producción a los que se refieren los artículos
+47.1 y 47.4 del texto refundido de la Ley del Estatuto de los Trabajadores.
+Estas exenciones resultarán de aplicación exclusivamente en el caso de que las
+empresas desarrollen las acciones formativas a las que se refiere la disposición
+adicional vigesimoquinta del texto refundido de la Ley del Estatuto de los
+Trabajadores.
+b) El 90 por ciento a los expedientes de regulación temporal de empleo por causa
+de fuerza mayor temporal a los que se refiere el artículo 47.5 del texto refundido de la
+Ley del Estatuto de los Trabajadores.
+c) El 90 por ciento a los expedientes de regulación temporal de empleo por causa
+de fuerza mayor temporal determinada por impedimentos o limitaciones en la actividad
+normalizada de la empresa, a los que se refiere el artículo 47.6 del texto refundido de
+la Ley del Estatuto de los Trabajadores.
+d) En los expedientes de regulación temporal de empleo a los que resulte de
+aplicación el Mecanismo RED de Flexibilidad y Estabilización del Empleo en su
+modalidad cíclica, a los que se refiere al artículo 47 bis. 1. a) del texto refundido de la
+Ley del Estatuto de los Trabajadores:
+1.º El 60 por ciento, desde la fecha en que se produzca la activación, por acuerdo
+del Consejo de Ministros, hasta el último día del cuarto mes posterior a dicha fecha de
+activación.
+2.º El 30 por ciento, durante los cuatro meses inmediatamente siguientes a la
+terminación del plazo al que se refiere el párrafo 1.º anterior.
+3.º El 20 por ciento, durante los cuatro meses inmediatamente siguientes a la
+terminación del plazo al que se refiere el párrafo 2.º anterior.
+e) El 40 por ciento a los expedientes de regulación temporal de empleo a los que
+resulte de aplicación el Mecanismo RED de Flexibilidad y Estabilización del Empleo en
+su modalidad sectorial, a los que se refiere al artículo 47.bis.1.b) del texto refundido de
+la Ley del Estatuto de los Trabajadores.
+Estas exenciones resultarán de aplicación exclusivamente en el caso de que las
+empresas desarrollen las acciones formativas a las que se refiere la disposición
+adicional vigesimoquinta del texto refundido de la Ley del Estatuto de los
+Trabajadores.
+Estas exenciones se aplicarán respecto de las personas trabajadoras afectadas
+por las suspensiones de contratos o reducciones de jornada, en alta en los códigos de
+cuenta de cotización de los centros de trabajo afectados.
+El Consejo de Ministros, atendiendo a las circunstancias que concurran en la
+coyuntura macroeconómica general o en la situación en la que se encuentre
+determinado sector o sectores de la actividad, podrá impulsar las modificaciones
+LEGISLACIÓN CONSOLIDADA
+legales necesarias para modificar los porcentajes de las exenciones en la cotización a
+la Seguridad Social reguladas en esta disposición, así como establecer la aplicación
+de exenciones a la cotización debida por los trabajadores reactivados, tras los
+períodos de suspensión del contrato o de reducción de la jornada, en el caso de los
+expedientes de regulación temporal de empleo a los que se refiere el artículo 47
+bis.1.a) de la Ley del Estatuto de los Trabajadores.
+2. Las exenciones en la cotización a que se refiere esta disposición adicional no
+tendrán efectos para las personas trabajadoras, manteniéndose la consideración del
+período en que se apliquen como efectivamente cotizado a todos los efectos.
+3. Para la aplicación de estas exenciones no resultará de aplicación lo establecido
+en los apartados 1 y 3 del artículo 20.
+4. Las exenciones reguladas en esta disposición adicional, que se financiarán con
+aportaciones del Estado, serán a cargo de los presupuestos de la Seguridad Social,
+de las mutuas colaboradoras con la Seguridad Social, del Servicio Público de Empleo
+Estatal y del Fondo de Garantía Salarial, respecto a las exenciones que correspondan
+a cada uno de ellos.
+5. Estas exenciones en la cotización se aplicarán por la Tesorería General de la
+Seguridad Social a instancia de la empresa, previa comunicación de la identificación
+de las personas trabajadoras y periodo de la suspensión o reducción de jornada y
+previa presentación de declaración responsable, respecto de cada código de cuenta
+de cotización, en el que figuren de alta las personas trabajadoras adscritas a los
+centros de trabajo afectados, y mes de devengo. Esta declaración hará referencia
+tanto a la existencia como al mantenimiento de la vigencia de los expedientes de
+regulación temporal de empleo y al cumplimiento de los requisitos establecidos para la
+aplicación de estas exenciones. La declaración hará referencia a haber obtenido, en
+su caso, la correspondiente resolución de la autoridad laboral emitida de forma
+expresa o por silencio administrativo.
+Para que la exención resulte de aplicación estas declaraciones responsables se
+deberán presentar antes de solicitarse el cálculo de la liquidación de cuotas
+correspondiente al periodo de devengo de cuotas sobre el que tengan efectos dichas
+declaraciones.
+6. Junto con la comunicación de la identificación de las personas trabajadoras y
+perío
