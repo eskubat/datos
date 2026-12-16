@@ -813,6 +813,20 @@
    "hacer": "Vigilar leroymerlin.es en enero-febrero de 2027 y añadir a mano a cache/ayudas_extra.json la convocatoria cuando publique bases.",
    "quien": "Claude",
    "tarea": "fuente-leroy-merlin-hogares-dignos"
+  },
+  {
+   "nombre": "Universidad de Navarra (Tecnun, Donostia): becas y ayudas propias",
+   "por": "Unas 6-8 becas propias al año para su alumnado de Donostia y del resto de campus (Talento Gipuzkoano y Movilidad de Tecnun, Alumni, Ayudas UNAV, becas de máster de Tecnun), con bases en PDF.",
+   "hacer": "Leer sus páginas de becas de grado y máster como las de Mondragon y publicar las que tengan el plazo abierto.",
+   "quien": "Claude",
+   "tarea": "fuente-universidad-navarra-tecnun"
+  },
+  {
+   "nombre": "UNED: Fondo Social y becas propias",
+   "por": "Fondo Social de la UNED (exención de matrícula para quien no obtuvo la beca general por causas socioeconómicas) en tres convocatorias por curso, más becas Santander de prácticas; útil para el alumnado de sus centros de Vitoria-Gasteiz, Bergara y Bizkaia.",
+   "hacer": "Leer la página del Fondo Social y sus bases en PDF cada curso y publicar las convocatorias con plazo abierto.",
+   "quien": "Claude",
+   "tarea": "fuente-uned-fondo-social"
   }
  ]
 }

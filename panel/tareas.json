@@ -3379,5 +3379,25 @@
   "quien": "Claude",
   "prioridad": 163,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-universidad-navarra-tecnun",
+  "titulo": "Fuente nueva: Universidad de Navarra (Tecnun, Donostia)",
+  "detalle": "La Universidad de Navarra tiene campus en Donostia (Tecnun, Escuela de Ingeniería) y convoca becas propias para su alumnado: Becas al Talento Gipuzkoano (Tecnun), Programa de Becas a la Movilidad (Tecnun), Programa Becas Alumni y Programa de Ayudas Universidad de Navarra (grado, según renta y expediente), y becas de máster de Tecnun (ULMA, HAAS Talento, Bio Talento). Unas 6-8 becas al año; hoy (16/12/2026) la página no da plazos ni dice si hay alguna abierta (las bases van en PDF). Catálogo oficial: grado https://www.unav.edu/web/guest/admision-y-ayudas/grado/becas-y-ayudas/becas y máster https://www.unav.edu/admision-y-ayudas/master/becas-y-ayudas/becas; solo páginas y PDF, sin datos abiertos. Se podría leer como Mondragon o la UPV/EHU (lista de páginas anuales), mirando antes si unav.edu deja entrar a EskubatBot. Encontrada buscando becas de Tecnun (búsqueda general del Explorador, 16/12/2026).",
+  "fuente": "Universidad de Navarra (Tecnun)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 65,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-uned-fondo-social",
+  "titulo": "Fuente nueva: UNED (Fondo Social y becas propias)",
+  "detalle": "La UNED, con centros asociados en Vitoria-Gasteiz, Bergara y Bizkaia, convoca cada curso el Fondo Social (exención total o parcial de la matrícula para quien pidió la beca del Ministerio o del Gobierno Vasco y se la denegaron por causas socioeconómicas sobrevenidas), en tres convocatorias: Curso de Acceso para mayores de 25, Grados y Másteres habilitantes; también becas Santander de complemento a prácticas (98 de 500 € en la 2.ª edición de 2026, cerrada el 02/10/2026) y premios propios. Unas 3-5 al año; la página no da plazos de 2026-27. Catálogo oficial: https://www.uned.es/universidad/inicio/estudiantes/becas-y-ayudas/fondo-social.html (bases en PDF, p. ej. Convocatoria-Fondo-Social-CAD-y-Grados-26-27.pdf); sin datos abiertos. Encontrada en la página «Becas y ayudas» del centro asociado de Vitoria-Gasteiz (https://www.uned.es/universidad/centros/vitoria-gasteiz/orientacion/Becas-y-Ayudas.html), que no tiene ayudas propias.",
+  "fuente": "UNED",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 66,
+  "estado": "pendiente"
  }
 ]
