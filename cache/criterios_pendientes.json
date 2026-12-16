@@ -1,5 +1,33 @@
 [
  {
+  "id": "gip-laga02",
+  "h": "a4ffadb2fd9e5919",
+  "titulo": "Ayudas para la contratación de seguros agrarios",
+  "para": [
+   "asociacion",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/gip-laga02-be9521ec.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "87c8ba3b3b032c48",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
   "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-cork-2027",
   "h": "e00397576459e8cd",
   "titulo": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Cork",

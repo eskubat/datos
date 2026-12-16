@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "ayudas": [
+   "bdns-875077",
+   "bdns-949100"
+  ],
+  "titulos": [
+   "Subvenciones para usar el servicio de taxi Lagun",
+   "Ayudas para usar el servicio de taxi Lagun"
+  ],
+  "organismos": [
+   "Ayuntamiento de Durango",
+   "Ayuntamiento de Durango"
+  ],
+  "fines": [
+   "2027-12-31",
+   ""
+  ],
+  "urls": [
+   "https://egoitza-sede.durango.eus/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS_CATSERV;",
+   "https://egoitza-sede.durango.eus/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS_CATSERV;"
+  ],
+  "motivo": "Mismo organismo y título casi igual (100 % de palabras en común)."
+ }
+]
