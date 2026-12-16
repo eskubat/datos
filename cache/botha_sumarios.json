@@ -874,15 +874,24 @@
   "2026-140": [],
   "2026-141": [],
   "2026-142": [],
-  "2026-143": []
+  "2026-143": [],
+  "2026-145": [
+   {
+    "entidad": "DIPUTACIÓN FORAL DE ÁLAVA",
+    "titulo": "Acuerdo 843/2026, de 9 de diciembre, del Consejo de Gobierno Foral. Aprobar la convocatoria de ayudas para promover la innovación y la descarbonización en Álava (Álava Innova - Descarboniza) para el ejercicio 2027",
+    "url": "https://www.araba.eus/botha/Boletines/2026/145/2026_145_03537_C.pdf",
+    "publicacion": "2026-12-16"
+   },
+   {
+    "entidad": "DIPUTACIÓN FORAL DE ÁLAVA",
+    "titulo": "Acuerdo 844/2026, de 9 de diciembre, del Consejo de Gobierno Foral. Aprobar la convocatoria de líneas de ayudas para la creación y consolidación de nuevas empresas en Álava (Emprender en Álava) para el ejercicio 2027.",
+    "url": "https://www.araba.eus/botha/Boletines/2026/145/2026_145_03539_C.pdf",
+    "publicacion": "2026-12-16"
+   }
+  ],
+  "2026-144": []
  },
- "fallidos": {
-  "2026-144": {
-   "intentos": 1,
-   "ultimo": "2026-12-15",
-   "motivo": "red: fetch failed"
-  }
- },
+ "fallidos": {},
  "rangos": {
   "2026-134": [
    3276,
@@ -923,6 +932,14 @@
   "2026-143": [
    3412,
    3493
+  ],
+  "2026-145": [
+   3458,
+   3557
+  ],
+  "2026-144": [
+   3460,
+   3514
   ]
  },
  "anuncios": {}
