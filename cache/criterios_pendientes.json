@@ -1,5 +1,18 @@
 [
  {
+  "id": "bdns-942055",
+  "h": "ebc2b46522216a78",
+  "titulo": "Concurso literario de cuento, poesía y microrrelato",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-942055-9440cb3e.txt",
+  "revisar": true
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-isv-inversion-2027-comunicacion-previa",
   "h": "f730942261f202a4",
   "titulo": "ISV Inversión - Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como",
@@ -160,7 +173,7 @@
  },
  {
   "id": "gip-laga02",
-  "h": "f47d226e09b92083",
+  "h": "2534ba33d037f624",
   "titulo": "Ayudas para la contratación de seguros agrarios",
   "para": [
    "asociacion",
@@ -326,7 +339,7 @@
  },
  {
   "id": "bdns-930710",
-  "h": "085ad6f099f0941c",
+  "h": "c405822a8eb6e47e",
   "titulo": "Segunda convocatoria para la concesión de subvenciones del Área de Euskara correspondientes",
   "para": [
    "particular"
@@ -348,20 +361,6 @@
    "social"
   ],
   "archivo": "cache/fuentes/bdns-930698-f112b764.txt",
-  "revisar": true
- },
- {
-  "id": "bdns-927909",
-  "h": "87c8ba3b3b032c48",
-  "titulo": "Subvenciones para fomentar la natalidad",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "familia",
-   "social"
-  ],
-  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
   "revisar": true
  },
  {
@@ -418,7 +417,7 @@
  },
  {
   "id": "bdns-890242",
-  "h": "26db20118e701864",
+  "h": "15ccaa60d1be6dd3",
   "titulo": "Subvenciones del Área de Euskara correspondientes",
   "para": [
    "asociacion"
@@ -611,6 +610,19 @@
   ],
   "temas": [],
   "archivo": "cache/fuentes/bdns-948620-606b62e8.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948196",
+  "h": "ff0b516d3af0e7c3",
+  "titulo": "Subvenciones para proyectos de igualdad y diversidad sexual y de género",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-948196-653a87ce.txt",
   "revisar": true
  },
  {
@@ -1672,18 +1684,6 @@
   "revisar": true
  },
  {
-  "id": "prest-bizkaia-peap",
-  "h": "c00c9a7c3fe77776",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "para": [],
-  "temas": [
-   "empleo",
-   "familia"
-  ],
-  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
-  "revisar": true
- },
- {
   "id": "prest-bizkaia-pvs",
   "h": "d50b6f7bcb7ee7ce",
   "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
@@ -1693,6 +1693,18 @@
    "social"
   ],
   "archivo": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-peap",
+  "h": "c00c9a7c3fe77776",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "para": [],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
   "revisar": true
  },
  {
