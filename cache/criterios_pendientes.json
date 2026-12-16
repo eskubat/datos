@@ -1,5 +1,46 @@
 [
  {
+  "id": "gip-inbez3",
+  "h": "a3a81a4d35146ca0",
+  "titulo": "Informe de Certificación Previa de Entidad Innovadora",
+  "para": [
+   "asociacion",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/gip-inbez3-adad83dc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-938125",
+  "h": "cda5ce2fb81961bf",
+  "titulo": "Premio \" juan valera \" novela",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-msca-pf-2027",
+  "h": "1af75df4a9f1d117",
+  "titulo": "Becas Marie Skłodowska-Curie para investigadores posdoctorales",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/extra-msca-pf-2027-194cb28b.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-933705",
   "h": "6f8c00a78985ccb8",
   "titulo": "Ayudas para el aprendizaje y habilitacion del euskera dirigido a personas empadronadas",

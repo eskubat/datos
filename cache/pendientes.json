@@ -77,16 +77,14 @@
  },
  {
   "id": "gip-inbez3",
-  "h": "6dbf02123a4e760c",
+  "h": "0417442cb7d5f9d8",
   "titulo": "Informe de Certificación Previa de Entidad Innovadora",
   "organismoSugerido": "dfg",
   "organismoFuente": "Diputación Foral de Gipuzkoa · Berrikuntza",
   "archivo": "cache/fuentes/gip-inbez3-adad83dc.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/gip-inbez3-adad83dc.txt",
-  "caracteresRevision": 290769,
-  "docsCambiados": 2,
-  "docsSinCambios": 1
+  "caracteres": 8130,
+  "archivoRevision": "cache/fuentes/gip-inbez3-adad83dc.txt",
+  "caracteresRevision": 8130
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -1819,6 +1817,19 @@
   "caracteres": 66193,
   "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
   "caracteresRevision": 66193
+ },
+ {
+  "id": "bdns-938125",
+  "h": "846fa1b149919551",
+  "titulo": "Premio \" juan valera \" novela",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cabra",
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "caracteres": 8093,
+  "archivoRevision": "cache/revision/bdns-938125-645b1be3.txt",
+  "caracteresRevision": 251,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
  },
  {
   "id": "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027",
