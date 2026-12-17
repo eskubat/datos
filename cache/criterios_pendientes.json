@@ -1,1 +1,510 @@
-[]
+[
+ {
+  "id": "bdns-942867",
+  "h": "93e50c2f851c5f8c",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-942867-b8c1ff89.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-934005",
+  "h": "badeec78035f971a",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947086",
+  "h": "b5af4296ef695b44",
+  "titulo": "Subvenciones para aprender euskera",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-947086-797fff4b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942269",
+  "h": "f78f55d554939633",
+  "titulo": "Por tramitación anticipada las ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano»",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-942269-8cc7df73.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949402",
+  "h": "dea91a17036a73f8",
+  "titulo": "X concurso drag queen ciudad de valdepeñas",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949402-d303d081.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949362",
+  "h": "47bf33896d2f89c6",
+  "titulo": "Concurso Regional de Carrozas y Comparsas Vid de Oro Carnaval",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949362-60a50f17.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-947930",
+  "h": "1888aeac2421f434",
+  "titulo": "Programa de ayudas dirigido a las empresas locales para promover la generación de empleo en el término municipal",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-947930-e2612145.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949597",
+  "h": "e7068d2baa6d42bf",
+  "titulo": "Decreto Foral 118/ de 17 de diciembre, bases reguladoras y convocatoria de subvenciones a personas jurídicas sin ánimo de lucro que realicen",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949597-7502f11b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949579",
+  "h": "dc4a8fa0eab7ca32",
+  "titulo": "Subvenciones a ayuntamientos, organismos autónomos municipales y Mancomunidades, para promoción",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-949579-6f329bc7.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949592",
+  "h": "407dd87f9a7fcdce",
+  "titulo": "Subvenciones que seconcedan en l por el Departamento Foral de Administración Pública y Reaciones Institucionales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-949592-1c9453db.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949431",
+  "h": "810c3c5f598c3adc",
+  "titulo": "Sensibilizacion, educación para la transformacion social - programas bienales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949431-86ab2beb.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949429",
+  "h": "6e5564f7df25744d",
+  "titulo": "Sensibilizacion, educación para la transformacion social - programas anuales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949429-9b673847.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949428",
+  "h": "7626a7575f6def0a",
+  "titulo": "Cooperación internacional al desarrollo plurianuales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949428-64e5a46e.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949426",
+  "h": "2fbe23e7d682f4b9",
+  "titulo": "Cooperación internacional al desarrollo plurianuales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949426-9ff00f35.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949423",
+  "h": "c2e99db2eba05466",
+  "titulo": "Cooperación internacional al desarrollo anuales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949423-00b49fee.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949421",
+  "h": "d74752d6deedf760",
+  "titulo": "Cooperación internacional al desarrollo anuales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949421-c116e019.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949418",
+  "h": "613aba842f6fbcc9",
+  "titulo": "Programas para la promoción de la interculturalidad y la cohesion social",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949418-72b961e4.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949417",
+  "h": "5ff02a4b651bf14d",
+  "titulo": "Funcionamiento de asociaciones de personas inmigrantes",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949417-2f3a1708.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949414",
+  "h": "6b8d35a1ed2fac20",
+  "titulo": "Empoderamiento del movimiento asociativo",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949414-c7fd17b3.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949409",
+  "h": "6a82a124646889ab",
+  "titulo": "Programas de apoyo a la natacion escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949408",
+  "h": "fff65da3973fbb25",
+  "titulo": "Programas de apoyo a la educación",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949408-e08a65d7.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949407",
+  "h": "9d2db5c0f91f252b",
+  "titulo": "Apoyo a programas de promoción de la salud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-949407-c9138a9b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949403",
+  "h": "b5234ef517ca5d96",
+  "titulo": "Mejora ambiental y social de los corazones verdes de barrio a traves de la agenda escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "energia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949403-6d65a742.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949400",
+  "h": "68cafa0acaa8b232",
+  "titulo": "Sostenibilidad, movilidad y cambio climatico",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "energia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949400-83a5b0e0.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949398",
+  "h": "2c170a846a597fa6",
+  "titulo": "Fiestas de barrios",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949398-e1743f39.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949392",
+  "h": "8f947524047de2c3",
+  "titulo": "Iniciativas para promover la corresponsabilidad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949392-f5603068.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949389",
+  "h": "4bf291283d0cf0a9",
+  "titulo": "Iniciativas para la sensibilizacion sobre la diversidad sexual y de género y para la prevención de la violencia contra personas lgtbiq+",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949389-1ab87681.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949386",
+  "h": "b59032ef5696a3d3",
+  "titulo": "Iniciativas para la prevencion de violencia machista",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949386-b7a9c12a.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949384",
+  "h": "e09262e08e33ff27",
+  "titulo": "Apoyo a programas del mundo escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949384-cbe829c8.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949382",
+  "h": "8941b925d40dbb94",
+  "titulo": "Fomento del uso del euskera",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949382-6db0c856.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949379",
+  "h": "9879166afb36c596",
+  "titulo": "Apoyo a acciones vinculadas al plan bilbao hiri gaztea",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949379-e8eaeb47.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949376",
+  "h": "78ec499c30604009",
+  "titulo": "Apoyo a programas y actividades dirigidas a infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949375",
+  "h": "a607d974e003b27a",
+  "titulo": "Subvención para actividades culturales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949375-405c3b4e.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949586",
+  "h": "503a40b11aa4bae8",
+  "titulo": "Decreto foral 119/, de 17 de diciembre de aprobación de bases reguladoras y convocatoria de subvenciones destinadas a varios tipos de empresas",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-949586-15fea9af.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-948824",
+  "h": "964337167144928b",
+  "titulo": "Ayudas de la fundación banco sabadell para prácticas externas del estudiantado de la universidad de alicante durante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-948824-d42a210c.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947087",
+  "h": "4e330ed2b3c35b11",
+  "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-947087-c0de5aec.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949385",
+  "h": "6e3b4007ee584ef1",
+  "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "revisar": false
+ }
+]

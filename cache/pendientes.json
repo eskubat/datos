@@ -1,18 +1,5 @@
 [
  {
-  "id": "eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-webhabe00-edukiak-es",
-  "h": "516ee5e40c30c0f1",
-  "titulo": "Revisión del examen oral de la convocatoria de-2",
-  "organismoSugerido": "habe",
-  "organismoFuente": "HABE - Instituto de Alfabetización y Reeuskaldunización de Adultos",
-  "archivo": "cache/fuentes/eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-we-36e9ac13.txt",
-  "caracteres": 299202,
-  "archivoRevision": "cache/revision/eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-we-36e9ac13.txt",
-  "caracteresRevision": 103369,
-  "docsCambiados": 9,
-  "docsSinCambios": 0
- },
- {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
   "h": "69da7318f0870437",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -33,39 +20,6 @@
   "caracteres": 1778,
   "archivoRevision": "cache/fuentes/ara-ays-monte-plafor-615f0fe0.txt",
   "caracteresRevision": 1778
- },
- {
-  "id": "bdns-949048",
-  "h": "33a31b05164f0161",
-  "titulo": "Subvención asoc. hay una esperanza para ti",
-  "organismoSugerido": "ayto-barakaldo",
-  "organismoFuente": "Ayuntamiento de barakaldo",
-  "archivo": "cache/fuentes/bdns-949048-c37cd2b5.txt",
-  "caracteres": 2235,
-  "archivoRevision": "cache/fuentes/bdns-949048-c37cd2b5.txt",
-  "caracteresRevision": 2235
- },
- {
-  "id": "bdns-942072",
-  "h": "b702ae6bb9f2a820",
-  "titulo": "Ayuda maxima necesidad l. n. g",
-  "organismoSugerido": "ayto-ortuella",
-  "organismoFuente": "Ayuntamiento de ortuella",
-  "archivo": "cache/fuentes/bdns-942072-974dfd6f.txt",
-  "caracteres": 7338,
-  "archivoRevision": "cache/fuentes/bdns-942072-974dfd6f.txt",
-  "caracteresRevision": 7338
- },
- {
-  "id": "bdns-939974",
-  "h": "d98d989a60d30100",
-  "titulo": "Cuota anual asociación bosques sin fronteras",
-  "organismoSugerido": "ayto-barakaldo",
-  "organismoFuente": "Ayuntamiento de barakaldo",
-  "archivo": "cache/fuentes/bdns-939974-27ae55cb.txt",
-  "caracteres": 15277,
-  "archivoRevision": "cache/fuentes/bdns-939974-27ae55cb.txt",
-  "caracteresRevision": 15277
  },
  {
   "id": "bdns-936259",
@@ -154,14 +108,14 @@
  },
  {
   "id": "bdns-947086",
-  "h": "8f6eb066011087fc",
+  "h": "2b08a645072da227",
   "titulo": "Subvenciones para aprender euskera",
   "organismoSugerido": "ayto-anoeta",
   "organismoFuente": "Ayuntamiento de anoeta",
   "archivo": "cache/fuentes/bdns-947086-797fff4b.txt",
-  "caracteres": 200091,
+  "caracteres": 202923,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
-  "caracteresRevision": 200091
+  "caracteresRevision": 202923
  },
  {
   "id": "bdns-948620",
@@ -206,6 +160,17 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "bdns-947930",
+  "h": "6db3b6a5ebf3a178",
+  "titulo": "Programa de ayudas dirigido a las empresas locales para promover la generación de empleo en el término municipal",
+  "organismoSugerido": "ayto-getxo",
+  "organismoFuente": "Ayuntamiento de getxo",
+  "archivo": "cache/fuentes/bdns-947930-e2612145.txt",
+  "caracteres": 102416,
+  "archivoRevision": "cache/fuentes/bdns-947930-e2612145.txt",
+  "caracteresRevision": 102416
  },
  {
   "id": "bdns-924812",
@@ -267,6 +232,28 @@
   "caracteresRevision": 577,
   "docsCambiados": 1,
   "docsSinCambios": 1
+ },
+ {
+  "id": "bdns-949597",
+  "h": "e01d8ff406b05778",
+  "titulo": "Decreto Foral 118/ de 17 de diciembre, bases reguladoras y convocatoria de subvenciones a personas jurídicas sin ánimo de lucro que realicen",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-949597-7502f11b.txt",
+  "caracteres": 121272,
+  "archivoRevision": "cache/fuentes/bdns-949597-7502f11b.txt",
+  "caracteresRevision": 121272
+ },
+ {
+  "id": "bdns-949579",
+  "h": "5abfd7a15bcb9d8e",
+  "titulo": "Subvenciones a ayuntamientos, organismos autónomos municipales y Mancomunidades, para promoción",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-949579-6f329bc7.txt",
+  "caracteres": 107055,
+  "archivoRevision": "cache/fuentes/bdns-949579-6f329bc7.txt",
+  "caracteresRevision": 107055
  },
  {
   "id": "bdns-948808",
@@ -339,6 +326,17 @@
   "docsSinCambios": 1
  },
  {
+  "id": "bdns-949592",
+  "h": "8d2e6c4590d22487",
+  "titulo": "Subvenciones que seconcedan en l por el Departamento Foral de Administración Pública y Reaciones Institucionales",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-949592-1c9453db.txt",
+  "caracteres": 107789,
+  "archivoRevision": "cache/fuentes/bdns-949592-1c9453db.txt",
+  "caracteresRevision": 107789
+ },
+ {
   "id": "bdns-945119",
   "h": "36e39e447f5ea117",
   "titulo": "Decreto foral 97/ de 26 de noviembre, regulador de becas destinadas al personal técnico de deporte",
@@ -350,6 +348,259 @@
   "caracteresRevision": 577,
   "docsCambiados": 1,
   "docsSinCambios": 1
+ },
+ {
+  "id": "bdns-949431",
+  "h": "f599788ec0bca110",
+  "titulo": "Sensibilizacion, educación para la transformacion social - programas bienales",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949431-86ab2beb.txt",
+  "caracteres": 82720,
+  "archivoRevision": "cache/fuentes/bdns-949431-86ab2beb.txt",
+  "caracteresRevision": 82720
+ },
+ {
+  "id": "bdns-949429",
+  "h": "1b5c93cd8899f73f",
+  "titulo": "Sensibilizacion, educación para la transformacion social - programas anuales",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949429-9b673847.txt",
+  "caracteres": 82322,
+  "archivoRevision": "cache/fuentes/bdns-949429-9b673847.txt",
+  "caracteresRevision": 82322
+ },
+ {
+  "id": "bdns-949428",
+  "h": "21f1cc1dfa5ab726",
+  "titulo": "Cooperación internacional al desarrollo plurianuales",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949428-64e5a46e.txt",
+  "caracteres": 128461,
+  "archivoRevision": "cache/fuentes/bdns-949428-64e5a46e.txt",
+  "caracteresRevision": 128461
+ },
+ {
+  "id": "bdns-949426",
+  "h": "351905b6205704a9",
+  "titulo": "Cooperación internacional al desarrollo plurianuales",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949426-9ff00f35.txt",
+  "caracteres": 128515,
+  "archivoRevision": "cache/fuentes/bdns-949426-9ff00f35.txt",
+  "caracteresRevision": 128515
+ },
+ {
+  "id": "bdns-949423",
+  "h": "22ddc5cac008f737",
+  "titulo": "Cooperación internacional al desarrollo anuales",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949423-00b49fee.txt",
+  "caracteres": 125626,
+  "archivoRevision": "cache/fuentes/bdns-949423-00b49fee.txt",
+  "caracteresRevision": 125626
+ },
+ {
+  "id": "bdns-949421",
+  "h": "4c4f2cbee2a6831a",
+  "titulo": "Cooperación internacional al desarrollo anuales",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949421-c116e019.txt",
+  "caracteres": 125682,
+  "archivoRevision": "cache/fuentes/bdns-949421-c116e019.txt",
+  "caracteresRevision": 125682
+ },
+ {
+  "id": "bdns-949418",
+  "h": "8203363ad0d69ed1",
+  "titulo": "Programas para la promoción de la interculturalidad y la cohesion social",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949418-72b961e4.txt",
+  "caracteres": 74354,
+  "archivoRevision": "cache/fuentes/bdns-949418-72b961e4.txt",
+  "caracteresRevision": 74354
+ },
+ {
+  "id": "bdns-949417",
+  "h": "94658c8e9d4534b8",
+  "titulo": "Funcionamiento de asociaciones de personas inmigrantes",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949417-2f3a1708.txt",
+  "caracteres": 62660,
+  "archivoRevision": "cache/fuentes/bdns-949417-2f3a1708.txt",
+  "caracteresRevision": 62660
+ },
+ {
+  "id": "bdns-949414",
+  "h": "d9ed4f849b4b7844",
+  "titulo": "Empoderamiento del movimiento asociativo",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949414-c7fd17b3.txt",
+  "caracteres": 29560,
+  "archivoRevision": "cache/fuentes/bdns-949414-c7fd17b3.txt",
+  "caracteresRevision": 29560
+ },
+ {
+  "id": "bdns-949409",
+  "h": "26bfe4bc971015ed",
+  "titulo": "Programas de apoyo a la natacion escolar",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "caracteres": 69070,
+  "archivoRevision": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "caracteresRevision": 69070
+ },
+ {
+  "id": "bdns-949408",
+  "h": "9147201be5211240",
+  "titulo": "Programas de apoyo a la educación",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949408-e08a65d7.txt",
+  "caracteres": 67781,
+  "archivoRevision": "cache/fuentes/bdns-949408-e08a65d7.txt",
+  "caracteresRevision": 67781
+ },
+ {
+  "id": "bdns-949407",
+  "h": "68a1a4d728750bc1",
+  "titulo": "Apoyo a programas de promoción de la salud",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949407-c9138a9b.txt",
+  "caracteres": 54756,
+  "archivoRevision": "cache/fuentes/bdns-949407-c9138a9b.txt",
+  "caracteresRevision": 54756
+ },
+ {
+  "id": "bdns-949403",
+  "h": "ef353672bede2a6a",
+  "titulo": "Mejora ambiental y social de los corazones verdes de barrio a traves de la agenda escolar",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949403-6d65a742.txt",
+  "caracteres": 63476,
+  "archivoRevision": "cache/fuentes/bdns-949403-6d65a742.txt",
+  "caracteresRevision": 63476
+ },
+ {
+  "id": "bdns-949400",
+  "h": "5d2e587da99a2ba2",
+  "titulo": "Sostenibilidad, movilidad y cambio climatico",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949400-83a5b0e0.txt",
+  "caracteres": 62324,
+  "archivoRevision": "cache/fuentes/bdns-949400-83a5b0e0.txt",
+  "caracteresRevision": 62324
+ },
+ {
+  "id": "bdns-949398",
+  "h": "92216f3365a69336",
+  "titulo": "Fiestas de barrios",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949398-e1743f39.txt",
+  "caracteres": 54845,
+  "archivoRevision": "cache/fuentes/bdns-949398-e1743f39.txt",
+  "caracteresRevision": 54845
+ },
+ {
+  "id": "bdns-949392",
+  "h": "7eafa72d17d311c7",
+  "titulo": "Iniciativas para promover la corresponsabilidad",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949392-f5603068.txt",
+  "caracteres": 41368,
+  "archivoRevision": "cache/fuentes/bdns-949392-f5603068.txt",
+  "caracteresRevision": 41368
+ },
+ {
+  "id": "bdns-949389",
+  "h": "7784e172a9934f3c",
+  "titulo": "Iniciativas para la sensibilizacion sobre la diversidad sexual y de género y para la prevención de la violencia contra personas lgtbiq+",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949389-1ab87681.txt",
+  "caracteres": 43101,
+  "archivoRevision": "cache/fuentes/bdns-949389-1ab87681.txt",
+  "caracteresRevision": 43101
+ },
+ {
+  "id": "bdns-949386",
+  "h": "dc3a8506d3570c0f",
+  "titulo": "Iniciativas para la prevencion de violencia machista",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949386-b7a9c12a.txt",
+  "caracteres": 42811,
+  "archivoRevision": "cache/fuentes/bdns-949386-b7a9c12a.txt",
+  "caracteresRevision": 42811
+ },
+ {
+  "id": "bdns-949384",
+  "h": "b9d06cd556412fe3",
+  "titulo": "Apoyo a programas del mundo escolar",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949384-cbe829c8.txt",
+  "caracteres": 54557,
+  "archivoRevision": "cache/fuentes/bdns-949384-cbe829c8.txt",
+  "caracteresRevision": 54557
+ },
+ {
+  "id": "bdns-949382",
+  "h": "4b39c6734baef36e",
+  "titulo": "Fomento del uso del euskera",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949382-6db0c856.txt",
+  "caracteres": 59794,
+  "archivoRevision": "cache/fuentes/bdns-949382-6db0c856.txt",
+  "caracteresRevision": 59794
+ },
+ {
+  "id": "bdns-949379",
+  "h": "cecbc599900900bc",
+  "titulo": "Apoyo a acciones vinculadas al plan bilbao hiri gaztea",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949379-e8eaeb47.txt",
+  "caracteres": 64658,
+  "archivoRevision": "cache/fuentes/bdns-949379-e8eaeb47.txt",
+  "caracteresRevision": 64658
+ },
+ {
+  "id": "bdns-949376",
+  "h": "29e7522fa66aac3a",
+  "titulo": "Apoyo a programas y actividades dirigidas a infancia, adolescencia y juventud",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "caracteres": 63202,
+  "archivoRevision": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "caracteresRevision": 63202
+ },
+ {
+  "id": "bdns-949375",
+  "h": "f564e1e6fe75208e",
+  "titulo": "Subvención para actividades culturales",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949375-405c3b4e.txt",
+  "caracteres": 64521,
+  "archivoRevision": "cache/fuentes/bdns-949375-405c3b4e.txt",
+  "caracteresRevision": 64521
  },
  {
   "id": "bdns-936041",
@@ -389,6 +640,17 @@
   "caracteresRevision": 719,
   "docsCambiados": 1,
   "docsSinCambios": 2
+ },
+ {
+  "id": "bdns-949586",
+  "h": "22266e5784150ea2",
+  "titulo": "Decreto foral 119/, de 17 de diciembre de aprobación de bases reguladoras y convocatoria de subvenciones destinadas a varios tipos de empresas",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-949586-15fea9af.txt",
+  "caracteres": 116750,
+  "archivoRevision": "cache/fuentes/bdns-949586-15fea9af.txt",
+  "caracteresRevision": 116750
  },
  {
   "id": "ara-01362004",
@@ -638,7 +900,7 @@
  },
  {
   "id": "bdns-947087",
-  "h": "7adaa9ea3c049058",
+  "h": "f72379e21776b090",
   "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
   "organismoSugerido": "ayto-donostia-san-sebastian",
   "organismoFuente": "Ayuntamiento de donostia/san sebastián",
@@ -1026,6 +1288,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-949385",
+  "h": "9eda3a4b677a442b",
+  "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "caracteres": 48896,
+  "archivoRevision": "cache/fuentes/bdns-949385-33f20693.txt",
+  "caracteresRevision": 48896
+ },
+ {
   "id": "bdns-948635",
   "h": "81fa4e36bd630b5b",
   "titulo": "Subvenciones para rehabilitación, consolidación o mejora de eficiencia energética y accesibilidad de edificios residenciales, y adecuación",
@@ -1310,17 +1583,6 @@
   "caracteresRevision": 2802
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "eeb3445fa993dadf",
-  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteres": 7670,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteresRevision": 7670
- },
- {
   "id": "prest-gipuzkoa-pece",
   "h": "4db812c61b82e5da",
   "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
@@ -1329,19 +1591,6 @@
   "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
   "caracteres": 217153,
   "archivoRevision": "cache/revision/prest-gipuzkoa-pece-cedb76bd.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "prest-gipuzkoa-peap",
-  "h": "a7093d12632c0289",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteres": 218760,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-peap-5825c94d.txt",
   "caracteresRevision": 174041,
   "docsCambiados": 2,
   "docsSinCambios": 11
@@ -1360,17 +1609,28 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-araba-peap",
-  "h": "bc0ac6783c6d5a0b",
+  "id": "prest-gipuzkoa-peap",
+  "h": "a7093d12632c0289",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
-  "caracteres": 436235,
-  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
-  "caracteresRevision": 26962,
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
+  "caracteres": 218760,
+  "archivoRevision": "cache/revision/prest-gipuzkoa-peap-5825c94d.txt",
+  "caracteresRevision": 174041,
   "docsCambiados": 2,
-  "docsSinCambios": 12
+  "docsSinCambios": 11
+ },
+ {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "eeb3445fa993dadf",
+  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteres": 7670,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteresRevision": 7670
  },
  {
   "id": "prest-araba-pecef",
@@ -1386,17 +1646,17 @@
   "docsSinCambios": 9
  },
  {
-  "id": "prest-araba-pevs",
-  "h": "83f1cfce64425aa2",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "id": "prest-araba-peap",
+  "h": "bc0ac6783c6d5a0b",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "caracteres": 618647,
-  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
-  "caracteresRevision": 49761,
-  "docsCambiados": 3,
-  "docsSinCambios": 11
+  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
+  "caracteres": 436235,
+  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
+  "caracteresRevision": 26962,
+  "docsCambiados": 2,
+  "docsSinCambios": 12
  },
  {
   "id": "prest-bizkaia-lismi-movilidad",
@@ -1410,6 +1670,19 @@
   "caracteresRevision": 570,
   "docsCambiados": 1,
   "docsSinCambios": 1
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "83f1cfce64425aa2",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "caracteres": 618647,
+  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
+  "caracteresRevision": 49761,
+  "docsCambiados": 3,
+  "docsSinCambios": 11
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -1449,19 +1722,6 @@
   "caracteresRevision": 68179,
   "docsCambiados": 2,
   "docsSinCambios": 5
- },
- {
-  "id": "bdns-942269",
-  "h": "1a61188fcaa1dcbe",
-  "titulo": "Por tramitación anticipada las ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano»",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de universidades",
-  "archivo": "cache/fuentes/bdns-942269-8cc7df73.txt",
-  "caracteres": 109816,
-  "archivoRevision": "cache/revision/bdns-942269-8cc7df73.txt",
-  "caracteresRevision": 4894,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
  },
  {
   "id": "bdns-948274",
@@ -1547,17 +1807,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de-proye-2026",
-  "h": "46b0f410cb762c09",
-  "titulo": "Ayudas a autoras y autores audiovisuales: desarrollo de proyectos",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteres": 66193,
-  "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteresRevision": 66193
- },
- {
   "id": "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027",
   "h": "a6afdeb3439cb16e",
   "titulo": "Convocatoria de Reflexión sobre Retos Sociales",
@@ -1569,6 +1818,41 @@
   "caracteresRevision": 636
  },
  {
+  "id": "bdns-942269",
+  "h": "a8d38e6b3d38854e",
+  "titulo": "Por tramitación anticipada las ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano»",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de universidades",
+  "archivo": "cache/fuentes/bdns-942269-8cc7df73.txt",
+  "caracteres": 106852,
+  "archivoRevision": "cache/revision/bdns-942269-8cc7df73.txt",
+  "caracteresRevision": 6365,
+  "docsCambiados": 2,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-949402",
+  "h": "376c9bbbf3bb6131",
+  "titulo": "X concurso drag queen ciudad de valdepeñas",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de valdepeñas",
+  "archivo": "cache/fuentes/bdns-949402-d303d081.txt",
+  "caracteres": 41112,
+  "archivoRevision": "cache/fuentes/bdns-949402-d303d081.txt",
+  "caracteresRevision": 41112
+ },
+ {
+  "id": "bdns-949362",
+  "h": "1484bc9da517d4ec",
+  "titulo": "Concurso Regional de Carrozas y Comparsas Vid de Oro Carnaval",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de valdepeñas",
+  "archivo": "cache/fuentes/bdns-949362-60a50f17.txt",
+  "caracteres": 32180,
+  "archivoRevision": "cache/fuentes/bdns-949362-60a50f17.txt",
+  "caracteresRevision": 32180
+ },
+ {
   "id": "bdns-948851",
   "h": "ba703f0757e10ae8",
   "titulo": "Resolución del rector por la que se modifica el extracto de la resolución de 24 de noviembre de,",
@@ -1578,17 +1862,6 @@
   "caracteres": 20731,
   "archivoRevision": "cache/fuentes/bdns-948851-48cac7f7.txt",
   "caracteresRevision": 20731
- },
- {
-  "id": "sgae-el-nido-retiro-de-composicion-de-canciones-en-la-naturaleza--2027",
-  "h": "ba0da5c5298427b2",
-  "titulo": "El Nido – Retiro de composición de canciones en la naturaleza | Convocatoria abierta",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
-  "caracteres": 16731,
-  "archivoRevision": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
-  "caracteresRevision": 16731
  },
  {
   "id": "bdns-947744",
@@ -1662,14 +1935,14 @@
  },
  {
   "id": "bdns-948824",
-  "h": "5a4b5da70a2c615e",
+  "h": "db13f21d3ed51c6d",
   "titulo": "Ayudas de la fundación banco sabadell para prácticas externas del estudiantado de la universidad de alicante durante",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-948824-d42a210c.txt",
-  "caracteres": 40145,
+  "caracteres": 40715,
   "archivoRevision": "cache/fuentes/bdns-948824-d42a210c.txt",
-  "caracteresRevision": 40145
+  "caracteresRevision": 40715
  },
  {
   "id": "bdns-941955",
