@@ -3399,5 +3399,15 @@
   "quien": "Claude",
   "prioridad": 66,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fagor-herrigintza",
+  "titulo": "Fuente nueva: Fagor (programa Fagor Herrigintza)",
+  "detalle": "El grupo cooperativo Fagor (Arrasate, Debagoiena) convoca cada año, desde 2022, Fagor Herrigintza: 120.000 € en tres ayudas (60.000, 40.000 y 20.000 €) a proyectos de entidades sin ánimo de lucro de acción social que trabajan en o desde Euskadi (Debagoiena, Euskal Herria o cooperación internacional, ligados a los ODS); documentación al menos en euskera, votan las personas socias de las cooperativas en noviembre y se resuelve en diciembre. La edición 2026 (quinta) estuvo abierta del 1 al 30/09/2026, ya cerrada: ahora no hay ninguna abierta. Página oficial del fondo social: https://www.fagor.eus/en/?p=13887 (enlaza el programa en https://www.fagor.eus/en/social-fund/fagor-herrigintza/, que no he podido abrir); las bases se publican en fagor.eus con la convocatoria. Una convocatoria al año, solo páginas, sin datos abiertos. Encontrada por búsqueda web (noticias de Onda Vasca del 2/09/2025 y 1/09/2026; Explorador, 17/12/2026). Qué hacer: a finales de agosto de 2027, mirar la página del programa en fagor.eus y añadir la convocatoria 2027 a cache/ayudas_extra.json con sus bases.",
+  "fuente": "Fagor (Fagor Herrigintza)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 164,
+  "estado": "pendiente"
  }
 ]
