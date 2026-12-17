@@ -1691,17 +1691,6 @@
   "caracteresRevision": 386
  },
  {
-  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
-  "h": "08014889e27a4cac",
-  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteres": 2802,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteresRevision": 2802
- },
- {
   "id": "prest-bizkaia-pvs",
   "h": "79b6aebc89cb7461",
   "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
@@ -1722,6 +1711,17 @@
   "caracteres": 385,
   "archivoRevision": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
   "caracteresRevision": 385
+ },
+ {
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "08014889e27a4cac",
+  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteres": 2802,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteresRevision": 2802
  },
  {
   "id": "prest-gipuzkoa-pnc",
@@ -1774,19 +1774,6 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-araba-pecef",
-  "h": "a699b34cd0849ce5",
-  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
-  "caracteres": 284469,
-  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
-  "caracteresRevision": 49542,
-  "docsCambiados": 3,
-  "docsSinCambios": 9
- },
- {
   "id": "prest-araba-peap",
   "h": "bc0ac6783c6d5a0b",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
@@ -1798,6 +1785,19 @@
   "caracteresRevision": 26962,
   "docsCambiados": 2,
   "docsSinCambios": 12
+ },
+ {
+  "id": "prest-araba-pecef",
+  "h": "a699b34cd0849ce5",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
+  "caracteres": 284469,
+  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
+  "caracteresRevision": 49542,
+  "docsCambiados": 3,
+  "docsSinCambios": 9
  },
  {
   "id": "prest-araba-pevs",
