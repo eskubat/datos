@@ -1,31 +1,5 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es",
-  "h": "855912ab0736f00f",
-  "titulo": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es-9f1f310b.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es-9f1f310b.txt",
-  "caracteresRevision": 232683,
-  "docsCambiados": 4,
-  "docsSinCambios": 5
- },
- {
-  "id": "bdns-942055",
-  "h": "f3f86f02f83de69d",
-  "titulo": "Convocatoria del XL Concurso Literario",
-  "organismoSugerido": "ayto-lasarte-oria",
-  "organismoFuente": "Ayuntamiento de lasarte-oria",
-  "archivo": "cache/fuentes/bdns-942055-9440cb3e.txt",
-  "caracteres": 47732,
-  "archivoRevision": "cache/revision/bdns-942055-9440cb3e.txt",
-  "caracteresRevision": 1229,
-  "docsCambiados": 0,
-  "docsSinCambios": 8
- },
- {
   "id": "eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-webhabe00-edukiak-es",
   "h": "516ee5e40c30c0f1",
   "titulo": "Revisión del examen oral de la convocatoria de-2",
@@ -39,19 +13,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es",
-  "h": "a0a03a73501e93e6",
-  "titulo": "Ayudas a proyectos de acción humanitaria (PRE)",
-  "organismoSugerido": "elankidetza",
-  "organismoFuente": "Dirección de eLankidetza",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es-ff1aeb42.txt",
-  "caracteres": 341828,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es-ff1aeb42.txt",
-  "caracteresRevision": 95196,
-  "docsCambiados": 5,
-  "docsSinCambios": 9
- },
- {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
   "h": "69da7318f0870437",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -61,71 +22,6 @@
   "caracteres": 299999,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
   "caracteresRevision": 299999
- },
- {
-  "id": "gip-laga02",
-  "h": "322bacc9a261ee6c",
-  "titulo": "Ayudas para la contratación de seguros agrarios",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa · Maria Jose LASHERAS",
-  "archivo": "cache/fuentes/gip-laga02-be9521ec.txt",
-  "caracteres": 111085,
-  "archivoRevision": "cache/revision/gip-laga02-be9521ec.txt",
-  "caracteresRevision": 6237,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "gip-laga03",
-  "h": "90231e5998105fee",
-  "titulo": "Ayudas destinadas a servicios de sustitución en las explotaciones agrarias",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa · Izaskun Alberdi",
-  "archivo": "cache/fuentes/gip-laga03-33ae8106.txt",
-  "caracteres": 15392,
-  "archivoRevision": "cache/revision/gip-laga03-33ae8106.txt",
-  "caracteresRevision": 729,
-  "docsCambiados": 0,
-  "docsSinCambios": 1
- },
- {
-  "id": "gip-laga11",
-  "h": "a7bdd0c511643bbd",
-  "titulo": "Ayudas a baserritarras mixtos profesionales",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa · Olatz Estomba",
-  "archivo": "cache/fuentes/gip-laga11-934e633e.txt",
-  "caracteres": 26626,
-  "archivoRevision": "cache/revision/gip-laga11-934e633e.txt",
-  "caracteresRevision": 729,
-  "docsCambiados": 0,
-  "docsSinCambios": 1
- },
- {
-  "id": "gip-inbez1",
-  "h": "9dab31d37d8f691d",
-  "titulo": "Informe de Calificación a Efectos Fiscales: Deducción por actividades de innovación tecnológica",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa · Berrikuntza",
-  "archivo": "cache/fuentes/gip-inbez1-9f205fc0.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/gip-inbez1-9f205fc0.txt",
-  "caracteresRevision": 290696,
-  "docsCambiados": 2,
-  "docsSinCambios": 1
- },
- {
-  "id": "gip-inbez3",
-  "h": "6dbf02123a4e760c",
-  "titulo": "Informe de Certificación Previa de Entidad Innovadora",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa · Berrikuntza",
-  "archivo": "cache/fuentes/gip-inbez3-adad83dc.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/gip-inbez3-adad83dc.txt",
-  "caracteresRevision": 290769,
-  "docsCambiados": 2,
-  "docsSinCambios": 1
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -198,32 +94,6 @@
   "docsSinCambios": 1
  },
  {
-  "id": "bdns-933788",
-  "h": "75515fab37f1e323",
-  "titulo": "Subvención para la implantacion de rotulos en euskera o en euskera y en otros idiomas",
-  "organismoSugerido": "ayto-gernika-lumo",
-  "organismoFuente": "Ayuntamiento de gernika-lumo",
-  "archivo": "cache/fuentes/bdns-933788-8bf3dcfa.txt",
-  "caracteres": 22428,
-  "archivoRevision": "cache/revision/bdns-933788-8bf3dcfa.txt",
-  "caracteresRevision": 705,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
- },
- {
-  "id": "bdns-930710",
-  "h": "ab206f8e24a6e6c2",
-  "titulo": "Segunda convocatoria para la concesión de subvenciones del Área de Euskara correspondientes",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de lezo",
-  "archivo": "cache/fuentes/bdns-930710-27ebd946.txt",
-  "caracteres": 83272,
-  "archivoRevision": "cache/revision/bdns-930710-27ebd946.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
   "id": "bdns-930698",
   "h": "5e4b722131aa7f4d",
   "titulo": "Ayudas a jóvenes para acceder a consultas de atención psicológica",
@@ -235,58 +105,6 @@
   "caracteresRevision": 3030
  },
  {
-  "id": "bdns-927360",
-  "h": "e14a60e407bd9012",
-  "titulo": "Subvención deportiva anual a otorgar en para la (Inversión en material de deportes náuticos)",
-  "organismoSugerido": "ayto-getxo",
-  "organismoFuente": "Ayuntamiento de getxo",
-  "archivo": "cache/fuentes/bdns-927360-769e4719.txt",
-  "caracteres": 180716,
-  "archivoRevision": "cache/revision/bdns-927360-769e4719.txt",
-  "caracteresRevision": 119701,
-  "docsCambiados": 2,
-  "docsSinCambios": 3
- },
- {
-  "id": "bdns-923213",
-  "h": "547815963c45962a",
-  "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi tras la aprobación de una nueva ordenanza municipal reguladora",
-  "organismoSugerido": "ayto-amorebieta-etxano",
-  "organismoFuente": "Ayuntamiento de amorebieta-etxano",
-  "archivo": "cache/fuentes/bdns-923213-64f8aebf.txt",
-  "caracteres": 34912,
-  "archivoRevision": "cache/revision/bdns-923213-64f8aebf.txt",
-  "caracteresRevision": 661,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
- },
- {
-  "id": "bdns-922776",
-  "h": "648ae4c08b7aee72",
-  "titulo": "Subvenciones del programa auzo-taxi y de la convocatoria pública para su tramitación",
-  "organismoSugerido": "ayto-bergara",
-  "organismoFuente": "Ayuntamiento de bergara",
-  "archivo": "cache/fuentes/bdns-922776-7e36e615.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-922776-7e36e615.txt",
-  "caracteresRevision": 55323,
-  "docsCambiados": 2,
-  "docsSinCambios": 6
- },
- {
-  "id": "bdns-918273",
-  "h": "aea411debb926f90",
-  "titulo": "Convocatoria abierta de los programas de subvenciones establecidos para la mejora de la calidad de vida de las personas residentes en el ámbito",
-  "organismoSugerido": "ayto-bergara",
-  "organismoFuente": "Ayuntamiento de bergara",
-  "archivo": "cache/fuentes/bdns-918273-2d01261b.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-918273-2d01261b.txt",
-  "caracteresRevision": 16856,
-  "docsCambiados": 2,
-  "docsSinCambios": 5
- },
- {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -296,19 +114,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-897355-04ebc981.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890242",
-  "h": "4b65fec423255891",
-  "titulo": "Subvenciones del Área de Euskara correspondientes",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de lezo",
-  "archivo": "cache/fuentes/bdns-890242-15cd9a48.txt",
-  "caracteres": 145524,
-  "archivoRevision": "cache/revision/bdns-890242-15cd9a48.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
  },
  {
   "id": "bdns-890221",
@@ -324,71 +129,6 @@
   "docsSinCambios": 4
  },
  {
-  "id": "bdns-890177",
-  "h": "ffe4e15ec1aa4319",
-  "titulo": "Subvenciones del Área de Euskara correspondientes",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de lezo",
-  "archivo": "cache/fuentes/bdns-890177-bb40c20e.txt",
-  "caracteres": 145157,
-  "archivoRevision": "cache/revision/bdns-890177-bb40c20e.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "bdns-889972",
-  "h": "d1b325c6e05156d2",
-  "titulo": "Subvenciones del Área de Euskara correspondientes",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de lezo",
-  "archivo": "cache/fuentes/bdns-889972-8800b0a2.txt",
-  "caracteres": 145343,
-  "archivoRevision": "cache/revision/bdns-889972-8800b0a2.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "bdns-889920",
-  "h": "2734d10a2b0b8659",
-  "titulo": "Subvenciones del Área de Euskara correspondientes",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de lezo",
-  "archivo": "cache/fuentes/bdns-889920-bd903def.txt",
-  "caracteres": 145607,
-  "archivoRevision": "cache/revision/bdns-889920-bd903def.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "bdns-889856",
-  "h": "c047374a0eed2f8d",
-  "titulo": "Subvenciones del Área de Euskara correspondientes",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de lezo",
-  "archivo": "cache/fuentes/bdns-889856-9f045ab4.txt",
-  "caracteres": 145269,
-  "archivoRevision": "cache/revision/bdns-889856-9f045ab4.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "bdns-889615",
-  "h": "aed95daafee880e0",
-  "titulo": "Subvenciones para apoyo a proyectos culturales y eventos y festivales consolidados",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
-  "archivo": "cache/fuentes/bdns-889615-f25da2dc.txt",
-  "caracteres": 163869,
-  "archivoRevision": "cache/revision/bdns-889615-f25da2dc.txt",
-  "caracteresRevision": 86911,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
- },
- {
   "id": "oarso-1223",
   "h": "637f06e7ae0261fa",
   "titulo": "Subvenciones para poner páginas web en euskera",
@@ -398,19 +138,6 @@
   "caracteres": 1723,
   "archivoRevision": "cache/fuentes/oarso-1223-7bb9dc7b.txt",
   "caracteresRevision": 1723
- },
- {
-  "id": "extra-gv-gaztelagun-2026",
-  "h": "e0328dd15e454934",
-  "titulo": "Ayudas al alquiler de vivienda del Programa Gaztelagun",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Gobierno Vasco - Departamento de Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/extra-gv-gaztelagun-2026-e557d91f.txt",
-  "caracteres": 287475,
-  "archivoRevision": "cache/revision/extra-gv-gaztelagun-2026-e557d91f.txt",
-  "caracteresRevision": 100703,
-  "docsCambiados": 3,
-  "docsSinCambios": 6
  },
  {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
@@ -426,45 +153,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-cork-2027",
-  "h": "6a37bcb4c49249dc",
-  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Cork",
-  "organismoSugerido": "etxepare",
-  "organismoFuente": "Instituto Vasco Etxepare",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
-  "caracteres": 298170,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
-  "caracteresRevision": 216770,
-  "docsCambiados": 3,
-  "docsSinCambios": 6
- },
- {
-  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027",
-  "h": "66a0243d004f2780",
-  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
-  "organismoSugerido": "etxepare",
-  "organismoFuente": "Instituto Vasco Etxepare",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
-  "caracteres": 298169,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
-  "caracteresRevision": 216799,
-  "docsCambiados": 3,
-  "docsSinCambios": 6
- },
- {
-  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-state-university-tsu-de-tiblisi-2027",
-  "h": "8188b71fb56add75",
-  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
-  "organismoSugerido": "etxepare",
-  "organismoFuente": "Instituto Vasco Etxepare",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-4904cdf2.txt",
-  "caracteres": 298169,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-4904cdf2.txt",
-  "caracteresRevision": 216794,
-  "docsCambiados": 3,
-  "docsSinCambios": 6
- },
- {
   "id": "bdns-947086",
   "h": "8f6eb066011087fc",
   "titulo": "Subvenciones para aprender euskera",
@@ -474,32 +162,6 @@
   "caracteres": 200091,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
   "caracteresRevision": 200091
- },
- {
-  "id": "eus-ayuda-subvencion-2026-razas-puras-2027",
-  "h": "94bf5aa32bb2875b",
-  "titulo": "Comunicación previa - Ayudas a las asociaciones ganaderas de razas puras de la Comunidad Autónoma del País Vasco",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-razas-puras-2027-cbf0c507.txt",
-  "caracteres": 165554,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-razas-puras-2027-cbf0c507.txt",
-  "caracteresRevision": 13250,
-  "docsCambiados": 2,
-  "docsSinCambios": 8
- },
- {
-  "id": "eus-ayuda-subvencion-2026-ind-2027-webema01-contentemakunde-es",
-  "h": "3d85e6bf6b1b29db",
-  "titulo": "(prevención comportamientos violentos) Subvenciones a organizaciones, asociaciones y fundaciones",
-  "organismoSugerido": "emakunde",
-  "organismoFuente": "Emakunde - Instituto Vasco de la Mujer",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ind-2027-webema01-contentemakunde--0bfaee02.txt",
-  "caracteres": 299126,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-ind-2027-webema01-contentemakunde--0bfaee02.txt",
-  "caracteresRevision": 7292,
-  "docsCambiados": 2,
-  "docsSinCambios": 10
  },
  {
   "id": "bdns-948620",
@@ -524,32 +186,6 @@
   "caracteresRevision": 299999
  },
  {
-  "id": "bog-c2606772-htm",
-  "h": "4f11d3725e7e5d07",
-  "titulo": "Orden Foral FA-ML--0179, de 30 de septiembre,",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/bog-c2606772-htm-5e87f479.txt",
-  "caracteres": 11582,
-  "archivoRevision": "cache/revision/bog-c2606772-htm-5e87f479.txt",
-  "caracteresRevision": 212,
-  "docsCambiados": 0,
-  "docsSinCambios": 1
- },
- {
-  "id": "bdns-940942",
-  "h": "21e43a4df8dfe034",
-  "titulo": "Campaña \"Día mundial de los Derechos del Consumidor - 15 de marzo de: Consumir con garantía",
-  "organismoSugerido": "ayto-irun",
-  "organismoFuente": "Ayuntamiento de irun",
-  "archivo": "cache/fuentes/bdns-940942-0d9d0c3c.txt",
-  "caracteres": 134884,
-  "archivoRevision": "cache/revision/bdns-940942-0d9d0c3c.txt",
-  "caracteresRevision": 3350,
-  "docsCambiados": 1,
-  "docsSinCambios": 7
- },
- {
   "id": "bdns-948418",
   "h": "dc34a4dcd931388d",
   "titulo": "Subvenciones del área de Igualdad correspondientes",
@@ -559,19 +195,6 @@
   "caracteres": 179694,
   "archivoRevision": "cache/fuentes/bdns-948418-9236074e.txt",
   "caracteresRevision": 179694
- },
- {
-  "id": "bdns-878248",
-  "h": "30559aa928ab71ff",
-  "titulo": "Subvenciones. : Subvenciones para la inversión digital de los comercios participantes en la plataforma OTT y/o de venta online irun. market",
-  "organismoSugerido": "ayto-irun",
-  "organismoFuente": "Ayuntamiento de irun",
-  "archivo": "cache/fuentes/bdns-878248-958ed039.txt",
-  "caracteres": 78822,
-  "archivoRevision": "cache/revision/bdns-878248-958ed039.txt",
-  "caracteresRevision": 3385,
-  "docsCambiados": 1,
-  "docsSinCambios": 7
  },
  {
   "id": "eus-ayuda-subvencion-2026-isv-inversion-2027",
@@ -585,17 +208,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-926253",
-  "h": "bd888394710d7ff9",
-  "titulo": "Leioa Indartu Bonoa",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-926253-4980fae7.txt",
-  "caracteres": 35404,
-  "archivoRevision": "cache/fuentes/bdns-926253-4980fae7.txt",
-  "caracteresRevision": 35404
- },
- {
   "id": "bdns-924812",
   "h": "0b097f72871627f0",
   "titulo": "Subvenciones para la realización de obras e instalaciones destinadas a favorecer las condiciones de accesibilidad en los elementos comunes",
@@ -607,19 +219,6 @@
   "caracteresRevision": 619,
   "docsCambiados": 1,
   "docsSinCambios": 1
- },
- {
-  "id": "bdns-940194",
-  "h": "6a09d1992f86167d",
-  "titulo": "X beca de investigación en tándem \"ribera\"",
-  "organismoSugerido": "ayto-irun",
-  "organismoFuente": "Ayuntamiento de irun",
-  "archivo": "cache/fuentes/bdns-940194-42b4812d.txt",
-  "caracteres": 63079,
-  "archivoRevision": "cache/revision/bdns-940194-42b4812d.txt",
-  "caracteresRevision": 3239,
-  "docsCambiados": 1,
-  "docsSinCambios": 6
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -655,19 +254,6 @@
   "caracteresRevision": 104167,
   "docsCambiados": 13,
   "docsSinCambios": 0
- },
- {
-  "id": "bdns-944222",
-  "h": "302617c0a83c6279",
-  "titulo": "Subvenciones forales destinadas a proyectos de participación ciudadana y social promovidos por entidades locales",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-944222-ca6946f1.txt",
-  "caracteres": 129162,
-  "archivoRevision": "cache/revision/bdns-944222-ca6946f1.txt",
-  "caracteresRevision": 578,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
  },
  {
   "id": "bdns-948445",

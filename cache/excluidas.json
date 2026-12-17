@@ -558,5 +558,15 @@
   "parecidaA": "bdns-947991",
   "motivo": "Misma ayuda de Acción Social del Ayuntamiento de Donostia / San Sebastián para que personas sin hogar coman en centros hosteleros colaboradores, las dos por la BDNS y con el mismo trámite oficial: bdns-947991 es la convocatoria 2027 (tramitación anticipada, desde el 1/1/2027) y bdns-879086 la de 2026 (fin 31/12/2026).",
   "fecha": "2026-12-12"
+ },
+ "bdns-875077": {
+  "parecidaA": "bdns-949100",
+  "motivo": "Taxi Lagun de Durango: misma ayuda y misma página oficial; esta es la convocatoria de 2026 (publicada el 31/12/2025, con ficha) y la otra la de 2027 (del 04/01/2027 al 31/12/2027, sin ficha).",
+  "fecha": "2026-12-17"
+ },
+ "bdns-949100": {
+  "parecidaA": "bdns-875077",
+  "motivo": "Taxi Lagun de Durango: convocatoria de 2027 (del 04/01/2027 al 31/12/2027) de la misma ayuda que bdns-875077 (2026), misma página oficial.",
+  "fecha": "2026-12-17"
  }
 }
