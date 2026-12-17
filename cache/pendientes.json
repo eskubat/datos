@@ -351,7 +351,7 @@
  },
  {
   "id": "bdns-949431",
-  "h": "f599788ec0bca110",
+  "h": "15d5d1834fe25831",
   "titulo": "Sensibilizacion, educación para la transformacion social - programas bienales",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -362,7 +362,7 @@
  },
  {
   "id": "bdns-949429",
-  "h": "1b5c93cd8899f73f",
+  "h": "6fe0003e3c66c604",
   "titulo": "Sensibilizacion, educación para la transformacion social - programas anuales",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -373,7 +373,7 @@
  },
  {
   "id": "bdns-949428",
-  "h": "21f1cc1dfa5ab726",
+  "h": "1eff24228cdf399f",
   "titulo": "Cooperación internacional al desarrollo plurianuales",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -960,145 +960,6 @@
   "docsSinCambios": 10
  },
  {
-  "id": "eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjetivo-de-acceso-a-la-ocupacion-de-una-vivienda-o-alojamiento-dotacional",
-  "h": "17ab0efa815ed51d",
-  "titulo": "Reconocimiento del derecho subjetivo de acceso a la ocupación de una vivienda o alojamiento dotacional",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjeti-b46023b8.txt",
-  "caracteres": 145710,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjeti-b46023b8.txt",
-  "caracteresRevision": 81056,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "eus-servicios-0048214",
-  "h": "66918a48afef2c58",
-  "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Gipuzkoa",
-  "archivo": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteres": 262249,
-  "archivoRevision": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteresRevision": 262249
- },
- {
-  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "h": "6e8796504d55122e",
-  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "eus-ayuda-subvencion-2022-ingreso-minimo-vital-imv-weblan01-content-es",
-  "h": "badd0ec798f699fc",
-  "titulo": "Ingreso Mínimo Vital - IMV",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2022-ingreso-minimo-vital-imv-weblan01--df256108.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2022-ingreso-minimo-vital-imv-weblan01--df256108.txt",
-  "caracteresRevision": 9229,
-  "docsCambiados": 2,
-  "docsSinCambios": 1
- },
- {
-  "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es",
-  "h": "328f9b6ab40d7f92",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es-3cfdb23e.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es-3cfdb23e.txt",
-  "caracteresRevision": 135412,
-  "docsCambiados": 5,
-  "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2021-programa-de-anticipos-reintegrables-destinados-a-inversiones-en-eficiencia-energetica-y-uso-de-energias-renovables-gauzatu-energia-2021",
-  "h": "63dfbea1a7123975",
-  "titulo": "Programa de anticipos reintegrables destinados a inversiones en eficiencia energética y uso de energías renovables. Gauzatu Energía",
-  "organismoSugerido": "gv",
-  "organismoFuente": "",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2021-programa-de-anticipos-reintegrable-7b7c5922.txt",
-  "caracteres": 16753,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2021-programa-de-anticipos-reintegrable-7b7c5922.txt",
-  "caracteresRevision": 11955,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es",
-  "h": "9841812462b09cea",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es-b767cedf.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es-b767cedf.txt",
-  "caracteresRevision": 131765,
-  "docsCambiados": 5,
-  "docsSinCambios": 0
- },
- {
-  "id": "eus-rehabilitacion-comunidad",
-  "h": "d58aba9a928b3926",
-  "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Bizkaia",
-  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-rehabilitacion-comunidad-f98f0c2a.txt",
-  "caracteresRevision": 212188,
-  "docsCambiados": 2,
-  "docsSinCambios": 6
- },
- {
-  "id": "eus-rehabilitacion-particular",
-  "h": "b994a9a6c3946630",
-  "titulo": "Ayudas y préstamos cualificados para obras particulares",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Bizkaia",
-  "archivo": "cache/fuentes/eus-rehabilitacion-particular-e69100fe.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-rehabilitacion-particular-e69100fe.txt",
-  "caracteresRevision": 260308,
-  "docsCambiados": 2,
-  "docsSinCambios": 2
- },
- {
-  "id": "eus-ayuda-subvencion-2016-renta-de-garantia-de-ingresos-rgi-weblan01-content-es",
-  "h": "f1ff27c1ad077a30",
-  "titulo": "Renta de garantía de ingresos - RGI",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2016-renta-de-garantia-de-ingresos-rgi--aef2471b.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2016-renta-de-garantia-de-ingresos-rgi--aef2471b.txt",
-  "caracteresRevision": 255919,
-  "docsCambiados": 3,
-  "docsSinCambios": 6
- },
- {
-  "id": "eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-las-victimas-reconocidas-de-vulneraciones-de-derechos-humanos-decreto-107-2012-y-ley-12-2016",
-  "h": "0fae82d4145a04b1",
-  "titulo": "Ayuda psicológica y sanitaria para las víctimas reconocidas de vulneraciones de derechos humanos",
-  "organismoSugerido": "gv-justicia",
-  "organismoFuente": "Justicia y Derechos Humanos",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-31808972.txt",
-  "caracteres": 123983,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-31808972.txt",
-  "caracteresRevision": 12300,
-  "docsCambiados": 1,
-  "docsSinCambios": 5
- },
- {
   "id": "eus-ayuda-subvencion-2026-cuots-2026-weblan01-content-es",
   "h": "9a13fcdb031b5980",
   "titulo": "Subvenciones consistentes en el abono de cuotas a la Seguridad Social a las personas perceptoras de la prestación por desempleo en su modalidad",
@@ -1123,45 +984,6 @@
   "caracteresRevision": 18359,
   "docsCambiados": 3,
   "docsSinCambios": 10
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260417i3floatpartzuergoa",
-  "h": "52e6be87f4b028e4",
-  "titulo": "I3float, eólica marina. 2 próximas convocatorias para hasta 50 pymes colaboradoras",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Energía",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
-  "caracteres": 35509,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
-  "caracteresRevision": 13538,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
-  "h": "19dbe14dc9e1f5ed",
-  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Agricultura y Desarrollo Rural",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteres": 32915,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteresRevision": 12634,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
-  "h": "4a608f5080f02324",
-  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Empresa e Industria",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteres": 43891,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteresRevision": 25839,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
@@ -1227,6 +1049,45 @@
   "caracteresRevision": 12645,
   "docsCambiados": 1,
   "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260417i3floatpartzuergoa",
+  "h": "52e6be87f4b028e4",
+  "titulo": "I3float, eólica marina. 2 próximas convocatorias para hasta 50 pymes colaboradoras",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Energía",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
+  "caracteres": 35509,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
+  "caracteresRevision": 13538,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
+  "h": "19dbe14dc9e1f5ed",
+  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Agricultura y Desarrollo Rural",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteres": 32915,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteresRevision": 12634,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
+  "h": "4a608f5080f02324",
+  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Empresa e Industria",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteres": 43891,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteresRevision": 25839,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
  },
  {
   "id": "eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-actividad-sindical-en-la-administracion-de-la-comunidad-autonoma-de-euskadi-2025",
@@ -1583,6 +1444,17 @@
   "caracteresRevision": 2802
  },
  {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "eeb3445fa993dadf",
+  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteres": 7670,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteresRevision": 7670
+ },
+ {
   "id": "prest-gipuzkoa-pece",
   "h": "4db812c61b82e5da",
   "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
@@ -1591,19 +1463,6 @@
   "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
   "caracteres": 217153,
   "archivoRevision": "cache/revision/prest-gipuzkoa-pece-cedb76bd.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "prest-gipuzkoa-pevs",
-  "h": "9f00b388cd965efe",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteres": 216103,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
   "caracteresRevision": 174041,
   "docsCambiados": 2,
   "docsSinCambios": 11
@@ -1622,15 +1481,17 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "eeb3445fa993dadf",
-  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
+  "id": "prest-gipuzkoa-pevs",
+  "h": "9f00b388cd965efe",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
   "organismoSugerido": "dfg",
   "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteres": 7670,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteresRevision": 7670
+  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "caracteres": 216103,
+  "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "caracteresRevision": 174041,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
  },
  {
   "id": "prest-araba-pecef",
@@ -1807,6 +1668,17 @@
   "caracteresRevision": 300000
  },
  {
+  "id": "sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de-proye-2026",
+  "h": "46b0f410cb762c09",
+  "titulo": "Ayudas a autoras y autores audiovisuales: desarrollo de proyectos",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
+  "caracteres": 66193,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
+  "caracteresRevision": 66193
+ },
+ {
   "id": "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027",
   "h": "a6afdeb3439cb16e",
   "titulo": "Convocatoria de Reflexión sobre Retos Sociales",
@@ -1862,6 +1734,17 @@
   "caracteres": 20731,
   "archivoRevision": "cache/fuentes/bdns-948851-48cac7f7.txt",
   "caracteresRevision": 20731
+ },
+ {
+  "id": "sgae-el-nido-retiro-de-composicion-de-canciones-en-la-naturaleza--2027",
+  "h": "ba0da5c5298427b2",
+  "titulo": "El Nido – Retiro de composición de canciones en la naturaleza | Convocatoria abierta",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteres": 16731,
+  "archivoRevision": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteresRevision": 16731
  },
  {
   "id": "bdns-947744",
