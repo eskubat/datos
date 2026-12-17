@@ -13,6 +13,19 @@
   "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-0ef0f0b5.txt"
  },
  {
+  "id": "prev-viceconsejeria-de-juventud-y-reto-demografico-cae-cooperante-juventud-programa-v",
+  "h": "cb7bc4ffff06ea63",
+  "titulo": "Programa \"Juventud Vasca Cooperante\" de la CAE",
+  "mes": 12,
+  "años": [
+   2023,
+   2024,
+   2025
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-juventud-y-reto-demografico-cae-coope-a2c27a11.txt"
+ },
+ {
   "id": "prev-investigacion-e-innovacion-rtd-educacion-y-cultura-eac-becas-cog-consejo-consoli",
   "h": "6c5c419835a9a57f",
   "titulo": "ERC. Consejo Europeo de Investigación: becas de consolidación",
@@ -48,6 +61,19 @@
   ],
   "organismo": "Gobierno Vasco",
   "archivo": "cache/fuentes_prox/prev-comunicacion-comm-investigacion-e-innovacion-rtd-empres-220cc30e.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-juventud-y-reto-demografico-cae-cooperante-juventud-presentaci",
+  "h": "4cc698987c9c92e7",
+  "titulo": "Presentación de proyectos para el programa \"Juventud Vasca Cooperante\" de la CAE",
+  "mes": 12,
+  "años": [
+   2023,
+   2024,
+   2025
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-juventud-y-reto-demografico-cae-coope-7ce52c28.txt"
  },
  {
   "id": "prev-viceconsejeria-de-politica-universitaria-aplicada-ayudas-basica-investigacion-pe",
@@ -88,8 +114,47 @@
   "archivo": "cache/fuentes_prox/prev-direccion-general-de-osalan-subdireccion-de-planificaci-e97972fc.txt"
  },
  {
+  "id": "prev-direccion-de-emakunde-actividades-asociaciones-comportamientos-contra-durante-fu",
+  "h": "6c7ab350a78c1d28",
+  "titulo": "(prevención comportamientos violentos) Subvenciones a organizaciones, asociaciones y fundaciones",
+  "mes": 1,
+  "años": [
+   2023,
+   2025,
+   2026
+  ],
+  "organismo": "Emakunde",
+  "archivo": "cache/fuentes_prox/prev-direccion-de-emakunde-actividades-asociaciones-comporta-3ccc46bc.txt"
+ },
+ {
+  "id": "prev-director-a-general-de-lanbide-servicio-publico-vasco-de-empleo-acceso-ayudas-des",
+  "h": "91c19ae3544d252d",
+  "titulo": "Ayudas para el desarrollo de proyectos singulares de inserción e innovación socio-laboral para personas trabajadoras ocupadas y desempleadas",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2025
+  ],
+  "organismo": "Lanbide",
+  "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-4367ef4b.txt"
+ },
+ {
+  "id": "prev-director-a-general-de-lanbide-servicio-publico-vasco-de-empleo-ambito-analisis-a",
+  "h": "a60d913dc07fdb4f",
+  "titulo": "Convocatoria de las ayudas económicas para la elaboración de Estudios y Análisis de Detección de Necesidades de Formación Sectoriales",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2025
+  ],
+  "organismo": "Lanbide",
+  "archivo": "cache/fuentes_prox/prev-director-a-general-de-lanbide-servicio-publico-vasco-de-611ac936.txt"
+ },
+ {
   "id": "prev-subdireccion-tecnica-de-osalan-direccion-general-de-osalan-area-basica-delegadas",
-  "h": "d1d24828ec8b1086",
+  "h": "158d9ac2f1644089",
   "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Normativa",
   "mes": 1,
   "años": [
@@ -103,7 +168,7 @@
  },
  {
   "id": "prev-subdireccion-tecnica-de-osalan-direccion-general-de-osalan-area-basica-delegadas",
-  "h": "d1d24828ec8b1086",
+  "h": "158d9ac2f1644089",
   "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica",
   "mes": 1,
   "años": [
@@ -114,6 +179,18 @@
   ],
   "organismo": "Osalan",
   "archivo": "cache/fuentes_prox/prev-subdireccion-tecnica-de-osalan-direccion-general-de-osa-21dda410.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-tecnologia-innovacion-y-transformacion-digital-consejero-a-de-",
+  "h": "be1809ee39bc0213",
+  "titulo": "Elkartek. Programa de Ayudas a la Investigación Colaborativa en áreas estratégicas",
+  "mes": 1,
+  "años": [
+   2023,
+   2024
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-tecnologia-innovacion-y-transformacio-b80b1e54.txt"
  },
  {
   "id": "prev-investigacion-e-innovacion-rtd-empresa-e-industria-entr-ayudas-concepto-consejo-",
@@ -217,8 +294,21 @@
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-politica-universitaria-viceconsejeria-f8df7edb.txt"
  },
  {
+  "id": "prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-politica-linguistica-creacion",
+  "h": "c46a94a08db903b0",
+  "titulo": "Subvenciones a la creación cultural: textos teatrales",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-poli-5bec50d6.txt"
+ },
+ {
   "id": "prev-consejero-a-de-cultura-y-politica-linguistica-viceconsejeria-de-cultura-cinemato",
-  "h": "fbf7d6ebcbd21955",
+  "h": "cdd1a721d682b860",
   "titulo": "Subvenciones a la creación cultural: guiones cinematográficos",
   "mes": 1,
   "años": [
@@ -230,8 +320,21 @@
   "archivo": "cache/fuentes_prox/prev-consejero-a-de-cultura-y-politica-linguistica-viceconse-26bdd03e.txt"
  },
  {
+  "id": "prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-politica-linguistica-composic",
+  "h": "aa847d858b500dbb",
+  "titulo": "Subvenciones a la creación cultural: composición musical",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-poli-18d2ca4c.txt"
+ },
+ {
   "id": "prev-consejero-a-de-cultura-y-politica-linguistica-viceconsejeria-de-cultura-creacion",
-  "h": "2f930b3e3a282734",
+  "h": "cdae75125de451e5",
   "titulo": "Subvenciones a la creación cultural",
   "mes": 1,
   "años": [
@@ -240,6 +343,19 @@
   ],
   "organismo": "Gobierno Vasco",
   "archivo": "cache/fuentes_prox/prev-consejero-a-de-cultura-y-politica-linguistica-viceconse-63ec467b.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-politica-linguistica-cortas-c",
+  "h": "516ef349704e8c94",
+  "titulo": "Subvenciones a la creación cultural: creación de cuentos y novelas cortas en euskera",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-poli-40ba50d4.txt"
  },
  {
   "id": "prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-politica-linguistica-coreogra",
@@ -268,7 +384,7 @@
  },
  {
   "id": "prev-director-a-general-de-lanbide-servicio-publico-vasco-de-empleo-acciones-ambitos-",
-  "h": "c27018e44fa04b7b",
+  "h": "7c71904265ace91f",
   "titulo": "Convocatoria de subvenciones para la formación con compromiso de contratación y formación y contratación de mujeres y hombres desempleadas/os",
   "mes": 1,
   "años": [

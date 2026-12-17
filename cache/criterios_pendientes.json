@@ -1,1 +1,528 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es",
+  "h": "34c6a5507135fbf7",
+  "titulo": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "empleo",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es-9f1f310b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942867",
+  "h": "87093398407940f3",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-942867-b8c1ff89.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-941291",
+  "h": "407de475c7ff0efa",
+  "titulo": "Premios del certamen de teatro aficionado Ana María Vidal de Brunete",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-webhabe00-edukiak-es",
+  "h": "ece15d51d7539c40",
+  "titulo": "Revisión del examen oral de la convocatoria de-2",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-we-36e9ac13.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es",
+  "h": "a6fedec2a2f6ac95",
+  "titulo": "Ayudas a proyectos de acción humanitaria (PRE)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es-ff1aeb42.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027",
+  "h": "30c1ccfa98a74d34",
+  "titulo": "Ayudas para digitalizar la industria alimentaria y de la madera",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "digitalizacion",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027-176c6914.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-eiaaffuntsaarrantzagarape",
+  "h": "454c6fa0822e25c5",
+  "titulo": "Pesca: el FEMPA, Fondo Europeo Marítimo, de Pesca y de Acuicultura",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eiaaffuntsaarrantzagarape-e9ad348d.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-930698",
+  "h": "fb82e8eba44ed1e9",
+  "titulo": "Ayudas a jóvenes para acceder a consultas de atención psicológica",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-930698-f112b764.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927360",
+  "h": "6246c86ff5704f25",
+  "titulo": "Subvención deportiva anual a otorgar en para la (Inversión en material de deportes náuticos)",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-927360-769e4719.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-gv-gaztelagun-2026",
+  "h": "9dc2dc6987c894e2",
+  "titulo": "Ayudas al alquiler de vivienda del Programa Gaztelagun",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "social"
+  ],
+  "archivo": "cache/fuentes/extra-gv-gaztelagun-2026-e557d91f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947086",
+  "h": "1a2d9fc1c0577e56",
+  "titulo": "Subvenciones para aprender euskera",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-947086-797fff4b.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-investigacion-ssl-2027",
+  "h": "1f97e1e2b1c1f366",
+  "titulo": "Subvenciones Proyectos Investigación en Prevención de Riesgos Laborales",
+  "para": [],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-isv-inversion-2027",
+  "h": "3c69add4bf9e334a",
+  "titulo": "ISV Inversión - Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-uni-mugi",
+  "h": "097053c1de2aa157",
+  "titulo": "Subvenciones a las universidades, centros universitarios",
+  "para": [
+   "autonomo",
+   "ayuntamiento",
+   "particular"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-ayudas-seguros-ganaderos-2026",
+  "h": "b579a8e795224025",
+  "titulo": "Ayudas para contratar seguros ganaderos",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-seguros-ganaderos-2026-c3505cc9.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-01362003",
+  "h": "8ccf2a341aa53df3",
+  "titulo": "Ayudas para fomentar el terroir de Rioja Alavesa con prácticas vitícolas",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-921473",
+  "h": "0310702d05e08a59",
+  "titulo": "Bases del concurso fotográfico para realizar el calendario Municipal",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-921473-3b2c356e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947087",
+  "h": "5621bcde4ce4244a",
+  "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-947087-c0de5aec.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "b85a1e2f7b77c416",
+  "titulo": "Ayudas con garantías de alquiler para propietarios de viviendas rurales",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
+  "h": "7c73bffcb75a7c9a",
+  "titulo": "Ayudas para inquilinos que buscan vivienda de alquiler en zonas rurales",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendatar-294510e7.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-zonas-limitaciones-naturales-o-especificas",
+  "h": "c91cdf83764a6ea5",
+  "titulo": "Ayudas a explotaciones agrarias en zonas de montaña o con limitaciones naturales",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-zonas-limitaciones-naturales-o-especificas-aa75601b.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-adopcion-compromisos-medioambientales",
+  "h": "5cc2724aaeca236a",
+  "titulo": "Ayudas por la adopción de compromisos medioambientales",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-adopcion-compromisos-medioambientales-431a4d61.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-inversiones-explotaciones-agrarias-2026",
+  "h": "95f9e4656cad7e96",
+  "titulo": "Ayudas para invertir en explotaciones agrarias",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
+  "h": "220a97a70eaae4af",
+  "titulo": "Becas Fuentes Documentales para investigar en el archivo foral",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios",
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
+  "h": "820a66e615889e8b",
+  "titulo": "Ayudas para pagar el gasóleo de productores agrarios",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-932843",
+  "h": "db2ea5a592a027b6",
+  "titulo": "Subvenciones al estudio del euskera en el curso 25/26",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-932843-5d0faeb5.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pnc-jubilacion",
+  "h": "164b01e0e7655aa0",
+  "titulo": "Pensión no contributiva de jubilación (PNC jubilación)",
+  "para": [],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bono-social-electrico",
+  "h": "291c781dc190c37a",
+  "titulo": "Bono social eléctrico para consumidores vulnerables",
+  "para": [],
+  "temas": [
+   "vivienda",
+   "comercio",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pnc-incapacidad",
+  "h": "44b29ea8a9eb6ca6",
+  "titulo": "Pensión no contributiva de incapacidad (PNC incapacidad)",
+  "para": [],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "b81aeaedb61ce26d",
+  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
+  "para": [],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pecef",
+  "h": "d6bd6cf62fd8c503",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "para": [],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pecef-4394fb7e.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pvs",
+  "h": "06a449533e82df22",
+  "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
+  "para": [],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-ss-nacimiento-cuidado-menor",
+  "h": "c3a6cbc430c5cbc9",
+  "titulo": "Prestación por nacimiento y cuidado de menor",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-ss-nacimiento-cuidado-menor-0ca56890.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-peap",
+  "h": "b87f8d63e0f2d2ad",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "para": [],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "b453632287e8fdca",
+  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-gipuzkoa-pece",
+  "h": "c3e8c7905c8908ae",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
+  "para": [],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-gipuzkoa-peap",
+  "h": "1898d217dae991f4",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "para": [],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-gipuzkoa-pevs",
+  "h": "28b40ca45cc41020",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "para": [],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-araba-pecef",
+  "h": "9e66abe0e88782db",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "vivienda",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-araba-peap",
+  "h": "f21d366ee600ecb9",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "para": [],
+  "temas": [
+   "empleo",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "6a1099866af3382e",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "revisar": true
+ }
+]

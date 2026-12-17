@@ -1,5 +1,18 @@
 [
  {
+  "id": "eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es",
+  "h": "855912ab0736f00f",
+  "titulo": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es-9f1f310b.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-ceesa-2027-weblan01-content-es-9f1f310b.txt",
+  "caracteresRevision": 232683,
+  "docsCambiados": 4,
+  "docsSinCambios": 5
+ },
+ {
   "id": "bdns-942055",
   "h": "f3f86f02f83de69d",
   "titulo": "Convocatoria del XL Concurso Literario",
@@ -11,6 +24,32 @@
   "caracteresRevision": 1229,
   "docsCambiados": 0,
   "docsSinCambios": 8
+ },
+ {
+  "id": "eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-webhabe00-edukiak-es",
+  "h": "516ee5e40c30c0f1",
+  "titulo": "Revisión del examen oral de la convocatoria de-2",
+  "organismoSugerido": "habe",
+  "organismoFuente": "HABE - Instituto de Alfabetización y Reeuskaldunización de Adultos",
+  "archivo": "cache/fuentes/eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-we-36e9ac13.txt",
+  "caracteres": 299202,
+  "archivoRevision": "cache/revision/eus-revision-del-examen-oral-de-la-convocatoria-de-2026-2-we-36e9ac13.txt",
+  "caracteresRevision": 103369,
+  "docsCambiados": 9,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es",
+  "h": "a0a03a73501e93e6",
+  "titulo": "Ayudas a proyectos de acción humanitaria (PRE)",
+  "organismoSugerido": "elankidetza",
+  "organismoFuente": "Dirección de eLankidetza",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es-ff1aeb42.txt",
+  "caracteres": 341828,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-ah-pre-2026-webela01-hasiera-es-ff1aeb42.txt",
+  "caracteresRevision": 95196,
+  "docsCambiados": 5,
+  "docsSinCambios": 9
  },
  {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
@@ -186,27 +225,27 @@
  },
  {
   "id": "bdns-930698",
-  "h": "79ce5f2f16fa845a",
+  "h": "5e4b722131aa7f4d",
   "titulo": "Ayudas a jóvenes para acceder a consultas de atención psicológica",
   "organismoSugerido": "ayto-zaldibar",
   "organismoFuente": "Ayuntamiento de zaldibar",
   "archivo": "cache/fuentes/bdns-930698-f112b764.txt",
-  "caracteres": 1932,
+  "caracteres": 3030,
   "archivoRevision": "cache/fuentes/bdns-930698-f112b764.txt",
-  "caracteresRevision": 1932
+  "caracteresRevision": 3030
  },
  {
   "id": "bdns-927360",
-  "h": "5ff0ba28a8394595",
+  "h": "e14a60e407bd9012",
   "titulo": "Subvención deportiva anual a otorgar en para la (Inversión en material de deportes náuticos)",
   "organismoSugerido": "ayto-getxo",
   "organismoFuente": "Ayuntamiento de getxo",
   "archivo": "cache/fuentes/bdns-927360-769e4719.txt",
-  "caracteres": 246628,
+  "caracteres": 180716,
   "archivoRevision": "cache/revision/bdns-927360-769e4719.txt",
-  "caracteresRevision": 132501,
+  "caracteresRevision": 119701,
   "docsCambiados": 2,
-  "docsSinCambios": 4
+  "docsSinCambios": 3
  },
  {
   "id": "bdns-923213",
@@ -361,6 +400,19 @@
   "caracteresRevision": 1723
  },
  {
+  "id": "extra-gv-gaztelagun-2026",
+  "h": "e0328dd15e454934",
+  "titulo": "Ayudas al alquiler de vivienda del Programa Gaztelagun",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Gobierno Vasco - Departamento de Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/extra-gv-gaztelagun-2026-e557d91f.txt",
+  "caracteres": 287475,
+  "archivoRevision": "cache/revision/extra-gv-gaztelagun-2026-e557d91f.txt",
+  "caracteresRevision": 100703,
+  "docsCambiados": 3,
+  "docsSinCambios": 6
+ },
+ {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
   "h": "48d33c5a11f774e7",
   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
@@ -413,6 +465,17 @@
   "docsSinCambios": 6
  },
  {
+  "id": "bdns-947086",
+  "h": "8f6eb066011087fc",
+  "titulo": "Subvenciones para aprender euskera",
+  "organismoSugerido": "ayto-anoeta",
+  "organismoFuente": "Ayuntamiento de anoeta",
+  "archivo": "cache/fuentes/bdns-947086-797fff4b.txt",
+  "caracteres": 200091,
+  "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
+  "caracteresRevision": 200091
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-razas-puras-2027",
   "h": "94bf5aa32bb2875b",
   "titulo": "Comunicación previa - Ayudas a las asociaciones ganaderas de razas puras de la Comunidad Autónoma del País Vasco",
@@ -448,6 +511,17 @@
   "caracteres": 86404,
   "archivoRevision": "cache/fuentes/bdns-948620-606b62e8.txt",
   "caracteresRevision": 86404
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-investigacion-ssl-2027",
+  "h": "1e59de2463f8271c",
+  "titulo": "Subvenciones Proyectos Investigación en Prevención de Riesgos Laborales",
+  "organismoSugerido": "osalan",
+  "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
+  "caracteres": 299999,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
+  "caracteresRevision": 299999
  },
  {
   "id": "bog-c2606772-htm",
@@ -498,6 +572,17 @@
   "caracteresRevision": 3385,
   "docsCambiados": 1,
   "docsSinCambios": 7
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-isv-inversion-2027",
+  "h": "6ea8851a84581b07",
+  "titulo": "ISV Inversión - Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "caracteresRevision": 300000
  },
  {
   "id": "bdns-926253",
@@ -557,6 +642,19 @@
   "caracteres": 6320,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
   "caracteresRevision": 6320
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-uni-mugi",
+  "h": "75acc648c226763f",
+  "titulo": "Subvenciones a las universidades, centros universitarios",
+  "organismoSugerido": "gv-ciencia",
+  "organismoFuente": "Ciencia, Universidades e Innovación",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "caracteresRevision": 104167,
+  "docsCambiados": 13,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-944222",
@@ -834,7 +932,7 @@
  },
  {
   "id": "bdns-921473",
-  "h": "4fd1d114dac1ad60",
+  "h": "2926c6c31109703f",
   "titulo": "Bases del concurso fotográfico para realizar el calendario Municipal",
   "organismoSugerido": "ayto-beasain",
   "organismoFuente": "Ayuntamiento de beasain",
@@ -954,14 +1052,14 @@
  },
  {
   "id": "bdns-947087",
-  "h": "237c68227bb94633",
+  "h": "7adaa9ea3c049058",
   "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
   "organismoSugerido": "ayto-donostia-san-sebastian",
   "organismoFuente": "Ayuntamiento de donostia/san sebastián",
   "archivo": "cache/fuentes/bdns-947087-c0de5aec.txt",
-  "caracteres": 286254,
+  "caracteres": 289816,
   "archivoRevision": "cache/fuentes/bdns-947087-c0de5aec.txt",
-  "caracteresRevision": 286254
+  "caracteresRevision": 289816
  },
  {
   "id": "bdns-944630",
@@ -1179,6 +1277,45 @@
   "docsSinCambios": 10
  },
  {
+  "id": "eus-ayuda-subvencion-2026-260417i3floatpartzuergoa",
+  "h": "52e6be87f4b028e4",
+  "titulo": "I3float, eólica marina. 2 próximas convocatorias para hasta 50 pymes colaboradoras",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Energía",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
+  "caracteres": 35509,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
+  "caracteresRevision": 13538,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
+  "h": "19dbe14dc9e1f5ed",
+  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Agricultura y Desarrollo Rural",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteres": 32915,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteresRevision": 12634,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
+  "h": "4a608f5080f02324",
+  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Empresa e Industria",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteres": 43891,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteresRevision": 25839,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
   "h": "5887c4c00fd0200d",
   "titulo": "Ayudas mensuales a familias con hijas o hijos",
@@ -1244,45 +1381,6 @@
   "docsSinCambios": 12
  },
  {
-  "id": "eus-ayuda-subvencion-2026-260417i3floatpartzuergoa",
-  "h": "52e6be87f4b028e4",
-  "titulo": "I3float, eólica marina. 2 próximas convocatorias para hasta 50 pymes colaboradoras",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Energía",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
-  "caracteres": 35509,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
-  "caracteresRevision": 13538,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
-  "h": "19dbe14dc9e1f5ed",
-  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Agricultura y Desarrollo Rural",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteres": 32915,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteresRevision": 12634,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
-  "h": "4a608f5080f02324",
-  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Empresa e Industria",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteres": 43891,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteresRevision": 25839,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
   "id": "eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-actividad-sindical-en-la-administracion-de-la-comunidad-autonoma-de-euskadi-2025",
   "h": "b0619b2214281917",
   "titulo": "Ayuda para la financiación de la actividad sindical en la Administración de la Comunidad Autónoma de Euskadi",
@@ -1294,6 +1392,19 @@
   "caracteresRevision": 136756,
   "docsCambiados": 2,
   "docsSinCambios": 11
+ },
+ {
+  "id": "ara-ayudas-adopcion-compromisos-medioambientales",
+  "h": "fa4aede73ac6e728",
+  "titulo": "Ayudas por la adopción de compromisos medioambientales",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-adopcion-compromisos-medioambientales-431a4d61.txt",
+  "caracteres": 114949,
+  "archivoRevision": "cache/revision/ara-ayudas-adopcion-compromisos-medioambientales-431a4d61.txt",
+  "caracteresRevision": 87443,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -1351,17 +1462,6 @@
   "caracteresRevision": 854,
   "docsCambiados": 1,
   "docsSinCambios": 2
- },
- {
-  "id": "bdns-947086",
-  "h": "c00f47b88109e308",
-  "titulo": "Subvenciones para aprender euskera",
-  "organismoSugerido": "ayto-anoeta",
-  "organismoFuente": "Ayuntamiento de anoeta",
-  "archivo": "cache/fuentes/bdns-947086-797fff4b.txt",
-  "caracteres": 198341,
-  "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
-  "caracteresRevision": 198341
  },
  {
   "id": "bdns-947051",
@@ -1476,16 +1576,16 @@
  },
  {
   "id": "bdns-932843",
-  "h": "c97092562896b3d3",
+  "h": "58b624baa36eb2a1",
   "titulo": "Subvenciones al estudio del euskera en el curso 25/26",
   "organismoSugerido": "ayto-ortuella",
   "organismoFuente": "Ayuntamiento de ortuella",
   "archivo": "cache/fuentes/bdns-932843-5d0faeb5.txt",
-  "caracteres": 31480,
+  "caracteres": 16196,
   "archivoRevision": "cache/revision/bdns-932843-5d0faeb5.txt",
-  "caracteresRevision": 15677,
+  "caracteresRevision": 15528,
   "docsCambiados": 1,
-  "docsSinCambios": 2
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-923970",
@@ -1559,107 +1659,158 @@
  },
  {
   "id": "prest-bizkaia-pnc-jubilacion",
-  "h": "88f048aed1c7a35e",
+  "h": "c99cddd05d6c0846",
   "titulo": "Pensión no contributiva de jubilación (PNC jubilación)",
   "organismoSugerido": "dfb",
   "organismoFuente": "Diputación Foral de Bizkaia",
   "archivo": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
-  "caracteres": 10853,
-  "archivoRevision": "cache/revision/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
-  "caracteresRevision": 580,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 395,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
+  "caracteresRevision": 395
  },
  {
   "id": "prest-bizkaia-pnc-incapacidad",
-  "h": "ee019d7856f3161b",
+  "h": "812fdd1b4ba78340",
   "titulo": "Pensión no contributiva de incapacidad (PNC incapacidad)",
   "organismoSugerido": "dfb",
   "organismoFuente": "Diputación Foral de Bizkaia",
   "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
-  "caracteres": 10810,
-  "archivoRevision": "cache/revision/prest-bizkaia-pnc-incapacidad-55586f81.txt",
-  "caracteresRevision": 581,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 396,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
+  "caracteresRevision": 396
+ },
+ {
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "08014889e27a4cac",
+  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteres": 2802,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteresRevision": 2802
  },
  {
   "id": "prest-bizkaia-pecef",
-  "h": "29d9f78c22b8ec73",
+  "h": "d4b4d63d06748b2d",
   "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
   "organismoSugerido": "dfb",
   "organismoFuente": "Diputación Foral de Bizkaia",
   "archivo": "cache/fuentes/prest-bizkaia-pecef-4394fb7e.txt",
-  "caracteres": 18646,
-  "archivoRevision": "cache/revision/prest-bizkaia-pecef-4394fb7e.txt",
-  "caracteresRevision": 571,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 386,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-pecef-4394fb7e.txt",
+  "caracteresRevision": 386
  },
  {
   "id": "prest-bizkaia-pvs",
-  "h": "66e6af9273abbbdb",
+  "h": "79b6aebc89cb7461",
   "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
   "organismoSugerido": "dfb",
   "organismoFuente": "Diputación Foral de Bizkaia",
   "archivo": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
-  "caracteres": 14877,
-  "archivoRevision": "cache/revision/prest-bizkaia-pvs-2750a8d0.txt",
-  "caracteresRevision": 569,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 384,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
+  "caracteresRevision": 384
  },
  {
   "id": "prest-bizkaia-peap",
-  "h": "52bad477eca34f58",
+  "h": "dc51c9db825ef627",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
   "organismoSugerido": "dfb",
   "organismoFuente": "Diputación Foral de Bizkaia",
   "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
-  "caracteres": 22643,
-  "archivoRevision": "cache/revision/prest-bizkaia-peap-a9c32ff2.txt",
-  "caracteresRevision": 570,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 385,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
+  "caracteresRevision": 385
+ },
+ {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "eeb3445fa993dadf",
+  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteres": 7670,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteresRevision": 7670
  },
  {
   "id": "prest-gipuzkoa-pece",
-  "h": "c55ab8888dc333ef",
+  "h": "4db812c61b82e5da",
   "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
   "organismoSugerido": "dfg",
   "organismoFuente": "Diputación Foral de Gipuzkoa",
   "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
-  "caracteres": 216986,
+  "caracteres": 217153,
   "archivoRevision": "cache/revision/prest-gipuzkoa-pece-cedb76bd.txt",
-  "caracteresRevision": 5281,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
+  "caracteresRevision": 174041,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
  },
  {
   "id": "prest-gipuzkoa-peap",
-  "h": "77348e4ba32856b5",
+  "h": "a7093d12632c0289",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
   "organismoSugerido": "dfg",
   "organismoFuente": "Diputación Foral de Gipuzkoa",
   "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteres": 218593,
+  "caracteres": 218760,
   "archivoRevision": "cache/revision/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteresRevision": 5281,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
+  "caracteresRevision": 174041,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
  },
  {
   "id": "prest-gipuzkoa-pevs",
-  "h": "93ed388acb8f9128",
+  "h": "9f00b388cd965efe",
   "titulo": "Prestación económica vinculada al servicio (PEVS)",
   "organismoSugerido": "dfg",
   "organismoFuente": "Diputación Foral de Gipuzkoa",
   "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteres": 215936,
+  "caracteres": 216103,
   "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteresRevision": 5281,
-  "docsCambiados": 1,
+  "caracteresRevision": 174041,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
+ },
+ {
+  "id": "prest-araba-pecef",
+  "h": "e50ccc4f62b39455",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
+  "caracteres": 284425,
+  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
+  "caracteresRevision": 31044,
+  "docsCambiados": 2,
+  "docsSinCambios": 10
+ },
+ {
+  "id": "prest-araba-peap",
+  "h": "bc0ac6783c6d5a0b",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
+  "caracteres": 436235,
+  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
+  "caracteresRevision": 26962,
+  "docsCambiados": 2,
   "docsSinCambios": 12
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "2adfa19d034fa4a0",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "caracteres": 550313,
+  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
+  "caracteresRevision": 828,
+  "docsCambiados": 0,
+  "docsSinCambios": 6
  },
  {
   "id": "prest-bizkaia-lismi-movilidad",
@@ -2038,5 +2189,29 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "prest-bono-social-electrico",
+  "h": "c01cdcb15cb60c45",
+  "titulo": "Bono social eléctrico para consumidores vulnerables",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
+  "caracteres": 299999,
+  "archivoRevision": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
+  "caracteresRevision": 299999
+ },
+ {
+  "id": "prest-ss-nacimiento-cuidado-menor",
+  "h": "c2e912080847bc90",
+  "titulo": "Prestación por nacimiento y cuidado de menor",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-ss-nacimiento-cuidado-menor-0ca56890.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/prest-ss-nacimiento-cuidado-menor-0ca56890.txt",
+  "caracteresRevision": 22013,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
  }
 ]
