@@ -1258,7 +1258,16 @@
   "urls": [
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2024/04/30/II-2055_cas.pdf"
   ],
-  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases"
+  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
+  "estado": "fallo",
+  "fecha": "2026-12-17",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2024/04/30/II-2055_cas.pdf",
+    "motivo": "no es PDF (text/html, 44519 bytes)"
+   }
+  ]
  },
  "bdns-930698": {
   "titulo": "Bases de ayudas a jóvenes para consultas de atención psicológica del Ayuntamiento de Zaldibar (BOB 199, 17 de octubre de 2025)",
@@ -1266,7 +1275,16 @@
   "urls": [
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/10/17/II-6094_cas.pdf"
   ],
-  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases"
+  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
+  "estado": "fallo",
+  "fecha": "2026-12-17",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/10/17/II-6094_cas.pdf",
+    "motivo": "no es PDF (text/html, 49074 bytes)"
+   }
+  ]
  },
  "bdns-936227": {
   "titulo": "Bases de subvenciones para el alquiler de viviendas de jóvenes de 18 a 35 años del Ayuntamiento de Zaldibar (BOB 187, 30 de septiembre de 2026)",
@@ -1274,7 +1292,20 @@
   "urls": [
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/30/II-5006_cas.pdf"
   ],
-  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases"
+  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
+  "estado": "fallo",
+  "fecha": "2026-12-17",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/30/II-5006_cas.pdf",
+    "motivo": "no es PDF (text/html, 50818 bytes)"
+   },
+   {
+    "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/BOB-2026a187.pdf",
+    "motivo": "no es PDF (text/html, 45110 bytes)"
+   }
+  ]
  },
  "bdns-936259": {
   "titulo": "Bases de subvenciones para el apoyo al emprendimiento y sucesión de empresas del Ayuntamiento de Zaldibar (BOB 87, 9 de mayo de 2025)",
@@ -1282,6 +1313,15 @@
   "urls": [
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/05/09/II-2549_cas.pdf"
   ],
-  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases"
+  "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
+  "estado": "fallo",
+  "fecha": "2026-12-17",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/05/09/II-2549_cas.pdf",
+    "motivo": "no es PDF (text/html, 42654 bytes)"
+   }
+  ]
  }
 }
