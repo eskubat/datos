@@ -3409,5 +3409,16 @@
   "quien": "Claude",
   "prioridad": 164,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-practicas-instituciones-ue",
+  "titulo": "Fuente nueva: Instituciones de la UE (prácticas remuneradas)",
+  "detalle": "Las instituciones y agencias de la UE (Comisión Europea «Blue Book», Parlamento Europeo «Schuman», Consejo, Tribunal de Justicia, BCE, Tribunal de Cuentas, SEAE en delegaciones, CESE, Comité de las Regiones, BEI, Defensor del Pueblo, SEPD, agencias descentralizadas y empresas comunes) convocan cada año, en una o dos ventanas, prácticas remuneradas de 5 meses para personas tituladas universitarias o de FP de la UE, también de Euskadi. No nos llegan: no salen en la BDNS ni en el Funding & Tenders Portal. Confirmado en la página oficial del calendario de la Comisión (https://traineeships.ec.europa.eu/about/calendar-sessions_it): la sesión de octubre de 2027 del Blue Book se solicita del 15/02/2027 al 12/03/2027 (la de marzo de 2027 cerró el 4/09/2026); hoy no hay ninguna abierta que haya podido confirmar. Catálogo: la Representación Permanente de España ante la UE reúne todos los programas y publica un calendario previsto 2027-28 en PDF que actualiza cada mes (https://exteriores.gob.es/RepresentacionesPermanentes/EspanaUE/es/TrabajarenUE/Paginas/Practicas/INFORMACION.aspx; el PDF no se pudo leer en esta pasada); EPSO tiene además un buscador de prácticas. Calculo unas 15-20 ventanas al año. Solo páginas y PDF, sin datos abiertos. También del Parlamento Europeo: Premio Europeo Carlomagno de la Juventud (16-30 años, 7.500/5.000/2.500 €, anual con plazo hacia enero-febrero; fechas de 2027 sin confirmar). Encontrada por búsqueda web (Explorador, 18/12/2026). Leer el calendario de la Representación Permanente y publicar en cache/ayudas_extra.json cada programa con su página oficial mientras tenga el plazo abierto.",
+  "fuente": "Instituciones y agencias de la Unión Europea",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 54,
+  "estado": "pendiente",
+  "fecha": "2026-12-18"
  }
 ]
