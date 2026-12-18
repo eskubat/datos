@@ -1163,17 +1163,6 @@
   "docsSinCambios": 8
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
   "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
   "h": "08b4d6c425bc2993",
   "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendatarios",
@@ -1951,19 +1940,6 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-araba-pecef",
-  "h": "514bd6a652d95a72",
-  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
-  "caracteres": 284513,
-  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
-  "caracteresRevision": 224571,
-  "docsCambiados": 4,
-  "docsSinCambios": 8
- },
- {
   "id": "prest-araba-peap",
   "h": "5627e623b59c59a9",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
@@ -1977,17 +1953,17 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-araba-pevs",
-  "h": "be8bd2c52be19c00",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "id": "prest-araba-pecef",
+  "h": "514bd6a652d95a72",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "caracteres": 618691,
-  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
-  "caracteresRevision": 424774,
-  "docsCambiados": 5,
-  "docsSinCambios": 9
+  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
+  "caracteres": 284513,
+  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
+  "caracteresRevision": 224571,
+  "docsCambiados": 4,
+  "docsSinCambios": 8
  },
  {
   "id": "prest-bizkaia-lismi-movilidad",
@@ -1999,6 +1975,19 @@
   "caracteres": 386,
   "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "caracteresRevision": 386
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "be8bd2c52be19c00",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "caracteres": 618691,
+  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
+  "caracteresRevision": 424774,
+  "docsCambiados": 5,
+  "docsSinCambios": 9
  },
  {
   "id": "prest-euskadi-gazte-txartela",
