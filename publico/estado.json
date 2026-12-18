@@ -1,39 +1,39 @@
 {
   "version": 1,
-  "generado": "2026-12-18T17:29:25.664Z",
-  "total": 594,
+  "generado": "2026-12-18T18:17:29.594Z",
+  "total": 533,
   "porAmbito": {
     "municipio": 237,
-    "euskadi": 72,
-    "estado": 153,
+    "estado": 150,
     "ue": 32,
+    "euskadi": 14,
     "territorio": 100
   },
   "porEstado": {
-    "abierta": 448,
-    "proxima": 90,
+    "abierta": 391,
+    "proxima": 86,
     "sinfecha": 56
   },
-  "previstas": 768,
+  "previstas": 776,
   "fuentes": {
     "euskadi": {
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
-      "registros": 124,
-      "segundos": 45,
+      "registros": 0,
+      "segundos": 162,
       "erroresFicha": 0,
-      "leidos": 124,
-      "nuevas": 61,
+      "leidos": 0,
+      "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 128,
-      "bytes": 16465752
+      "descargas": 12,
+      "bytes": 0
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 22,
-      "segundos": 21,
+      "segundos": 28,
       "erroresFicha": 0,
       "leidos": 22,
       "nuevas": 5,
@@ -53,52 +53,52 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 17,
-      "bytes": 434383
+      "bytes": 432887
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1390,
-      "segundos": 210,
+      "segundos": 199,
       "erroresFicha": 0,
       "leidos": 1390,
-      "nuevas": 348,
-      "duplicadas": 3,
-      "unidas": 3,
-      "descargas": 1542,
+      "nuevas": 350,
+      "duplicadas": 0,
+      "unidas": 0,
+      "descargas": 1525,
       "bytes": 17093117
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 177,
-      "segundos": 6,
+      "segundos": 35,
       "erroresFicha": 0,
       "leidos": 177,
       "nuevas": 37,
       "duplicadas": 115,
       "unidas": 112,
       "descargas": 5,
-      "bytes": 606818
+      "bytes": 559082
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 34,
-      "segundos": 25,
+      "segundos": 172,
       "erroresFicha": 0,
       "leidos": 34,
-      "nuevas": 28,
-      "duplicadas": 1,
+      "nuevas": 29,
+      "duplicadas": 0,
       "unidas": 0,
-      "descargas": 34,
-      "bytes": 8459399
+      "descargas": 46,
+      "bytes": 7231339
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 0,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -111,20 +111,20 @@
       "nombre": "UPV/EHU: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 2,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197189
+      "bytes": 196866
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -137,7 +137,7 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 21,
+      "segundos": 23,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 1,
@@ -150,14 +150,14 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 101,
+      "segundos": 104,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 36,
-      "bytes": 7543830
+      "bytes": 7539360
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
@@ -175,15 +175,15 @@
     "sgae": {
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
-      "registros": 3,
+      "registros": 0,
       "segundos": 4,
       "erroresFicha": 0,
-      "leidos": 3,
-      "nuevas": 3,
+      "leidos": 0,
+      "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 30,
-      "bytes": 2360152
+      "descargas": 10,
+      "bytes": 2045
     },
     "mapfre": {
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
@@ -196,7 +196,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1182268
+      "bytes": 1182267
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
@@ -215,7 +215,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 22,
+      "segundos": 9,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -228,20 +228,20 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 25,
-      "segundos": 13,
+      "segundos": 12,
       "erroresFicha": 0,
       "leidos": 28,
       "nuevas": 23,
       "duplicadas": 3,
       "unidas": 0,
-      "descargas": 15,
-      "bytes": 21779385
+      "descargas": 14,
+      "bytes": 21685182
     }
   },
   "enlaces": {
-    "comprobados": 1004,
-    "rotos": 1,
-    "sustituidos": 0,
-    "quitados": 1
+    "comprobados": 926,
+    "rotos": 6,
+    "sustituidos": 4,
+    "quitados": 6
   }
 }

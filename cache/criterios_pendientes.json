@@ -1,5 +1,59 @@
 [
  {
+  "id": "bdns-915485",
+  "h": "e5d04f01eee4d32b",
+  "titulo": "Ayudas al fomento de empleo de personas con discapacidad mercado ordinario",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "empleo",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-915485-0efff517.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948620",
+  "h": "6a4bb7484447bc4b",
+  "titulo": "Subvenciones para proyectos de sensibilización y de prevención de enfermedades",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-948620-606b62e8.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-907995",
+  "h": "7f209c31ed1c3100",
+  "titulo": "Premio histórico-literario castillo de matrera",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-907995-5b0acde4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-939182",
+  "h": "721da2f8f6b58a41",
+  "titulo": "Proyectos integrales de empleo, form. e inserción (contratos)",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/bdns-939182-9e4a4b3d.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-950073",
   "h": "19cce462f58a1db5",
   "titulo": "Subvención para la aportación objetiva minima para el curso escolar - colegio artatza-pinueta",
