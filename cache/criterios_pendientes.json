@@ -1,1 +1,601 @@
-[]
+[
+ {
+  "id": "bdns-941291",
+  "h": "96db27405e37152f",
+  "titulo": "Premios del certamen de teatro aficionado Ana María Vidal de Brunete",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941291-648a2b7b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942623",
+  "h": "7058e3092698bed8",
+  "titulo": "Bases reguladoras de la convocatoria de subvenciones a asociaciones culturales y clubs deportivos",
+  "para": [
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-942623-856035f8.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-arrantzataakuikulturarene",
+  "h": "2f9c05868f0eaced",
+  "titulo": "FEMPA. Fondo Europeo Marítimo de Pesca y Acuicultura: la UE augura financiación más ágil para reposición",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-arrantzataakuikulturarene-8a5e065e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ikerketagauaunibertsitate",
+  "h": "a94a115c1d390024",
+  "titulo": "La Noche Europea de los Investigadores y la iniciativa Investigadores en las escuelas son proyectos financiados por las Acciones Marie",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ikerketagauaunibertsitate-511db1be.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-01630001",
+  "h": "b551b36b4b96bb75",
+  "titulo": "Ayudas directas al transporte",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-01630001-c3540eb7.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "87c8ba3b3b032c48",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-subvenciones-participacion-actividades-deporte-escolar-2026",
+  "h": "1b258c55ee511359",
+  "titulo": "Subvenciones por la participación en las actividades contenidas en el Programa de Deporte Escolar",
+  "para": [],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/ara-subvenciones-participacion-actividades-deporte-escolar-2-20465e09.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-elk-2027-webema01-contentemakunde-es",
+  "h": "7f5954debba837ed",
+  "titulo": "(asociacionismo y participación) Subvenciones",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-elk-2027-webema01-contentemakunde--79298c54.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949376",
+  "h": "872e82dce44a4abe",
+  "titulo": "Apoyo a programas y actividades dirigidas a infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "boe-BOE-B-2026-41553",
+  "h": "dfe266aaaa664181",
+  "titulo": "Fundación valenciana premios REI jaume I",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "estudios",
+   "digitalizacion",
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/boe-BOE-B-2026-41553-f531d7dc.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-tele-itzulpena",
+  "h": "0424a19d5f7194b3",
+  "titulo": "Subvenciones para la contratación de servicios de interpretación simultánea",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
+  "revisar": false
+ },
+ {
+  "id": "ara-ayudas-transporte-a-piscinas-ampas-2026",
+  "h": "6b7a3ee4604729f4",
+  "titulo": "Subvenciones para el transporte de alumnado a piscinas",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "educacion",
+   "deporte",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-transporte-a-piscinas-ampas-2026-1e0b04c1.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
+  "h": "5ab846fa7973026f",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendatarios",
+  "para": [],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendatar-294510e7.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
+  "h": "5fdd27bc01a4a70b",
+  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
+  "para": [],
+  "temas": [
+   "estudios",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-alava-innova-digitaliza-empresas-2026",
+  "h": "8c69b38fddd62487",
+  "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-subvenciones-adquisicion-herramientas-para-veredas-2026",
+  "h": "a71af53704eeea5b",
+  "titulo": "Ayudas para financiar la adquisición de herramientas y equipos de protección individual",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-transporte-intermunicipal-municipios-menores-20000-ha",
+  "h": "e909321bc3f1d6af",
+  "titulo": "Subvenciones destinadas a financiar el transporte intramunicipal y dirigidas a municipios del THA menores de 20.000 habitantes. Convocatoria",
+  "para": [],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-transporte-intermunicipal-municipios-menores-2000-ebb16392.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-reh",
+  "h": "579344765ab25256",
+  "titulo": "Ayudas para rehabilitar y equipar locales de asociaciones y fundaciones",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
+  "h": "7e8142988e93d46d",
+  "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-formacion-empleo-cursos-entidades-sin-animo-de-lucro-",
+  "h": "70185b2a0fa0363e",
+  "titulo": "Ayudas a la formación para el empleo - Cursos - Entidades sin ánimo de lucro",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-formacion-empleo-cursos-entidades-sin-animo-de-lu-4502a35c.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-a-la-formacion-para-el-empleo-jornadas-entidades-sin-",
+  "h": "eed80f3dd7a59fee",
+  "titulo": "Ayudas a la formación para el empleo - Jornadas - Entidades sin ánimo de lucro",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-a-la-formacion-para-el-empleo-jornadas-entidades--b08476e7.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-formacion-atencion-sociosanitaria-2026",
+  "h": "a4995f0300a2dca9",
+  "titulo": "Ayudas a la formación para el empleo - Atención Sociosanitaria",
+  "para": [],
+  "temas": [
+   "empleo",
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-formacion-atencion-sociosanitaria-2026-8739063c.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-de-",
+  "h": "b510dc22a7712eb2",
+  "titulo": "Ayudas para el mantenimiento de asociaciones y fundaciones del ámbito de los servicios sociales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-turismo-actividad-cuadrillas-2026",
+  "h": "0e6be68e4970dcd2",
+  "titulo": "Ayudas gastos de actividad turística en cuadrillas",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-cuadrillas-2026-49eef6db.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
+  "h": "3300be52f72677c1",
+  "titulo": "Ayudas para hacer frente a inversiones turísticas en cuadrillas",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-ayudas-inversiones-turisticas-en-cuadrillas-2026-ca8487c9.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
+  "h": "6f364d5d3ee85ff5",
+  "titulo": "Ayudas para hacer frente a inversiones turísticas en ayuntamientos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayu-dab63d35.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
+  "h": "78152bc7069d3dfe",
+  "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-gastos-actividad-entidades-sin-animo-de-lucro-2026",
+  "h": "9a7eb11e75a39a81",
+  "titulo": "Ayudas para hacer frente a los gastos de actividad en entidades sin ánimo de lucro del sector turístico alavés",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-ayudas-gastos-actividad-entidades-sin-animo-de-lucro-202-121c6d7c.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-para-hacer-frente-a-inversiones-para-pymes-y-autonomo",
+  "h": "e5214d51318fb706",
+  "titulo": "Ayudas para hacer frente a inversiones en pymes y autónomos del sector turístico alavés",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-para-pymes-y-auto-6a704f5d.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-ayudas-turismo-actividad-pymes-2026",
+  "h": "8ca1f2bf28d8f13e",
+  "titulo": "Ayudas hacer frente a los gastos de actividad turística para PYMES y autónomos del sector turístico",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-pymes-2026-8a819c52.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-subvenciones-espacios-culturales-independientes-que-apoyen-c",
+  "h": "d6c79615204d2231",
+  "titulo": "Subvenciones a espacios culturales independientes de creación artística",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-01112003",
+  "h": "c55c0d937bb2dee1",
+  "titulo": "Ayudas para contratar seguros agrarios de viñedo",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "social",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/ara-01112003-ae3494d9.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949385",
+  "h": "9c15c9d7af585583",
+  "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942787",
+  "h": "a511bacc731437ac",
+  "titulo": "Convocatoria pública",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
+  "revisar": true
+ },
+ {
+  "id": "bob-bob-2026a203-ii-5394-",
+  "h": "391803947dd13840",
+  "titulo": "Convocatoria para concesión de subvenciones para actividades e iniciativas de interés o carácter público y actividades culturales y deportivas",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bob-bob-2026a203-ii-5394--4b77daf0.txt",
+  "revisar": true
+ },
+ {
+  "id": "bob-bob-2026a200-i-1174-",
+  "h": "193799e0ba7a8592",
+  "titulo": "Decreto foral 87/, de 15 de octubre, por el que se modifica el Decreto Foral 137/, de 29 de diciembre,",
+  "para": [],
+  "temas": [
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bob-bob-2026a200-i-1174--76b789a0.txt",
+  "revisar": true
+ },
+ {
+  "id": "botha-2026-146-03538-c-pdf",
+  "h": "6b4fb137b2745c9c",
+  "titulo": "Resolución de la sección AS (Agua y Saneamiento) de la convocatoria de subvenciones para proyectos de cooperación al desarrollo",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/botha-2026-146-03538-c-pdf-e7f9847d.txt",
+  "revisar": false
+ },
+ {
+  "id": "botha-2026-146-03535-c-pdf",
+  "h": "1baff7fe367c5a53",
+  "titulo": "Resolución de la sección “Protección de personas defensoras de los derechos humanos (PUD”) de la convocatoria de subvenciones para proyectos",
+  "para": [],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/botha-2026-146-03535-c-pdf-b6b041b0.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-ss-nacimiento-cuidado-menor",
+  "h": "3b285d3bfaaf41ca",
+  "titulo": "Prestación por nacimiento y cuidado de menor",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-ss-nacimiento-cuidado-menor-0ca56890.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-araba-pecef",
+  "h": "2a7fd8b7d59efe2c",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "vivienda",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-araba-peap",
+  "h": "7146912d23ceeb89",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "para": [],
+  "temas": [
+   "empleo",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "7d7143406239ebd5",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "36016d745b9389bc",
+  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-dfa-indemnizaciones-ataques-lobo-buitre",
+  "h": "edd4718d9a5d4929",
+  "titulo": "Indemnizaciones por daños al ganado causados por lobo ibérico",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/extra-dfa-indemnizaciones-ataques-lobo-buitre-e2c713f8.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-dfb-pvs-descanso",
+  "h": "f6e194d1a16ea46d",
+  "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/extra-dfb-pvs-descanso-0b7fb49e.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-spri-beint",
+  "h": "6529a712610defdc",
+  "titulo": "Becas de Internacionalización beint",
+  "para": [],
+  "temas": [
+   "estudios",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/extra-spri-beint-4e44e7fe.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-spri-basque-global-industry",
+  "h": "5efb9ac7f5c2ddf6",
+  "titulo": "Becas Basque Global Industry (antes Global Training)",
+  "para": [],
+  "temas": [
+   "estudios",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/extra-spri-basque-global-industry-784b8fac.txt",
+  "revisar": true
+ }
+]

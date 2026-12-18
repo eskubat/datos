@@ -1,98 +1,98 @@
 {
   "version": 1,
-  "generado": "2026-12-17T19:02:38.139Z",
-  "total": 556,
+  "generado": "2026-12-18T11:04:26.797Z",
+  "total": 557,
   "porAmbito": {
-    "municipio": 217,
-    "estado": 137,
-    "euskadi": 70,
+    "municipio": 219,
+    "euskadi": 72,
+    "estado": 135,
     "ue": 32,
-    "territorio": 100
+    "territorio": 99
   },
   "porEstado": {
-    "abierta": 423,
-    "proxima": 78,
-    "sinfecha": 55
+    "abierta": 424,
+    "proxima": 77,
+    "sinfecha": 56
   },
   "previstas": 780,
   "fuentes": {
     "euskadi": {
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
-      "registros": 121,
-      "segundos": 40,
+      "registros": 124,
+      "segundos": 43,
       "erroresFicha": 0,
-      "leidos": 121,
-      "nuevas": 59,
+      "leidos": 124,
+      "nuevas": 61,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 125,
-      "bytes": 16079425
+      "descargas": 128,
+      "bytes": 16465570
     },
     "gipuzkoa": {
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 22,
-      "segundos": 17,
+      "segundos": 35,
       "erroresFicha": 0,
       "leidos": 22,
       "nuevas": 5,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 53,
-      "bytes": 9132591
+      "bytes": 10477401
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 144,
-      "segundos": 19,
+      "segundos": 43,
       "erroresFicha": 0,
       "leidos": 144,
-      "nuevas": 45,
+      "nuevas": 44,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 17,
-      "bytes": 432887
+      "descargas": 28,
+      "bytes": 2319216
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
-      "registros": 1352,
-      "segundos": 185,
+      "registros": 1346,
+      "segundos": 249,
       "erroresFicha": 0,
-      "leidos": 1352,
-      "nuevas": 314,
+      "leidos": 1346,
+      "nuevas": 311,
       "duplicadas": 3,
       "unidas": 3,
-      "descargas": 1525,
-      "bytes": 16815455
+      "descargas": 1881,
+      "bytes": 18860877
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
-      "registros": 175,
-      "segundos": 4,
+      "registros": 177,
+      "segundos": 9,
       "erroresFicha": 0,
-      "leidos": 175,
-      "nuevas": 35,
+      "leidos": 177,
+      "nuevas": 37,
       "duplicadas": 115,
       "unidas": 112,
-      "descargas": 5,
-      "bytes": 434794
+      "descargas": 10,
+      "bytes": 1712934
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 34,
-      "segundos": 24,
+      "segundos": 22,
       "erroresFicha": 0,
       "leidos": 34,
       "nuevas": 28,
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 34,
-      "bytes": 8399117
+      "bytes": 8450660
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
@@ -118,13 +118,13 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197867
+      "bytes": 197871
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 3,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -137,7 +137,7 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 20,
+      "segundos": 21,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 1,
@@ -150,40 +150,40 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 89,
+      "segundos": 107,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 36,
-      "bytes": 7528656
+      "bytes": 7530660
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
-      "registros": 0,
+      "registros": 1,
       "segundos": 1,
       "erroresFicha": 0,
-      "leidos": 0,
-      "nuevas": 0,
+      "leidos": 1,
+      "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 1,
-      "bytes": 323671
+      "descargas": 3,
+      "bytes": 671831
     },
     "sgae": {
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 3,
+      "segundos": 6,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 3,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 30,
-      "bytes": 2359695
+      "bytes": 2360152
     },
     "mapfre": {
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
@@ -196,7 +196,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1182282
+      "bytes": 1182275
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
@@ -209,13 +209,13 @@
       "duplicadas": 2,
       "unidas": 0,
       "descargas": 9,
-      "bytes": 312991
+      "bytes": 312990
     },
     "aecc": {
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 19,
+      "segundos": 16,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -228,20 +228,20 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 25,
-      "segundos": 12,
+      "segundos": 15,
       "erroresFicha": 0,
       "leidos": 28,
       "nuevas": 23,
       "duplicadas": 3,
       "unidas": 0,
       "descargas": 14,
-      "bytes": 21660336
+      "bytes": 21671169
     }
   },
   "enlaces": {
-    "comprobados": 968,
-    "rotos": 1,
+    "comprobados": 965,
+    "rotos": 2,
     "sustituidos": 0,
-    "quitados": 1
+    "quitados": 2
   }
 }

@@ -1,5 +1,18 @@
 [
  {
+  "id": "bdns-942623",
+  "h": "bb678e0b5935d8e7",
+  "titulo": "Bases reguladoras de la convocatoria de subvenciones a asociaciones culturales y clubs deportivos",
+  "organismoSugerido": "ayto-ribera-baja-erribera-beitia",
+  "organismoFuente": "Ayuntamiento de ribera baja/erribera beitia",
+  "archivo": "cache/fuentes/bdns-942623-856035f8.txt",
+  "caracteres": 76095,
+  "archivoRevision": "cache/revision/bdns-942623-856035f8.txt",
+  "caracteresRevision": 734,
+  "docsCambiados": 0,
+  "docsSinCambios": 5
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
   "h": "69da7318f0870437",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -9,6 +22,19 @@
   "caracteres": 299999,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
   "caracteresRevision": 299999
+ },
+ {
+  "id": "ara-01630001",
+  "h": "9533a4731f0c807d",
+  "titulo": "Ayudas directas al transporte",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01630001-c3540eb7.txt",
+  "caracteres": 153841,
+  "archivoRevision": "cache/revision/ara-01630001-c3540eb7.txt",
+  "caracteresRevision": 147642,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -162,6 +188,19 @@
   "caracteresRevision": 300000
  },
  {
+  "id": "ara-subvenciones-participacion-actividades-deporte-escolar-2026",
+  "h": "d1680f186ccf86bd",
+  "titulo": "Subvenciones por la participación en las actividades contenidas en el Programa de Deporte Escolar",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-subvenciones-participacion-actividades-deporte-escolar-2-20465e09.txt",
+  "caracteres": 248294,
+  "archivoRevision": "cache/revision/ara-subvenciones-participacion-actividades-deporte-escolar-2-20465e09.txt",
+  "caracteresRevision": 5647,
+  "docsCambiados": 1,
+  "docsSinCambios": 6
+ },
+ {
   "id": "bdns-947930",
   "h": "6db3b6a5ebf3a178",
   "titulo": "Programa de ayudas dirigido a las empresas locales para promover la generación de empleo en el término municipal",
@@ -184,6 +223,17 @@
   "caracteresRevision": 619,
   "docsCambiados": 1,
   "docsSinCambios": 1
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-elk-2027-webema01-contentemakunde-es",
+  "h": "42279e0ff3c07393",
+  "titulo": "(asociacionismo y participación) Subvenciones",
+  "organismoSugerido": "emakunde",
+  "organismoFuente": "Emakunde - Instituto Vasco de la Mujer",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-elk-2027-webema01-contentemakunde--79298c54.txt",
+  "caracteres": 180840,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-elk-2027-webema01-contentemakunde--79298c54.txt",
+  "caracteresRevision": 180840
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -582,7 +632,7 @@
  },
  {
   "id": "bdns-949376",
-  "h": "29e7522fa66aac3a",
+  "h": "288317c5eb1feee2",
   "titulo": "Apoyo a programas y actividades dirigidas a infancia, adolescencia y juventud",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -764,6 +814,19 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-tele-itzulpena",
+  "h": "c28a736268d8dc92",
+  "titulo": "Subvenciones para la contratación de servicios de interpretación simultánea",
+  "organismoSugerido": "gv-educacion",
+  "organismoFuente": "Educación",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
+  "caracteres": 283999,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
+  "caracteresRevision": 88166,
+  "docsCambiados": 13,
+  "docsSinCambios": 0
  },
  {
   "id": "eus-ayuda-subvencion-2026-morrokotudak-c-weblan01-content-es",
@@ -1100,6 +1163,19 @@
   "docsSinCambios": 8
  },
  {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
+  "h": "08b4d6c425bc2993",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendatarios",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendatar-294510e7.txt",
+  "caracteres": 108104,
+  "archivoRevision": "cache/revision/ara-garantias-alquiler-vivienda-adhesion-personas-arrendatar-294510e7.txt",
+  "caracteresRevision": 102956,
+  "docsCambiados": 2,
+  "docsSinCambios": 1
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus",
   "h": "8332f93fb437e3b7",
   "titulo": "Programa de ayudas Alokaplus",
@@ -1243,26 +1319,221 @@
   "docsSinCambios": 3
  },
  {
+  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
+  "h": "0c296e16d6145d52",
+  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "caracteres": 65832,
+  "archivoRevision": "cache/revision/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "caracteresRevision": 58584,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
+  "id": "ara-alava-innova-digitaliza-empresas-2026",
+  "h": "9b5b6f723cb92c95",
+  "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
+  "caracteres": 224448,
+  "archivoRevision": "cache/revision/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
+  "caracteresRevision": 43785,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
+ },
+ {
+  "id": "ara-subvenciones-adquisicion-herramientas-para-veredas-2026",
+  "h": "ac34edef0617932e",
+  "titulo": "Ayudas para financiar la adquisición de herramientas y equipos de protección individual",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
+  "caracteres": 60602,
+  "archivoRevision": "cache/revision/ara-subvenciones-adquisicion-herramientas-para-veredas-2026-923be536.txt",
+  "caracteresRevision": 4641,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
+ },
+ {
+  "id": "ara-ayudas-transporte-intermunicipal-municipios-menores-20000-ha",
+  "h": "7da48e1a49833e68",
+  "titulo": "Subvenciones destinadas a financiar el transporte intramunicipal y dirigidas a municipios del THA menores de 20.000 habitantes. Convocatoria",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-transporte-intermunicipal-municipios-menores-2000-ebb16392.txt",
+  "caracteres": 211725,
+  "archivoRevision": "cache/revision/ara-ayudas-transporte-intermunicipal-municipios-menores-2000-ebb16392.txt",
+  "caracteresRevision": 25608,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
+ },
+ {
+  "id": "ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-reh",
+  "h": "302051c74638274c",
+  "titulo": "Ayudas para rehabilitar y equipar locales de asociaciones y fundaciones",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
+  "caracteres": 359579,
+  "archivoRevision": "cache/revision/ara-ayudas-a-asociaciones-y-fundaciones-para-contribuir-a-la-9a3ec4e1.txt",
+  "caracteresRevision": 32569,
+  "docsCambiados": 2,
+  "docsSinCambios": 5
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
-  "h": "bd13c5857921e44a",
+  "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
-  "caracteres": 34820,
+  "caracteres": 37117,
   "archivoRevision": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
-  "caracteresRevision": 34820
+  "caracteresRevision": 37117
+ },
+ {
+  "id": "ara-ayudas-formacion-empleo-cursos-entidades-sin-animo-de-lucro-",
+  "h": "b5074d612662a585",
+  "titulo": "Ayudas a la formación para el empleo - Cursos - Entidades sin ánimo de lucro",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-formacion-empleo-cursos-entidades-sin-animo-de-lu-4502a35c.txt",
+  "caracteres": 94289,
+  "archivoRevision": "cache/revision/ara-ayudas-formacion-empleo-cursos-entidades-sin-animo-de-lu-4502a35c.txt",
+  "caracteresRevision": 91428,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "ara-ayudas-a-la-formacion-para-el-empleo-jornadas-entidades-sin-",
+  "h": "229e456ed0ea4e92",
+  "titulo": "Ayudas a la formación para el empleo - Jornadas - Entidades sin ánimo de lucro",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-a-la-formacion-para-el-empleo-jornadas-entidades--b08476e7.txt",
+  "caracteres": 94306,
+  "archivoRevision": "cache/revision/ara-ayudas-a-la-formacion-para-el-empleo-jornadas-entidades--b08476e7.txt",
+  "caracteresRevision": 91443,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "ara-ayudas-formacion-atencion-sociosanitaria-2026",
+  "h": "c0f8bf247160dfc7",
+  "titulo": "Ayudas a la formación para el empleo - Atención Sociosanitaria",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-formacion-atencion-sociosanitaria-2026-8739063c.txt",
+  "caracteres": 72629,
+  "archivoRevision": "cache/revision/ara-ayudas-formacion-atencion-sociosanitaria-2026-8739063c.txt",
+  "caracteresRevision": 69668,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-de-",
+  "h": "adecbc0d906f0571",
+  "titulo": "Ayudas para el mantenimiento de asociaciones y fundaciones del ámbito de los servicios sociales",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
+  "caracteres": 280203,
+  "archivoRevision": "cache/revision/ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-df17bee7.txt",
+  "caracteresRevision": 7227,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
+ },
+ {
+  "id": "ara-ayudas-turismo-actividad-cuadrillas-2026",
+  "h": "ffa83453551a35b1",
+  "titulo": "Ayudas gastos de actividad turística en cuadrillas",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-cuadrillas-2026-49eef6db.txt",
+  "caracteres": 37899,
+  "archivoRevision": "cache/revision/ara-ayudas-turismo-actividad-cuadrillas-2026-49eef6db.txt",
+  "caracteresRevision": 35476,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
+  "id": "ara-ayudas-inversiones-turisticas-en-cuadrillas-2026",
+  "h": "62024b1e3327e1b9",
+  "titulo": "Ayudas para hacer frente a inversiones turísticas en cuadrillas",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-inversiones-turisticas-en-cuadrillas-2026-ca8487c9.txt",
+  "caracteres": 34608,
+  "archivoRevision": "cache/revision/ara-ayudas-inversiones-turisticas-en-cuadrillas-2026-ca8487c9.txt",
+  "caracteresRevision": 32703,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
-  "h": "7a018d9856fd8ac1",
+  "h": "5604788debe48b31",
   "titulo": "Ayudas para hacer frente a inversiones turísticas en ayuntamientos",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayu-dab63d35.txt",
-  "caracteres": 32163,
+  "caracteres": 34520,
   "archivoRevision": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayu-dab63d35.txt",
-  "caracteresRevision": 32163
+  "caracteresRevision": 34520
+ },
+ {
+  "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
+  "h": "b584e355ab8fc212",
+  "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
+  "caracteres": 46538,
+  "archivoRevision": "cache/revision/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
+  "caracteresRevision": 32916,
+  "docsCambiados": 2,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "ara-ayudas-gastos-actividad-entidades-sin-animo-de-lucro-2026",
+  "h": "88faf7054aba0495",
+  "titulo": "Ayudas para hacer frente a los gastos de actividad en entidades sin ánimo de lucro del sector turístico alavés",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-gastos-actividad-entidades-sin-animo-de-lucro-202-121c6d7c.txt",
+  "caracteres": 34932,
+  "archivoRevision": "cache/revision/ara-ayudas-gastos-actividad-entidades-sin-animo-de-lucro-202-121c6d7c.txt",
+  "caracteresRevision": 32944,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "ara-ayudas-para-hacer-frente-a-inversiones-para-pymes-y-autonomo",
+  "h": "5d08086acc40e220",
+  "titulo": "Ayudas para hacer frente a inversiones en pymes y autónomos del sector turístico alavés",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-para-pymes-y-auto-6a704f5d.txt",
+  "caracteres": 37097,
+  "archivoRevision": "cache/revision/ara-ayudas-para-hacer-frente-a-inversiones-para-pymes-y-auto-6a704f5d.txt",
+  "caracteresRevision": 34954,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "ara-ayudas-turismo-actividad-pymes-2026",
+  "h": "b4fc0fd04e585b2d",
+  "titulo": "Ayudas hacer frente a los gastos de actividad turística para PYMES y autónomos del sector turístico",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-turismo-actividad-pymes-2026-8a819c52.txt",
+  "caracteres": 38139,
+  "archivoRevision": "cache/revision/ara-ayudas-turismo-actividad-pymes-2026-8a819c52.txt",
+  "caracteresRevision": 35942,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c",
@@ -1277,7 +1548,7 @@
  },
  {
   "id": "bdns-949385",
-  "h": "9eda3a4b677a442b",
+  "h": "22bfa2a8b71208d7",
   "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -1338,16 +1609,16 @@
  },
  {
   "id": "bdns-942787",
-  "h": "f3d565444dc23520",
-  "titulo": "Subvenciones para la inspección técnica y la rehabilitación de edificios",
+  "h": "4f0e5b6d044dd89d",
+  "titulo": "Convocatoria pública",
   "organismoSugerido": "ayto-errenteria",
   "organismoFuente": "Ayuntamiento de errenteria",
   "archivo": "cache/fuentes/bdns-942787-db560dda.txt",
-  "caracteres": 147749,
+  "caracteres": 136769,
   "archivoRevision": "cache/revision/bdns-942787-db560dda.txt",
-  "caracteresRevision": 1357,
+  "caracteresRevision": 1187,
   "docsCambiados": 0,
-  "docsSinCambios": 9
+  "docsSinCambios": 8
  },
  {
   "id": "bdns-942099",
@@ -1494,6 +1765,32 @@
   "caracteresRevision": 16673
  },
  {
+  "id": "bob-bob-2026a203-ii-5394-",
+  "h": "1ad85801a250196b",
+  "titulo": "Convocatoria para concesión de subvenciones para actividades e iniciativas de interés o carácter público y actividades culturales y deportivas",
+  "organismoSugerido": "ayto-dima",
+  "organismoFuente": "Ayuntamiento de Dima",
+  "archivo": "cache/fuentes/bob-bob-2026a203-ii-5394--4b77daf0.txt",
+  "caracteres": 8721,
+  "archivoRevision": "cache/revision/bob-bob-2026a203-ii-5394--4b77daf0.txt",
+  "caracteresRevision": 587,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "bob-bob-2026a200-i-1174-",
+  "h": "78a324192b8240bb",
+  "titulo": "Decreto foral 87/, de 15 de octubre, por el que se modifica el Decreto Foral 137/, de 29 de diciembre,",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación Foral de Bizkaia",
+  "archivo": "cache/fuentes/bob-bob-2026a200-i-1174--76b789a0.txt",
+  "caracteres": 6621,
+  "archivoRevision": "cache/revision/bob-bob-2026a200-i-1174--76b789a0.txt",
+  "caracteresRevision": 949,
+  "docsCambiados": 2,
+  "docsSinCambios": 1
+ },
+ {
   "id": "botha-2026-145-03556-c-pdf",
   "h": "e922a50f56bf0ee6",
   "titulo": "Convocatoria y bases reguladoras de las ayudas a la ciudadanía para gastos originados en concepto de estudio de idiomas como castellano",
@@ -1503,6 +1800,28 @@
   "caracteres": 4912,
   "archivoRevision": "cache/fuentes/botha-2026-145-03556-c-pdf-4c499b52.txt",
   "caracteresRevision": 4912
+ },
+ {
+  "id": "botha-2026-146-03538-c-pdf",
+  "h": "df6e236a14d2364d",
+  "titulo": "Resolución de la sección AS (Agua y Saneamiento) de la convocatoria de subvenciones para proyectos de cooperación al desarrollo",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
+  "archivo": "cache/fuentes/botha-2026-146-03538-c-pdf-e7f9847d.txt",
+  "caracteres": 6572,
+  "archivoRevision": "cache/fuentes/botha-2026-146-03538-c-pdf-e7f9847d.txt",
+  "caracteresRevision": 6572
+ },
+ {
+  "id": "botha-2026-146-03535-c-pdf",
+  "h": "0f0ce5efa8e492ce",
+  "titulo": "Resolución de la sección “Protección de personas defensoras de los derechos humanos (PUD”) de la convocatoria de subvenciones para proyectos",
+  "organismoSugerido": "ayto-vitoria-gasteiz",
+  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
+  "archivo": "cache/fuentes/botha-2026-146-03535-c-pdf-b6b041b0.txt",
+  "caracteres": 5935,
+  "archivoRevision": "cache/fuentes/botha-2026-146-03535-c-pdf-b6b041b0.txt",
+  "caracteresRevision": 5935
  },
  {
   "id": "prest-bizkaia-pnc-jubilacion",
@@ -1622,55 +1941,53 @@
  },
  {
   "id": "prest-araba-pecef",
-  "h": "a699b34cd0849ce5",
+  "h": "514bd6a652d95a72",
   "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
-  "caracteres": 284469,
+  "caracteres": 284513,
   "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
-  "caracteresRevision": 49542,
-  "docsCambiados": 3,
-  "docsSinCambios": 9
+  "caracteresRevision": 224571,
+  "docsCambiados": 4,
+  "docsSinCambios": 8
  },
  {
   "id": "prest-araba-peap",
-  "h": "bc0ac6783c6d5a0b",
+  "h": "5627e623b59c59a9",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
-  "caracteres": 436235,
+  "caracteres": 436279,
   "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
-  "caracteresRevision": 26962,
-  "docsCambiados": 2,
-  "docsSinCambios": 12
- },
- {
-  "id": "prest-araba-pevs",
-  "h": "83f1cfce64425aa2",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "caracteres": 618647,
-  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
-  "caracteresRevision": 49761,
+  "caracteresRevision": 201991,
   "docsCambiados": 3,
   "docsSinCambios": 11
  },
  {
+  "id": "prest-araba-pevs",
+  "h": "be8bd2c52be19c00",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "caracteres": 618691,
+  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
+  "caracteresRevision": 424774,
+  "docsCambiados": 5,
+  "docsSinCambios": 9
+ },
+ {
   "id": "prest-bizkaia-lismi-movilidad",
-  "h": "5d34abcba8ef1853",
+  "h": "3c200230f8a2b670",
   "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
   "organismoSugerido": "dfb",
   "organismoFuente": "Diputación Foral de Bizkaia",
   "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteres": 9921,
-  "archivoRevision": "cache/revision/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteresRevision": 570,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 386,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteresRevision": 386
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -1686,30 +2003,52 @@
   "docsSinCambios": 3
  },
  {
+  "id": "extra-dfa-indemnizaciones-ataques-lobo-buitre",
+  "h": "a1d04deb5b0027e0",
+  "titulo": "Indemnizaciones por daños al ganado causados por lobo ibérico",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/extra-dfa-indemnizaciones-ataques-lobo-buitre-e2c713f8.txt",
+  "caracteres": 47791,
+  "archivoRevision": "cache/fuentes/extra-dfa-indemnizaciones-ataques-lobo-buitre-e2c713f8.txt",
+  "caracteresRevision": 47791
+ },
+ {
   "id": "extra-dfb-pvs-descanso",
-  "h": "7ca5cba422d88faf",
+  "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
   "organismoSugerido": "dfb",
   "organismoFuente": "Diputación Foral de Bizkaia",
   "archivo": "cache/fuentes/extra-dfb-pvs-descanso-0b7fb49e.txt",
-  "caracteres": 10094,
-  "archivoRevision": "cache/revision/extra-dfb-pvs-descanso-0b7fb49e.txt",
-  "caracteresRevision": 525,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
+  "caracteres": 341,
+  "archivoRevision": "cache/fuentes/extra-dfb-pvs-descanso-0b7fb49e.txt",
+  "caracteresRevision": 341
+ },
+ {
+  "id": "extra-spri-beint",
+  "h": "e3abf09f3f6d9c59",
+  "titulo": "Becas de Internacionalización beint",
+  "organismoSugerido": "spri",
+  "organismoFuente": "SPRI - Agencia Vasca de Desarrollo Empresarial",
+  "archivo": "cache/fuentes/extra-spri-beint-4e44e7fe.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/extra-spri-beint-4e44e7fe.txt",
+  "caracteresRevision": 181438,
+  "docsCambiados": 2,
+  "docsSinCambios": 4
  },
  {
   "id": "extra-spri-basque-global-industry",
-  "h": "e6204fa3a58e2bc3",
+  "h": "725b374b786843a6",
   "titulo": "Becas Basque Global Industry (antes Global Training)",
   "organismoSugerido": "spri",
   "organismoFuente": "SPRI - Agencia Vasca de Desarrollo Empresarial",
   "archivo": "cache/fuentes/extra-spri-basque-global-industry-784b8fac.txt",
   "caracteres": 300000,
   "archivoRevision": "cache/revision/extra-spri-basque-global-industry-784b8fac.txt",
-  "caracteresRevision": 68179,
-  "docsCambiados": 2,
-  "docsSinCambios": 5
+  "caracteresRevision": 189898,
+  "docsCambiados": 4,
+  "docsSinCambios": 3
  },
  {
   "id": "bdns-948274",
@@ -1804,6 +2143,17 @@
   "caracteres": 66193,
   "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
   "caracteresRevision": 66193
+ },
+ {
+  "id": "bdns-948868",
+  "h": "db7b99bd875985db",
+  "titulo": "Ayudas destinadas a financiar las actuaciones y tratamientos",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de longares",
+  "archivo": "cache/fuentes/bdns-948868-dc39c928.txt",
+  "caracteres": 16652,
+  "archivoRevision": "cache/fuentes/bdns-948868-dc39c928.txt",
+  "caracteresRevision": 16652
  },
  {
   "id": "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027",
@@ -1944,6 +2294,17 @@
   "caracteresRevision": 422
  },
  {
+  "id": "boe-BOE-B-2026-41553",
+  "h": "870b4981801ff4c9",
+  "titulo": "Fundación valenciana premios REI jaume I",
+  "organismoSugerido": "estado",
+  "organismoFuente": "FUNDACIÓN VALENCIANA PREMIOS REI JAUME I",
+  "archivo": "cache/fuentes/boe-BOE-B-2026-41553-f531d7dc.txt",
+  "caracteres": 20888,
+  "archivoRevision": "cache/fuentes/boe-BOE-B-2026-41553-f531d7dc.txt",
+  "caracteresRevision": 20888
+ },
+ {
   "id": "bdns-948824",
   "h": "db13f21d3ed51c6d",
   "titulo": "Ayudas de la fundación banco sabadell para prácticas externas del estudiantado de la universidad de alicante durante",
@@ -2025,17 +2386,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "bdns-948868",
-  "h": "db7b99bd875985db",
-  "titulo": "Ayudas destinadas a financiar las actuaciones y tratamientos",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de longares",
-  "archivo": "cache/fuentes/bdns-948868-dc39c928.txt",
-  "caracteres": 16652,
-  "archivoRevision": "cache/fuentes/bdns-948868-dc39c928.txt",
-  "caracteresRevision": 16652
- },
- {
   "id": "bdns-881660",
   "h": "8e1cce914930221c",
   "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
@@ -2072,15 +2422,15 @@
  },
  {
   "id": "prest-ss-nacimiento-cuidado-menor",
-  "h": "c2e912080847bc90",
+  "h": "07df27dc0b94501d",
   "titulo": "Prestación por nacimiento y cuidado de menor",
   "organismoSugerido": "estado",
   "organismoFuente": "Gobierno de España",
   "archivo": "cache/fuentes/prest-ss-nacimiento-cuidado-menor-0ca56890.txt",
   "caracteres": 300000,
   "archivoRevision": "cache/revision/prest-ss-nacimiento-cuidado-menor-0ca56890.txt",
-  "caracteresRevision": 22013,
-  "docsCambiados": 2,
-  "docsSinCambios": 2
+  "caracteresRevision": 26164,
+  "docsCambiados": 3,
+  "docsSinCambios": 1
  }
 ]
