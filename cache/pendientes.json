@@ -577,17 +577,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
   "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
   "h": "08b4d6c425bc2993",
   "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendatarios",
@@ -1053,7 +1042,7 @@
  },
  {
   "id": "bdns-949385",
-  "h": "9eda3a4b677a442b",
+  "h": "22bfa2a8b71208d7",
   "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
