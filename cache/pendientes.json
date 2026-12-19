@@ -577,17 +577,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
   "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
   "h": "08b4d6c425bc2993",
   "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendatarios",
@@ -700,17 +689,6 @@
   "caracteres": 152306,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
   "caracteresRevision": 152306
- },
- {
-  "id": "eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-actividad-sindical-en-la-administracion-de-la-comunidad-autonoma-de-euskadi-2025",
-  "h": "b0619b2214281917",
-  "titulo": "Ayuda para la financiación de la actividad sindical en la Administración de la Comunidad Autónoma de Euskadi",
-  "organismoSugerido": "gv-gobernanza",
-  "organismoFuente": "Gobernanza, Administración Digital y Autogobierno",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-a-95a4d3fb.txt",
-  "caracteres": 278999,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-a-95a4d3fb.txt",
-  "caracteresRevision": 278999
  },
  {
   "id": "ara-ayudas-adopcion-compromisos-medioambientales",
@@ -1395,17 +1373,6 @@
   "caracteresRevision": 2802
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "eeb3445fa993dadf",
-  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteres": 7670,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteresRevision": 7670
- },
- {
   "id": "prest-gipuzkoa-pece",
   "h": "4db812c61b82e5da",
   "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
@@ -1419,17 +1386,15 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-gipuzkoa-peap",
-  "h": "a7093d12632c0289",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "id": "prest-gipuzkoa-pnc",
+  "h": "eeb3445fa993dadf",
+  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
   "organismoSugerido": "dfg",
   "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteres": 218760,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteres": 7670,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteresRevision": 7670
  },
  {
   "id": "prest-gipuzkoa-pevs",
@@ -1440,6 +1405,19 @@
   "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
   "caracteres": 216103,
   "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "caracteresRevision": 174041,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
+ },
+ {
+  "id": "prest-gipuzkoa-peap",
+  "h": "a7093d12632c0289",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
+  "caracteres": 218760,
+  "archivoRevision": "cache/revision/prest-gipuzkoa-peap-5825c94d.txt",
   "caracteresRevision": 174041,
   "docsCambiados": 2,
   "docsSinCambios": 11
@@ -1659,6 +1637,17 @@
   "caracteres": 66193,
   "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
   "caracteresRevision": 66193
+ },
+ {
+  "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
+  "h": "b612766589fe607d",
+  "titulo": "Ayudas económicas para la financiación al 0% interés para la mejora de accesibilidad de edificios de viviendas ubicadas en todo el territorio español",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Fundación Mutua de Propietarios",
+  "archivo": "cache/fuentes/extra-fund-mutua-propietarios-financiacion-0-2026-30be8ddb.txt",
+  "caracteres": 1068,
+  "archivoRevision": "cache/fuentes/extra-fund-mutua-propietarios-financiacion-0-2026-30be8ddb.txt",
+  "caracteresRevision": 1068
  },
  {
   "id": "bdns-948868",
