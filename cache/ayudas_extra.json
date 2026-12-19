@@ -762,5 +762,23 @@
       "asociacion",
       "ayuntamiento"
     ]
+  },
+  {
+    "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
+    "titulo": "Convocatoria de ayudas económicas para la financiación al 0% interés para la mejora de accesibilidad de edificios de viviendas ubicadas en todo el territorio español 2026",
+    "url": "https://www.fundacionmdp.org/convocatorias/convocatoria-de-ayudas-economicas-para-la-financiacion-al-0-interes-para-la-mejora-de-accesibilidad-de-edificios-de-viviendas-ubicadas-en-todo-el-territorio-espanol-2/",
+    "fuente": "Fundación Mutua de Propietarios",
+    "organismo": "Fundación Mutua de Propietarios",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-05-19",
+    "fin": "2026-12-31",
+    "resumen": "Préstamo de hasta 100.000 € al 0 % de interés, a devolver en un máximo de 5 años, para obras de accesibilidad en las zonas comunes de edificios de viviendas: instalar o mejorar ascensores, rampas de acceso, puertas, pasillos, salvaescaleras o plataformas elevadoras. La Fundación paga los intereses (préstamo de UCI). Se pide por su plataforma de ayudas hasta el 31/12/2026 a las 13:00 o hasta agotar el presupuesto, por orden de documentación completa (bases: https://www.fundacionmdp.org/wp-content/uploads/2026/05/Bases_Convocatoria_Ayudas_0_castellano_final.pdf).",
+    "dirigido": "Comunidades de propietarios de toda España con al menos 10 viviendas en las que al menos el 40 % de las viviendas de primera residencia esté ocupado por personas de 65 años o más (o el 20 % si además vive una persona con movilidad reducida), y que tengan en su cuenta el 10 % del presupuesto de la obra.",
+    "para": [
+      "particular",
+      "asociacion"
+    ]
   }
 ]

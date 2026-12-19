@@ -3420,5 +3420,15 @@
   "prioridad": 54,
   "estado": "pendiente",
   "fecha": "2026-12-18"
+ },
+ {
+  "id": "fuente-fundacion-mutua-propietarios",
+  "titulo": "Fuente nueva: Fundación Mutua de Propietarios",
+  "detalle": "La Fundación Mutua de Propietarios (programa Ayudas Sin Barreras) convoca cada año dos líneas para obras de accesibilidad en edificios de viviendas: ayudas directas (50 % de la obra, hasta 15.000 €) solo para comunidades de Madrid, Barcelona y València, y préstamos al 0 % de interés (hasta 100.000 €, 5 años, intereses pagados por la Fundación, con UCI) para comunidades de propietarios de toda España con al menos 10 viviendas y un 40 % de ocupantes de 65 años o más (20 % si vive una persona con movilidad reducida). Útil desde Euskadi: solo la línea de financiación al 0 %; la convocatoria 2026 está abierta del 19/05 al 31/12/2026 a las 13:00 (o hasta agotar fondos) y la he añadido a cache/ayudas_extra.json (extra-fund-mutua-propietarios-financiacion-0-2026). Catálogo oficial: https://www.fundacionmdp.org/convocatorias-de-ayudas-del-programa-de-ayudas-sin-barreras/ (solo páginas y PDF de bases, sin datos abiertos; solicitud en https://mdp.outsystemsenterprise.com/AyudasFundacion/). Encontrada por búsqueda web (noticias de Valencia Plaza y Brainsre; Explorador, 19/12/2026). Qué hacer: hacia mayo de 2027, mirar la página de convocatorias y añadir la de financiación al 0 % de 2027 con sus bases; la organización no está en cache/organismos.json (propuesta: {id: \"fund-mutua-propietarios\", nombre: \"Fundación Mutua de Propietarios\", alias: [\"Fundación MdP\", \"Mutua de Propietarios\"]}).",
+  "fuente": "Fundación Mutua de Propietarios",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 165,
+  "estado": "pendiente"
  }
 ]
