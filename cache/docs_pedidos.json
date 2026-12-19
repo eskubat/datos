@@ -1248,8 +1248,8 @@
   "botha": [],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2026-12-18",
-  "intentos": 4,
+  "fecha": "2026-12-19",
+  "intentos": 5,
   "probadas": []
  },
  "bdns-924812": {
@@ -1260,12 +1260,12 @@
   ],
   "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
   "estado": "fallo",
-  "fecha": "2026-12-18",
-  "intentos": 2,
+  "fecha": "2026-12-19",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2024/04/30/II-2055_cas.pdf",
-    "motivo": "no es PDF (text/html, 47077 bytes)"
+    "motivo": "no es PDF (text/html, 44882 bytes)"
    }
   ]
  },
@@ -1277,12 +1277,12 @@
   ],
   "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
   "estado": "fallo",
-  "fecha": "2026-12-18",
-  "intentos": 2,
+  "fecha": "2026-12-19",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/10/17/II-6094_cas.pdf",
-    "motivo": "no es PDF (text/html, 45169 bytes)"
+    "motivo": "no es PDF (text/html, 43682 bytes)"
    }
   ]
  },
@@ -1294,16 +1294,16 @@
   ],
   "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
   "estado": "fallo",
-  "fecha": "2026-12-18",
-  "intentos": 2,
+  "fecha": "2026-12-19",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/30/II-5006_cas.pdf",
-    "motivo": "no es PDF (text/html, 48541 bytes)"
+    "motivo": "no es PDF (text/html, 47683 bytes)"
    },
    {
     "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/BOB-2026a187.pdf",
-    "motivo": "no es PDF (text/html, 48449 bytes)"
+    "motivo": "no es PDF (text/html, 41963 bytes)"
    }
   ]
  },
@@ -1315,12 +1315,12 @@
   ],
   "origen": "tarea de resúmenes: bizkaia.eus devuelve una página de verificación (captcha) en lugar de las bases",
   "estado": "fallo",
-  "fecha": "2026-12-18",
-  "intentos": 2,
+  "fecha": "2026-12-19",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/05/09/II-2549_cas.pdf",
-    "motivo": "no es PDF (text/html, 48285 bytes)"
+    "motivo": "no es PDF (text/html, 47478 bytes)"
    }
   ]
  },

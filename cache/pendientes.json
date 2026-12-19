@@ -131,6 +131,19 @@
   "docsSinCambios": 1
  },
  {
+  "id": "ara-subvenciones-participacion-actividades-deporte-escolar-2026",
+  "h": "a87f88947af1a5a1",
+  "titulo": "Subvenciones por la participación en las actividades contenidas en el Programa de Deporte Escolar",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-subvenciones-participacion-actividades-deporte-escolar-2-20465e09.txt",
+  "caracteres": 243503,
+  "archivoRevision": "cache/revision/ara-subvenciones-participacion-actividades-deporte-escolar-2-20465e09.txt",
+  "caracteresRevision": 3320,
+  "docsCambiados": 1,
+  "docsSinCambios": 5
+ },
+ {
   "id": "bdns-924812",
   "h": "0b097f72871627f0",
   "titulo": "Subvenciones para la realización de obras e instalaciones destinadas a favorecer las condiciones de accesibilidad en los elementos comunes",
@@ -373,7 +386,7 @@
  },
  {
   "id": "ara-01362004",
-  "h": "b3609d1bacb574c2",
+  "h": "04ea3d71b95821f6",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
@@ -392,6 +405,19 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-950009-de4215c9.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "ara-01362003",
+  "h": "93bc58d02060bdbe",
+  "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir a traves de la viticultura",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01362003-2cf30e1e.txt",
+  "caracteres": 44943,
+  "archivoRevision": "cache/revision/ara-01362003-2cf30e1e.txt",
+  "caracteresRevision": 42996,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "bdns-949990",
@@ -649,6 +675,17 @@
   "caracteresRevision": 28838
  },
  {
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "aaa9c92f0fd0d597",
+  "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteres": 37023,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteresRevision": 37023
+ },
+ {
   "id": "bdns-949789",
   "h": "2461bff5f84625f4",
   "titulo": "Subvenciones para el programa auzo-taxi",
@@ -892,17 +929,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
   "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
   "h": "08b4d6c425bc2993",
   "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendatarios",
@@ -1042,29 +1068,29 @@
  },
  {
   "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
-  "h": "0c296e16d6145d52",
+  "h": "66cc9259ec5373fe",
   "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
-  "caracteres": 65832,
+  "caracteres": 93905,
   "archivoRevision": "cache/revision/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
-  "caracteresRevision": 58584,
-  "docsCambiados": 1,
+  "caracteresRevision": 86657,
+  "docsCambiados": 3,
   "docsSinCambios": 2
  },
  {
   "id": "ara-alava-innova-digitaliza-empresas-2026",
-  "h": "9b5b6f723cb92c95",
+  "h": "b27cf3329aa29384",
   "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
   "caracteres": 224448,
   "archivoRevision": "cache/revision/ara-alava-innova-digitaliza-empresas-2026-74bf274c.txt",
-  "caracteresRevision": 43785,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
+  "caracteresRevision": 50722,
+  "docsCambiados": 2,
+  "docsSinCambios": 3
  },
  {
   "id": "ara-subvenciones-adquisicion-herramientas-para-veredas-2026",
@@ -1104,6 +1130,19 @@
   "caracteresRevision": 32569,
   "docsCambiados": 2,
   "docsSinCambios": 5
+ },
+ {
+  "id": "ara-ayudas-inversiones-explotaciones-agrarias-2026",
+  "h": "8f2d4baab5ad8389",
+  "titulo": "Ayudas a las inversiones en explotaciones agrarias",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
+  "caracteres": 192577,
+  "archivoRevision": "cache/revision/ara-ayudas-inversiones-explotaciones-agrarias-2026-7127bfed.txt",
+  "caracteresRevision": 151552,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -1156,6 +1195,19 @@
   "docsSinCambios": 1
  },
  {
+  "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
+  "h": "f6f10548274f035d",
+  "titulo": "Becas de investigación “Fuentes Documentales”",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "caracteres": 93053,
+  "archivoRevision": "cache/revision/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "caracteresRevision": 40158,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
+ },
+ {
   "id": "ara-ayudas-dirigidas-a-asociaciones-y-fundaciones-del-ambito-de-",
   "h": "adecbc0d906f0571",
   "titulo": "Ayudas para el mantenimiento de asociaciones y fundaciones del ámbito de los servicios sociales",
@@ -1206,17 +1258,30 @@
   "caracteresRevision": 34520
  },
  {
+  "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-entidad",
+  "h": "04763ae57855159c",
+  "titulo": "Ayudas para hacer frente a inversiones en entidades sin ánimo de lucro del sector turístico alavés",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ent-0e8dd92f.txt",
+  "caracteres": 33118,
+  "archivoRevision": "cache/revision/ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ent-0e8dd92f.txt",
+  "caracteresRevision": 31153,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
   "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
-  "h": "b584e355ab8fc212",
+  "h": "cb3584672fab53a4",
   "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
   "caracteres": 46538,
   "archivoRevision": "cache/revision/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
-  "caracteresRevision": 32916,
-  "docsCambiados": 2,
-  "docsSinCambios": 3
+  "caracteresRevision": 30028,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
  },
  {
   "id": "ara-ayudas-gastos-actividad-entidades-sin-animo-de-lucro-2026",
@@ -1258,8 +1323,21 @@
   "docsSinCambios": 1
  },
  {
+  "id": "ara-subvenciones-espacios-culturales-independientes-que-apoyen-c",
+  "h": "cc8e830b8885dca2",
+  "titulo": "Subvenciones a espacios culturales independientes",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
+  "caracteres": 260511,
+  "archivoRevision": "cache/revision/ara-subvenciones-espacios-culturales-independientes-que-apoy-ea94ef7c.txt",
+  "caracteresRevision": 70779,
+  "docsCambiados": 2,
+  "docsSinCambios": 4
+ },
+ {
   "id": "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c",
-  "h": "da09f3b1d2692b80",
+  "h": "e34b185fd2ab6142",
   "titulo": "Ayudas extraordinarias y temporales para el transporte por carretera previstas en los artículos 55 y 58 del Real Decreto-ley 7/",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
@@ -1269,48 +1347,17 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "bdns-950094",
-  "h": "8bd4dcbd4126b9db",
-  "titulo": "Subvención para la aportación objetiva minima para el curso escolar: ampa del instituto barandiaran",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-950094-2f6d501f.txt",
-  "caracteres": 595,
-  "archivoRevision": "cache/fuentes/bdns-950094-2f6d501f.txt",
-  "caracteresRevision": 595
- },
- {
-  "id": "bdns-950089",
-  "h": "e94155a2459302ca",
-  "titulo": "Subvención para la aportación objetiva minima para el curso escolar: ampa del colegio txomin aresti",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-950089-e090a91a.txt",
-  "caracteres": 599,
-  "archivoRevision": "cache/fuentes/bdns-950089-e090a91a.txt",
-  "caracteresRevision": 599
- },
- {
-  "id": "bdns-950087",
-  "h": "471a048fc748c0d2",
-  "titulo": "Subvención para la aportación objetiva minima para el curso escolar: ampa del colegio artaza-pinueta",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-950087-b41c81d2.txt",
-  "caracteres": 592,
-  "archivoRevision": "cache/fuentes/bdns-950087-b41c81d2.txt",
-  "caracteresRevision": 592
- },
- {
-  "id": "bdns-950086",
-  "h": "8712beb859fda1cb",
-  "titulo": "Subvención para la aportación objetiva minima para el curso escolar: cepa leioa",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-950086-3bf71334.txt",
-  "caracteres": 556,
-  "archivoRevision": "cache/fuentes/bdns-950086-3bf71334.txt",
-  "caracteresRevision": 556
+  "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
+  "h": "6e7d6addd0b1a6f5",
+  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "caracteres": 234428,
+  "archivoRevision": "cache/revision/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "caracteresRevision": 8989,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
  },
  {
   "id": "bdns-950079",
@@ -1347,7 +1394,7 @@
  },
  {
   "id": "bdns-949385",
-  "h": "22bfa2a8b71208d7",
+  "h": "9eda3a4b677a442b",
   "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -1656,6 +1703,17 @@
   "caracteresRevision": 386
  },
  {
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "08014889e27a4cac",
+  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteres": 2802,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteresRevision": 2802
+ },
+ {
   "id": "prest-bizkaia-pvs",
   "h": "79b6aebc89cb7461",
   "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
@@ -1676,17 +1734,6 @@
   "caracteres": 385,
   "archivoRevision": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
   "caracteresRevision": 385
- },
- {
-  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
-  "h": "08014889e27a4cac",
-  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteres": 2802,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteresRevision": 2802
  },
  {
   "id": "prest-gipuzkoa-pnc",
@@ -1765,6 +1812,17 @@
   "docsSinCambios": 11
  },
  {
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "3c200230f8a2b670",
+  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación Foral de Bizkaia",
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteres": 386,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteresRevision": 386
+ },
+ {
   "id": "prest-araba-pevs",
   "h": "be8bd2c52be19c00",
   "titulo": "Prestación económica vinculada al servicio (PEVS)",
@@ -1776,17 +1834,6 @@
   "caracteresRevision": 424774,
   "docsCambiados": 5,
   "docsSinCambios": 9
- },
- {
-  "id": "prest-bizkaia-lismi-movilidad",
-  "h": "3c200230f8a2b670",
-  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteres": 386,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteresRevision": 386
  },
  {
   "id": "prest-euskadi-gazte-txartela",
