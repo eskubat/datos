@@ -1,4 +1,4 @@
 {
- "fecha": "2026-12-19",
- "nota": "No hay tareas de Claude cerradas desde la comprobación del 18/12 y el recolector de las 05:41 aún no ha subido datos de hoy (último estado.json del 18/12 a las 19:02 UTC): ehu, mondragon y mapfre siguen con 0 registros sin errores de ficha, sin cambios nuestros que deshacer."
+ "fecha": "2026-12-20",
+ "nota": "Sin tareas de Claude cerradas desde la comprobación del 19/12 salvo la fuente Fundación Mutua de Propietarios (ayudas_extra), que ya aparece en ayudas.json; el recolector de hoy (05:03 UTC) deja 579 ayudas y 17 fuentes ok, con ehu, mondragon y mapfre aún a 0 registros sin errores de ficha, sin cambios nuestros que deshacer."
 }
