@@ -436,10 +436,17 @@
   ],
   "probadas": [
    {
-    "url": "http://www.araba.eus/botha/Boletines/2026/067/2026_067_01689_E.pdf",
+    "url": "http://www.araba.eus/botha/Boletines/2023/088/2023_088_02293_C.pdf",
     "motivo": "es de otra convocatoria"
+   },
+   {
+    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1468864",
+    "motivo": "PDF sin texto (916401 bytes)"
    }
-  ]
+  ],
+  "estado": "ok",
+  "url": "https://www.araba.eus/botha/Boletines/2026/067/2026_067_01689_C.pdf",
+  "fecha": "2026-12-20"
  },
  "bdns-920799": {
   "titulo": "Ayudas del Ayuntamiento de Getxo para ingresar en una residencia o vivienda comunitaria (BDNS 920799)",
