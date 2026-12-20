@@ -577,17 +577,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
   "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendatarias",
   "h": "08b4d6c425bc2993",
   "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendatarios",
@@ -612,39 +601,6 @@
   "caracteresRevision": 225925,
   "docsCambiados": 13,
   "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260417i3floatpartzuergoa",
-  "h": "52e6be87f4b028e4",
-  "titulo": "I3float, eólica marina. 2 próximas convocatorias para hasta 50 pymes colaboradoras",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Energía",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
-  "caracteres": 35509,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
-  "caracteresRevision": 35509
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
-  "h": "19dbe14dc9e1f5ed",
-  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Agricultura y Desarrollo Rural",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteres": 32915,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteresRevision": 32915
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
-  "h": "4a608f5080f02324",
-  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Empresa e Industria",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteres": 43891,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteresRevision": 43891
  },
  {
   "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
@@ -700,6 +656,39 @@
   "caracteres": 152306,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
   "caracteresRevision": 152306
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260417i3floatpartzuergoa",
+  "h": "52e6be87f4b028e4",
+  "titulo": "I3float, eólica marina. 2 próximas convocatorias para hasta 50 pymes colaboradoras",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Energía",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
+  "caracteres": 35509,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-260417i3floatpartzuergoa-9aea37bc.txt",
+  "caracteresRevision": 35509
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
+  "h": "19dbe14dc9e1f5ed",
+  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Agricultura y Desarrollo Rural",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteres": 32915,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteresRevision": 32915
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
+  "h": "4a608f5080f02324",
+  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Empresa e Industria",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteres": 43891,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteresRevision": 43891
  },
  {
   "id": "eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-actividad-sindical-en-la-administracion-de-la-comunidad-autonoma-de-euskadi-2025",
@@ -1362,17 +1351,6 @@
   "caracteresRevision": 386
  },
  {
-  "id": "prest-bizkaia-pvs",
-  "h": "79b6aebc89cb7461",
-  "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
-  "caracteres": 384,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
-  "caracteresRevision": 384
- },
- {
   "id": "prest-gipuzkoa-pnc-complemento-vivienda",
   "h": "08014889e27a4cac",
   "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
@@ -1382,6 +1360,17 @@
   "caracteres": 2802,
   "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
   "caracteresRevision": 2802
+ },
+ {
+  "id": "prest-bizkaia-pvs",
+  "h": "79b6aebc89cb7461",
+  "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación Foral de Bizkaia",
+  "archivo": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
+  "caracteres": 384,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
+  "caracteresRevision": 384
  },
  {
   "id": "prest-bizkaia-peap",
@@ -1395,6 +1384,19 @@
   "caracteresRevision": 385
  },
  {
+  "id": "prest-gipuzkoa-pece",
+  "h": "4db812c61b82e5da",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
+  "caracteres": 217153,
+  "archivoRevision": "cache/revision/prest-gipuzkoa-pece-cedb76bd.txt",
+  "caracteresRevision": 174041,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
+ },
+ {
   "id": "prest-gipuzkoa-pnc",
   "h": "eeb3445fa993dadf",
   "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
@@ -1404,19 +1406,6 @@
   "caracteres": 7670,
   "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
   "caracteresRevision": 7670
- },
- {
-  "id": "prest-gipuzkoa-pevs",
-  "h": "9f00b388cd965efe",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteres": 216103,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
  },
  {
   "id": "prest-gipuzkoa-peap",
@@ -1432,14 +1421,14 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-gipuzkoa-pece",
-  "h": "4db812c61b82e5da",
-  "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
+  "id": "prest-gipuzkoa-pevs",
+  "h": "9f00b388cd965efe",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
   "organismoSugerido": "dfg",
   "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
-  "caracteres": 217153,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-pece-cedb76bd.txt",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "caracteres": 216103,
+  "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
   "caracteresRevision": 174041,
   "docsCambiados": 2,
   "docsSinCambios": 11
@@ -1650,17 +1639,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de-proye-2026",
-  "h": "46b0f410cb762c09",
-  "titulo": "Ayudas a autoras y autores audiovisuales: desarrollo de proyectos",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteres": 66193,
-  "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteresRevision": 66193
- },
- {
   "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
   "h": "b612766589fe607d",
   "titulo": "Ayudas económicas para la financiación al 0% interés para la mejora de accesibilidad de edificios de viviendas ubicadas en todo el territorio español",
@@ -1784,17 +1762,6 @@
   "caracteres": 51774,
   "archivoRevision": "cache/fuentes/bdns-949816-e5f13d4a.txt",
   "caracteresRevision": 51774
- },
- {
-  "id": "sgae-el-nido-retiro-de-composicion-de-canciones-en-la-naturaleza--2027",
-  "h": "ba0da5c5298427b2",
-  "titulo": "El Nido – Retiro de composición de canciones en la naturaleza | Convocatoria abierta",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
-  "caracteres": 16731,
-  "archivoRevision": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
-  "caracteresRevision": 16731
  },
  {
   "id": "bdns-949992",
