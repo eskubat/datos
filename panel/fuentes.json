@@ -848,6 +848,13 @@
    "hacer": "Mirar la página de convocatorias del programa Ayudas Sin Barreras en fundacionmdp.org hacia mayo y publicar la convocatoria de financiación al 0 % con sus bases mientras esté abierta.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-mutua-propietarios"
+  },
+  {
+   "nombre": "Programas Iber: Iberescena (artes escénicas) e Ibermúsicas (música)",
+   "por": "Convocatorias anuales iberoamericanas abiertas a artistas, profesionales y entidades de España: Ibermúsicas abre unas 14 líneas (circulación, programación, residencias, premios de canciones) y Iberescena tres (residencias, coproducción y programación de festivales y espacios). No salen en la BDNS ni en el BOE.",
+   "hacer": "Mirar hacia mayo las páginas de convocatorias de ibermusicas.org e iberescena.org y publicar las líneas abiertas con sus bases.",
+   "quien": "Claude",
+   "tarea": "fuente-programas-iber"
   }
  ]
 }

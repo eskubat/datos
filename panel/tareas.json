@@ -3430,5 +3430,15 @@
   "quien": "Claude",
   "prioridad": 165,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-programas-iber",
+  "titulo": "Fuente nueva: Programas Iber de cooperación cultural (Iberescena e Ibermúsicas)",
+  "detalle": "España es país miembro de los programas iberoamericanos de cooperación cultural y sus artistas y entidades pueden pedir sus ayudas anuales. Ibermúsicas (https://www.ibermusicas.org/) abre cada año unas 14 líneas (circulación de profesionales de la música, programación musical, residencias para artistas e instituciones, perfeccionamiento, proyectos virtuales, promoción del repertorio y premios de composición de canciones); en 2026 la de circulación estuvo abierta del 15/06 al 01/10/2026 (bases: https://www.ibermusicas.org/wp-content/uploads/2026/05/1-Ayuda-a-la-circulacion-de-profesionales-de-la-musica-2026.pdf), con tope de 10.000 € para proyectos españoles y registro previo en el Catálogo Ibermúsicas. Iberescena (https://www.iberescena.org/) convoca cada año tres líneas de artes escénicas (creación en residencia, coproducción de espectáculos y programación de festivales, espacios y mercados); la convocatoria 2026-2027 estuvo abierta del 26/05 al 23/07/2026 (fuente: noticia de recursosculturales.com que cita iberescena.org/Noticias/2564; no he podido abrir la web oficial). Ahora no hay nada abierto: unas 15-17 convocatorias al año, todas cerradas hoy. Solo páginas y PDF de bases, sin datos abiertos. No están en la BDNS ni en el BOE porque las convocan los propios programas (SEGIB). Encontrada por búsqueda web (Explorador, 20/12/2026). Qué hacer: hacia mayo de 2027, mirar las páginas de convocatorias de ambos programas y añadir a cache/ayudas_extra.json las líneas abiertas con sus bases; Ibermedia (cine) podría seguir el mismo camino, pero no he confirmado su página oficial. Propuesta para cache/organismos.json: {id: \"ibermusicas\", nombre: \"Programa Ibermúsicas\"} y {id: \"iberescena\", nombre: \"Programa Iberescena\"}.",
+  "fuente": "Programas Iber (Iberescena, Ibermúsicas)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 166,
+  "estado": "pendiente"
  }
 ]
