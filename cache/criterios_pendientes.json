@@ -1,1 +1,72 @@
-[]
+[
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949409",
+  "h": "6a82a124646889ab",
+  "titulo": "Subvenciones para monitores de natación escolar en centros públicos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "54a53190c1203b92",
+  "titulo": "Ayudas para promocionar en la UE alimentos con sello de calidad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-rehabilitacion-comunidad",
+  "h": "6300ef87b9284c8e",
+  "titulo": "Ayudas y préstamos para obras comunitarias de rehabilitación de edificios",
+  "para": [
+   "particular",
+   "asociacion",
+   "empresa",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "vivienda",
+   "energia",
+   "comercio",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949385",
+  "h": "9c15c9d7af585583",
+  "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "revisar": true
+ }
+]

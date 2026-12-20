@@ -252,17 +252,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2021-programa-de-anticipos-reintegrables-destinados-a-inversiones-en-eficiencia-energetica-y-uso-de-energias-renovables-gauzatu-energia-2021",
-  "h": "63dfbea1a7123975",
-  "titulo": "Programa de anticipos reintegrables destinados a inversiones en eficiencia energética y uso de energías renovables. Gauzatu Energía",
-  "organismoSugerido": "gv",
-  "organismoFuente": "",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2021-programa-de-anticipos-reintegrable-7b7c5922.txt",
-  "caracteres": 16753,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2021-programa-de-anticipos-reintegrable-7b7c5922.txt",
-  "caracteresRevision": 16753
- },
- {
   "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es",
   "h": "9841812462b09cea",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -274,6 +263,17 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
  },
  {
   "id": "eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-familiares-dependencia-gravedad-sanitaria-2026",
@@ -693,7 +693,7 @@
  },
  {
   "id": "bdns-949385",
-  "h": "9eda3a4b677a442b",
+  "h": "22bfa2a8b71208d7",
   "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -1002,17 +1002,6 @@
   "caracteresRevision": 386
  },
  {
-  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
-  "h": "08014889e27a4cac",
-  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteres": 2802,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteresRevision": 2802
- },
- {
   "id": "prest-bizkaia-pvs",
   "h": "79b6aebc89cb7461",
   "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
@@ -1024,6 +1013,17 @@
   "caracteresRevision": 384
  },
  {
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "08014889e27a4cac",
+  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteres": 2802,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteresRevision": 2802
+ },
+ {
   "id": "prest-bizkaia-peap",
   "h": "dc51c9db825ef627",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
@@ -1033,6 +1033,30 @@
   "caracteres": 385,
   "archivoRevision": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
   "caracteresRevision": 385
+ },
+ {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "eeb3445fa993dadf",
+  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteres": 7670,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteresRevision": 7670
+ },
+ {
+  "id": "prest-gipuzkoa-pevs",
+  "h": "9f00b388cd965efe",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "caracteres": 216103,
+  "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
+  "caracteresRevision": 174041,
+  "docsCambiados": 2,
+  "docsSinCambios": 11
  },
  {
   "id": "prest-gipuzkoa-pece",
@@ -1048,17 +1072,6 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "eeb3445fa993dadf",
-  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteres": 7670,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteresRevision": 7670
- },
- {
   "id": "prest-gipuzkoa-peap",
   "h": "a7093d12632c0289",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
@@ -1067,19 +1080,6 @@
   "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
   "caracteres": 218760,
   "archivoRevision": "cache/revision/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "prest-gipuzkoa-pevs",
-  "h": "9f00b388cd965efe",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteres": 216103,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
   "caracteresRevision": 174041,
   "docsCambiados": 2,
   "docsSinCambios": 11
@@ -1111,6 +1111,17 @@
   "docsSinCambios": 11
  },
  {
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "3c200230f8a2b670",
+  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación Foral de Bizkaia",
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteres": 386,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteresRevision": 386
+ },
+ {
   "id": "prest-araba-pevs",
   "h": "be8bd2c52be19c00",
   "titulo": "Prestación económica vinculada al servicio (PEVS)",
@@ -1122,17 +1133,6 @@
   "caracteresRevision": 424774,
   "docsCambiados": 5,
   "docsSinCambios": 9
- },
- {
-  "id": "prest-bizkaia-lismi-movilidad",
-  "h": "3c200230f8a2b670",
-  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteres": 386,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteresRevision": 386
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -1290,6 +1290,17 @@
   "caracteresRevision": 300000
  },
  {
+  "id": "sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de-proye-2026",
+  "h": "46b0f410cb762c09",
+  "titulo": "Ayudas a autoras y autores audiovisuales: desarrollo de proyectos",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
+  "caracteres": 66193,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
+  "caracteresRevision": 66193
+ },
+ {
   "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
   "h": "b612766589fe607d",
   "titulo": "Ayudas económicas para la financiación al 0% interés para la mejora de accesibilidad de edificios de viviendas ubicadas en todo el territorio español",
@@ -1413,6 +1424,17 @@
   "caracteres": 51774,
   "archivoRevision": "cache/fuentes/bdns-949816-e5f13d4a.txt",
   "caracteresRevision": 51774
+ },
+ {
+  "id": "sgae-el-nido-retiro-de-composicion-de-canciones-en-la-naturaleza--2027",
+  "h": "ba0da5c5298427b2",
+  "titulo": "El Nido – Retiro de composición de canciones en la naturaleza | Convocatoria abierta",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteres": 16731,
+  "archivoRevision": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteresRevision": 16731
  },
  {
   "id": "bdns-949992",
