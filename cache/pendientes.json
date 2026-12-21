@@ -57,6 +57,19 @@
   "caracteresRevision": 1723
  },
  {
+  "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
+  "h": "48d33c5a11f774e7",
+  "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de Donostia / San Sebastián",
+  "archivo": "cache/fuentes/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
+  "caracteresRevision": 202761,
+  "docsCambiados": 7,
+  "docsSinCambios": 0
+ },
+ {
   "id": "bdns-947086",
   "h": "2b08a645072da227",
   "titulo": "Subvenciones para aprender euskera",
@@ -250,6 +263,17 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
  },
  {
   "id": "eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-familiares-dependencia-gravedad-sanitaria-2026",
@@ -669,7 +693,7 @@
  },
  {
   "id": "bdns-949385",
-  "h": "22bfa2a8b71208d7",
+  "h": "9eda3a4b677a442b",
   "titulo": "Promoción del asociacionismo vecinal y la participación ciudadana",
   "organismoSugerido": "ayto-bilbao",
   "organismoFuente": "Ayuntamiento de bilbao",
@@ -725,6 +749,19 @@
   "caracteres": 78228,
   "archivoRevision": "cache/revision/bdns-945775-6aac9a97.txt",
   "caracteresRevision": 577,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "bdns-943626",
+  "h": "53b5206b56e74890",
+  "titulo": "Concesión de subvenciones para el estudio del euskera",
+  "organismoSugerido": "ayto-urduna-orduna",
+  "organismoFuente": "Ayuntamiento de urduña/orduña",
+  "archivo": "cache/fuentes/bdns-943626-eedd8058.txt",
+  "caracteres": 59357,
+  "archivoRevision": "cache/revision/bdns-943626-eedd8058.txt",
+  "caracteresRevision": 619,
   "docsCambiados": 1,
   "docsSinCambios": 1
  },
@@ -799,6 +836,19 @@
   "caracteres": 174897,
   "archivoRevision": "cache/fuentes/bdns-940546-b5f83570.txt",
   "caracteresRevision": 174897
+ },
+ {
+  "id": "bdns-940185",
+  "h": "ac32aeb84f82cf7a",
+  "titulo": "Decreto de alcaldía-0676 de 4/11/ por el que se aprueba la convocatoria para la concesión por concurrencia competitiva de ayudas",
+  "organismoSugerido": "ayto-derio",
+  "organismoFuente": "Ayuntamiento de derio",
+  "archivo": "cache/fuentes/bdns-940185-0d8ad55d.txt",
+  "caracteres": 2997,
+  "archivoRevision": "cache/revision/bdns-940185-0d8ad55d.txt",
+  "caracteresRevision": 657,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-933705",
@@ -989,17 +1039,6 @@
   "caracteresRevision": 384
  },
  {
-  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
-  "h": "08014889e27a4cac",
-  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteres": 2802,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteresRevision": 2802
- },
- {
   "id": "prest-bizkaia-peap",
   "h": "dc51c9db825ef627",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
@@ -1009,6 +1048,17 @@
   "caracteres": 385,
   "archivoRevision": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
   "caracteresRevision": 385
+ },
+ {
+  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
+  "h": "08014889e27a4cac",
+  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteres": 2802,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
+  "caracteresRevision": 2802
  },
  {
   "id": "prest-gipuzkoa-pnc",
@@ -1061,19 +1111,6 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-araba-peap",
-  "h": "5627e623b59c59a9",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
-  "caracteres": 436279,
-  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
-  "caracteresRevision": 201991,
-  "docsCambiados": 3,
-  "docsSinCambios": 11
- },
- {
   "id": "prest-araba-pecef",
   "h": "514bd6a652d95a72",
   "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
@@ -1087,17 +1124,17 @@
   "docsSinCambios": 8
  },
  {
-  "id": "prest-araba-pevs",
-  "h": "be8bd2c52be19c00",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "id": "prest-araba-peap",
+  "h": "5627e623b59c59a9",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "caracteres": 618691,
-  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
-  "caracteresRevision": 424774,
-  "docsCambiados": 5,
-  "docsSinCambios": 9
+  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
+  "caracteres": 436279,
+  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
+  "caracteresRevision": 201991,
+  "docsCambiados": 3,
+  "docsSinCambios": 11
  },
  {
   "id": "prest-bizkaia-lismi-movilidad",
@@ -1109,6 +1146,19 @@
   "caracteres": 386,
   "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "caracteresRevision": 386
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "be8bd2c52be19c00",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "caracteres": 618691,
+  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
+  "caracteresRevision": 424774,
+  "docsCambiados": 5,
+  "docsSinCambios": 9
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -1267,14 +1317,14 @@
  },
  {
   "id": "sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de-proye-2026",
-  "h": "46b0f410cb762c09",
+  "h": "ab2c548d62402a35",
   "titulo": "Ayudas a autoras y autores audiovisuales: desarrollo de proyectos",
   "organismoSugerido": "fund-sgae",
   "organismoFuente": "Fundación SGAE",
   "archivo": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteres": 66193,
+  "caracteres": 66192,
   "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteresRevision": 66193
+  "caracteresRevision": 66192
  },
  {
   "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
