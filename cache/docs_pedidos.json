@@ -1354,6 +1354,15 @@
   "botha": [],
   "urls": [
    "https://udala.tolosa.eus/sites/default/files/DHIG_OINARRIAK_2026.pdf"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-21",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://udala.tolosa.eus/sites/default/files/DHIG_OINARRIAK_2026.pdf",
+    "motivo": "HTTP 404"
+   }
   ]
  }
 }
