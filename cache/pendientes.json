@@ -22,6 +22,28 @@
   "caracteresRevision": 1778
  },
  {
+  "id": "bdns-950258",
+  "h": "41cbe8cbb4a06610",
+  "titulo": "Subvención actividades para dinamización del barrio rural de Urkizu",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950258-8cdb0348.txt",
+  "caracteres": 200132,
+  "archivoRevision": "cache/fuentes/bdns-950258-8cdb0348.txt",
+  "caracteresRevision": 200132
+ },
+ {
+  "id": "bdns-950227",
+  "h": "7b749adc7f5b7032",
+  "titulo": "Subvención actividades para dinamización del barrio de Olarrain",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950227-3dfe2440.txt",
+  "caracteres": 200132,
+  "archivoRevision": "cache/fuentes/bdns-950227-3dfe2440.txt",
+  "caracteresRevision": 200132
+ },
+ {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -81,6 +103,17 @@
   "caracteresRevision": 202923
  },
  {
+  "id": "bdns-950141",
+  "h": "b4d06da9b23a3c7d",
+  "titulo": "Subvención etxekonpon",
+  "organismoSugerido": "ayto-zalla",
+  "organismoFuente": "Ayuntamiento de zalla",
+  "archivo": "cache/fuentes/bdns-950141-efd15f26.txt",
+  "caracteres": 11834,
+  "archivoRevision": "cache/fuentes/bdns-950141-efd15f26.txt",
+  "caracteresRevision": 11834
+ },
+ {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -101,6 +134,28 @@
   "caracteres": 6320,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
   "caracteresRevision": 6320
+ },
+ {
+  "id": "ue-cs-advanced-materials-2nd-innovation-open-call",
+  "h": "61afc13a0ab4bf7e",
+  "titulo": "Advanced Materials 2nd Innovation Open Call",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-cs-advanced-materials-2nd-innovation-open-call-85414b7f.txt",
+  "caracteres": 12327,
+  "archivoRevision": "cache/fuentes/ue-cs-advanced-materials-2nd-innovation-open-call-85414b7f.txt",
+  "caracteresRevision": 12327
+ },
+ {
+  "id": "bdns-950180",
+  "h": "f543470541e16f20",
+  "titulo": "Linea de subvención 6.4: fiestas patronales-madalenas",
+  "organismoSugerido": "ayto-errenteria",
+  "organismoFuente": "Ayuntamiento de errenteria",
+  "archivo": "cache/fuentes/bdns-950180-9fef9f0c.txt",
+  "caracteres": 131807,
+  "archivoRevision": "cache/fuentes/bdns-950180-9fef9f0c.txt",
+  "caracteresRevision": 131807
  },
  {
   "id": "ara-01362004",
@@ -265,15 +320,41 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-actividad-sindical-en-la-administracion-de-la-comunidad-autonoma-de-euskadi-2025",
-  "h": "b0619b2214281917",
-  "titulo": "Ayuda para la financiación de la actividad sindical en la Administración de la Comunidad Autónoma de Euskadi",
-  "organismoSugerido": "gv-gobernanza",
-  "organismoFuente": "Gobernanza, Administración Digital y Autogobierno",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-a-95a4d3fb.txt",
-  "caracteres": 278999,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2025-ayuda-para-la-financiacion-de-la-a-95a4d3fb.txt",
-  "caracteresRevision": 278999
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
+  "h": "2428ba09f98aaafb",
+  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Agricultura y Desarrollo Rural",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteres": 231470,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "caracteresRevision": 201459,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
+  "h": "47f642a54d133e6c",
+  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Empresa e Industria",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteres": 188542,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "caracteresRevision": 148741,
+  "docsCambiados": 2,
+  "docsSinCambios": 12
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -307,39 +388,6 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
- },
- {
-  "id": "bdns-950079",
-  "h": "b7d02db9e5c2e75e",
-  "titulo": "Subvención para la aportación objetiva minima para el curso escolar - colegio san bartolome",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-950079-5f173d5d.txt",
-  "caracteres": 958,
-  "archivoRevision": "cache/fuentes/bdns-950079-5f173d5d.txt",
-  "caracteresRevision": 958
- },
- {
-  "id": "bdns-950073",
-  "h": "8294e4651199c97b",
-  "titulo": "Subvención para la aportación objetiva minima para el curso escolar - colegio artatza-pinueta",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-950073-6abab8c8.txt",
-  "caracteres": 958,
-  "archivoRevision": "cache/fuentes/bdns-950073-6abab8c8.txt",
-  "caracteresRevision": 958
- },
- {
-  "id": "bdns-950005",
-  "h": "9c45f442cf23dfe3",
-  "titulo": "Subvención para la aportación objetiva minima para el curso escolar - altzaga ikastola",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-950005-7f6706b1.txt",
-  "caracteres": 958,
-  "archivoRevision": "cache/fuentes/bdns-950005-7f6706b1.txt",
-  "caracteresRevision": 958
  },
  {
   "id": "bdns-948635",
@@ -637,19 +685,6 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-araba-pecef",
-  "h": "514bd6a652d95a72",
-  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
-  "caracteres": 284513,
-  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
-  "caracteresRevision": 224571,
-  "docsCambiados": 4,
-  "docsSinCambios": 8
- },
- {
   "id": "prest-araba-peap",
   "h": "5627e623b59c59a9",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
@@ -663,15 +698,17 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-bizkaia-lismi-movilidad",
-  "h": "3c200230f8a2b670",
-  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteres": 386,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteresRevision": 386
+  "id": "prest-araba-pecef",
+  "h": "514bd6a652d95a72",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
+  "caracteres": 284513,
+  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
+  "caracteresRevision": 224571,
+  "docsCambiados": 4,
+  "docsSinCambios": 8
  },
  {
   "id": "prest-araba-pevs",
@@ -685,6 +722,17 @@
   "caracteresRevision": 424774,
   "docsCambiados": 5,
   "docsSinCambios": 9
+ },
+ {
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "3c200230f8a2b670",
+  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación Foral de Bizkaia",
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteres": 386,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteresRevision": 386
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -957,14 +1005,14 @@
  },
  {
   "id": "bdns-948851",
-  "h": "ba703f0757e10ae8",
+  "h": "5c137143288e5ebc",
   "titulo": "Resolución del rector por la que se modifica el extracto de la resolución de 24 de noviembre de,",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Universitat politècnica de valència",
   "archivo": "cache/fuentes/bdns-948851-48cac7f7.txt",
-  "caracteres": 20731,
+  "caracteres": 21301,
   "archivoRevision": "cache/fuentes/bdns-948851-48cac7f7.txt",
-  "caracteresRevision": 20731
+  "caracteresRevision": 21301
  },
  {
   "id": "bdns-949816",
@@ -1014,14 +1062,14 @@
  },
  {
   "id": "bdns-948850",
-  "h": "d8d195bebb97793a",
+  "h": "51a6e225328c1d9f",
   "titulo": "Concurso de carteles con motivo del día internacional de la mujer y la niña en la ciencia",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-948850-435f82ac.txt",
-  "caracteres": 38420,
+  "caracteres": 38990,
   "archivoRevision": "cache/fuentes/bdns-948850-435f82ac.txt",
-  "caracteresRevision": 38420
+  "caracteresRevision": 38990
  },
  {
   "id": "bdns-949907",
@@ -1259,6 +1307,17 @@
   "caracteresRevision": 4566
  },
  {
+  "id": "bdns-950160",
+  "h": "271c2c14e3c13a1e",
+  "titulo": "Ayuda alimentaria y gestión humanitaria para mejorar las condiciones de vida en los campamentos de población refugiada saharaui",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-950160-44c9277d.txt",
+  "caracteres": 624,
+  "archivoRevision": "cache/fuentes/bdns-950160-44c9277d.txt",
+  "caracteresRevision": 624
+ },
+ {
   "id": "bdns-915710",
   "h": "d4c4fad6fea4ae23",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
@@ -1290,6 +1349,43 @@
   "caracteres": 67489,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteresRevision": 67489
+ },
+ {
+  "id": "bdns-950181",
+  "h": "2e26b8137c084bfa",
+  "titulo": "Deducción por inversiones en producciones cinematográficas españolas y extranjeras arts. 36.1. , 36.2",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-950181-9020844d.txt",
+  "caracteres": 200132,
+  "archivoRevision": "cache/fuentes/bdns-950181-9020844d.txt",
+  "caracteresRevision": 200132
+ },
+ {
+  "id": "bdns-950149",
+  "h": "db46bca369dd5bc9",
+  "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950149-7006ba10.txt",
+  "caracteresRevision": 204414,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-950143",
+  "h": "5b8e87f315afa22e",
+  "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950143-3285fbf4.txt",
+  "caracteresRevision": 204414,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-949942",
