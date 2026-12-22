@@ -3440,5 +3440,15 @@
   "quien": "Claude",
   "prioridad": 166,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-loreal-unesco-women-science",
+  "titulo": "Fuente nueva: L’Oréal-UNESCO For Women in Science (programa nacional de España)",
+  "detalle": "L’Oréal España y la Comisión Nacional Española de Cooperación con la UNESCO convocan cada año los Premios a la Investigación L’Oréal-UNESCO For Women in Science: 5 premios de 15.000 € para proyectos de investigadoras jóvenes (doctorado con al menos 4 años, nacidas en 1987 o después con ampliación por hijo, estancia de 2 años fuera de su centro de tesis, sin plaza permanente) en ciencias físico-matemáticas, tecnología o ingenierías; pueden presentarse investigadoras de centros vascos. La XXI edición (2026) estuvo abierta del 7/09 al 19/10/2026 (bases oficiales: https://www.forwomeninscience.com/statics/filemanager/Spain/2026/20260714_Bases%20Legales%20Premios%20For%20Women%20in%20Science%202026-2027%20Espan%CC%83a.pdf; programa: forwomeninscience.com, apartado Spain National Program; las fechas y requisitos los he confirmado en la ficha que publica la Universitat de València, https://www.uv.es/serinves/convocatories/2026/loreal-unesco/Ficha_ForWomenInScience_2026_ES_sti.pdf). Ahora no hay nada abierto: 1 convocatoria al año, que suele abrir en septiembre. Solo páginas y PDF, sin datos abiertos. No sale en la BDNS ni en el BOE porque la convoca una empresa, no una fundación. Encontrada por búsqueda web (Explorador, 22/12/2026). Qué hacer: hacia julio-septiembre de 2027, comprobar en forwomeninscience.com si han publicado las bases de la XXII edición y añadirla a cache/ayudas_extra.json con su página oficial. Propuesta para cache/organismos.json: {id: \"loreal-unesco\", nombre: \"L’Oréal España y Comisión Española de Cooperación con la UNESCO\"}.",
+  "fuente": "L’Oréal-UNESCO For Women in Science",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 167,
+  "estado": "pendiente"
  }
 ]
