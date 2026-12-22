@@ -388,17 +388,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
   "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
   "h": "2428ba09f98aaafb",
   "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
@@ -736,17 +725,6 @@
   "caracteresRevision": 384
  },
  {
-  "id": "prest-bizkaia-peap",
-  "h": "dc51c9db825ef627",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
-  "caracteres": 385,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
-  "caracteresRevision": 385
- },
- {
   "id": "prest-gipuzkoa-pnc-complemento-vivienda",
   "h": "08014889e27a4cac",
   "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
@@ -756,6 +734,17 @@
   "caracteres": 2802,
   "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
   "caracteresRevision": 2802
+ },
+ {
+  "id": "prest-bizkaia-peap",
+  "h": "dc51c9db825ef627",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación Foral de Bizkaia",
+  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
+  "caracteres": 385,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
+  "caracteresRevision": 385
  },
  {
   "id": "prest-gipuzkoa-pnc",
@@ -834,17 +823,6 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-bizkaia-lismi-movilidad",
-  "h": "3c200230f8a2b670",
-  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteres": 386,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
-  "caracteresRevision": 386
- },
- {
   "id": "prest-araba-pevs",
   "h": "be8bd2c52be19c00",
   "titulo": "Prestación económica vinculada al servicio (PEVS)",
@@ -856,6 +834,17 @@
   "caracteresRevision": 424774,
   "docsCambiados": 5,
   "docsSinCambios": 9
+ },
+ {
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "3c200230f8a2b670",
+  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación Foral de Bizkaia",
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteres": 386,
+  "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "caracteresRevision": 386
  },
  {
   "id": "prest-euskadi-gazte-txartela",
