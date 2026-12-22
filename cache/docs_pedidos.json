@@ -1361,13 +1361,31 @@
  "bdns-950141": {
   "titulo": "Bases específicas de subvenciones del Ayuntamiento de Zalla (modificación publicada en el BOB del 5 de noviembre de 2026), que regulan la subvención Etxekonpon",
   "botha": [],
-  "urls": []
+  "urls": [],
+  "estado": "fallo",
+  "fecha": "2026-12-22",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/BOB-2026a213.pdf",
+    "motivo": "red: fetch failed; por https: red: fetch failed"
+   }
+  ]
  },
  "prest-bizkaia-pnc-jubilacion": {
   "titulo": "Pensión no contributiva de jubilación (PNC jubilación)",
   "botha": [],
   "urls": [
    "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-jubilacion"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-22",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-jubilacion",
+    "motivo": "fetch failed"
+   }
   ]
  },
  "prest-bizkaia-pnc-incapacidad": {
@@ -1375,6 +1393,15 @@
   "botha": [],
   "urls": [
    "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-incapacidad"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-22",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-incapacidad",
+    "motivo": "fetch failed"
+   }
   ]
  },
  "prest-bizkaia-pecef": {
@@ -1382,6 +1409,15 @@
   "botha": [],
   "urls": [
    "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pecef"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-22",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pecef",
+    "motivo": "fetch failed"
+   }
   ]
  },
  "prest-bizkaia-pvs": {
@@ -1389,6 +1425,15 @@
   "botha": [],
   "urls": [
    "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pvs"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-22",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pvs",
+    "motivo": "fetch failed"
+   }
   ]
  },
  "prest-bizkaia-peap": {
@@ -1396,6 +1441,15 @@
   "botha": [],
   "urls": [
    "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/peap"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-22",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/peap",
+    "motivo": "fetch failed"
+   }
   ]
  },
  "bob-bob-2026a200-i-1174-": {
@@ -1404,6 +1458,19 @@
   "urls": [
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/09/I-1430_cas.pdf",
    "https://www.bizkaia.eus/es/tema-detalle/-/edukia/dt/5546"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-22",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/09/I-1430_cas.pdf",
+    "motivo": "red: fetch failed"
+   },
+   {
+    "url": "https://www.bizkaia.eus/es/tema-detalle/-/edukia/dt/5546",
+    "motivo": "fetch failed"
+   }
   ]
  }
 }
