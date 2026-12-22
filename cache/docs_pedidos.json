@@ -442,19 +442,12 @@
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1468864",
     "motivo": "PDF sin texto (916401 bytes)"
-   },
-   {
-    "url": "https://www.araba.eus/botha/Boletines/2026/067/2026_067_01689_C.pdf",
-    "motivo": "red: fetch failed"
-   },
-   {
-    "url": "https://www.araba.eus/botha/Boletines/2026/067/2026_067_01689_c.pdf",
-    "motivo": "red: fetch failed"
    }
   ],
-  "estado": "fallo",
-  "fecha": "2026-12-21",
-  "intentos": 2
+  "estado": "ok",
+  "fecha": "2026-12-22",
+  "intentos": 2,
+  "url": "https://www.araba.eus/botha/Boletines/2026/067/2026_067_01689_C.pdf"
  },
  "bdns-920799": {
   "titulo": "Ayudas del Ayuntamiento de Getxo para ingresar en una residencia o vivienda comunitaria (BDNS 920799)",
@@ -1356,8 +1349,8 @@
    "https://udala.tolosa.eus/sites/default/files/DHIG_OINARRIAK_2026.pdf"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-21",
-  "intentos": 1,
+  "fecha": "2026-12-22",
+  "intentos": 2,
   "probadas": [
    {
     "url": "https://udala.tolosa.eus/sites/default/files/DHIG_OINARRIAK_2026.pdf",

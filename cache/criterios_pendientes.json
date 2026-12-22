@@ -1,1 +1,270 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2026-bioaniztasunfundaziohirin",
+  "h": "132455bdd3ddcda6",
+  "titulo": "Medio ambiente urbano y FEDER. Ayudas mediante el Fondo Europeo de Desarrollo Regional y la Fundación Biodiversidad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "energia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-bioaniztasunfundaziohirin-41963c36.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027",
+  "h": "212512a8bd3ba298",
+  "titulo": "Comunicación previa - Digitalización",
+  "para": [],
+  "temas": [
+   "digitalizacion",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-comunicacion-previs-digitalizacion-2027-176c6914.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-horizoneicstepscaleup26",
+  "h": "934a2ca248f8dfe4",
+  "titulo": "Horizon Europe: eIC, Consejo Europeo de Innovación, crea herramientas como el Fondo EIC STEP Scaleup",
+  "para": [
+   "particular",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-horizoneicstepscaleup26-0ed809ca.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-horizonzeharkakodeialdiak",
+  "h": "534605a584cf0532",
+  "titulo": "Horizon: el gran Programa de I+D+i de la UE lanza convocatorias transversales ligadas a multitud de líneas innovadoras",
+  "para": [],
+  "temas": [
+   "cultura",
+   "digitalizacion",
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-horizonzeharkakodeialdiak-70ea0399.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ikerketagauaunibertsitate",
+  "h": "a94a115c1d390024",
+  "titulo": "La Noche Europea de los Investigadores y la iniciativa Investigadores en las escuelas son proyectos financiados por las Acciones Marie",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ikerketagauaunibertsitate-511db1be.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-msca2026deialdiberria",
+  "h": "473c12429d58cbff",
+  "titulo": "Ciencia e I+D+I. La Comisión refuerza con más de 210 millones de euros las Acciones Marie Sklodowska-Curie para apoyar a más de 700",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-msca2026deialdiberria-bde2863e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-nbefenlaguntzaabeltzaintz",
+  "h": "70e6bc3c3bff2cc8",
+  "titulo": "Feaga, fondo europeo de garantía agraria aporta 394.615 euros",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-nbefenlaguntzaabeltzaintz-c3e36a11.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-resourceeutaeiblaguntzakmateri",
+  "h": "457bcdc81adcb1a8",
+  "titulo": "RESourceEU apoya proyectos sobre materias primas críticas",
+  "para": [],
+  "temas": [
+   "digitalizacion",
+   "familia",
+   "comercio"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-resourceeutaeiblaguntzakmateri-e49615c3.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-cork-2027",
+  "h": "05fa18829a996400",
+  "titulo": "Ayudas para un lectorado de euskera y cultura vasca en la Universidad de Cork",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027",
+  "h": "66405bd5933bcbe3",
+  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-state-university-tsu-de-tiblisi-2027",
+  "h": "c6f026624ec164da",
+  "titulo": "Ayudas para un lectorado de euskera y cultura vasca en la Universidad TSU de Tiflis",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-4904cdf2.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-youthculturalambassadorsn",
+  "h": "57accc63406d2e36",
+  "titulo": "Jóvenes embajadores culturales: la Comisión Europea lanza una convocatoria para la creación de la Youth",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-youthculturalambassadorsn-e1fba48e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-razas-puras-2027",
+  "h": "f86c2b0d6e7d277b",
+  "titulo": "Comunicación previa - Ayudas a las asociaciones ganaderas de razas puras de la Comunidad Autónoma del País Vasco",
+  "para": [
+   "autonomo",
+   "asociacion"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-razas-puras-2027-cbf0c507.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948620",
+  "h": "f088a0e75d545f2e",
+  "titulo": "Subvenciones para proyectos de sensibilización y de prevención de enfermedades",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-948620-606b62e8.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-investigacion-ssl-2027",
+  "h": "2341080d05e9171b",
+  "titulo": "Subvenciones Proyectos Investigación en Prevención de Riesgos Laborales",
+  "para": [],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-isv-inversion-2027",
+  "h": "afdf5b59132c13f4",
+  "titulo": "ISV Inversión - Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-uni-mugi",
+  "h": "12474642927eb5ae",
+  "titulo": "Subvenciones a las universidades, centros universitarios",
+  "para": [
+   "autonomo",
+   "ayuntamiento",
+   "particular"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-tele-itzulpena",
+  "h": "efbed48a7904ebc4",
+  "titulo": "Subvenciones para la contratación de servicios de interpretación simultánea",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-eguzki-hotz-programa-de-ayudas-a-la-generacion-electrica-para-autoconsumo-y-la-electrificacion-de-los-consumos-termicos-mediante-energias-renovables",
+  "h": "4fbf2827b299c25c",
+  "titulo": "Eguzki HOTZ - Programa de ayudas a la generación eléctrica para autoconsumo y la electrificación de los consumos térmicos mediante energías renovables",
+  "para": [
+   "particular",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eguzki-hotz-programa-de-ayudas-a-l-60907913.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus",
+  "h": "43f0867361aab4d4",
+  "titulo": "Programa de ayudas Alokaplus",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus-37169877.txt",
+  "revisar": true
+ }
+]
