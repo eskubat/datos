@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "id": "bdns-950149",
+  "h": "4222474ebd8568d1",
+  "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950143",
+  "h": "5039be7ec4152160",
+  "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
+  "revisar": true
+ }
+]
