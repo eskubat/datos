@@ -22,6 +22,28 @@
   "caracteresRevision": 1778
  },
  {
+  "id": "bdns-950868",
+  "h": "273645f74202a81b",
+  "titulo": "Subvención etxatxu",
+  "organismoSugerido": "ayto-barakaldo",
+  "organismoFuente": "Ayuntamiento de barakaldo",
+  "archivo": "cache/fuentes/bdns-950868-4ba46106.txt",
+  "caracteres": 2149,
+  "archivoRevision": "cache/fuentes/bdns-950868-4ba46106.txt",
+  "caracteresRevision": 2149
+ },
+ {
+  "id": "bdns-950807",
+  "h": "b6329606f54ba6f4",
+  "titulo": "Subvención iniciativas solidarias",
+  "organismoSugerido": "ayto-barakaldo",
+  "organismoFuente": "Ayuntamiento de barakaldo",
+  "archivo": "cache/fuentes/bdns-950807-e834abf1.txt",
+  "caracteres": 2235,
+  "archivoRevision": "cache/fuentes/bdns-950807-e834abf1.txt",
+  "caracteresRevision": 2235
+ },
+ {
   "id": "bdns-950258",
   "h": "41cbe8cbb4a06610",
   "titulo": "Subvención actividades para dinamización del barrio rural de Urkizu",
@@ -127,6 +149,17 @@
   "caracteresRevision": 11834
  },
  {
+  "id": "bdns-950967",
+  "h": "73d19f2ae6084fa3",
+  "titulo": "·bases especificas reguladoras del programa de bonos zuekin azoka dirigidas a incentivar el consumo directo y ayudar a traccionar el gasto",
+  "organismoSugerido": "ayto-zumarraga",
+  "organismoFuente": "Ayuntamiento de zumarraga",
+  "archivo": "cache/fuentes/bdns-950967-2e758849.txt",
+  "caracteres": 22379,
+  "archivoRevision": "cache/fuentes/bdns-950967-2e758849.txt",
+  "caracteresRevision": 22379
+ },
+ {
   "id": "eus-ayuda-subvencion-2027-feprl-2027",
   "h": "22708ea2b9362df3",
   "titulo": "Subvención para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales",
@@ -228,6 +261,17 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
+ },
+ {
+  "id": "bdns-950745",
+  "h": "f883764b8e58bff8",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para euskaldunizar el paisaje lingüístico de establecimientos comerciales",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950745-f784aeef.txt",
+  "caracteres": 255485,
+  "archivoRevision": "cache/fuentes/bdns-950745-f784aeef.txt",
+  "caracteresRevision": 255485
  },
  {
   "id": "bdns-942548",
@@ -344,6 +388,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
   "h": "2428ba09f98aaafb",
   "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
@@ -401,6 +456,61 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
+ },
+ {
+  "id": "bdns-950984",
+  "h": "f0df1eb118f74f9b",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para tolosarras",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950984-a0720fc1.txt",
+  "caracteres": 245454,
+  "archivoRevision": "cache/fuentes/bdns-950984-a0720fc1.txt",
+  "caracteresRevision": 245454
+ },
+ {
+  "id": "bdns-950891",
+  "h": "b5a27aeee6593bac",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones a asociaciones para la ejecución de proyectos y acciones humanitarias",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950891-e9802549.txt",
+  "caracteres": 231169,
+  "archivoRevision": "cache/fuentes/bdns-950891-e9802549.txt",
+  "caracteresRevision": 231169
+ },
+ {
+  "id": "bdns-950809",
+  "h": "15823490752f3afe",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para asociaciones",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950809-8bca1062.txt",
+  "caracteres": 232117,
+  "archivoRevision": "cache/fuentes/bdns-950809-8bca1062.txt",
+  "caracteresRevision": 232117
+ },
+ {
+  "id": "bdns-950776",
+  "h": "2c8f7cd61e6c0a88",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones a personas voluntarias en cooperación internacional",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950776-151957f9.txt",
+  "caracteres": 248168,
+  "archivoRevision": "cache/fuentes/bdns-950776-151957f9.txt",
+  "caracteresRevision": 248168
+ },
+ {
+  "id": "bdns-950626",
+  "h": "d00d5245abf75862",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para fomentar el uso del euskera en el ámbito laboral",
+  "organismoSugerido": "ayto-tolosa",
+  "organismoFuente": "Ayuntamiento de tolosa",
+  "archivo": "cache/fuentes/bdns-950626-2d50edb7.txt",
+  "caracteres": 264337,
+  "archivoRevision": "cache/fuentes/bdns-950626-2d50edb7.txt",
+  "caracteresRevision": 264337
  },
  {
   "id": "bdns-948635",
@@ -648,6 +758,17 @@
   "caracteresRevision": 2802
  },
  {
+  "id": "prest-gipuzkoa-pnc",
+  "h": "eeb3445fa993dadf",
+  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteres": 7670,
+  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
+  "caracteresRevision": 7670
+ },
+ {
   "id": "prest-gipuzkoa-pece",
   "h": "4db812c61b82e5da",
   "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
@@ -659,17 +780,6 @@
   "caracteresRevision": 174041,
   "docsCambiados": 2,
   "docsSinCambios": 11
- },
- {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "eeb3445fa993dadf",
-  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteres": 7670,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteresRevision": 7670
  },
  {
   "id": "prest-gipuzkoa-peap",
@@ -698,19 +808,6 @@
   "docsSinCambios": 11
  },
  {
-  "id": "prest-araba-peap",
-  "h": "5627e623b59c59a9",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
-  "caracteres": 436279,
-  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
-  "caracteresRevision": 201991,
-  "docsCambiados": 3,
-  "docsSinCambios": 11
- },
- {
   "id": "prest-araba-pecef",
   "h": "514bd6a652d95a72",
   "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
@@ -724,17 +821,17 @@
   "docsSinCambios": 8
  },
  {
-  "id": "prest-araba-pevs",
-  "h": "be8bd2c52be19c00",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "id": "prest-araba-peap",
+  "h": "5627e623b59c59a9",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "caracteres": 618691,
-  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
-  "caracteresRevision": 424774,
-  "docsCambiados": 5,
-  "docsSinCambios": 9
+  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
+  "caracteres": 436279,
+  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
+  "caracteresRevision": 201991,
+  "docsCambiados": 3,
+  "docsSinCambios": 11
  },
  {
   "id": "prest-bizkaia-lismi-movilidad",
@@ -746,6 +843,19 @@
   "caracteres": 386,
   "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "caracteresRevision": 386
+ },
+ {
+  "id": "prest-araba-pevs",
+  "h": "be8bd2c52be19c00",
+  "titulo": "Prestación económica vinculada al servicio (PEVS)",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
+  "caracteres": 618691,
+  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
+  "caracteresRevision": 424774,
+  "docsCambiados": 5,
+  "docsSinCambios": 9
  },
  {
   "id": "prest-euskadi-gazte-txartela",
@@ -846,6 +956,32 @@
   "caracteresRevision": 13084
  },
  {
+  "id": "bdns-950673",
+  "h": "8b474c201d501124",
+  "titulo": "Reducción del 85% del Impuesto especial sobre la Electricidad destinada al uso en actividades industriales cuyas compras o consumo",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-950673-240565a5.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950673-240565a5.txt",
+  "caracteresRevision": 204377,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-950592",
+  "h": "85a0fda6a6c53556",
+  "titulo": "Promoción de la diversificación alimenticia, los hábitos saludables y la protección de personas con discapacidad en los Campamentos de Personas",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-950592-200d5b17.txt",
+  "caracteres": 275052,
+  "archivoRevision": "cache/revision/bdns-950592-200d5b17.txt",
+  "caracteresRevision": 8488,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
   "id": "bdns-931088",
   "h": "692ec52b3f95048a",
   "titulo": "Orden por la que se efectúa la convocatoria correspondiente al de la del Programa Auto+",
@@ -901,6 +1037,17 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de-proye-2026",
+  "h": "ab2c548d62402a35",
+  "titulo": "Ayudas a autoras y autores audiovisuales: desarrollo de proyectos",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
+  "caracteres": 66192,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
+  "caracteresRevision": 66192
  },
  {
   "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
@@ -1028,6 +1175,17 @@
   "caracteresRevision": 51774
  },
  {
+  "id": "sgae-el-nido-retiro-de-composicion-de-canciones-en-la-naturaleza--2027",
+  "h": "ba0da5c5298427b2",
+  "titulo": "El Nido – Retiro de composición de canciones en la naturaleza | Convocatoria abierta",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteres": 16731,
+  "archivoRevision": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteresRevision": 16731
+ },
+ {
   "id": "bdns-949992",
   "h": "40fc40967c61fee6",
   "titulo": "Ayudas para prácticas extracurriculares en entidades territorio nacional de estudiantes de Másteres oficiales de la Universidad de Granada",
@@ -1061,6 +1219,19 @@
   "caracteres": 38990,
   "archivoRevision": "cache/fuentes/bdns-948850-435f82ac.txt",
   "caracteresRevision": 38990
+ },
+ {
+  "id": "bdns-950926",
+  "h": "6e1f0301d957039d",
+  "titulo": "Premios de la Casa de la Arquitectura correspondientes",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de agenda urbana, vivienda y arquitectura",
+  "archivo": "cache/fuentes/bdns-950926-922a43a2.txt",
+  "caracteres": 89233,
+  "archivoRevision": "cache/revision/bdns-950926-922a43a2.txt",
+  "caracteresRevision": 47777,
+  "docsCambiados": 6,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-949907",
@@ -1121,14 +1292,14 @@
  },
  {
   "id": "bdns-949052",
-  "h": "cdc95d9f754e908e",
+  "h": "3740857653deed5c",
   "titulo": "Ii concurso de cantautores plataforma interactua - festival mediterráneo de cantautores \"cuevas de canelobre\"",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Universidad de alicante",
   "archivo": "cache/fuentes/bdns-949052-2d2ac535.txt",
-  "caracteres": 32142,
+  "caracteres": 32712,
   "archivoRevision": "cache/fuentes/bdns-949052-2d2ac535.txt",
-  "caracteresRevision": 32142
+  "caracteresRevision": 32712
  },
  {
   "id": "extra-fund-lacaixa-caixaimpulse-innovacion-salud-2027",
@@ -1276,6 +1447,17 @@
   "caracteresRevision": 19179
  },
  {
+  "id": "bdns-950647",
+  "h": "2711687968e33161",
+  "titulo": "Ayudas para la realización de prácticas en las representaciones en el extranjero del ministerio de asuntos exteriores",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universidad de alicante",
+  "archivo": "cache/fuentes/bdns-950647-9173e5bb.txt",
+  "caracteres": 40715,
+  "archivoRevision": "cache/fuentes/bdns-950647-9173e5bb.txt",
+  "caracteresRevision": 40715
+ },
+ {
   "id": "bdns-949819",
   "h": "6108dfd214c6fe03",
   "titulo": "Concesión de ayudas para la participación en la Agrupada en la Feria FA FSB Colonia del 26 al 29 de octubre",
@@ -1296,6 +1478,17 @@
   "caracteres": 4566,
   "archivoRevision": "cache/fuentes/bdns-949841-bff917c8.txt",
   "caracteresRevision": 4566
+ },
+ {
+  "id": "bdns-950939",
+  "h": "8c25c8c18ea5a242",
+  "titulo": "Subvenciones de la Acción Estratégica en Salud",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Instituto de salud carlos iii (isciii)",
+  "archivo": "cache/fuentes/bdns-950939-defbe36e.txt",
+  "caracteres": 287140,
+  "archivoRevision": "cache/fuentes/bdns-950939-defbe36e.txt",
+  "caracteresRevision": 287140
  },
  {
   "id": "bdns-950160",
@@ -1340,6 +1533,45 @@
   "caracteres": 67489,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteresRevision": 67489
+ },
+ {
+  "id": "bdns-950690",
+  "h": "1b4bb7ab6a595890",
+  "titulo": "Reducción del 100% del Impuesto Especial sobre la Electricidad prevista en el artículo 98.3 de la Ley 38/",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-950690-132f66f2.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950690-132f66f2.txt",
+  "caracteresRevision": 204377,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-950687",
+  "h": "e2f0ff18ac5a5585",
+  "titulo": "Ayuda derivada de la reducción del artículo 98.2 sobre la cantidad de energía eléctrica suministrada a las embarcaciones atracadas en puerto que",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-950687-f812fdb9.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950687-f812fdb9.txt",
+  "caracteresRevision": 204377,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-950681",
+  "h": "ce97a503068de134",
+  "titulo": "Impuesto especial sobre la electricidad",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal de administración tributaria",
+  "archivo": "cache/fuentes/bdns-950681-ab182c04.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950681-ab182c04.txt",
+  "caracteresRevision": 204377,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-950181",
