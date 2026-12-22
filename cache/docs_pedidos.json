@@ -1368,7 +1368,7 @@
   "probadas": [
    {
     "url": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/BOB-2026a213.pdf",
-    "motivo": "red: fetch failed; por https: red: fetch failed"
+    "motivo": "no es PDF (text/html, 42727 bytes)"
    }
   ]
  },
@@ -1384,7 +1384,7 @@
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-jubilacion",
-    "motivo": "fetch failed"
+    "motivo": "es de otra convocatoria"
    }
   ]
  },
@@ -1400,7 +1400,7 @@
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-incapacidad",
-    "motivo": "fetch failed"
+    "motivo": "es de otra convocatoria"
    }
   ]
  },
@@ -1416,7 +1416,7 @@
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pecef",
-    "motivo": "fetch failed"
+    "motivo": "es de otra convocatoria"
    }
   ]
  },
@@ -1432,7 +1432,7 @@
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pvs",
-    "motivo": "fetch failed"
+    "motivo": "es de otra convocatoria"
    }
   ]
  },
@@ -1448,7 +1448,7 @@
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/peap",
-    "motivo": "fetch failed"
+    "motivo": "es de otra convocatoria"
    }
   ]
  },
@@ -1459,17 +1459,13 @@
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/09/I-1430_cas.pdf",
    "https://www.bizkaia.eus/es/tema-detalle/-/edukia/dt/5546"
   ],
-  "estado": "fallo",
+  "estado": "ok",
+  "url": "https://www.bizkaia.eus/es/tema-detalle/-/edukia/dt/5546",
   "fecha": "2026-12-22",
-  "intentos": 1,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/09/I-1430_cas.pdf",
-    "motivo": "red: fetch failed"
-   },
-   {
-    "url": "https://www.bizkaia.eus/es/tema-detalle/-/edukia/dt/5546",
-    "motivo": "fetch failed"
+    "motivo": "no es PDF (text/html, 46783 bytes)"
    }
   ]
  }

@@ -22,50 +22,6 @@
   "caracteresRevision": 1778
  },
  {
-  "id": "bdns-950868",
-  "h": "273645f74202a81b",
-  "titulo": "Subvención etxatxu",
-  "organismoSugerido": "ayto-barakaldo",
-  "organismoFuente": "Ayuntamiento de barakaldo",
-  "archivo": "cache/fuentes/bdns-950868-4ba46106.txt",
-  "caracteres": 2149,
-  "archivoRevision": "cache/fuentes/bdns-950868-4ba46106.txt",
-  "caracteresRevision": 2149
- },
- {
-  "id": "bdns-950807",
-  "h": "b6329606f54ba6f4",
-  "titulo": "Subvención iniciativas solidarias",
-  "organismoSugerido": "ayto-barakaldo",
-  "organismoFuente": "Ayuntamiento de barakaldo",
-  "archivo": "cache/fuentes/bdns-950807-e834abf1.txt",
-  "caracteres": 2235,
-  "archivoRevision": "cache/fuentes/bdns-950807-e834abf1.txt",
-  "caracteresRevision": 2235
- },
- {
-  "id": "bdns-950258",
-  "h": "41cbe8cbb4a06610",
-  "titulo": "Subvención actividades para dinamización del barrio rural de Urkizu",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950258-8cdb0348.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-950258-8cdb0348.txt",
-  "caracteresRevision": 200132
- },
- {
-  "id": "bdns-950227",
-  "h": "7b749adc7f5b7032",
-  "titulo": "Subvención actividades para dinamización del barrio de Olarrain",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950227-3dfe2440.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-950227-3dfe2440.txt",
-  "caracteresRevision": 200132
- },
- {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -309,6 +265,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -386,28 +353,6 @@
   "caracteresRevision": 949,
   "docsCambiados": 2,
   "docsSinCambios": 1
- },
- {
-  "id": "botha-2026-146-03538-c-pdf",
-  "h": "df6e236a14d2364d",
-  "titulo": "Resolución de la sección AS (Agua y Saneamiento) de la convocatoria de subvenciones para proyectos de cooperación al desarrollo",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/botha-2026-146-03538-c-pdf-e7f9847d.txt",
-  "caracteres": 6572,
-  "archivoRevision": "cache/fuentes/botha-2026-146-03538-c-pdf-e7f9847d.txt",
-  "caracteresRevision": 6572
- },
- {
-  "id": "botha-2026-146-03535-c-pdf",
-  "h": "0f0ce5efa8e492ce",
-  "titulo": "Resolución de la sección “Protección de personas defensoras de los derechos humanos (PUD”) de la convocatoria de subvenciones para proyectos",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de Vitoria-Gasteiz",
-  "archivo": "cache/fuentes/botha-2026-146-03535-c-pdf-b6b041b0.txt",
-  "caracteres": 5935,
-  "archivoRevision": "cache/fuentes/botha-2026-146-03535-c-pdf-b6b041b0.txt",
-  "caracteresRevision": 5935
  },
  {
   "id": "prest-bizkaia-pnc-jubilacion",
