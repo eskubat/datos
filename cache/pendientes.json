@@ -125,52 +125,6 @@
   "caracteresRevision": 202923
  },
  {
-  "id": "bdns-948620",
-  "h": "e4b6ba2841bf391e",
-  "titulo": "Subvenciones para proyectos de sensibilización y de prevención de enfermedades",
-  "organismoSugerido": "ayto-vitoria-gasteiz",
-  "organismoFuente": "Ayuntamiento de vitoria-gasteiz",
-  "archivo": "cache/fuentes/bdns-948620-606b62e8.txt",
-  "caracteres": 102131,
-  "archivoRevision": "cache/revision/bdns-948620-606b62e8.txt",
-  "caracteresRevision": 3165,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
- },
- {
-  "id": "bdns-950141",
-  "h": "b4d06da9b23a3c7d",
-  "titulo": "Subvención etxekonpon",
-  "organismoSugerido": "ayto-zalla",
-  "organismoFuente": "Ayuntamiento de zalla",
-  "archivo": "cache/fuentes/bdns-950141-efd15f26.txt",
-  "caracteres": 11834,
-  "archivoRevision": "cache/fuentes/bdns-950141-efd15f26.txt",
-  "caracteresRevision": 11834
- },
- {
-  "id": "bdns-950967",
-  "h": "73d19f2ae6084fa3",
-  "titulo": "·bases especificas reguladoras del programa de bonos zuekin azoka dirigidas a incentivar el consumo directo y ayudar a traccionar el gasto",
-  "organismoSugerido": "ayto-zumarraga",
-  "organismoFuente": "Ayuntamiento de zumarraga",
-  "archivo": "cache/fuentes/bdns-950967-2e758849.txt",
-  "caracteres": 22379,
-  "archivoRevision": "cache/fuentes/bdns-950967-2e758849.txt",
-  "caracteresRevision": 22379
- },
- {
-  "id": "eus-ayuda-subvencion-2027-feprl-2027",
-  "h": "22708ea2b9362df3",
-  "titulo": "Subvención para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales",
-  "organismoSugerido": "osalan",
-  "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-feprl-2027-2300241f.txt",
-  "caracteres": 294345,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-feprl-2027-2300241f.txt",
-  "caracteresRevision": 294345
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -191,28 +145,6 @@
   "caracteres": 6320,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
   "caracteresRevision": 6320
- },
- {
-  "id": "ue-cs-advanced-materials-2nd-innovation-open-call",
-  "h": "61afc13a0ab4bf7e",
-  "titulo": "Advanced Materials 2nd Innovation Open Call",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-cs-advanced-materials-2nd-innovation-open-call-85414b7f.txt",
-  "caracteres": 12327,
-  "archivoRevision": "cache/fuentes/ue-cs-advanced-materials-2nd-innovation-open-call-85414b7f.txt",
-  "caracteresRevision": 12327
- },
- {
-  "id": "bdns-950180",
-  "h": "f543470541e16f20",
-  "titulo": "Linea de subvención 6.4: fiestas patronales-madalenas",
-  "organismoSugerido": "ayto-errenteria",
-  "organismoFuente": "Ayuntamiento de errenteria",
-  "archivo": "cache/fuentes/bdns-950180-9fef9f0c.txt",
-  "caracteres": 131807,
-  "archivoRevision": "cache/fuentes/bdns-950180-9fef9f0c.txt",
-  "caracteresRevision": 131807
  },
  {
   "id": "ara-01362004",
@@ -261,17 +193,6 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
- },
- {
-  "id": "bdns-950745",
-  "h": "f883764b8e58bff8",
-  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para euskaldunizar el paisaje lingüístico de establecimientos comerciales",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950745-f784aeef.txt",
-  "caracteres": 255485,
-  "archivoRevision": "cache/fuentes/bdns-950745-f784aeef.txt",
-  "caracteresRevision": 255485
  },
  {
   "id": "bdns-942548",
@@ -388,32 +309,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
-  "h": "2428ba09f98aaafb",
-  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Agricultura y Desarrollo Rural",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteres": 231470,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
-  "caracteresRevision": 201459,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
- },
- {
-  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
-  "h": "47f642a54d133e6c",
-  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Empresa e Industria",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteres": 188542,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteresRevision": 148741,
-  "docsCambiados": 2,
-  "docsSinCambios": 12
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -447,72 +342,6 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "bdns-950984",
-  "h": "f0df1eb118f74f9b",
-  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para tolosarras",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950984-a0720fc1.txt",
-  "caracteres": 245454,
-  "archivoRevision": "cache/fuentes/bdns-950984-a0720fc1.txt",
-  "caracteresRevision": 245454
- },
- {
-  "id": "bdns-950891",
-  "h": "b5a27aeee6593bac",
-  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones a asociaciones para la ejecución de proyectos y acciones humanitarias",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950891-e9802549.txt",
-  "caracteres": 231169,
-  "archivoRevision": "cache/fuentes/bdns-950891-e9802549.txt",
-  "caracteresRevision": 231169
- },
- {
-  "id": "bdns-950809",
-  "h": "15823490752f3afe",
-  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para asociaciones",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950809-8bca1062.txt",
-  "caracteres": 232117,
-  "archivoRevision": "cache/fuentes/bdns-950809-8bca1062.txt",
-  "caracteresRevision": 232117
- },
- {
-  "id": "bdns-950776",
-  "h": "2c8f7cd61e6c0a88",
-  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones a personas voluntarias en cooperación internacional",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950776-151957f9.txt",
-  "caracteres": 248168,
-  "archivoRevision": "cache/fuentes/bdns-950776-151957f9.txt",
-  "caracteresRevision": 248168
- },
- {
-  "id": "bdns-950626",
-  "h": "d00d5245abf75862",
-  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para fomentar el uso del euskera en el ámbito laboral",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-950626-2d50edb7.txt",
-  "caracteres": 264337,
-  "archivoRevision": "cache/fuentes/bdns-950626-2d50edb7.txt",
-  "caracteresRevision": 264337
- },
- {
-  "id": "bdns-948635",
-  "h": "81fa4e36bd630b5b",
-  "titulo": "Subvenciones para rehabilitación, consolidación o mejora de eficiencia energética y accesibilidad de edificios residenciales, y adecuación",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-948635-db3beb48.txt",
-  "caracteres": 287231,
-  "archivoRevision": "cache/fuentes/bdns-948635-db3beb48.txt",
-  "caracteresRevision": 287231
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -522,45 +351,6 @@
   "caracteres": 174897,
   "archivoRevision": "cache/fuentes/bdns-940546-b5f83570.txt",
   "caracteresRevision": 174897
- },
- {
-  "id": "bdns-940185",
-  "h": "ac32aeb84f82cf7a",
-  "titulo": "Decreto de alcaldía-0676 de 4/11/ por el que se aprueba la convocatoria para la concesión por concurrencia competitiva de ayudas",
-  "organismoSugerido": "ayto-derio",
-  "organismoFuente": "Ayuntamiento de derio",
-  "archivo": "cache/fuentes/bdns-940185-0d8ad55d.txt",
-  "caracteres": 2997,
-  "archivoRevision": "cache/revision/bdns-940185-0d8ad55d.txt",
-  "caracteresRevision": 657,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
- },
- {
-  "id": "bdns-933705",
-  "h": "53683b192cb055d8",
-  "titulo": "Ayudas para el aprendizaje y habilitacion del euskera dirigido a personas empadronadas",
-  "organismoSugerido": "ayto-gernika-lumo",
-  "organismoFuente": "Ayuntamiento de gernika-lumo",
-  "archivo": "cache/fuentes/bdns-933705-4a205125.txt",
-  "caracteres": 34237,
-  "archivoRevision": "cache/revision/bdns-933705-4a205125.txt",
-  "caracteresRevision": 705,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
- },
- {
-  "id": "bdns-932843",
-  "h": "58b624baa36eb2a1",
-  "titulo": "Subvenciones al estudio del euskera en el curso 25/26",
-  "organismoSugerido": "ayto-ortuella",
-  "organismoFuente": "Ayuntamiento de ortuella",
-  "archivo": "cache/fuentes/bdns-932843-5d0faeb5.txt",
-  "caracteres": 16196,
-  "archivoRevision": "cache/revision/bdns-932843-5d0faeb5.txt",
-  "caracteresRevision": 15528,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
  },
  {
   "id": "bdns-923970",
@@ -574,32 +364,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-920446",
-  "h": "8aaef089b14b090a",
-  "titulo": "Concurso Sukalki",
-  "organismoSugerido": "ayto-sopela",
-  "organismoFuente": "Ayuntamiento de sopela",
-  "archivo": "cache/fuentes/bdns-920446-e5ed091f.txt",
-  "caracteres": 28542,
-  "archivoRevision": "cache/revision/bdns-920446-e5ed091f.txt",
-  "caracteresRevision": 620,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
- },
- {
-  "id": "bdns-920445",
-  "h": "7237221ba3a40b04",
-  "titulo": "Concurso de Pintura al aire libre",
-  "organismoSugerido": "ayto-sopela",
-  "organismoFuente": "Ayuntamiento de sopela",
-  "archivo": "cache/fuentes/bdns-920445-3d853882.txt",
-  "caracteres": 71805,
-  "archivoRevision": "cache/revision/bdns-920445-3d853882.txt",
-  "caracteresRevision": 769,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
- },
- {
   "id": "botha-2026-131-03265-c-pdf",
   "h": "7725e8c3d882ea39",
   "titulo": "Decreto Foral 42/, de 10 de noviembre, del Consejo de Gobierno Foral",
@@ -609,30 +373,6 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
- },
- {
-  "id": "botha-2026-121-02914-c-pdf",
-  "h": "d3b9492d63497bd1",
-  "titulo": "Ayudas para la celebración de fiestas y festejos",
-  "organismoSugerido": "ayto-elburgo-burgelu",
-  "organismoFuente": "Ayuntamiento de Elburgo/Burgelu",
-  "archivo": "cache/fuentes/botha-2026-121-02914-c-pdf-ce01e326.txt",
-  "caracteres": 16673,
-  "archivoRevision": "cache/fuentes/botha-2026-121-02914-c-pdf-ce01e326.txt",
-  "caracteresRevision": 16673
- },
- {
-  "id": "bob-bob-2026a203-ii-5394-",
-  "h": "1ad85801a250196b",
-  "titulo": "Convocatoria para concesión de subvenciones para actividades e iniciativas de interés o carácter público y actividades culturales y deportivas",
-  "organismoSugerido": "ayto-dima",
-  "organismoFuente": "Ayuntamiento de Dima",
-  "archivo": "cache/fuentes/bob-bob-2026a203-ii-5394--4b77daf0.txt",
-  "caracteres": 8721,
-  "archivoRevision": "cache/revision/bob-bob-2026a203-ii-5394--4b77daf0.txt",
-  "caracteresRevision": 587,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
  },
  {
   "id": "bob-bob-2026a200-i-1174-",
@@ -646,17 +386,6 @@
   "caracteresRevision": 949,
   "docsCambiados": 2,
   "docsSinCambios": 1
- },
- {
-  "id": "botha-2026-145-03556-c-pdf",
-  "h": "e922a50f56bf0ee6",
-  "titulo": "Convocatoria y bases reguladoras de las ayudas a la ciudadanía para gastos originados en concepto de estudio de idiomas como castellano",
-  "organismoSugerido": "ayto-labastida-bastida",
-  "organismoFuente": "Ayuntamiento de Labastida/Bastida",
-  "archivo": "cache/fuentes/botha-2026-145-03556-c-pdf-4c499b52.txt",
-  "caracteres": 4912,
-  "archivoRevision": "cache/fuentes/botha-2026-145-03556-c-pdf-4c499b52.txt",
-  "caracteresRevision": 4912
  },
  {
   "id": "botha-2026-146-03538-c-pdf",
@@ -725,17 +454,6 @@
   "caracteresRevision": 384
  },
  {
-  "id": "prest-gipuzkoa-pnc-complemento-vivienda",
-  "h": "08014889e27a4cac",
-  "titulo": "Pensión no contributiva (PNC): complemento de vivienda",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteres": 2802,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-complemento-vivienda-a15baccd.txt",
-  "caracteresRevision": 2802
- },
- {
   "id": "prest-bizkaia-peap",
   "h": "dc51c9db825ef627",
   "titulo": "Prestación económica de asistencia personal (PEAP)",
@@ -747,95 +465,6 @@
   "caracteresRevision": 385
  },
  {
-  "id": "prest-gipuzkoa-pnc",
-  "h": "eeb3445fa993dadf",
-  "titulo": "Pensión no contributiva (PNC) de jubilación o incapacidad",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteres": 7670,
-  "archivoRevision": "cache/fuentes/prest-gipuzkoa-pnc-b8ebdeb8.txt",
-  "caracteresRevision": 7670
- },
- {
-  "id": "prest-gipuzkoa-pece",
-  "h": "4db812c61b82e5da",
-  "titulo": "Prestación económica para cuidados en el entorno familiar (PECE)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pece-cedb76bd.txt",
-  "caracteres": 217153,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-pece-cedb76bd.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "prest-gipuzkoa-peap",
-  "h": "a7093d12632c0289",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteres": 218760,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-peap-5825c94d.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "prest-gipuzkoa-pevs",
-  "h": "9f00b388cd965efe",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
-  "archivo": "cache/fuentes/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteres": 216103,
-  "archivoRevision": "cache/revision/prest-gipuzkoa-pevs-4f9aa203.txt",
-  "caracteresRevision": 174041,
-  "docsCambiados": 2,
-  "docsSinCambios": 11
- },
- {
-  "id": "prest-araba-pecef",
-  "h": "514bd6a652d95a72",
-  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pecef-b232c1b3.txt",
-  "caracteres": 284513,
-  "archivoRevision": "cache/revision/prest-araba-pecef-b232c1b3.txt",
-  "caracteresRevision": 224571,
-  "docsCambiados": 4,
-  "docsSinCambios": 8
- },
- {
-  "id": "prest-araba-peap",
-  "h": "5627e623b59c59a9",
-  "titulo": "Prestación económica de asistencia personal (PEAP)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-peap-b3e1675d.txt",
-  "caracteres": 436279,
-  "archivoRevision": "cache/revision/prest-araba-peap-b3e1675d.txt",
-  "caracteresRevision": 201991,
-  "docsCambiados": 3,
-  "docsSinCambios": 11
- },
- {
-  "id": "prest-araba-pevs",
-  "h": "be8bd2c52be19c00",
-  "titulo": "Prestación económica vinculada al servicio (PEVS)",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/prest-araba-pevs-aa810482.txt",
-  "caracteres": 618691,
-  "archivoRevision": "cache/revision/prest-araba-pevs-aa810482.txt",
-  "caracteresRevision": 424774,
-  "docsCambiados": 5,
-  "docsSinCambios": 9
- },
- {
   "id": "prest-bizkaia-lismi-movilidad",
   "h": "3c200230f8a2b670",
   "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
@@ -845,19 +474,6 @@
   "caracteres": 386,
   "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "caracteresRevision": 386
- },
- {
-  "id": "prest-euskadi-gazte-txartela",
-  "h": "3390c2279dcf1967",
-  "titulo": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
-  "caracteres": 19963,
-  "archivoRevision": "cache/revision/prest-euskadi-gazte-txartela-178825bb.txt",
-  "caracteresRevision": 11628,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
  },
  {
   "id": "extra-dfa-indemnizaciones-ataques-lobo-buitre",

@@ -1357,5 +1357,53 @@
     "motivo": "HTTP 404"
    }
   ]
+ },
+ "bdns-950141": {
+  "titulo": "Bases específicas de subvenciones del Ayuntamiento de Zalla (modificación publicada en el BOB del 5 de noviembre de 2026), que regulan la subvención Etxekonpon",
+  "botha": [],
+  "urls": []
+ },
+ "prest-bizkaia-pnc-jubilacion": {
+  "titulo": "Pensión no contributiva de jubilación (PNC jubilación)",
+  "botha": [],
+  "urls": [
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-jubilacion"
+  ]
+ },
+ "prest-bizkaia-pnc-incapacidad": {
+  "titulo": "Pensión no contributiva de incapacidad (PNC incapacidad)",
+  "botha": [],
+  "urls": [
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pnc-incapacidad"
+  ]
+ },
+ "prest-bizkaia-pecef": {
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "botha": [],
+  "urls": [
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pecef"
+  ]
+ },
+ "prest-bizkaia-pvs": {
+  "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
+  "botha": [],
+  "urls": [
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pvs"
+  ]
+ },
+ "prest-bizkaia-peap": {
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "botha": [],
+  "urls": [
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/peap"
+  ]
+ },
+ "bob-bob-2026a200-i-1174-": {
+  "titulo": "Decreto foral 87/, de 15 de octubre, por el que se modifica el Decreto Foral 137/, de 29 de diciembre,",
+  "botha": [],
+  "urls": [
+   "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/09/I-1430_cas.pdf",
+   "https://www.bizkaia.eus/es/tema-detalle/-/edukia/dt/5546"
+  ]
  }
 }
