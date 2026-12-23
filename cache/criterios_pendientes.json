@@ -1,1 +1,318 @@
-[]
+[
+ {
+  "id": "bdns-951280",
+  "h": "62ac6b76d903f710",
+  "titulo": "Cuota asociación española de parques y jardines públicos",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951280-a10453b7.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951261",
+  "h": "df0ea318e18c4fd0",
+  "titulo": "Dotación de fondos ante emergencias humanitarias para la FICR (fondo DREF, llamamientos y otros)",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-951261-21ae55ff.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951412",
+  "h": "cf2c89ac52e90757",
+  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951412-9c94a4f5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944857",
+  "h": "68c0284681d2878f",
+  "titulo": "Subvenciones a las comunidades asturianas de España",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-944857-3b8ce258.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951405",
+  "h": "71de29f6af30f7bb",
+  "titulo": "Subvenciones para la cooperación al desarrollo y la educación para la transformación social, . Cap",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951405-d89f9958.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951284",
+  "h": "3fe8b26f366c7b4a",
+  "titulo": "Subvenciones para el programa acción comunitaria y prevención de la soledad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951284-7c1709cf.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951516",
+  "h": "685492a5278a7666",
+  "titulo": "Programa de subvenciones 3i",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-951516-28d57912.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949409",
+  "h": "6a82a124646889ab",
+  "titulo": "Subvenciones para monitores de natación escolar en centros públicos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "872e82dce44a4abe",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951222",
+  "h": "99947f65c68086b0",
+  "titulo": "Ayudas a la contratación en el marco de la convocatoria de acciones locales de promoción de empleo de Lanbide-Servicio Público de Empleo",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/bdns-951222-3a052f7e.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951236",
+  "h": "fad9214125144608",
+  "titulo": "Para la concesión de subvenciones a ayuntamientos y mancomunidades para actuaciones en materia de cambio cl",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951236-0549c317.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951287",
+  "h": "7f5069394db7572d",
+  "titulo": "Subvenciones para la realización de actividades en el ámbito de la gestión de la diversidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951287-542143df.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951433",
+  "h": "2ca71bcf07bce129",
+  "titulo": "Y se aprueban las convocatorias de s ubvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951433-2d80753e.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951425",
+  "h": "b18358e56938fb04",
+  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951425-5d49405f.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951295",
+  "h": "601070f027857358",
+  "titulo": "Subvenciones para la cooperación al desarrollo y la educación para la transformación social, . cap",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951295-d08e4957.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951179",
+  "h": "758b95767d2bbaec",
+  "titulo": "Becas para la gestión de los centros de información juvenil",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/bdns-951179-b5603aec.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951512",
+  "h": "7e0c9cf66307d998",
+  "titulo": "Subvención a jóvenes para acceder a consultas de atención psicológica a través del “psikobono durango”",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951512-b3bde7d5.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951491",
+  "h": "89ec9355ef97f87e",
+  "titulo": "Convocatoria Municipal de subvenciones",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-951491-670bd493.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951267",
+  "h": "b5371cf657af5a1d",
+  "titulo": "Ayudas públicas correspondientes al, para la innovación en el sector portuario (\"Puertos 4.0\")",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "comercio"
+  ],
+  "archivo": "cache/fuentes/bdns-951267-5352648b.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-951246",
+  "h": "1e65f05c77765d22",
+  "titulo": "Educación y Cultura: Convocatoria de subvenciones para cofinanciar e impulsar programas de actividades vinculadas a los carnavales, organizadas",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-951246-28c05239.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-950777",
+  "h": "5b62e5e502b4ca9f",
+  "titulo": "Premios del xxxi certamen nacional de cartas de amor",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-950777-ca693d09.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949863",
+  "h": "50957d1359fdc194",
+  "titulo": "Subvenciones para el fomento de iniciativas de jóvenes asociados/as o no asociados/as sin animo de lucro o jóvenes",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949863-062d0172.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949385",
+  "h": "9c15c9d7af585583",
+  "titulo": "Subvenciones para el asociacionismo vecinal y la participación ciudadana",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "revisar": true
+ }
+]
