@@ -1,1 +1,560 @@
-[]
+[
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-892885",
+  "h": "1b0b3cb7cb7fd6ea",
+  "titulo": "Convocatoria de acceso al programa de Ayudas económicas para la mejora del aspecto visual externo de locales comerciales La Vieja, San Francisco",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-892885-9d3bf1cb.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-889154",
+  "h": "c5941b3f09c0c017",
+  "titulo": "Convocatoria del servicio de alojamiento de personas mayores en sistuación de dependencia grado i",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-889154-2e875905.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "87c8ba3b3b032c48",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-919621",
+  "h": "45f8dd8bce39a725",
+  "titulo": "Bases para regular las subvenciones para el tratamiento de adicciones",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-919621-45dd7bb4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-904928",
+  "h": "1d64f8079fe16cf4",
+  "titulo": "Subvenciones dirigidas a asociaciones juveniles para la realización de los programas anuales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-904928-9130b122.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-902403",
+  "h": "739a77e7e46d1166",
+  "titulo": "Convocatoria que regula las ayudas económicas para tratamiento de drogodependencias y otras adicciones",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-902403-462408ca.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901943",
+  "h": "972a95d2f02bcfc8",
+  "titulo": "Subvenciones para las actividades y proyectos relacionados con la educación",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-901943-bf8721bf.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901940",
+  "h": "baf197e213bfb18d",
+  "titulo": "Subvenciones para las actividades y proyectos realizados por asociaciones de madres y padres del alumnado de los centros docentes sin animo",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-901940-47fc9b8c.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901867",
+  "h": "9d9b0f433cb25739",
+  "titulo": "Subvenciones para las actividades y proyectos realizados por centros docentes sin animo de lucro",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-901867-6ba22b67.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901523",
+  "h": "e03ddac06c8b834d",
+  "titulo": "Subvenciones para asociaciones que desarrollan su actividad en el ámbito de la igualdad de oportunidades entre mujeres y hombres",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-901523-866bf548.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901477",
+  "h": "2473180c672d97a7",
+  "titulo": "Subvenciones para promover el comercio local dirigidas al sector comercial y de servicios",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-901477-ba6da2df.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901470",
+  "h": "6510dd205ed360e5",
+  "titulo": "Subvenciones para garantizar las transmisiones en negocios de los sectores de comercio",
+  "para": [
+   "autonomo",
+   "empresa",
+   "ayuntamiento",
+   "particular"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-901470-af46e62a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901463",
+  "h": "dfe2c96782059d7b",
+  "titulo": "Subvenciones a grupos, asociaciones y entidades para el desarrollo de actividades de caracter medio ambiental",
+  "para": [
+   "particular",
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-901463-3710ace3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901431",
+  "h": "caa930af1f51c923",
+  "titulo": "Subvenciones A entidades que ponen en euskera el sistema de facturacion “TicketBAI”",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-901431-cb87fc3a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901395",
+  "h": "e134744f390461e1",
+  "titulo": "Subvenciones a las personas que participan en cursos de la universidad vasca de verano",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-901395-86ae65d2.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901390",
+  "h": "e1784690445bb2f3",
+  "titulo": "Subvenciones a las asociaciones y entidades que fomentan el uso del euskera",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-901390-72d9fe12.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901387",
+  "h": "7c4a7025b14c8183",
+  "titulo": "Subvenciones a los euskaltegis del sector de la euskaldunización y alfabetización de adultos",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-901387-f3cf8805.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901385",
+  "h": "b3fe59280964f3e0",
+  "titulo": "2.2. subvenciones a entidades que ponen en euskera sus rótulos, imagen corporativa y sitio web",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-901385-a8f8914d.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-901381",
+  "h": "dd5c4d0e3a2234c5",
+  "titulo": "2.1. subvenciones para el aprendizaje de euskera en los euskaltegis",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-901381-e08089ae.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-899684",
+  "h": "422e58e65b3e4fdc",
+  "titulo": "Subvenciones con cargo a los programas gestionados por el Departamento de Desarrollo Rural y convocatoria",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-899684-01c9f540.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-894356",
+  "h": "df0b27699cee0f63",
+  "titulo": "Subvenciones para el fomento de las explotaciones agropecuarias del municipio",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-894356-7bcac14a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-893428",
+  "h": "58be3fd52a38cfb5",
+  "titulo": "Subvenciones obras rehabilitación de viviendas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-893428-d9bb8f6f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-893232",
+  "h": "0159fab94e2e3922",
+  "titulo": "Convocatoria pública de las subvenciones del programa de auzo-taxi",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-893232-73532198.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890370",
+  "h": "ba0065dffc3cfcdf",
+  "titulo": "Subvenciones para realizar actividades que tengan como objetivo la normalización del euskera",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-890370-59226476.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-884762",
+  "h": "bb92c87845236e13",
+  "titulo": "Programa municipal de ayudas de sostenimiento",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-884762-191176e2.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-883989",
+  "h": "31826d08c037aad8",
+  "titulo": "Bases específicas de subvenciones para la Emancipación de los jóvenes",
+  "para": [
+   "particular",
+   "ayuntamiento",
+   "empresa"
+  ],
+  "temas": [
+   "vivienda",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-883989-7fee53f1.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-883490",
+  "h": "cefea3c88e52155f",
+  "titulo": "Programa Municipal de Ayudas a Mujeres Víctimas de Violencia Machista",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-883490-bac769bd.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-882139",
+  "h": "9c58a6c9675e1c83",
+  "titulo": "Bases subvenciones tratamiento psicopedagogico",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-882139-81424771.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-881454",
+  "h": "d640d4e493fc7e23",
+  "titulo": "Ayudas auzo-taxi",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-881454-e5890434.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-881317",
+  "h": "c7951ee4968dea8b",
+  "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-881317-071824c2.txt",
+  "revisar": true
+ },
+ {
+  "id": "botha-2026-149-03618-c-pdf",
+  "h": "b87b1fe4f7d2021d",
+  "titulo": "Orden Foral 303/ de 30 de noviembre: aprobar la convocatoria de la beca de creación literaria en euskera",
+  "para": [],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/botha-2026-149-03618-c-pdf-d58b184c.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-949597",
+  "h": "1cd72951a9501654",
+  "titulo": "Decreto Foral 118/ de 17 de diciembre, bases reguladoras y convocatoria de subvenciones a personas jurídicas sin ánimo de lucro que realicen",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949597-7502f11b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949579",
+  "h": "c2177b602bb0deb2",
+  "titulo": "Subvenciones a ayuntamientos, organismos autónomos municipales y Mancomunidades, para promoción",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-949579-6f329bc7.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947789",
+  "h": "58a00be871e13282",
+  "titulo": "Subvenciones a empresas y asociaciones que en, elaboren productos",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-947789-1ddff3a5.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949407",
+  "h": "9d2db5c0f91f252b",
+  "titulo": "Subvenciones para programas de asociaciones que promueven la salud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-949407-c9138a9b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "78ec499c30604009",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949586",
+  "h": "dd3d83d6f7aba910",
+  "titulo": "Decreto foral 119/, de 17 de diciembre de aprobación de bases reguladoras y convocatoria de subvenciones destinadas a varios tipos de empresas",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-949586-15fea9af.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-899204",
+  "h": "6d90ea3d5c716c08",
+  "titulo": "Convocatoria de acceso a ayudas económicas para la activación de lonjas vacías",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-899204-61a22a18.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-880363",
+  "h": "e12637fe11d93d91",
+  "titulo": "Acuerdo de 06.11. del Presidente de surbisa",
+  "para": [
+   "particular",
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-880363-3c3d5f77.txt",
+  "revisar": true
+ }
+]
