@@ -3450,5 +3450,15 @@
   "quien": "Claude",
   "prioridad": 167,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-culture-moves-europe",
+  "titulo": "Fuente nueva: Culture Moves Europe (Europa Creativa, Goethe-Institut)",
+  "detalle": "Programa de movilidad cultural de Europa Creativa (Unión Europea) que gestiona el Goethe-Institut, con dos convocatorias abiertas ahora: (1) movilidad individual para artistas y profesionales de la cultura residentes en un país del programa (España incluida), del 1/10/2026 al 30/04/2027, continua con evaluación mensual (https://www.goethe.de/ins/be/en/kul/kuf/imo.html); (2) anfitriones de residencias (asociaciones, fundaciones, organismos públicos, empresas o autónomos que acogen artistas de otros países), del 15/10/2026 al 18/01/2027 (fechas confirmadas en https://www.goethe.de/culturemoveseurope; no he encontrado aún su página propia ni los importes). Presupuesto total de 25 M€ para 2025-2028. No sale en el Funding & Tenders Portal (por eso no la recoge el lector de europa) ni en la BDNS; solo páginas y PDF en goethe.de, sin datos abiertos. Ya he añadido la de movilidad individual a cache/ayudas_extra.json (extra-culture-moves-europe-movilidad-2026-27); los importes (dieta diaria, viaje y complementos) están en la convocatoria y no los he podido confirmar en una página oficial: un portal de la UE (euneighbourseast.eu) da 85 €/día y complementos de 400 € (movilidad verde), 200 € por hijo y 120 € de visado. Qué hacer: buscar la página oficial de la convocatoria de residencias 2026-2027 (enlazada desde linktr.ee/culturemoveseurope) y, si tiene bases, añadirla a cache/ayudas_extra.json antes del 18/01/2027; vigilar las convocatorias siguientes (cada otoño). Encontrada por búsqueda web (Explorador, 23/12/2026).",
+  "fuente": "Culture Moves Europe (Goethe-Institut)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 32,
+  "estado": "pendiente"
  }
 ]
