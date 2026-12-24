@@ -1475,6 +1475,15 @@
   "titulo": "Subsidio de movilidad y compensación por gastos de transporte (LISMI), Diputación Foral de Bizkaia",
   "urls": [
    "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/lismi"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-24",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/lismi",
+    "motivo": "es de otra convocatoria"
+   }
   ]
  },
  "extra-dfb-pvs-descanso": {
@@ -1482,12 +1491,34 @@
   "urls": [
    "https://www.bizkaia.eus/es/prestaciones/pvs-descanso",
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2009/06/20090630a122.pdf"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-24",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.bizkaia.eus/es/prestaciones/pvs-descanso",
+    "motivo": "es de otra convocatoria"
+   },
+   {
+    "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2009/06/20090630a122.pdf",
+    "motivo": "no es PDF (text/html, 47084 bytes)"
+   }
   ]
  },
  "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027": {
   "titulo": "Bases de la Convocatoria de Reflexión sobre Retos Sociales 2026-2027, Fundación «la Caixa»",
   "urls": [
    "https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-24",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast",
+    "motivo": "HTTP 403 en https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast"
+   }
   ]
  }
 }
