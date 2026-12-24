@@ -869,6 +869,13 @@
    "hacer": "Publicar la de movilidad individual (abierta hasta el 30/04/2027, ya en ayudas_extra) y buscar la página de la de residencias (hasta el 18/01/2027) en goethe.de/culturemoveseurope.",
    "quien": "Claude",
    "tarea": "fuente-culture-moves-europe"
+  },
+  {
+   "nombre": "Banco de España: ayudas para estudios en Economía y Finanzas e investigación en historia económica",
+   "por": "Diez ayudas al año para estudios de posgrado en economía y finanzas y un programa periódico de ayudas a la investigación en historia económica. Se anuncian en el BOE (sección V-B) y en bde.es; no salen en la BDNS y el lector del BOE solo coge fundaciones.",
+   "hacer": "Vigilar https://www.bde.es/wbe/es/sobre-banco/trabajar-banco/becas-investigacion-ayudas-bde/ y el BOE desde enero de 2027 y publicar la convocatoria 2027-2028 en cuanto salga.",
+   "quien": "Claude",
+   "tarea": "fuente-banco-de-espana"
   }
  ]
 }

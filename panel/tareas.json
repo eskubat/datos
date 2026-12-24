@@ -3460,5 +3460,15 @@
   "quien": "Claude",
   "prioridad": 32,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-banco-de-espana",
+  "titulo": "Fuente nueva: Banco de España",
+  "detalle": "El Banco de España convoca cada año el «Programa de 10 ayudas para estudios en Economía y Finanzas» (máster o doctorado; la del curso 2026-2027 la aprobó su Comisión Ejecutiva el 19/12/2025 y salió en el BOE el 2/2/2026, BOE-B-2026-2874, con las bases en https://www.bde.es/f/webbde/PER/convoca/ficheros/descargar/Bases26_27.pdf) y, de forma periódica, el «Programa de ayudas a la investigación en historia económica». Catálogo oficial: https://www.bde.es/wbe/es/sobre-banco/trabajar-banco/becas-investigacion-ayudas-bde/ (solo páginas y PDF, sin datos abiertos; ese listado es de plazos vencidos y no muestra la fecha de cierre). Hoy no he visto ninguna abierta: se esperan 1 o 2 al año, la de 2027-2028 probablemente en el BOE (sección V-B) entre enero y febrero de 2027. No llega por la BDNS ni por el lector de fundaciones del BOE, que solo recoge anuncios de fundaciones. Qué hacer: vigilar el catálogo y el BOE a partir de enero y, cuando salga, añadirla a cache/ayudas_extra.json (o ampliar el lector boefundaciones a los anuncios del Banco de España). Encontrada por búsqueda web (Explorador, 24/12/2026).",
+  "fuente": "Banco de España",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 168,
+  "estado": "pendiente"
  }
 ]
