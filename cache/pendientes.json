@@ -162,41 +162,6 @@
   "caracteresRevision": 6553
  },
  {
-  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
-  "h": "dc42e8d86de9fca0",
-  "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "eus-ayuda-subvencion-2027-ikercambridge",
-  "h": "457d45505890d7f2",
-  "titulo": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge",
-  "organismoSugerido": "gv-ciencia",
-  "organismoFuente": "Ciencia, Universidades e Innovación",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
-  "caracteresRevision": 104167,
-  "docsCambiados": 13,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-951412",
-  "h": "7c5bd8c086edc700",
-  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951412-9c94a4f5.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-951412-9c94a4f5.txt",
-  "caracteresRevision": 200132
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -219,72 +184,6 @@
   "caracteresRevision": 6320
  },
  {
-  "id": "bdns-951405",
-  "h": "466d5058240524fd",
-  "titulo": "Subvenciones para la cooperación al desarrollo y la educación para la transformación social, . Cap",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951405-d89f9958.txt",
-  "caracteres": 196898,
-  "archivoRevision": "cache/fuentes/bdns-951405-d89f9958.txt",
-  "caracteresRevision": 196898
- },
- {
-  "id": "bdns-951284",
-  "h": "2edd03eb7dca3603",
-  "titulo": "Subvenciones para el programa acción comunitaria y prevención de la soledad",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951284-7c1709cf.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-951284-7c1709cf.txt",
-  "caracteresRevision": 200132
- },
- {
-  "id": "bdns-951516",
-  "h": "4d17b2328c19a6ee",
-  "titulo": "Programa de subvenciones 3i",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951516-28d57912.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-951516-28d57912.txt",
-  "caracteresRevision": 200132
- },
- {
-  "id": "bdns-951222",
-  "h": "1038e8d5335399a6",
-  "titulo": "Ayudas a la contratación en el marco de la convocatoria de acciones locales de promoción de empleo de Lanbide-Servicio Público de Empleo",
-  "organismoSugerido": "ayto-leioa",
-  "organismoFuente": "Ayuntamiento de leioa",
-  "archivo": "cache/fuentes/bdns-951222-3a052f7e.txt",
-  "caracteres": 51866,
-  "archivoRevision": "cache/fuentes/bdns-951222-3a052f7e.txt",
-  "caracteresRevision": 51866
- },
- {
-  "id": "bdns-951236",
-  "h": "804f74d0681d06a4",
-  "titulo": "Para la concesión de subvenciones a ayuntamientos y mancomunidades para actuaciones en materia de cambio cl",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951236-0549c317.txt",
-  "caracteres": 165068,
-  "archivoRevision": "cache/fuentes/bdns-951236-0549c317.txt",
-  "caracteresRevision": 165068
- },
- {
-  "id": "bdns-951287",
-  "h": "9d8cc5a9388722bf",
-  "titulo": "Subvenciones para la realización de actividades en el ámbito de la gestión de la diversidad",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951287-542143df.txt",
-  "caracteres": 119142,
-  "archivoRevision": "cache/fuentes/bdns-951287-542143df.txt",
-  "caracteresRevision": 119142
- },
- {
   "id": "ara-01362004",
   "h": "04ea3d71b95821f6",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -294,61 +193,6 @@
   "caracteres": 44000,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 44000
- },
- {
-  "id": "bdns-951433",
-  "h": "210c45dd8ee12401",
-  "titulo": "Y se aprueban las convocatorias de s ubvenciones del programa para el fomento de iniciativas emprendedoras",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951433-2d80753e.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-951433-2d80753e.txt",
-  "caracteresRevision": 200132
- },
- {
-  "id": "bdns-951425",
-  "h": "b2c8a8ad3f9f777f",
-  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951425-5d49405f.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-951425-5d49405f.txt",
-  "caracteresRevision": 200132
- },
- {
-  "id": "bdns-951295",
-  "h": "4a3beb4fa5768089",
-  "titulo": "Subvenciones para la cooperación al desarrollo y la educación para la transformación social, . cap",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-951295-d08e4957.txt",
-  "caracteres": 196898,
-  "archivoRevision": "cache/fuentes/bdns-951295-d08e4957.txt",
-  "caracteresRevision": 196898
- },
- {
-  "id": "extra-culture-moves-europe-movilidad-2026-27",
-  "h": "8bb6b7401dfc6d01",
-  "titulo": "Culture Moves Europe: Call for Individual Mobility",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/extra-culture-moves-europe-movilidad-2026-27-c84e4eb8.txt",
-  "caracteres": 997,
-  "archivoRevision": "cache/fuentes/extra-culture-moves-europe-movilidad-2026-27-c84e4eb8.txt",
-  "caracteresRevision": 997
- },
- {
-  "id": "bdns-951179",
-  "h": "032c41e06a4807a1",
-  "titulo": "Becas para la gestión de los centros de información juvenil",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-951179-b5603aec.txt",
-  "caracteres": 248611,
-  "archivoRevision": "cache/fuentes/bdns-951179-b5603aec.txt",
-  "caracteresRevision": 248611
  },
  {
   "id": "bdns-911829",
@@ -386,50 +230,6 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
- },
- {
-  "id": "eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-prevencion-2027",
-  "h": "0c0a0f590a557185",
-  "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Normativa",
-  "organismoSugerido": "osalan",
-  "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-p-1adb67a1.txt",
-  "caracteres": 165202,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-p-1adb67a1.txt",
-  "caracteresRevision": 165202
- },
- {
-  "id": "eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-prevencion-2027",
-  "h": "5e5f9b5c9fdf6460",
-  "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica",
-  "organismoSugerido": "osalan",
-  "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-pre-d4a06067.txt",
-  "caracteres": 165196,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-pre-d4a06067.txt",
-  "caracteresRevision": 165196
- },
- {
-  "id": "bdns-951512",
-  "h": "66e9225c486834f8",
-  "titulo": "Subvención a jóvenes para acceder a consultas de atención psicológica a través del “psikobono durango”",
-  "organismoSugerido": "ayto-durango",
-  "organismoFuente": "Ayuntamiento de durango",
-  "archivo": "cache/fuentes/bdns-951512-b3bde7d5.txt",
-  "caracteres": 52094,
-  "archivoRevision": "cache/fuentes/bdns-951512-b3bde7d5.txt",
-  "caracteresRevision": 52094
- },
- {
-  "id": "eus-ayuda-subvencion-2026-procedimiento-para-el-reconocimiento-de-las-ayudas-correspondientes-al-programa-fse-2021-2027-de-asistencia-material-basica-correspondiente-a-2027",
-  "h": "2ec5e04724bc797d",
-  "titulo": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+ de Asistencia Material Básica correspondiente",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-procedimiento-para-el-reconocimien-e679505e.txt",
-  "caracteres": 299999,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-procedimiento-para-el-reconocimien-e679505e.txt",
-  "caracteresRevision": 299999
  },
  {
   "id": "bdns-942548",
@@ -590,28 +390,6 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "bdns-951246",
-  "h": "b3b5e01cda15ceae",
-  "titulo": "Educación y Cultura: Convocatoria de subvenciones para cofinanciar e impulsar programas de actividades vinculadas a los carnavales, organizadas",
-  "organismoSugerido": "ayto-andoain",
-  "organismoFuente": "Ayuntamiento de andoain",
-  "archivo": "cache/fuentes/bdns-951246-28c05239.txt",
-  "caracteres": 76194,
-  "archivoRevision": "cache/fuentes/bdns-951246-28c05239.txt",
-  "caracteresRevision": 76194
- },
- {
-  "id": "bdns-949863",
-  "h": "1443cf6298c0ffc2",
-  "titulo": "Subvenciones para el fomento de iniciativas de jóvenes asociados/as o no asociados/as sin animo de lucro o jóvenes",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-949863-062d0172.txt",
-  "caracteres": 214373,
-  "archivoRevision": "cache/fuentes/bdns-949863-062d0172.txt",
-  "caracteresRevision": 214373
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -643,28 +421,6 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
- },
- {
-  "id": "prest-bizkaia-pnc-jubilacion",
-  "h": "c99cddd05d6c0846",
-  "titulo": "Pensión no contributiva de jubilación (PNC jubilación)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
-  "caracteres": 395,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
-  "caracteresRevision": 395
- },
- {
-  "id": "prest-bizkaia-pnc-incapacidad",
-  "h": "812fdd1b4ba78340",
-  "titulo": "Pensión no contributiva de incapacidad (PNC incapacidad)",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación Foral de Bizkaia",
-  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
-  "caracteres": 396,
-  "archivoRevision": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
-  "caracteresRevision": 396
  },
  {
   "id": "prest-bizkaia-pecef",
@@ -711,17 +467,6 @@
   "caracteresRevision": 386
  },
  {
-  "id": "extra-dfa-indemnizaciones-ataques-lobo-buitre",
-  "h": "a1d04deb5b0027e0",
-  "titulo": "Indemnizaciones por daños al ganado causados por lobo ibérico",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/extra-dfa-indemnizaciones-ataques-lobo-buitre-e2c713f8.txt",
-  "caracteres": 47791,
-  "archivoRevision": "cache/fuentes/extra-dfa-indemnizaciones-ataques-lobo-buitre-e2c713f8.txt",
-  "caracteresRevision": 47791
- },
- {
   "id": "extra-dfb-pvs-descanso",
   "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
@@ -731,43 +476,6 @@
   "caracteres": 341,
   "archivoRevision": "cache/fuentes/extra-dfb-pvs-descanso-0b7fb49e.txt",
   "caracteresRevision": 341
- },
- {
-  "id": "extra-spri-beint",
-  "h": "e3abf09f3f6d9c59",
-  "titulo": "Becas de Internacionalización beint",
-  "organismoSugerido": "spri",
-  "organismoFuente": "SPRI - Agencia Vasca de Desarrollo Empresarial",
-  "archivo": "cache/fuentes/extra-spri-beint-4e44e7fe.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/extra-spri-beint-4e44e7fe.txt",
-  "caracteresRevision": 181438,
-  "docsCambiados": 2,
-  "docsSinCambios": 4
- },
- {
-  "id": "extra-spri-basque-global-industry",
-  "h": "725b374b786843a6",
-  "titulo": "Becas Basque Global Industry (antes Global Training)",
-  "organismoSugerido": "spri",
-  "organismoFuente": "SPRI - Agencia Vasca de Desarrollo Empresarial",
-  "archivo": "cache/fuentes/extra-spri-basque-global-industry-784b8fac.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/extra-spri-basque-global-industry-784b8fac.txt",
-  "caracteresRevision": 189898,
-  "docsCambiados": 4,
-  "docsSinCambios": 3
- },
- {
-  "id": "bdns-949745",
-  "h": "3080e1555ef6e8f7",
-  "titulo": "Concesión de ayudas para la Participación Agrupada en la Feria Feria_Asociación saudi international RAIL Riad",
-  "organismoSugerido": "estado-icex",
-  "organismoFuente": "Icex españa exportación e inversiones, ep e.",
-  "archivo": "cache/fuentes/bdns-949745-2d55fa11.txt",
-  "caracteres": 13084,
-  "archivoRevision": "cache/fuentes/bdns-949745-2d55fa11.txt",
-  "caracteresRevision": 13084
  },
  {
   "id": "bdns-951261",
@@ -807,19 +515,6 @@
   "caracteresRevision": 8488,
   "docsCambiados": 2,
   "docsSinCambios": 0
- },
- {
-  "id": "bdns-931088",
-  "h": "692ec52b3f95048a",
-  "titulo": "Orden por la que se efectúa la convocatoria correspondiente al de la del Programa Auto+",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de programas industriales",
-  "archivo": "cache/fuentes/bdns-931088-a69d6730.txt",
-  "caracteres": 219148,
-  "archivoRevision": "cache/revision/bdns-931088-a69d6730.txt",
-  "caracteresRevision": 18078,
-  "docsCambiados": 5,
-  "docsSinCambios": 8
  },
  {
   "id": "bdns-890304",
@@ -866,17 +561,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de-proye-2026",
-  "h": "ab2c548d62402a35",
-  "titulo": "Ayudas a autoras y autores audiovisuales: desarrollo de proyectos",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteres": 66192,
-  "archivoRevision": "cache/fuentes/sgae-ayudas-a-autoras-y-autores-audiovisuales-desarrollo-de--db7e5f61.txt",
-  "caracteresRevision": 66192
- },
- {
   "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
   "h": "b612766589fe607d",
   "titulo": "Ayudas económicas para la financiación al 0% interés para la mejora de accesibilidad de edificios de viviendas ubicadas en todo el territorio español",
@@ -897,30 +581,6 @@
   "caracteres": 16652,
   "archivoRevision": "cache/fuentes/bdns-948868-dc39c928.txt",
   "caracteresRevision": 16652
- },
- {
-  "id": "bdns-947782",
-  "h": "49dbd5c3744d20e3",
-  "titulo": "Condiciones para la concesión de subvenciones otorgadas por el CUGC",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Centro universitario de la guardia civil",
-  "archivo": "cache/fuentes/bdns-947782-03d3802d.txt",
-  "caracteres": 104306,
-  "archivoRevision": "cache/revision/bdns-947782-03d3802d.txt",
-  "caracteresRevision": 4003,
-  "docsCambiados": 1,
-  "docsSinCambios": 7
- },
- {
-  "id": "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027",
-  "h": "a6afdeb3439cb16e",
-  "titulo": "Convocatoria de Reflexión sobre Retos Sociales",
-  "organismoSugerido": "fund-lacaixa",
-  "organismoFuente": "Fundación \"la Caixa\"",
-  "archivo": "cache/fuentes/extra-fund-lacaixa-reflexion-retos-sociales-2026-2027-188a9e1b.txt",
-  "caracteres": 636,
-  "archivoRevision": "cache/fuentes/extra-fund-lacaixa-reflexion-retos-sociales-2026-2027-188a9e1b.txt",
-  "caracteresRevision": 636
  },
  {
   "id": "bdns-951775",

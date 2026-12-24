@@ -1408,7 +1408,8 @@
   "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
   "botha": [],
   "urls": [
-   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pecef"
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/pecef",
+   "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2023/11/20/I-1370_cas.pdf"
   ],
   "estado": "fallo",
   "fecha": "2026-12-24",
@@ -1440,7 +1441,8 @@
   "titulo": "Prestación económica de asistencia personal (PEAP)",
   "botha": [],
   "urls": [
-   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/peap"
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/peap",
+   "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2013/07/20130726a143.pdf"
   ],
   "estado": "fallo",
   "fecha": "2026-12-24",
@@ -1467,6 +1469,25 @@
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/09/I-1430_cas.pdf",
     "motivo": "no es PDF (text/html, 46783 bytes)"
    }
+  ]
+ },
+ "prest-bizkaia-lismi-movilidad": {
+  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (LISMI), Diputación Foral de Bizkaia",
+  "urls": [
+   "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/lismi"
+  ]
+ },
+ "extra-dfb-pvs-descanso": {
+  "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso), Diputación Foral de Bizkaia; Decreto Foral 97/2009 (BOB 30/06/2009)",
+  "urls": [
+   "https://www.bizkaia.eus/es/prestaciones/pvs-descanso",
+   "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2009/06/20090630a122.pdf"
+  ]
+ },
+ "extra-fund-lacaixa-reflexion-retos-sociales-2026-2027": {
+  "titulo": "Bases de la Convocatoria de Reflexión sobre Retos Sociales 2026-2027, Fundación «la Caixa»",
+  "urls": [
+   "https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast"
   ]
  }
 }
