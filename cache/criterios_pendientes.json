@@ -1,1 +1,198 @@
-[]
+[
+ {
+  "id": "bdns-934005",
+  "h": "badeec78035f971a",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-bioaniztasunfundaziohirin",
+  "h": "132455bdd3ddcda6",
+  "titulo": "Medio ambiente urbano y FEDER. Ayudas mediante el Fondo Europeo de Desarrollo Regional y la Fundación Biodiversidad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "energia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-bioaniztasunfundaziohirin-41963c36.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951775",
+  "h": "e275bdcd3d9a810a",
+  "titulo": "Convocatoria PYME global misión comercial turquia para empresas de Gipuzkoa",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951775-02275635.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
+  "h": "5abbdd3aebddaa13",
+  "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-ikercambridge",
+  "h": "35d303c3962eed0b",
+  "titulo": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-944857",
+  "h": "3003ba60fb310569",
+  "titulo": "Subvenciones a las comunidades asturianas de España",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-944857-3b8ce258.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949409",
+  "h": "5257e7854590605b",
+  "titulo": "Subvenciones para monitores de natación escolar en centros públicos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-prevencion-2027",
+  "h": "e85e958fe122d911",
+  "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Normativa",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-p-1adb67a1.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-prevencion-2027",
+  "h": "7be6d1e82e09fa72",
+  "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-pre-d4a06067.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-procedimiento-para-el-reconocimiento-de-las-ayudas-correspondientes-al-programa-fse-2021-2027-de-asistencia-material-basica-correspondiente-a-2027",
+  "h": "54298b05b92d9146",
+  "titulo": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+ de Asistencia Material Básica correspondiente",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-procedimiento-para-el-reconocimien-e679505e.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
+  "h": "8d987d2c75cfc9c4",
+  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
+  "para": [],
+  "temas": [
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-familiares-dependencia-gravedad-sanitaria-2026",
+  "h": "5e7b6a94802c44e9",
+  "titulo": "Ayudas para personas trabajadoras en excedencia o reducción de jornada por cuidado de familiar con dependencia o en extrema gravedad sanitaria",
+  "para": [
+   "particular",
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-f-f1ceee68.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949385",
+  "h": "ead921c82e77cfb6",
+  "titulo": "Subvenciones para el asociacionismo vecinal y la participación ciudadana",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-913719",
+  "h": "24ee0d7554991b6e",
+  "titulo": "Ayudas de emergencia social",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-913719-8ee4c7fa.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-euskadi-gazte-txartela",
+  "h": "d03ea39252153259",
+  "titulo": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
+  "para": [
+   "particular",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura",
+   "digitalizacion",
+   "deporte",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
+  "revisar": true
+ }
+]
