@@ -1,5 +1,27 @@
 [
  {
+  "id": "eus-ayuda-subvencion-2026-handitu-egurra-2026",
+  "h": "595e10aa32eacb78",
+  "titulo": "Comunicación previa - Handitu Egurra",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-handitu-egurra-2026-7ca4f09b.txt",
+  "caracteres": 94322,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-handitu-egurra-2026-7ca4f09b.txt",
+  "caracteresRevision": 94322
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
+  "h": "69da7318f0870437",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
+  "caracteres": 299999,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
+  "caracteresRevision": 299999
+ },
+ {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -9,17 +31,6 @@
   "caracteres": 1778,
   "archivoRevision": "cache/fuentes/ara-ays-monte-plafor-615f0fe0.txt",
   "caracteresRevision": 1778
- },
- {
-  "id": "bdns-915485",
-  "h": "807a907aa96fc755",
-  "titulo": "Ayudas al fomento de empleo de personas con discapacidad mercado ordinario",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide-servicio vasco de empleo",
-  "archivo": "cache/fuentes/bdns-915485-0efff517.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-915485-0efff517.txt",
-  "caracteresRevision": 300000
  },
  {
   "id": "bdns-897355",
@@ -83,6 +94,17 @@
   "caracteresRevision": 1723
  },
  {
+  "id": "extra-gv-gaztelagun-2026",
+  "h": "cdbf2b218b7d2f2a",
+  "titulo": "Ayudas al alquiler de vivienda del Programa Gaztelagun",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Gobierno Vasco - Departamento de Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/extra-gv-gaztelagun-2026-e557d91f.txt",
+  "caracteres": 637,
+  "archivoRevision": "cache/fuentes/extra-gv-gaztelagun-2026-e557d91f.txt",
+  "caracteresRevision": 637
+ },
+ {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
   "h": "48d33c5a11f774e7",
   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
@@ -127,6 +149,19 @@
   "caracteres": 6320,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
   "caracteresRevision": 6320
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-uni-mugi",
+  "h": "d596e123925d1151",
+  "titulo": "Subvenciones a las universidades, centros universitarios",
+  "organismoSugerido": "gv-ciencia",
+  "organismoFuente": "Ciencia, Universidades e Innovación",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "caracteres": 292208,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "caracteresRevision": 133664,
+  "docsCambiados": 13,
+  "docsSinCambios": 0
  },
  {
   "id": "ara-01362004",
@@ -177,15 +212,15 @@
   "caracteresRevision": 4954
  },
  {
-  "id": "bdns-939182",
-  "h": "4190eaf4a02c8447",
-  "titulo": "Proyectos integrales de empleo, form. e inserción (contratos)",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide-servicio vasco de empleo",
-  "archivo": "cache/fuentes/bdns-939182-9e4a4b3d.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-939182-9e4a4b3d.txt",
-  "caracteresRevision": 300000
+  "id": "eus-ayuda-subvencion-2026-tele-itzulpena",
+  "h": "210b171ec0ee2ec8",
+  "titulo": "Subvenciones para la contratación de servicios de interpretación simultánea",
+  "organismoSugerido": "gv-educacion",
+  "organismoFuente": "Educación",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
+  "caracteres": 8447,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
+  "caracteresRevision": 8447
  },
  {
   "id": "bdns-942548",
@@ -254,15 +289,74 @@
   "caracteresRevision": 44026
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
+  "id": "eus-servicios-0048214",
+  "h": "66918a48afef2c58",
+  "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Delegación Territorial de Vivienda - Gipuzkoa",
+  "archivo": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
+  "caracteres": 262249,
+  "archivoRevision": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
+  "caracteresRevision": 262249
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
+  "h": "6e8796504d55122e",
+  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es",
+  "h": "328f9b6ab40d7f92",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es-3cfdb23e.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es-3cfdb23e.txt",
+  "caracteresRevision": 135412,
+  "docsCambiados": 5,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es",
+  "h": "9841812462b09cea",
+  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es-b767cedf.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es-b767cedf.txt",
+  "caracteresRevision": 131765,
+  "docsCambiados": 5,
+  "docsSinCambios": 0
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
+  "h": "5a46e13176987e2c",
+  "titulo": "Ayudas mensuales a familias con hijas o hijos",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
+  "caracteres": 3797,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
+  "caracteresRevision": 3797
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza",
+  "h": "19866365807c1882",
+  "titulo": "FEADER, Fondo Europeo Agrícola y de Desarrollo Rural, en el marco de la Política Agraria Común de la UE",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Agricultura y Desarrollo Rural",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
+  "caracteres": 121546,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
+  "caracteresRevision": 121546
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -373,17 +467,6 @@
   "caracteres": 386,
   "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "caracteresRevision": 386
- },
- {
-  "id": "prest-euskadi-huerfanas-violencia-machista",
-  "h": "539367ee074b29de",
-  "titulo": "Ayuda económica para hijas e hijos huérfanos de víctimas mortales de violencia machista contra las mujeres",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-huerfanas-violencia-machista-ac378010.txt",
-  "caracteres": 799,
-  "archivoRevision": "cache/fuentes/prest-euskadi-huerfanas-violencia-machista-ac378010.txt",
-  "caracteresRevision": 799
  },
  {
   "id": "extra-dfb-pvs-descanso",
@@ -542,6 +625,17 @@
   "caracteres": 52344,
   "archivoRevision": "cache/fuentes/bdns-949816-e5f13d4a.txt",
   "caracteresRevision": 52344
+ },
+ {
+  "id": "sgae-el-nido-retiro-de-composicion-de-canciones-en-la-naturaleza--2027",
+  "h": "ba0da5c5298427b2",
+  "titulo": "El Nido – Retiro de composición de canciones en la naturaleza | Convocatoria abierta",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteres": 16731,
+  "archivoRevision": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
+  "caracteresRevision": 16731
  },
  {
   "id": "bdns-949992",
@@ -979,29 +1073,25 @@
  },
  {
   "id": "bdns-950149",
-  "h": "db46bca369dd5bc9",
+  "h": "ccde8ecd6fa7ab35",
   "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-950149-7006ba10.txt",
-  "caracteresRevision": 204414,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
+  "caracteres": 200132,
+  "archivoRevision": "cache/fuentes/bdns-950149-7006ba10.txt",
+  "caracteresRevision": 200132
  },
  {
   "id": "bdns-950143",
-  "h": "5b8e87f315afa22e",
+  "h": "c6c54ee48c088d5d",
   "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-950143-3285fbf4.txt",
-  "caracteresRevision": 204414,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
+  "caracteres": 200132,
+  "archivoRevision": "cache/fuentes/bdns-950143-3285fbf4.txt",
+  "caracteresRevision": 200132
  },
  {
   "id": "bdns-949942",
