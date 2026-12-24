@@ -1,1 +1,115 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2026-260602ercplusbekak",
+  "h": "3d109ae89504e5af",
+  "titulo": "Ciencia disruptiva. becas ERC PLUS. El Consejo Europeo de Investigación estrena estas becas para proyectos para investigación de largo plazo",
+  "para": [],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260602ercplusbekak-50cb2e43.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2021-ayudas-a-la-promocion-de-alojamientos-dotacionales",
+  "h": "d9e098e75de5711a",
+  "titulo": "Fomento al alquiler. Ayudas a la Promoción de alojamientos dotacionales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2021-ayudas-a-la-promocion-de-alojamien-ec31cde0.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ercstartingrants0926",
+  "h": "1a90cfc842692d97",
+  "titulo": "Ciencia: el Consejo Europeo de Investigación (ERC) ha anunciado 421 becas de inicio o starting grants",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ercstartingrants0926-81ecd7ba.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
+  "h": "277b884d102b33a1",
+  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-investigacion-ssl-2027",
+  "h": "a0cbdd77767d8180",
+  "titulo": "Subvenciones Proyectos Investigación en Prevención de Riesgos Laborales",
+  "para": [],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-feprl-2027",
+  "h": "2a8dfa3f24ff5299",
+  "titulo": "Subvención para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales",
+  "para": [
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-feprl-2027-2300241f.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-uni-mugi",
+  "h": "097053c1de2aa157",
+  "titulo": "Subvenciones a universidades para la movilidad internacional de estudiantes",
+  "para": [
+   "ayuntamiento",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
+  "h": "36a424962f06d5c7",
+  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
+  "para": [
+   "particular",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "vivienda",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2018-ucpm-2018-pp-ag",
+  "h": "21d330ba2ce48b51",
+  "titulo": "Mecanismo europeo de protección civil: proyectos de prevención y preparación en el ámbito",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2018-ucpm-2018-pp-ag-67b2c6e3.txt",
+  "revisar": true
+ }
+]
