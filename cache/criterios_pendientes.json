@@ -1,1 +1,286 @@
-[]
+[
+ {
+  "id": "bdns-934005",
+  "h": "f0366bd026e9fd90",
+  "titulo": "Ayudas para limpiar pintadas en fachadas de comunidades de propietarios",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-934005-54628746.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260528beroberrikutzak",
+  "h": "dc2704022bab374a",
+  "titulo": "Fondo de innovación. subasta de calor: la UE da 400 millones a 65 proyectos de tecnologías térmicas",
+  "para": [],
+  "temas": [
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260528beroberrikutzak-ade7b452.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ercstartingrants0926",
+  "h": "a95adc069a2266e4",
+  "titulo": "Ciencia: el Consejo Europeo de Investigación (ERC) ha anunciado 421 becas de inicio o starting grants",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ercstartingrants0926-81ecd7ba.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951775",
+  "h": "b12f4e21f039af3e",
+  "titulo": "Convocatoria PYME global misión comercial turquia para empresas de Gipuzkoa",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951775-02275635.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
+  "h": "7a8c5aa311a903a4",
+  "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949803",
+  "h": "5df01501eab99bde",
+  "titulo": "Premios del juego de simulación empresarial manga: management game",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "emprendimiento",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949803-cfa46229.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949816",
+  "h": "a0464a26bc728959",
+  "titulo": "Prácticas becadas en el instituto de ciencias de la educación, ice, de la universidad de alicante",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949816-e5f13d4a.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-uni-mugi",
+  "h": "3ac3e30ff09a3b16",
+  "titulo": "Subvenciones a las universidades, centros universitarios",
+  "para": [
+   "autonomo",
+   "ayuntamiento",
+   "particular"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949409",
+  "h": "6a82a124646889ab",
+  "titulo": "Subvenciones para monitores de natación escolar en centros públicos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "78ec499c30604009",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetica-en-la-industria",
+  "h": "ef5e545789cc7ac5",
+  "titulo": "Ayudas para mejorar la eficiencia energética en la industria",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-tele-itzulpena",
+  "h": "0424a19d5f7194b3",
+  "titulo": "Subvenciones para interpretación a distancia entre colegios concertados y familias",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950939",
+  "h": "a1868e63a90d86d9",
+  "titulo": "Subvenciones de la Acción Estratégica en Salud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-950939-defbe36e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-prevencion-2027",
+  "h": "1eaa77ad5344b73e",
+  "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-pre-d4a06067.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjetivo-de-acceso-a-la-ocupacion-de-una-vivienda-o-alojamiento-dotacional",
+  "h": "c39fbcf7cf2e97f9",
+  "titulo": "Ayudas para acceder a una vivienda protegida o pagar el alquiler",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjeti-b46023b8.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2018-ucpm-2018-pp-ag",
+  "h": "a683e67bd4d133eb",
+  "titulo": "Mecanismo europeo de protección civil: proyectos de prevención y preparación en el ámbito",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2018-ucpm-2018-pp-ag-67b2c6e3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950149",
+  "h": "17e9109d491aca39",
+  "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950143",
+  "h": "fe015ec4ee41ce01",
+  "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949385",
+  "h": "9c15c9d7af585583",
+  "titulo": "Subvenciones para el asociacionismo vecinal y la participación ciudadana",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-923970",
+  "h": "14db4befb9167925",
+  "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "revisar": true
+ }
+]
