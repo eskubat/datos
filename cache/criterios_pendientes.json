@@ -1,16 +1,5 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2026-260602ercplusbekak",
-  "h": "3d109ae89504e5af",
-  "titulo": "Ciencia disruptiva. becas ERC PLUS. El Consejo Europeo de Investigación estrena estas becas para proyectos para investigación de largo plazo",
-  "para": [],
-  "temas": [
-   "estudios"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260602ercplusbekak-50cb2e43.txt",
-  "revisar": true
- },
- {
   "id": "eus-ayuda-subvencion-2021-ayudas-a-la-promocion-de-alojamientos-dotacionales",
   "h": "d9e098e75de5711a",
   "titulo": "Fomento al alquiler. Ayudas a la Promoción de alojamientos dotacionales",
@@ -38,49 +27,29 @@
   "revisar": true
  },
  {
-  "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
-  "h": "277b884d102b33a1",
-  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "social"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
-  "revisar": true
- },
- {
-  "id": "eus-ayuda-subvencion-2027-investigacion-ssl-2027",
-  "h": "a0cbdd77767d8180",
-  "titulo": "Subvenciones Proyectos Investigación en Prevención de Riesgos Laborales",
-  "para": [],
-  "temas": [
-   "estudios"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
-  "revisar": true
- },
- {
-  "id": "eus-ayuda-subvencion-2027-feprl-2027",
-  "h": "2a8dfa3f24ff5299",
-  "titulo": "Subvención para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales",
+  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
+  "h": "5abbdd3aebddaa13",
+  "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
   "para": [
    "empresa",
-   "asociacion"
+   "autonomo"
   ],
-  "temas": [],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-feprl-2027-2300241f.txt",
+  "temas": [
+   "cultura",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
   "revisar": true
  },
  {
   "id": "eus-ayuda-subvencion-2026-uni-mugi",
-  "h": "097053c1de2aa157",
-  "titulo": "Subvenciones a universidades para la movilidad internacional de estudiantes",
+  "h": "5730d17205b4b4c0",
+  "titulo": "Subvenciones a las universidades, centros universitarios",
   "para": [
+   "autonomo",
    "ayuntamiento",
-   "empresa",
-   "asociacion"
+   "particular"
   ],
   "temas": [
    "estudios"
@@ -89,18 +58,12 @@
   "revisar": true
  },
  {
-  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "h": "36a424962f06d5c7",
-  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
-  "para": [
-   "particular",
-   "ayuntamiento"
-  ],
-  "temas": [
-   "vivienda",
-   "energia"
-  ],
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "eff283917cf414fc",
+  "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
   "revisar": true
  },
  {
@@ -110,6 +73,48 @@
   "para": [],
   "temas": [],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2018-ucpm-2018-pp-ag-67b2c6e3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-923970",
+  "h": "50604dd08b7ee5e3",
+  "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pnc-jubilacion",
+  "h": "805b5ec738d04d69",
+  "titulo": "Pensión no contributiva de jubilación para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pnc-incapacidad",
+  "h": "a544123bd554bedb",
+  "titulo": "Ayudas de pensión no contributiva por incapacidad para personas sin recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
   "revisar": true
  }
 ]

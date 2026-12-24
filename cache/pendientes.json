@@ -22,17 +22,6 @@
   "caracteresRevision": 299999
  },
  {
-  "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
-  "h": "12717db19d49e076",
-  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
-  "caracteres": 5124,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
-  "caracteresRevision": 5124
- },
- {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -42,17 +31,6 @@
   "caracteres": 1778,
   "archivoRevision": "cache/fuentes/ara-ays-monte-plafor-615f0fe0.txt",
   "caracteresRevision": 1778
- },
- {
-  "id": "bdns-951280",
-  "h": "d224e1c975b74db5",
-  "titulo": "Cuota asociación española de parques y jardines públicos",
-  "organismoSugerido": "ayto-barakaldo",
-  "organismoFuente": "Ayuntamiento de barakaldo",
-  "archivo": "cache/fuentes/bdns-951280-a10453b7.txt",
-  "caracteres": 15277,
-  "archivoRevision": "cache/fuentes/bdns-951280-a10453b7.txt",
-  "caracteresRevision": 15277
  },
  {
   "id": "bdns-897355",
@@ -140,26 +118,15 @@
   "caracteresRevision": 202923
  },
  {
-  "id": "eus-ayuda-subvencion-2027-investigacion-ssl-2027",
-  "h": "ad1bc6383cf43691",
-  "titulo": "Subvenciones Proyectos Investigación en Prevención de Riesgos Laborales",
-  "organismoSugerido": "osalan",
-  "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
-  "caracteres": 5885,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-investigacion-ssl-2027-f0cfb574.txt",
-  "caracteresRevision": 5885
- },
- {
-  "id": "eus-ayuda-subvencion-2027-feprl-2027",
-  "h": "a7e12ee556905587",
-  "titulo": "Subvención para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales",
-  "organismoSugerido": "osalan",
-  "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-feprl-2027-2300241f.txt",
-  "caracteres": 6553,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-feprl-2027-2300241f.txt",
-  "caracteresRevision": 6553
+  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
+  "h": "da540761a91cb5fc",
+  "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
+  "caracteres": 9132,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
+  "caracteresRevision": 9132
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -182,6 +149,19 @@
   "caracteres": 6320,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
   "caracteresRevision": 6320
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-uni-mugi",
+  "h": "d596e123925d1151",
+  "titulo": "Subvenciones a las universidades, centros universitarios",
+  "organismoSugerido": "gv-ciencia",
+  "organismoFuente": "Ciencia, Universidades e Innovación",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "caracteres": 292208,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-uni-mugi-60f64b85.txt",
+  "caracteresRevision": 90323,
+  "docsCambiados": 3,
+  "docsSinCambios": 10
  },
  {
   "id": "ara-01362004",
@@ -241,6 +221,17 @@
   "caracteres": 28838,
   "archivoRevision": "cache/fuentes/bdns-942548-835312a3.txt",
   "caracteresRevision": 28838
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "ea9d235c93608f71",
+  "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteres": 139101,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteresRevision": 139101
  },
  {
   "id": "bdns-949100",
@@ -310,14 +301,14 @@
  },
  {
   "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "h": "94dc0927417cc99a",
+  "h": "6e8796504d55122e",
   "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
   "organismoSugerido": "gv-vivienda",
   "organismoFuente": "Vivienda y Agenda Urbana",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteres": 9293,
+  "caracteres": 300000,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteresRevision": 9293
+  "caracteresRevision": 300000
  },
  {
   "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es",
@@ -344,17 +335,6 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
- },
- {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -402,14 +382,16 @@
  },
  {
   "id": "bdns-923970",
-  "h": "8967c8b429182ae1",
+  "h": "74e27b2bb1b70280",
   "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
   "organismoSugerido": "lanbide",
   "organismoFuente": "Lanbide-servicio vasco de empleo",
   "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-923970-fd872d4a.txt",
-  "caracteresRevision": 300000
+  "caracteres": 261821,
+  "archivoRevision": "cache/revision/bdns-923970-fd872d4a.txt",
+  "caracteresRevision": 257381,
+  "docsCambiados": 5,
+  "docsSinCambios": 0
  },
  {
   "id": "botha-2026-131-03265-c-pdf",
@@ -478,19 +460,6 @@
   "caracteresRevision": 341
  },
  {
-  "id": "bdns-951261",
-  "h": "da6195ff383544df",
-  "titulo": "Dotación de fondos ante emergencias humanitarias para la FICR (fondo DREF, llamamientos y otros)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-951261-21ae55ff.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-951261-21ae55ff.txt",
-  "caracteresRevision": 8489,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-950673",
   "h": "8b474c201d501124",
   "titulo": "Reducción del 85% del Impuesto especial sobre la Electricidad destinada al uso en actividades industriales cuyas compras o consumo",
@@ -500,19 +469,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/revision/bdns-950673-240565a5.txt",
   "caracteresRevision": 204377,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-950592",
-  "h": "85a0fda6a6c53556",
-  "titulo": "Promoción de la diversificación alimenticia, los hábitos saludables y la protección de personas con discapacidad en los Campamentos de Personas",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-950592-200d5b17.txt",
-  "caracteres": 275052,
-  "archivoRevision": "cache/revision/bdns-950592-200d5b17.txt",
-  "caracteresRevision": 8488,
   "docsCambiados": 2,
   "docsSinCambios": 0
  },
@@ -559,28 +515,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "extra-fund-mutua-propietarios-financiacion-0-2026",
-  "h": "b612766589fe607d",
-  "titulo": "Ayudas económicas para la financiación al 0% interés para la mejora de accesibilidad de edificios de viviendas ubicadas en todo el territorio español",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Fundación Mutua de Propietarios",
-  "archivo": "cache/fuentes/extra-fund-mutua-propietarios-financiacion-0-2026-30be8ddb.txt",
-  "caracteres": 1068,
-  "archivoRevision": "cache/fuentes/extra-fund-mutua-propietarios-financiacion-0-2026-30be8ddb.txt",
-  "caracteresRevision": 1068
- },
- {
-  "id": "bdns-948868",
-  "h": "db7b99bd875985db",
-  "titulo": "Ayudas destinadas a financiar las actuaciones y tratamientos",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de longares",
-  "archivo": "cache/fuentes/bdns-948868-dc39c928.txt",
-  "caracteres": 16652,
-  "archivoRevision": "cache/fuentes/bdns-948868-dc39c928.txt",
-  "caracteresRevision": 16652
  },
  {
   "id": "bdns-951775",
