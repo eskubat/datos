@@ -1,1 +1,128 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2023-fomento-al-alquiler-actuaciones-protegidas-actuaciones-que-se-hayan-acogido-en-un-momento-dado-a-las-ayudas-de-fomento-al-alquiler-mediante-promocion-o-adquisicion-para-su-puesta-en-arrendamiento-protegido",
+  "h": "2cc2b2f4fdbbc196",
+  "titulo": "Fomento al alquiler: actuaciones protegidas (Actuaciones que se hayan acogido en un momento dado",
+  "para": [],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2023-fomento-al-alquiler-actuaciones-pr-43a41a82.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-handitu-egurra-2026",
+  "h": "8e2280dd96a87907",
+  "titulo": "Ayudas Handitu Egurra para grandes inversiones en transformación de madera",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-handitu-egurra-2026-7ca4f09b.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-horizoneicstepscaleup26",
+  "h": "e85c48e5152f985f",
+  "titulo": "Horizon Europe: eIC, Consejo Europeo de Innovación, crea herramientas como el Fondo EIC STEP Scaleup",
+  "para": [
+   "particular",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-horizoneicstepscaleup26-0ed809ca.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-897355",
+  "h": "294b396f91a7ff39",
+  "titulo": "Programa de ayudas digitalización cadena alim. y madera",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "rural",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-897355-04ebc981.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-cork-2027",
+  "h": "aac8813e0880fb9d",
+  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Cork",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-2c98905a.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-razas-puras-2027",
+  "h": "1b5343025f127818",
+  "titulo": "Ayudas a asociaciones ganaderas para conservar y mejorar razas puras",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-razas-puras-2027-cbf0c507.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-ikercambridge",
+  "h": "35d303c3962eed0b",
+  "titulo": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-rehabilitacion-comunidad",
+  "h": "2012c77a70faa9f8",
+  "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "energia",
+   "comercio",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus",
+  "h": "1adf22dedfd3b596",
+  "titulo": "Ayudas Alokaplus por impago del alquiler en zonas tensionadas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus-37169877.txt",
+  "revisar": true
+ }
+]
