@@ -1,14 +1,14 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2021-ayudas-a-la-promocion-de-alojamientos-dotacionales",
-  "h": "0a5a2116d385c74d",
-  "titulo": "Fomento al alquiler. Ayudas a la Promoción de alojamientos dotacionales",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2021-ayudas-a-la-promocion-de-alojamien-ec31cde0.txt",
-  "caracteres": 9098,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2021-ayudas-a-la-promocion-de-alojamien-ec31cde0.txt",
-  "caracteresRevision": 9098
+  "id": "eus-ayuda-subvencion-2025-eve-programa-estudios-auditorias-sostenibilidad-energetica-administracion-local",
+  "h": "6b529b6901038e29",
+  "titulo": "EVE - Programa de ayudas a la realización de estudios y auditorías para la mejora de la sostenibilidad energética de la administración pública",
+  "organismoSugerido": "eve",
+  "organismoFuente": "EVE - Ente Vasco de la Energía",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-eve-programa-estudios-auditorias-s-c61956fd.txt",
+  "caracteres": 4701,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2025-eve-programa-estudios-auditorias-s-c61956fd.txt",
+  "caracteresRevision": 4701
  },
  {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
@@ -118,17 +118,6 @@
   "caracteresRevision": 202923
  },
  {
-  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
-  "h": "da540761a91cb5fc",
-  "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
-  "caracteres": 9132,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
-  "caracteresRevision": 9132
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -221,17 +210,6 @@
   "caracteres": 28838,
   "archivoRevision": "cache/fuentes/bdns-942548-835312a3.txt",
   "caracteresRevision": 28838
- },
- {
-  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
-  "h": "ea9d235c93608f71",
-  "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
-  "caracteres": 139101,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
-  "caracteresRevision": 139101
  },
  {
   "id": "bdns-949100",
@@ -337,6 +315,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -382,16 +371,14 @@
  },
  {
   "id": "bdns-923970",
-  "h": "74e27b2bb1b70280",
+  "h": "8967c8b429182ae1",
   "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
   "organismoSugerido": "lanbide",
   "organismoFuente": "Lanbide-servicio vasco de empleo",
   "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
-  "caracteres": 261821,
-  "archivoRevision": "cache/revision/bdns-923970-fd872d4a.txt",
-  "caracteresRevision": 257381,
-  "docsCambiados": 5,
-  "docsSinCambios": 0
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "caracteresRevision": 300000
  },
  {
   "id": "botha-2026-131-03265-c-pdf",
