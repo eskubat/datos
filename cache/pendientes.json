@@ -1,16 +1,5 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2025-eve-programa-estudios-auditorias-sostenibilidad-energetica-administracion-local",
-  "h": "6b529b6901038e29",
-  "titulo": "EVE - Programa de ayudas a la realización de estudios y auditorías para la mejora de la sostenibilidad energética de la administración pública",
-  "organismoSugerido": "eve",
-  "organismoFuente": "EVE - Ente Vasco de la Energía",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-eve-programa-estudios-auditorias-s-c61956fd.txt",
-  "caracteres": 4701,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2025-eve-programa-estudios-auditorias-s-c61956fd.txt",
-  "caracteresRevision": 4701
- },
- {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
   "h": "69da7318f0870437",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -190,6 +179,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetica-en-la-industria",
+  "h": "0aa86d6ab2e26ee2",
+  "titulo": "EVE - Programa de ayudas a actuaciones en eficiencia energética en la industria",
+  "organismoSugerido": "eve",
+  "organismoFuente": "EVE - Ente Vasco de la Energía",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "caracteres": 9106,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "caracteresRevision": 9106
+ },
+ {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
   "h": "b40050bc3e34dc61",
   "titulo": "Resist II process innovation OPEN CALL",
@@ -199,6 +199,19 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
+  "h": "3e0c5205e9187020",
+  "titulo": "Ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "caracteresRevision": 100246,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
  },
  {
   "id": "bdns-942548",
@@ -315,17 +328,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -357,6 +359,17 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
+ },
+ {
+  "id": "bdns-948944",
+  "h": "ddd4d2b4a55f8e4e",
+  "titulo": "Ayudas extraordinarias AESE Reglamento UE 1408/",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Departamento de alimentación, desarrollo rural, agricultura y pesca",
+  "archivo": "cache/fuentes/bdns-948944-412d1180.txt",
+  "caracteres": 199791,
+  "archivoRevision": "cache/fuentes/bdns-948944-412d1180.txt",
+  "caracteresRevision": 199791
  },
  {
   "id": "bdns-940546",
@@ -1040,29 +1053,25 @@
  },
  {
   "id": "bdns-950149",
-  "h": "db46bca369dd5bc9",
+  "h": "ccde8ecd6fa7ab35",
   "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-950149-7006ba10.txt",
-  "caracteresRevision": 204414,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
+  "caracteres": 200132,
+  "archivoRevision": "cache/fuentes/bdns-950149-7006ba10.txt",
+  "caracteresRevision": 200132
  },
  {
   "id": "bdns-950143",
-  "h": "5b8e87f315afa22e",
+  "h": "c6c54ee48c088d5d",
   "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-950143-3285fbf4.txt",
-  "caracteresRevision": 204414,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
+  "caracteres": 200132,
+  "archivoRevision": "cache/fuentes/bdns-950143-3285fbf4.txt",
+  "caracteresRevision": 200132
  },
  {
   "id": "bdns-949942",
