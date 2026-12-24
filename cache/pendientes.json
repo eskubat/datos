@@ -1,5 +1,18 @@
 [
  {
+  "id": "eus-ayuda-subvencion-2026-handitu-egurra-2026",
+  "h": "595e10aa32eacb78",
+  "titulo": "Comunicación previa - Handitu Egurra",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-handitu-egurra-2026-7ca4f09b.txt",
+  "caracteres": 94322,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-handitu-egurra-2026-7ca4f09b.txt",
+  "caracteresRevision": 227,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
   "h": "69da7318f0870437",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -118,28 +131,39 @@
   "caracteresRevision": 202923
  },
  {
+  "id": "eus-ayuda-subvencion-2026-razas-puras-2027",
+  "h": "95a57650a0bdf3d5",
+  "titulo": "Comunicación previa - Ayudas a las asociaciones ganaderas de razas puras de la Comunidad Autónoma del País Vasco",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-razas-puras-2027-cbf0c507.txt",
+  "caracteres": 95294,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-razas-puras-2027-cbf0c507.txt",
+  "caracteresRevision": 303,
+  "docsCambiados": 0,
+  "docsSinCambios": 2
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
-  "h": "da540761a91cb5fc",
+  "h": "dc42e8d86de9fca0",
   "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
   "organismoSugerido": "gv-alimentacion",
   "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
-  "caracteres": 9132,
+  "caracteres": 300000,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
-  "caracteresRevision": 9132
+  "caracteresRevision": 300000
  },
  {
   "id": "eus-ayuda-subvencion-2027-ikercambridge",
-  "h": "457d45505890d7f2",
+  "h": "f3b416d28adfe072",
   "titulo": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge",
   "organismoSugerido": "gv-ciencia",
   "organismoFuente": "Ciencia, Universidades e Innovación",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
-  "caracteresRevision": 104167,
-  "docsCambiados": 13,
-  "docsSinCambios": 0
+  "caracteres": 9138,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
+  "caracteresRevision": 9138
  },
  {
   "id": "bdns-951412",
@@ -345,25 +369,25 @@
  },
  {
   "id": "eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-prevencion-2027",
-  "h": "744706634254a3ba",
+  "h": "0c0a0f590a557185",
   "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Normativa",
   "organismoSugerido": "osalan",
   "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-p-1adb67a1.txt",
-  "caracteres": 166256,
+  "caracteres": 165202,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-normativa-delegados-de-p-1adb67a1.txt",
-  "caracteresRevision": 166256
+  "caracteresRevision": 165202
  },
  {
   "id": "eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-prevencion-2027",
-  "h": "35b38c1f3571bc02",
+  "h": "5e5f9b5c9fdf6460",
   "titulo": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica",
   "organismoSugerido": "osalan",
   "organismoFuente": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-pre-d4a06067.txt",
-  "caracteres": 165386,
+  "caracteres": 165196,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-formacion-tecnica-delegados-de-pre-d4a06067.txt",
-  "caracteresRevision": 165386
+  "caracteresRevision": 165196
  },
  {
   "id": "bdns-951512",
@@ -502,28 +526,26 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
-  "h": "7c15d7727541a0f7",
-  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
-  "organismoSugerido": "gv-industria",
-  "organismoFuente": "Empresa e Industria",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
-  "caracteresRevision": 268187,
-  "docsCambiados": 4,
-  "docsSinCambios": 1
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
  },
  {
-  "id": "eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-familiares-dependencia-gravedad-sanitaria-2026",
-  "h": "8efa36904ff38f69",
-  "titulo": "Ayudas para personas trabajadoras en excedencia o reducción de jornada por cuidado de familiar con dependencia o en extrema gravedad sanitaria",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-f-f1ceee68.txt",
-  "caracteres": 9179,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-f-f1ceee68.txt",
-  "caracteresRevision": 9179
+  "id": "eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus",
+  "h": "35912ee455b55e6f",
+  "titulo": "Programa de ayudas Alokaplus",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus-37169877.txt",
+  "caracteres": 9055,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-programa-de-ayudas-alokaplus-37169877.txt",
+  "caracteresRevision": 9055
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -603,19 +625,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-913719",
-  "h": "3fb431ddf13ed4f6",
-  "titulo": "Ayudas de emergencia social",
-  "organismoSugerido": "ayto-amurrio",
-  "organismoFuente": "Ayuntamiento de amurrio",
-  "archivo": "cache/fuentes/bdns-913719-8ee4c7fa.txt",
-  "caracteres": 45546,
-  "archivoRevision": "cache/revision/bdns-913719-8ee4c7fa.txt",
-  "caracteresRevision": 401,
-  "docsCambiados": 0,
-  "docsSinCambios": 2
- },
- {
   "id": "botha-2026-131-03265-c-pdf",
   "h": "7725e8c3d882ea39",
   "titulo": "Decreto Foral 42/, de 10 de noviembre, del Consejo de Gobierno Foral",
@@ -693,15 +702,15 @@
   "caracteresRevision": 386
  },
  {
-  "id": "prest-euskadi-gazte-txartela",
-  "h": "7600553bf3c3784a",
-  "titulo": "Gazte-txartela: carné joven gratuito (14 a 29 años) con descuentos y seguro de viaje",
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "f14c93805248647d",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
   "organismoSugerido": "gv",
   "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
-  "caracteres": 8779,
-  "archivoRevision": "cache/fuentes/prest-euskadi-gazte-txartela-178825bb.txt",
-  "caracteresRevision": 8779
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteres": 8586,
+  "archivoRevision": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteresRevision": 8586
  },
  {
   "id": "extra-dfa-indemnizaciones-ataques-lobo-buitre",
