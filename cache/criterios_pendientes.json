@@ -1,1 +1,143 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2023-fomento-al-alquiler-actuaciones-protegidas-actuaciones-que-se-hayan-acogido-en-un-momento-dado-a-las-ayudas-de-fomento-al-alquiler-mediante-promocion-o-adquisicion-para-su-puesta-en-arrendamiento-protegido",
+  "h": "2cc2b2f4fdbbc196",
+  "titulo": "Fomento al alquiler: actuaciones protegidas (Actuaciones que se hayan acogido en un momento dado",
+  "para": [],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2023-fomento-al-alquiler-actuaciones-pr-43a41a82.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ikerketagauaunibertsitate",
+  "h": "a94a115c1d390024",
+  "titulo": "La Noche Europea de los Investigadores y la iniciativa Investigadores en las escuelas son proyectos financiados por las Acciones Marie",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ikerketagauaunibertsitate-511db1be.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-resourceeutaeiblaguntzakmateri",
+  "h": "4c5219d97c390631",
+  "titulo": "RESourceEU apoya proyectos sobre materias primas críticas",
+  "para": [],
+  "temas": [
+   "digitalizacion",
+   "familia",
+   "comercio"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-resourceeutaeiblaguntzakmateri-e49615c3.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
+  "h": "277b884d102b33a1",
+  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetica-en-la-industria",
+  "h": "ef5e545789cc7ac5",
+  "titulo": "Ayudas para mejorar la eficiencia energética en la industria",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
+  "h": "fff65409f1d12e6c",
+  "titulo": "Ayudas para contratar a participantes de proyectos integrales de empleo",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante",
+  "h": "e7473e5613711789",
+  "titulo": "Política agrícola común de la UE y FEADER, Fondo Europeo Agrícola de Desarrollo Rural",
+  "para": [],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260616liehiatulgenfertilizante-8e89f1b6.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-260623haziitekegefenfunts",
+  "h": "8d987d2c75cfc9c4",
+  "titulo": "Hazitek, principal programa vasco de ayudas de I+D+i y elemento clave de la aplicación vasca del Fondo Europeo de Desarrollo Regional, ha sido",
+  "para": [],
+  "temas": [
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-260623haziitekegefenfunts-b6f06ac4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950149",
+  "h": "17e9109d491aca39",
+  "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950143",
+  "h": "fe015ec4ee41ce01",
+  "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "944464f7f3939b59",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "revisar": true
+ }
+]
