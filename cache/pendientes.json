@@ -1,16 +1,5 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-rehabilitacion-y-puesta-en-arrendamiento-de-viviendas-de-protecion-publica-en-medios-rurales",
-  "h": "398ec31157ff8356",
-  "titulo": "Fomento al Alquiler: ayudas a la rehabilitación y puesta en arrendamiento de viviendas de proteción",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-re-27d3369f.txt",
-  "caracteres": 8265,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-re-27d3369f.txt",
-  "caracteresRevision": 8265
- },
- {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
   "h": "69da7318f0870437",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -20,17 +9,6 @@
   "caracteres": 299999,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
   "caracteresRevision": 299999
- },
- {
-  "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
-  "h": "12717db19d49e076",
-  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
-  "caracteres": 5124,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
-  "caracteresRevision": 5124
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -45,14 +23,14 @@
  },
  {
   "id": "bdns-897355",
-  "h": "6669445830c4e984",
+  "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
   "organismoSugerido": "gv-alimentacion",
   "organismoFuente": "Departamento de alimentación, desarrollo rural, agricultura y pesca",
   "archivo": "cache/fuentes/bdns-897355-04ebc981.txt",
-  "caracteres": 116528,
+  "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-897355-04ebc981.txt",
-  "caracteresRevision": 116528
+  "caracteresRevision": 300000
  },
  {
   "id": "bdns-890370",
@@ -118,17 +96,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027",
-  "h": "2083d25afcf1c628",
-  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
-  "organismoSugerido": "etxepare",
-  "organismoFuente": "Instituto Vasco Etxepare",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
-  "caracteres": 6040,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
-  "caracteresRevision": 6040
- },
- {
   "id": "bdns-947086",
   "h": "2b08a645072da227",
   "titulo": "Subvenciones para aprender euskera",
@@ -151,15 +118,15 @@
   "caracteresRevision": 9132
  },
  {
-  "id": "eus-ayuda-subvencion-2027-ikercambridge",
-  "h": "f3b416d28adfe072",
-  "titulo": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge",
-  "organismoSugerido": "gv-ciencia",
-  "organismoFuente": "Ciencia, Universidades e Innovación",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
-  "caracteres": 9138,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
-  "caracteresRevision": 9138
+  "id": "eus-ayuda-subvencion-2026-isv-inversion-2027",
+  "h": "03a0c7fa0583e466",
+  "titulo": "ISV Inversión - Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "caracteres": 7131,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "caracteresRevision": 7131
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -245,19 +212,6 @@
   "caracteresRevision": 4954
  },
  {
-  "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
-  "h": "3e0c5205e9187020",
-  "titulo": "Ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
-  "caracteresRevision": 100246,
-  "docsCambiados": 2,
-  "docsSinCambios": 2
- },
- {
   "id": "bdns-942548",
   "h": "e51216f33f2a2c8c",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
@@ -267,6 +221,19 @@
   "caracteres": 28838,
   "archivoRevision": "cache/fuentes/bdns-942548-835312a3.txt",
   "caracteresRevision": 28838
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "ea9d235c93608f71",
+  "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteres": 139101,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteresRevision": 212,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-949100",
@@ -372,15 +339,15 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
+  "id": "eus-ayuda-subvencion-2026-conciliacion-familiar",
+  "h": "79ed642984068725",
+  "titulo": "Ayudas para personas trabajadoras en excedencia o reducción de jornada por cuidado de hija o hijo (línea N)",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-conciliacion-familiar-ae070acc.txt",
+  "caracteres": 9134,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-conciliacion-familiar-ae070acc.txt",
+  "caracteresRevision": 9134
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -428,14 +395,16 @@
  },
  {
   "id": "bdns-923970",
-  "h": "8967c8b429182ae1",
+  "h": "20d0cd2c2c5ce600",
   "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
   "organismoSugerido": "lanbide",
   "organismoFuente": "Lanbide-servicio vasco de empleo",
   "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-923970-fd872d4a.txt",
-  "caracteresRevision": 300000
+  "caracteres": 261821,
+  "archivoRevision": "cache/revision/bdns-923970-fd872d4a.txt",
+  "caracteresRevision": 141056,
+  "docsCambiados": 5,
+  "docsSinCambios": 0
  },
  {
   "id": "botha-2026-131-03265-c-pdf",
@@ -491,6 +460,28 @@
   "caracteres": 386,
   "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "caracteresRevision": 386
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "3ffde91e0aff6925",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "caracteres": 8655,
+  "archivoRevision": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "caracteresRevision": 8655
+ },
+ {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "f14c93805248647d",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteres": 8586,
+  "archivoRevision": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteresRevision": 8586
  },
  {
   "id": "extra-dfb-pvs-descanso",
@@ -1144,17 +1135,6 @@
   "caracteresRevision": 91215,
   "docsCambiados": 2,
   "docsSinCambios": 0
- },
- {
-  "id": "bdns-944466",
-  "h": "455f30e42b9d8ec2",
-  "titulo": "Subvención a las Organizaciones, federaciones",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de la policía",
-  "archivo": "cache/fuentes/bdns-944466-227f3a67.txt",
-  "caracteres": 1735,
-  "archivoRevision": "cache/fuentes/bdns-944466-227f3a67.txt",
-  "caracteresRevision": 1735
  },
  {
   "id": "bdns-881660",

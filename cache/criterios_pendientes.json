@@ -1,1 +1,207 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-rehabilitacion-y-puesta-en-arrendamiento-de-viviendas-de-protecion-publica-en-medios-rurales",
+  "h": "0bb49b3bedbca421",
+  "titulo": "Ayudas para rehabilitar y alquilar viviendas protegidas en zonas rurales",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa",
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "vivienda",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-re-27d3369f.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-horizoneicstepscaleup26",
+  "h": "e85c48e5152f985f",
+  "titulo": "Horizon Europe: eIC, Consejo Europeo de Innovación, crea herramientas como el Fondo EIC STEP Scaleup",
+  "para": [
+   "particular",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-horizoneicstepscaleup26-0ed809ca.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ikerketagauaunibertsitate",
+  "h": "8913519ed2f15f71",
+  "titulo": "La Noche Europea de los Investigadores y la iniciativa Investigadores en las escuelas son proyectos financiados por las Acciones Marie",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ikerketagauaunibertsitate-511db1be.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
+  "h": "7c5396fe58d382b6",
+  "titulo": "Ayudas económicas para mujeres víctimas de violencia de género",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-897355",
+  "h": "5083b896ff0cde45",
+  "titulo": "Programa de ayudas digitalización cadena alim. y madera",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "rural",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-897355-04ebc981.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027",
+  "h": "ec28b62fc87e0c86",
+  "titulo": "Ayudas para un lectorado de euskera y cultura vasca en las universidades de Constanza y Zúrich",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-ikercambridge",
+  "h": "35d303c3962eed0b",
+  "titulo": "Ayudas para estancias de investigación en Clare Hall de la Universidad de Cambridge",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-isv-inversion-2027",
+  "h": "6b6838d1691a9cd9",
+  "titulo": "ISV Inversión - Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
+  "h": "fff65409f1d12e6c",
+  "titulo": "Ayudas para contratar a participantes de proyectos integrales de empleo",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "eff283917cf414fc",
+  "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-conciliacion-familiar",
+  "h": "803792b2404bb034",
+  "titulo": "Ayudas para personas trabajadoras en excedencia o reducción de jornada por cuidado de hija o hijo (línea N)",
+  "para": [
+   "particular",
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-conciliacion-familiar-ae070acc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-923970",
+  "h": "6537a24f87b5c8b9",
+  "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-881649",
+  "h": "514b4dcb4006290e",
+  "titulo": "Préstamos con parte a fondo perdido para inversiones innovadoras en zonas asistidas",
+  "para": [
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-881649-8f38e8ed.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "b5e79d9d48321094",
+  "titulo": "Ayudas de Osakidetza por desplazamiento a centros sanitarios fuera (transporte",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "944464f7f3939b59",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "revisar": true
+ }
+]
