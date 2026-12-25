@@ -258,6 +258,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -436,72 +447,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "bdns-949362",
-  "h": "1484bc9da517d4ec",
-  "titulo": "Concurso Regional de Carrozas y Comparsas Vid de Oro Carnaval",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de valdepeñas",
-  "archivo": "cache/fuentes/bdns-949362-60a50f17.txt",
-  "caracteres": 32180,
-  "archivoRevision": "cache/fuentes/bdns-949362-60a50f17.txt",
-  "caracteresRevision": 32180
- },
- {
-  "id": "bdns-949803",
-  "h": "90c54a7b83de2ba1",
-  "titulo": "Premios del juego de simulación empresarial manga: management game",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-949803-cfa46229.txt",
-  "caracteres": 41925,
-  "archivoRevision": "cache/fuentes/bdns-949803-cfa46229.txt",
-  "caracteresRevision": 41925
- },
- {
-  "id": "bdns-949816",
-  "h": "ff2bbfdefe1c1da1",
-  "titulo": "Prácticas becadas en el instituto de ciencias de la educación, ice, de la universidad de alicante",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-949816-e5f13d4a.txt",
-  "caracteres": 52344,
-  "archivoRevision": "cache/fuentes/bdns-949816-e5f13d4a.txt",
-  "caracteresRevision": 52344
- },
- {
-  "id": "sgae-el-nido-retiro-de-composicion-de-canciones-en-la-naturaleza--2027",
-  "h": "ba0da5c5298427b2",
-  "titulo": "El Nido – Retiro de composición de canciones en la naturaleza | Convocatoria abierta",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
-  "caracteres": 16731,
-  "archivoRevision": "cache/fuentes/sgae-el-nido-retiro-de-composicion-de-canciones-en-la-natura-bab81300.txt",
-  "caracteresRevision": 16731
- },
- {
-  "id": "bdns-949992",
-  "h": "40fc40967c61fee6",
-  "titulo": "Ayudas para prácticas extracurriculares en entidades territorio nacional de estudiantes de Másteres oficiales de la Universidad de Granada",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de granada",
-  "archivo": "cache/fuentes/bdns-949992-999f4dca.txt",
-  "caracteres": 22341,
-  "archivoRevision": "cache/fuentes/bdns-949992-999f4dca.txt",
-  "caracteresRevision": 22341
- },
- {
-  "id": "bdns-948850",
-  "h": "51a6e225328c1d9f",
-  "titulo": "Concurso de carteles con motivo del día internacional de la mujer y la niña en la ciencia",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-948850-435f82ac.txt",
-  "caracteres": 38990,
-  "archivoRevision": "cache/fuentes/bdns-948850-435f82ac.txt",
-  "caracteresRevision": 38990
- },
- {
   "id": "extra-fund-lacaixa-investigacion-promocion-salud-2027",
   "h": "43e3194ad4563535",
   "titulo": "Convocatoria de Investigación en Promoción de la Salud",
@@ -511,17 +456,6 @@
   "caracteres": 484,
   "archivoRevision": "cache/fuentes/extra-fund-lacaixa-investigacion-promocion-salud-2027-d537314e.txt",
   "caracteresRevision": 484
- },
- {
-  "id": "bdns-949052",
-  "h": "3740857653deed5c",
-  "titulo": "Ii concurso de cantautores plataforma interactua - festival mediterráneo de cantautores \"cuevas de canelobre\"",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-949052-2d2ac535.txt",
-  "caracteres": 32712,
-  "archivoRevision": "cache/fuentes/bdns-949052-2d2ac535.txt",
-  "caracteresRevision": 32712
  },
  {
   "id": "extra-fund-lacaixa-caixaimpulse-innovacion-salud-2027",
