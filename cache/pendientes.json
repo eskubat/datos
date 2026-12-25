@@ -1,14 +1,14 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2026-handitu-egurra-2026",
-  "h": "595e10aa32eacb78",
-  "titulo": "Comunicación previa - Handitu Egurra",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-handitu-egurra-2026-7ca4f09b.txt",
-  "caracteres": 94322,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-handitu-egurra-2026-7ca4f09b.txt",
-  "caracteresRevision": 94322
+  "id": "eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-rehabilitacion-y-puesta-en-arrendamiento-de-viviendas-de-protecion-publica-en-medios-rurales",
+  "h": "398ec31157ff8356",
+  "titulo": "Fomento al Alquiler: ayudas a la rehabilitación y puesta en arrendamiento de viviendas de proteción",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-re-27d3369f.txt",
+  "caracteres": 8265,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2022-fomento-al-alquiler-ayudas-a-la-re-27d3369f.txt",
+  "caracteresRevision": 8265
  },
  {
   "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
@@ -20,6 +20,17 @@
   "caracteres": 299999,
   "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
   "caracteresRevision": 299999
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero",
+  "h": "12717db19d49e076",
+  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
+  "caracteres": 5124,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-ayuda-victimas-violencia-genero-bf6c9373.txt",
+  "caracteresRevision": 5124
  },
  {
   "id": "ara-ays-monte-plafor",
@@ -34,14 +45,14 @@
  },
  {
   "id": "bdns-897355",
-  "h": "a764866bceaab05b",
+  "h": "6669445830c4e984",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
   "organismoSugerido": "gv-alimentacion",
   "organismoFuente": "Departamento de alimentación, desarrollo rural, agricultura y pesca",
   "archivo": "cache/fuentes/bdns-897355-04ebc981.txt",
-  "caracteres": 300000,
+  "caracteres": 116528,
   "archivoRevision": "cache/fuentes/bdns-897355-04ebc981.txt",
-  "caracteresRevision": 300000
+  "caracteresRevision": 116528
  },
  {
   "id": "bdns-890370",
@@ -94,17 +105,6 @@
   "caracteresRevision": 1723
  },
  {
-  "id": "extra-gv-gaztelagun-2026",
-  "h": "cdbf2b218b7d2f2a",
-  "titulo": "Ayudas al alquiler de vivienda del Programa Gaztelagun",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Gobierno Vasco - Departamento de Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/extra-gv-gaztelagun-2026-e557d91f.txt",
-  "caracteres": 637,
-  "archivoRevision": "cache/fuentes/extra-gv-gaztelagun-2026-e557d91f.txt",
-  "caracteresRevision": 637
- },
- {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
   "h": "48d33c5a11f774e7",
   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
@@ -118,6 +118,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027",
+  "h": "2083d25afcf1c628",
+  "titulo": "Selección de un lector o Lectora de lengua y cultura vasca",
+  "organismoSugerido": "etxepare",
+  "organismoFuente": "Instituto Vasco Etxepare",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
+  "caracteres": 6040,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-seleccion-de-un-lector-o-lectora-d-5fdba34f.txt",
+  "caracteresRevision": 6040
+ },
+ {
   "id": "bdns-947086",
   "h": "2b08a645072da227",
   "titulo": "Subvenciones para aprender euskera",
@@ -127,6 +138,28 @@
   "caracteres": 202923,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
   "caracteresRevision": 202923
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
+  "h": "da540761a91cb5fc",
+  "titulo": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
+  "caracteres": 9132,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
+  "caracteresRevision": 9132
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-ikercambridge",
+  "h": "f3b416d28adfe072",
+  "titulo": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge",
+  "organismoSugerido": "gv-ciencia",
+  "organismoFuente": "Ciencia, Universidades e Innovación",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
+  "caracteres": 9138,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ikercambridge-d4b14c78.txt",
+  "caracteresRevision": 9138
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -212,15 +245,17 @@
   "caracteresRevision": 4954
  },
  {
-  "id": "eus-ayuda-subvencion-2026-tele-itzulpena",
-  "h": "210b171ec0ee2ec8",
-  "titulo": "Subvenciones para la contratación de servicios de interpretación simultánea",
-  "organismoSugerido": "gv-educacion",
-  "organismoFuente": "Educación",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
-  "caracteres": 8447,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-tele-itzulpena-f35d96ca.txt",
-  "caracteresRevision": 8447
+  "id": "eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es",
+  "h": "3e0c5205e9187020",
+  "titulo": "Ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-pi2026-c-weblan01-content-es-9177f61e.txt",
+  "caracteresRevision": 100246,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
  },
  {
   "id": "bdns-942548",
@@ -337,26 +372,15 @@
   "docsSinCambios": 0
  },
  {
-  "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
-  "h": "5a46e13176987e2c",
-  "titulo": "Ayudas mensuales a familias con hijas o hijos",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
-  "caracteres": 3797,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
-  "caracteresRevision": 3797
- },
- {
-  "id": "eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza",
-  "h": "19866365807c1882",
-  "titulo": "FEADER, Fondo Europeo Agrícola y de Desarrollo Rural, en el marco de la Política Agraria Común de la UE",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Agricultura y Desarrollo Rural",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
-  "caracteres": 121546,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-lgenfnbeerein2026laguntza-7e1b5ef6.txt",
-  "caracteresRevision": 121546
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -1073,25 +1097,29 @@
  },
  {
   "id": "bdns-950149",
-  "h": "ccde8ecd6fa7ab35",
+  "h": "db46bca369dd5bc9",
   "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-950149-7006ba10.txt",
-  "caracteresRevision": 200132
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950149-7006ba10.txt",
+  "caracteresRevision": 204414,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-950143",
-  "h": "c6c54ee48c088d5d",
+  "h": "5b8e87f315afa22e",
   "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-950143-3285fbf4.txt",
-  "caracteresRevision": 200132
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950143-3285fbf4.txt",
+  "caracteresRevision": 204414,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-949942",
@@ -1116,6 +1144,17 @@
   "caracteresRevision": 91215,
   "docsCambiados": 2,
   "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-944466",
+  "h": "455f30e42b9d8ec2",
+  "titulo": "Subvención a las Organizaciones, federaciones",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de la policía",
+  "archivo": "cache/fuentes/bdns-944466-227f3a67.txt",
+  "caracteres": 1735,
+  "archivoRevision": "cache/fuentes/bdns-944466-227f3a67.txt",
+  "caracteresRevision": 1735
  },
  {
   "id": "bdns-881660",
