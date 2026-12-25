@@ -876,6 +876,20 @@
    "hacer": "Vigilar https://www.bde.es/wbe/es/sobre-banco/trabajar-banco/becas-investigacion-ayudas-bde/ y el BOE desde enero de 2027 y publicar la convocatoria 2027-2028 en cuanto salga.",
    "quien": "Claude",
    "tarea": "fuente-banco-de-espana"
+  },
+  {
+   "nombre": "Fundación Lilly: Premios de Investigación Biomédica Preclínica y Clínica",
+   "por": "Dos premios anuales de 40.000 € para investigadores de centros de España, anunciados en el BOE (sección V-B) cada diciembre; no salen en la BDNS.",
+   "hacer": "Comprobar que el lector de fundaciones del BOE recoge la edición 2027 y, si no, añadirla a mano con sus bases de www.fundacionlilly.com.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-lilly"
+  },
+  {
+   "nombre": "Fundación Coca-Cola: Concurso Jóvenes Talentos de Relato Corto",
+   "por": "Concurso anual de relato corto para alumnado de 2.º de ESO de toda España, con edición en euskera; los centros se inscriben entre enero y febrero.",
+   "hacer": "Mirar en enero de 2027 la página oficial del concurso y publicar la edición 2026-2027 si está abierta.",
+   "quien": "Claude",
+   "tarea": "fuente-fundacion-coca-cola"
   }
  ]
 }

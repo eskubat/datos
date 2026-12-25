@@ -3470,5 +3470,25 @@
   "quien": "Claude",
   "prioridad": 168,
   "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-lilly",
+  "titulo": "Fuente nueva: Fundación Lilly",
+  "detalle": "La Fundación Lilly convoca cada año los «Premios Fundación Lilly de Investigación Biomédica Preclínica y Clínica»: dos premios de 40.000 € para investigadores que trabajan en centros sanitarios o de investigación de España (la edición 2026 salió en el BOE del 17/12/2025, BOE-B-2025-46639, https://www.boe.es/boe/dias/2025/12/17/pdfs/BOE-B-2025-46639.pdf, con propuestas hasta el 17/02/2026; bases en www.fundacionlilly.com). Según las bases que publican varias universidades, también convoca los Premios MEDES de divulgación médica en español. Hoy no he visto abierta la edición 2027 (no la encuentro en el BOE hasta el 25/12/2026); se esperan 1 o 2 convocatorias al año. No hay datos abiertos: solo la web de la fundación (no he podido leerla desde la sesión) y el anuncio en el BOE, sección V-B. Qué hacer: comprobar que el lector de fundaciones del BOE recoge el anuncio de la edición 2027 cuando salga (diciembre-enero) y, si no, añadirla a cache/ayudas_extra.json. Encontrada por búsqueda web (Explorador, 25/12/2026).",
+  "fuente": "Fundación Lilly",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 169,
+  "estado": "pendiente"
+ },
+ {
+  "id": "fuente-fundacion-coca-cola",
+  "titulo": "Fuente nueva: Fundación Coca-Cola (Concurso Jóvenes Talentos de Relato Corto)",
+  "detalle": "La Fundación Coca-Cola convoca cada curso el «Concurso Coca-Cola Jóvenes Talentos – Premio de Relato Corto» para alumnado de 2.º de ESO (máximo 15 años) inscrito por su centro escolar, en toda España y con un concurso propio en euskera además del de castellano. Premios: obsequio al centro (provinciales), viaje cultural (autonómicos) y curso de escritura creativa (nacionales). Calendario de la 63.ª edición según sus bases oficiales (https://www.coca-cola.com/content/dam/onexp/es/es/fundacion-coca-cola/concurso-jovenes-talentos/bbll-2023/terminos-y-condiciones-cjt63.pdf): inscripción de centros hasta el 8 de febrero, alta del alumnado del 20/02 al 4/03 y prueba escrita en marzo. Página oficial: https://www.coca-cola.com/es/es/social/fundacioncocacola/concurso-jovenes-talentos (no se deja leer desde la sesión, así que no he podido confirmar las fechas de la edición 2026-2027). 1 convocatoria al año, sin datos abiertos. Qué hacer: en enero de 2027 comprobar en la página oficial si la edición 2026-2027 está abierta y, con bases y plazo, añadirla a cache/ayudas_extra.json (para centros escolares y alumnado de 2.º de ESO). Encontrada por búsqueda web (Explorador, 25/12/2026).",
+  "fuente": "Fundación Coca-Cola",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 170,
+  "estado": "pendiente"
  }
 ]
