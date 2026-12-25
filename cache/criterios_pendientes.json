@@ -1,1 +1,139 @@
-[]
+[
+ {
+  "id": "eus-ayuda-subvencion-2026-ikerketagauaunibertsitate",
+  "h": "a94a115c1d390024",
+  "titulo": "La Noche Europea de los Investigadores y la iniciativa Investigadores en las escuelas son proyectos financiados por las Acciones Marie",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ikerketagauaunibertsitate-511db1be.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-extraordinarias-verdel",
+  "h": "7a8c5aa311a903a4",
+  "titulo": "Ayudas para armadores afectados por la caída de capturas de caballa",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-extraordinarias-verdel-b33ec7f5.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-isv-inversion-2027",
+  "h": "3c69add4bf9e334a",
+  "titulo": "Ayudas ISV para inversiones en bodegas y comercialización del vino",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-isv-inversion-2027-0a951ceb.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetica-en-la-industria",
+  "h": "4d04241056307c14",
+  "titulo": "EVE - Programa de ayudas a actuaciones en eficiencia energética en la industria",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "54a53190c1203b92",
+  "titulo": "Ayudas para promocionar en la UE alimentos con sello de calidad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-eguzki-hotz-programa-de-ayudas-a-la-generacion-electrica-para-autoconsumo-y-la-electrificacion-de-los-consumos-termicos-mediante-energias-renovables",
+  "h": "4ba54875b17d0b21",
+  "titulo": "Eguzki HOTZ - Programa de ayudas a la generación eléctrica para autoconsumo y la electrificación de los consumos térmicos mediante energías renovables",
+  "para": [
+   "particular",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eguzki-hotz-programa-de-ayudas-a-l-60907913.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-conciliacion-familiar",
+  "h": "bea4e5e047835b04",
+  "titulo": "Ayudas por excedencia o reducción de jornada para cuidar a hijas o hijos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-conciliacion-familiar-ae070acc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-923970",
+  "h": "14db4befb9167925",
+  "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "17aede3c42734ee4",
+  "titulo": "Ayudas para sillas de ruedas, prótesis externas y ortesis",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-euskadi-ayudas-desplazamiento-sanitario",
+  "h": "9639c2cde29fa3ed",
+  "titulo": "Ayudas para transporte, alojamiento y comidas en tratamientos fuera de Euskadi",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/prest-euskadi-ayudas-desplazamiento-sanitario-5fdd8696.txt",
+  "revisar": true
+ }
+]
