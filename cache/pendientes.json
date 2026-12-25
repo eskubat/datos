@@ -107,6 +107,28 @@
   "caracteresRevision": 202923
  },
  {
+  "id": "ue-crea-media-2027-tvonline-2",
+  "h": "2bb80164abe11ee5",
+  "titulo": "TV and online content Documentary projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteres": 6324,
+  "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
+  "caracteresRevision": 6324
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-3",
+  "h": "edb329094bf69b46",
+  "titulo": "TV and online content Fiction projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
+  "caracteres": 6320,
+  "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
+  "caracteresRevision": 6320
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-uni-mugi",
   "h": "d596e123925d1151",
   "titulo": "Subvenciones a las universidades, centros universitarios",
@@ -155,6 +177,17 @@
   "caracteresRevision": 66242,
   "docsCambiados": 10,
   "docsSinCambios": 0
+ },
+ {
+  "id": "ue-cs-resist-ii-process-innovation-open-call",
+  "h": "b40050bc3e34dc61",
+  "titulo": "Resist II process innovation OPEN CALL",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
+  "caracteres": 4954,
+  "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
+  "caracteresRevision": 4954
  },
  {
   "id": "bdns-942548",
@@ -269,6 +302,17 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
+ },
+ {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -985,25 +1029,29 @@
  },
  {
   "id": "bdns-950149",
-  "h": "ccde8ecd6fa7ab35",
+  "h": "db46bca369dd5bc9",
   "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-950149-7006ba10.txt",
-  "caracteresRevision": 200132
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950149-7006ba10.txt",
+  "caracteresRevision": 204414,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-950143",
-  "h": "c6c54ee48c088d5d",
+  "h": "5b8e87f315afa22e",
   "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
   "organismoSugerido": "estado",
   "organismoFuente": "Agencia estatal de administración tributaria",
   "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-950143-3285fbf4.txt",
-  "caracteresRevision": 200132
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/bdns-950143-3285fbf4.txt",
+  "caracteresRevision": 204414,
+  "docsCambiados": 2,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-949942",
