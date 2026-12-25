@@ -107,28 +107,6 @@
   "caracteresRevision": 202923
  },
  {
-  "id": "ue-crea-media-2027-tvonline-2",
-  "h": "2bb80164abe11ee5",
-  "titulo": "TV and online content Documentary projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteres": 6324,
-  "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteresRevision": 6324
- },
- {
-  "id": "ue-crea-media-2027-tvonline-3",
-  "h": "edb329094bf69b46",
-  "titulo": "TV and online content Fiction projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
-  "caracteres": 6320,
-  "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
-  "caracteresRevision": 6320
- },
- {
   "id": "eus-ayuda-subvencion-2026-uni-mugi",
   "h": "d596e123925d1151",
   "titulo": "Subvenciones a las universidades, centros universitarios",
@@ -179,15 +157,15 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ue-cs-resist-ii-process-innovation-open-call",
-  "h": "b40050bc3e34dc61",
-  "titulo": "Resist II process innovation OPEN CALL",
+  "id": "extra-eic-accelerator-2027",
+  "h": "ad0a9b409b4e391c",
+  "titulo": "EIC Accelerator",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
-  "caracteres": 4954,
-  "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
-  "caracteresRevision": 4954
+  "archivo": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
+  "caracteres": 11219,
+  "archivoRevision": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
+  "caracteresRevision": 11219
  },
  {
   "id": "bdns-942548",
@@ -302,17 +280,6 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
- },
- {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
