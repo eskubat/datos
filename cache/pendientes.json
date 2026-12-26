@@ -1,16 +1,5 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
-  "h": "69da7318f0870437",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
-  "caracteres": 299999,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
-  "caracteresRevision": 299999
- },
- {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -20,6 +9,17 @@
   "caracteres": 1778,
   "archivoRevision": "cache/fuentes/ara-ays-monte-plafor-615f0fe0.txt",
   "caracteresRevision": 1778
+ },
+ {
+  "id": "bdns-915485",
+  "h": "807a907aa96fc755",
+  "titulo": "Ayudas al fomento de empleo de personas con discapacidad mercado ordinario",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide-servicio vasco de empleo",
+  "archivo": "cache/fuentes/bdns-915485-0efff517.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-915485-0efff517.txt",
+  "caracteresRevision": 300000
  },
  {
   "id": "bdns-897355",
@@ -144,6 +144,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "bdns-939182",
+  "h": "4190eaf4a02c8447",
+  "titulo": "Proyectos integrales de empleo, form. e inserción (contratos)",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide-servicio vasco de empleo",
+  "archivo": "cache/fuentes/bdns-939182-9e4a4b3d.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-939182-9e4a4b3d.txt",
+  "caracteresRevision": 300000
+ },
+ {
   "id": "bdns-942548",
   "h": "e51216f33f2a2c8c",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
@@ -210,52 +221,15 @@
   "caracteresRevision": 44026
  },
  {
-  "id": "eus-servicios-0048214",
-  "h": "66918a48afef2c58",
-  "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Gipuzkoa",
-  "archivo": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteres": 262249,
-  "archivoRevision": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteresRevision": 262249
- },
- {
-  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "h": "6e8796504d55122e",
-  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
-  "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Vivienda y Agenda Urbana",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es",
-  "h": "328f9b6ab40d7f92",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es-3cfdb23e.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2025-hezibi-empresa-weblan01-content-es-3cfdb23e.txt",
-  "caracteresRevision": 135412,
-  "docsCambiados": 5,
-  "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es",
-  "h": "9841812462b09cea",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es-b767cedf.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es-b767cedf.txt",
-  "caracteresRevision": 131765,
-  "docsCambiados": 5,
-  "docsSinCambios": 0
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -368,6 +342,17 @@
   "caracteresRevision": 386
  },
  {
+  "id": "prest-euskadi-huerfanas-violencia-machista",
+  "h": "539367ee074b29de",
+  "titulo": "Ayuda económica para hijas e hijos huérfanos de víctimas mortales de violencia machista contra las mujeres",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-huerfanas-violencia-machista-ac378010.txt",
+  "caracteres": 799,
+  "archivoRevision": "cache/fuentes/prest-euskadi-huerfanas-violencia-machista-ac378010.txt",
+  "caracteresRevision": 799
+ },
+ {
   "id": "extra-dfb-pvs-descanso",
   "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
@@ -458,17 +443,6 @@
   "caracteresRevision": 422
  },
  {
-  "id": "bdns-948824",
-  "h": "db13f21d3ed51c6d",
-  "titulo": "Ayudas de la fundación banco sabadell para prácticas externas del estudiantado de la universidad de alicante durante",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-948824-d42a210c.txt",
-  "caracteres": 40715,
-  "archivoRevision": "cache/fuentes/bdns-948824-d42a210c.txt",
-  "caracteresRevision": 40715
- },
- {
   "id": "bdns-884152",
   "h": "05cf524b9314f607",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
@@ -478,17 +452,6 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
- },
- {
-  "id": "bdns-950647",
-  "h": "2711687968e33161",
-  "titulo": "Ayudas para la realización de prácticas en las representaciones en el extranjero del ministerio de asuntos exteriores",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universidad de alicante",
-  "archivo": "cache/fuentes/bdns-950647-9173e5bb.txt",
-  "caracteres": 40715,
-  "archivoRevision": "cache/fuentes/bdns-950647-9173e5bb.txt",
-  "caracteresRevision": 40715
  },
  {
   "id": "bdns-950939",
@@ -544,17 +507,6 @@
   "caracteres": 67489,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteresRevision": 67489
- },
- {
-  "id": "bdns-951491",
-  "h": "22fb2c86afa16224",
-  "titulo": "Convocatoria Municipal de subvenciones",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de puente genil",
-  "archivo": "cache/fuentes/bdns-951491-670bd493.txt",
-  "caracteres": 73248,
-  "archivoRevision": "cache/fuentes/bdns-951491-670bd493.txt",
-  "caracteresRevision": 73248
  },
  {
   "id": "bdns-951267",
@@ -618,56 +570,6 @@
   "caracteres": 200132,
   "archivoRevision": "cache/fuentes/bdns-950181-9020844d.txt",
   "caracteresRevision": 200132
- },
- {
-  "id": "bdns-950149",
-  "h": "db46bca369dd5bc9",
-  "titulo": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/. . A partir 01/01/ se le integra Deducción",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de administración tributaria",
-  "archivo": "cache/fuentes/bdns-950149-7006ba10.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-950149-7006ba10.txt",
-  "caracteresRevision": 204414,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-950143",
-  "h": "5b8e87f315afa22e",
-  "titulo": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/ y en Ley 19/",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de administración tributaria",
-  "archivo": "cache/fuentes/bdns-950143-3285fbf4.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-950143-3285fbf4.txt",
-  "caracteresRevision": 204414,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-949942",
-  "h": "ab766248dcc21f50",
-  "titulo": "Subvenciones para el transporte escolar del curso escolar",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de aiguamúrcia",
-  "archivo": "cache/fuentes/bdns-949942-9e6e60e0.txt",
-  "caracteres": 17919,
-  "archivoRevision": "cache/fuentes/bdns-949942-9e6e60e0.txt",
-  "caracteresRevision": 17919
- },
- {
-  "id": "bdns-948939",
-  "h": "3e80deba7f0ee688",
-  "titulo": "Disp. adicional 1ª. Real Decreto-ley 33/ medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos de la DANA",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
-  "archivo": "cache/fuentes/bdns-948939-f94fc048.txt",
-  "caracteres": 218249,
-  "archivoRevision": "cache/revision/bdns-948939-f94fc048.txt",
-  "caracteresRevision": 91215,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
  },
  {
   "id": "bdns-881660",
