@@ -568,5 +568,25 @@
   "parecidaA": "bdns-875077",
   "motivo": "Taxi Lagun de Durango: convocatoria de 2027 (del 04/01/2027 al 31/12/2027) de la misma ayuda que bdns-875077 (2026), misma página oficial.",
   "fecha": "2026-12-17"
+ },
+ "bdns-950673": {
+  "parecidaA": "bdns-950681",
+  "motivo": "Reducción del 85 % del Impuesto Especial sobre la Electricidad para usos industriales (BDNS 950673); mismo organismo y misma documentación (Ley 38/1992 de Impuestos Especiales) que las BDNS 950681, 950687 y 950690, que son otras reducciones del mismo impuesto.",
+  "fecha": "2026-12-27"
+ },
+ "bdns-950681": {
+  "parecidaA": "bdns-950673",
+  "motivo": "«Impuesto especial sobre la electricidad» (BDNS 950681), sin más detalle; misma documentación (Ley 38/1992) que las reducciones del mismo impuesto 950673, 950687 y 950690.",
+  "fecha": "2026-12-27"
+ },
+ "bdns-950687": {
+  "parecidaA": "bdns-950673",
+  "motivo": "Reducción del art. 98.2 de la Ley 38/1992 para la electricidad suministrada a embarcaciones atracadas en puerto (BDNS 950687); misma documentación que 950673, 950681 y 950690.",
+  "fecha": "2026-12-27"
+ },
+ "bdns-950690": {
+  "parecidaA": "bdns-950673",
+  "motivo": "Reducción del 100 % del Impuesto Especial sobre la Electricidad del art. 98.3 de la Ley 38/1992 (BDNS 950690); misma documentación que 950673, 950681 y 950687.",
+  "fecha": "2026-12-27"
  }
 }

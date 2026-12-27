@@ -271,30 +271,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
- },
- {
-  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
-  "h": "c2e34c8899696022",
-  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
-  "caracteres": 93905,
-  "archivoRevision": "cache/revision/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
-  "caracteresRevision": 5090,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -304,19 +280,6 @@
   "caracteres": 37117,
   "archivoRevision": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
   "caracteresRevision": 37117
- },
- {
-  "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
-  "h": "3bf8b3970a5ccc09",
-  "titulo": "Becas de investigación “Fuentes Documentales”",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
-  "caracteres": 93053,
-  "archivoRevision": "cache/revision/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
-  "caracteresRevision": 4232,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
@@ -330,19 +293,6 @@
   "caracteresRevision": 34520
  },
  {
-  "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
-  "h": "b584e355ab8fc212",
-  "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
-  "caracteres": 46538,
-  "archivoRevision": "cache/revision/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
-  "caracteresRevision": 3654,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
   "id": "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c",
   "h": "e34b185fd2ab6142",
   "titulo": "Ayudas extraordinarias y temporales para el transporte por carretera previstas en los artículos 55 y 58 del Real Decreto-ley 7/",
@@ -352,30 +302,6 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
- },
- {
-  "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
-  "h": "e337eda6590c4cc1",
-  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
-  "caracteres": 234428,
-  "archivoRevision": "cache/revision/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
-  "caracteresRevision": 4838,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
- },
- {
-  "id": "bdns-945007",
-  "h": "183832e10e409df6",
-  "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
-  "organismoSugerido": "ayto-urduna-orduna",
-  "organismoFuente": "Ayuntamiento de urduña/orduña",
-  "archivo": "cache/fuentes/bdns-945007-443c9060.txt",
-  "caracteres": 366,
-  "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
-  "caracteresRevision": 366
  },
  {
   "id": "bdns-940546",
@@ -523,28 +449,6 @@
   "caracteresRevision": 300000
  },
  {
-  "id": "extra-fund-lacaixa-investigacion-promocion-salud-2027",
-  "h": "43e3194ad4563535",
-  "titulo": "Convocatoria de Investigación en Promoción de la Salud",
-  "organismoSugerido": "fund-lacaixa",
-  "organismoFuente": "Fundación \"la Caixa\"",
-  "archivo": "cache/fuentes/extra-fund-lacaixa-investigacion-promocion-salud-2027-d537314e.txt",
-  "caracteres": 484,
-  "archivoRevision": "cache/fuentes/extra-fund-lacaixa-investigacion-promocion-salud-2027-d537314e.txt",
-  "caracteresRevision": 484
- },
- {
-  "id": "extra-fund-lacaixa-caixaimpulse-innovacion-salud-2027",
-  "h": "5e257419c8527662",
-  "titulo": "Convocatoria CaixaImpulse Innovación en Salud",
-  "organismoSugerido": "fund-lacaixa",
-  "organismoFuente": "Fundación \"la Caixa\"",
-  "archivo": "cache/fuentes/extra-fund-lacaixa-caixaimpulse-innovacion-salud-2027-56352d09.txt",
-  "caracteres": 422,
-  "archivoRevision": "cache/fuentes/extra-fund-lacaixa-caixaimpulse-innovacion-salud-2027-56352d09.txt",
-  "caracteresRevision": 422
- },
- {
   "id": "bdns-884152",
   "h": "05cf524b9314f607",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
@@ -611,19 +515,6 @@
   "caracteresRevision": 67489
  },
  {
-  "id": "bdns-951267",
-  "h": "da9a071234e7fa67",
-  "titulo": "Ayudas públicas correspondientes al, para la innovación en el sector portuario (\"Puertos 4.0\")",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Puertos del estado",
-  "archivo": "cache/fuentes/bdns-951267-5352648b.txt",
-  "caracteres": 139642,
-  "archivoRevision": "cache/revision/bdns-951267-5352648b.txt",
-  "caracteresRevision": 19519,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-950690",
   "h": "1b4bb7ab6a595890",
   "titulo": "Reducción del 100% del Impuesto Especial sobre la Electricidad prevista en el artículo 98.3 de la Ley 38/",
@@ -663,17 +554,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "bdns-950181",
-  "h": "2e26b8137c084bfa",
-  "titulo": "Deducción por inversiones en producciones cinematográficas españolas y extranjeras arts. 36.1. , 36.2",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de administración tributaria",
-  "archivo": "cache/fuentes/bdns-950181-9020844d.txt",
-  "caracteres": 200132,
-  "archivoRevision": "cache/fuentes/bdns-950181-9020844d.txt",
-  "caracteresRevision": 200132
- },
- {
   "id": "bdns-881660",
   "h": "8e1cce914930221c",
   "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
@@ -696,16 +576,5 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "prest-bono-social-electrico",
-  "h": "c01cdcb15cb60c45",
-  "titulo": "Bono social eléctrico para consumidores vulnerables",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
-  "caracteres": 299999,
-  "archivoRevision": "cache/fuentes/prest-bono-social-electrico-a18ad288.txt",
-  "caracteresRevision": 299999
  }
 ]
