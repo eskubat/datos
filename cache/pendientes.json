@@ -11,17 +11,6 @@
   "caracteresRevision": 299999
  },
  {
-  "id": "gip-laga02",
-  "h": "4e2c0666046d372c",
-  "titulo": "Ayudas para la contratación de seguros agrarios",
-  "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa · Maria Jose LASHERAS",
-  "archivo": "cache/fuentes/gip-laga02-be9521ec.txt",
-  "caracteres": 8124,
-  "archivoRevision": "cache/fuentes/gip-laga02-be9521ec.txt",
-  "caracteresRevision": 8124
- },
- {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -280,17 +269,6 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
- },
- {
-  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
-  "h": "29ae2ebe381989c0",
-  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteres": 155177,
-  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
-  "caracteresRevision": 155177
  },
  {
   "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
