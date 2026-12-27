@@ -11,6 +11,17 @@
   "caracteresRevision": 299999
  },
  {
+  "id": "gip-laga02",
+  "h": "4e2c0666046d372c",
+  "titulo": "Ayudas para la contratación de seguros agrarios",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Diputación Foral de Gipuzkoa · Maria Jose LASHERAS",
+  "archivo": "cache/fuentes/gip-laga02-be9521ec.txt",
+  "caracteres": 8124,
+  "archivoRevision": "cache/fuentes/gip-laga02-be9521ec.txt",
+  "caracteresRevision": 8124
+ },
+ {
   "id": "ara-ays-monte-plafor",
   "h": "164f4f5331fe6c4b",
   "titulo": "Ayudas forestales",
@@ -72,6 +83,19 @@
   "docsSinCambios": 3
  },
  {
+  "id": "bdns-879086",
+  "h": "55e575650ee4c213",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "caracteres": 128191,
+  "archivoRevision": "cache/revision/bdns-879086-6d9c89e9.txt",
+  "caracteresRevision": 9731,
+  "docsCambiados": 1,
+  "docsSinCambios": 6
+ },
+ {
   "id": "oarso-1223",
   "h": "637f06e7ae0261fa",
   "titulo": "Subvenciones para poner páginas web en euskera",
@@ -108,7 +132,7 @@
  },
  {
   "id": "ara-01362004",
-  "h": "04ea3d71b95821f6",
+  "h": "b3609d1bacb574c2",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
@@ -258,6 +282,30 @@
   "docsSinCambios": 0
  },
  {
+  "id": "ara-garantias-alquiler-vivienda-adhesion-personas-arrendadoras",
+  "h": "29ae2ebe381989c0",
+  "titulo": "Programa de garantías al alquiler de viviendas - adhesión arrendadores",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteres": 155177,
+  "archivoRevision": "cache/fuentes/ara-garantias-alquiler-vivienda-adhesion-personas-arrendador-365c506c.txt",
+  "caracteresRevision": 155177
+ },
+ {
+  "id": "ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-person",
+  "h": "c2e34c8899696022",
+  "titulo": "Subvención para incentivar la euskaldunización de personas adultas",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "caracteres": 93905,
+  "archivoRevision": "cache/revision/ara-ayudas-destinadas-a-incentivar-la-euskaldunizacion-de-pe-a5a8b884.txt",
+  "caracteresRevision": 5090,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
+ },
+ {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
   "h": "0306e573e7a97e48",
   "titulo": "Ayudas gastos de actividad turística en Ayuntamientos",
@@ -267,6 +315,19 @@
   "caracteres": 37117,
   "archivoRevision": "cache/fuentes/ara-ayudas-turismo-actividad-ayuntamientos-2026-81b4af38.txt",
   "caracteresRevision": 37117
+ },
+ {
+  "id": "ara-becas-de-investigacion-fuentes-documentales-de-alava-2026",
+  "h": "3bf8b3970a5ccc09",
+  "titulo": "Becas de investigación “Fuentes Documentales”",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "caracteres": 93053,
+  "archivoRevision": "cache/revision/ara-becas-de-investigacion-fuentes-documentales-de-alava-202-5bdecb5e.txt",
+  "caracteresRevision": 4232,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
  },
  {
   "id": "ara-ayudas-para-hacer-frente-a-inversiones-turisticas-en-ayuntam",
@@ -280,6 +341,19 @@
   "caracteresRevision": 34520
  },
  {
+  "id": "ara-ayuda-lucha-contra-polilla-vinedo-2026",
+  "h": "b584e355ab8fc212",
+  "titulo": "Ayuda para el fomento de proyectos de desarrollo de la estrategia de lucha contra la polilla del racimo (Lobesia Botrana) mediante la aplicación",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
+  "caracteres": 46538,
+  "archivoRevision": "cache/revision/ara-ayuda-lucha-contra-polilla-vinedo-2026-cd74dbf4.txt",
+  "caracteresRevision": 3654,
+  "docsCambiados": 1,
+  "docsSinCambios": 4
+ },
+ {
   "id": "ara-ayudas-extraordinarias-y-temporales-para-el-transporte-por-c",
   "h": "e34b185fd2ab6142",
   "titulo": "Ayudas extraordinarias y temporales para el transporte por carretera previstas en los artículos 55 y 58 del Real Decreto-ley 7/",
@@ -289,6 +363,30 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
+ },
+ {
+  "id": "ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por-prod",
+  "h": "e337eda6590c4cc1",
+  "titulo": "Ayuda para sufragar el precio del gasóleo consumido por productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "caracteres": 234428,
+  "archivoRevision": "cache/revision/ara-ayuda-para-sufragar-el-precio-del-gasoleo-consumido-por--2333bda0.txt",
+  "caracteresRevision": 4838,
+  "docsCambiados": 1,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-945007",
+  "h": "183832e10e409df6",
+  "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
+  "organismoSugerido": "ayto-urduna-orduna",
+  "organismoFuente": "Ayuntamiento de urduña/orduña",
+  "archivo": "cache/fuentes/bdns-945007-443c9060.txt",
+  "caracteres": 366,
+  "archivoRevision": "cache/fuentes/bdns-945007-443c9060.txt",
+  "caracteresRevision": 366
  },
  {
   "id": "bdns-940546",

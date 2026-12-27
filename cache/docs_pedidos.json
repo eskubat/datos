@@ -1485,8 +1485,8 @@
    "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/lismi"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-26",
-  "intentos": 3,
+  "fecha": "2026-12-27",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/es/ayudas-y-prestaciones-para-personas-con-dependencia-discapacidad/lismi",
@@ -1501,8 +1501,8 @@
    "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2009/06/20090630a122.pdf"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-26",
-  "intentos": 3,
+  "fecha": "2026-12-27",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://www.bizkaia.eus/es/prestaciones/pvs-descanso",
@@ -1510,7 +1510,7 @@
    },
    {
     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2009/06/20090630a122.pdf",
-    "motivo": "no es PDF (text/html, 46406 bytes)"
+    "motivo": "no es PDF (text/html, 44239 bytes)"
    }
   ]
  },
@@ -1520,8 +1520,8 @@
    "https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast"
   ],
   "estado": "fallo",
-  "fecha": "2026-12-26",
-  "intentos": 3,
+  "fecha": "2026-12-27",
+  "intentos": 4,
   "probadas": [
    {
     "url": "https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast",
