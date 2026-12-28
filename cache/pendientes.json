@@ -72,19 +72,6 @@
   "docsSinCambios": 3
  },
  {
-  "id": "bdns-879086",
-  "h": "55e575650ee4c213",
-  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
-  "caracteres": 128191,
-  "archivoRevision": "cache/revision/bdns-879086-6d9c89e9.txt",
-  "caracteresRevision": 9731,
-  "docsCambiados": 1,
-  "docsSinCambios": 6
- },
- {
   "id": "oarso-1223",
   "h": "637f06e7ae0261fa",
   "titulo": "Subvenciones para poner páginas web en euskera",
@@ -97,14 +84,14 @@
  },
  {
   "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
-  "h": "48d33c5a11f774e7",
+  "h": "9937e759892211e6",
   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
   "organismoSugerido": "ayto-donostia-san-sebastian",
   "organismoFuente": "Ayuntamiento de Donostia / San Sebastián",
   "archivo": "cache/fuentes/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
   "caracteres": 300000,
   "archivoRevision": "cache/revision/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
-  "caracteresRevision": 202761,
+  "caracteresRevision": 202845,
   "docsCambiados": 7,
   "docsSinCambios": 0
  },
@@ -118,6 +105,19 @@
   "caracteres": 202923,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
   "caracteresRevision": 202923
+ },
+ {
+  "id": "bdns-945358",
+  "h": "595c60b60ef23deb",
+  "titulo": "Subvenciones para actividades culturales previstas",
+  "organismoSugerido": "ayto-oiartzun",
+  "organismoFuente": "Ayuntamiento de oiartzun",
+  "archivo": "cache/fuentes/bdns-945358-ac016497.txt",
+  "caracteres": 100705,
+  "archivoRevision": "cache/revision/bdns-945358-ac016497.txt",
+  "caracteresRevision": 14465,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -151,6 +151,19 @@
   "caracteres": 44000,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 44000
+ },
+ {
+  "id": "bdns-945330",
+  "h": "fb8436dac599883a",
+  "titulo": "Subvenciones para el aprendizaje del euskara",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-945330-6654f0ed.txt",
+  "caracteres": 207123,
+  "archivoRevision": "cache/revision/bdns-945330-6654f0ed.txt",
+  "caracteresRevision": 96157,
+  "docsCambiados": 2,
+  "docsSinCambios": 4
  },
  {
   "id": "bdns-911829",
@@ -350,6 +363,19 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-946122",
+  "h": "54d96e9c4013173f",
+  "titulo": "Subvenciones para la igualdad",
+  "organismoSugerido": "ayto-oiartzun",
+  "organismoFuente": "Ayuntamiento de oiartzun",
+  "archivo": "cache/fuentes/bdns-946122-b793e9dc.txt",
+  "caracteres": 79196,
+  "archivoRevision": "cache/revision/bdns-946122-b793e9dc.txt",
+  "caracteresRevision": 14584,
+  "docsCambiados": 1,
+  "docsSinCambios": 13
+ },
+ {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -381,6 +407,17 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
+ },
+ {
+  "id": "botha-2026-150-03668-c-pdf",
+  "h": "7be3d162828fc74a",
+  "titulo": "Decreto Foral 48/, de 9 de diciembre, del Consejo de Gobierno Foral",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/botha-2026-150-03668-c-pdf-54501a0f.txt",
+  "caracteres": 24329,
+  "archivoRevision": "cache/fuentes/botha-2026-150-03668-c-pdf-54501a0f.txt",
+  "caracteresRevision": 24329
  },
  {
   "id": "prest-bizkaia-pecef",

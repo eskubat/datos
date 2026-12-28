@@ -1,1 +1,157 @@
-[]
+[
+ {
+  "id": "bdns-927909",
+  "h": "4d89d99bf7214d11",
+  "titulo": "Subvenciones para fomentar la natalidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-927909-8dd39047.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-879086",
+  "h": "325c520e15da6426",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "revisar": true
+ },
+ {
+  "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
+  "h": "2ea83126c119f949",
+  "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
+  "para": [],
+  "temas": [
+   "vivienda",
+   "empleo",
+   "cultura",
+   "familia",
+   "energia",
+   "comercio",
+   "deporte",
+   "social"
+  ],
+  "archivo": "cache/fuentes/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945358",
+  "h": "f6775a47ee78a475",
+  "titulo": "Subvenciones para actividades culturales previstas",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-945358-ac016497.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949409",
+  "h": "6a82a124646889ab",
+  "titulo": "Subvenciones para monitores de natación escolar en centros públicos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "78ec499c30604009",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948370",
+  "h": "b1b66c70efb7bfcb",
+  "titulo": "Subvenciones para mejorar bosques privados y pistas forestales",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa",
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-948370-bdc290c0.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945330",
+  "h": "e79d9fa83be1fb29",
+  "titulo": "Subvenciones para el aprendizaje del euskara",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945330-6654f0ed.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949385",
+  "h": "9c15c9d7af585583",
+  "titulo": "Subvenciones para el asociacionismo vecinal y la participación ciudadana",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949385-33f20693.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946122",
+  "h": "8531ab1ccb159563",
+  "titulo": "Subvenciones para la igualdad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-946122-b793e9dc.txt",
+  "revisar": true
+ },
+ {
+  "id": "botha-2026-150-03668-c-pdf",
+  "h": "246769b43fcc0ff5",
+  "titulo": "Decreto Foral 48/, de 9 de diciembre, del Consejo de Gobierno Foral",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/botha-2026-150-03668-c-pdf-54501a0f.txt",
+  "revisar": false
+ }
+]
