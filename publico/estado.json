@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T18:05:24.093Z",
+  "generado": "2026-12-28T19:04:38.819Z",
   "total": 588,
   "porAmbito": {
     "municipio": 231,
@@ -59,40 +59,40 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1379,
-      "segundos": 232,
+      "segundos": 242,
       "erroresFicha": 0,
       "leidos": 1379,
       "nuevas": 352,
       "duplicadas": 3,
       "unidas": 3,
-      "descargas": 1522,
-      "bytes": 16892558
+      "descargas": 1520,
+      "bytes": 16894552
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 165,
-      "segundos": 6,
+      "segundos": 9,
       "erroresFicha": 0,
       "leidos": 165,
       "nuevas": 28,
       "duplicadas": 113,
       "unidas": 108,
-      "descargas": 5,
-      "bytes": 779248
+      "descargas": 4,
+      "bytes": 49069
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 34,
-      "segundos": 22,
+      "segundos": 23,
       "erroresFicha": 0,
       "leidos": 34,
       "nuevas": 28,
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 34,
-      "bytes": 8467854
+      "bytes": 8452142
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
@@ -118,7 +118,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197879
+      "bytes": 196870
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
@@ -137,7 +137,7 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 22,
+      "segundos": 23,
       "erroresFicha": 0,
       "leidos": 4,
       "nuevas": 1,
@@ -150,20 +150,20 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 105,
+      "segundos": 107,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 36,
-      "bytes": 7573674
+      "bytes": 7575164
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 2,
+      "segundos": 3,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -176,7 +176,7 @@
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 3,
-      "segundos": 5,
+      "segundos": 4,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -196,7 +196,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1190120
+      "bytes": 1190152
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
@@ -215,7 +215,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 40,
+      "segundos": 5,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -227,21 +227,21 @@
     "europa": {
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
-      "registros": 25,
-      "segundos": 11,
+      "registros": 23,
+      "segundos": 8,
       "erroresFicha": 0,
-      "leidos": 28,
+      "leidos": 25,
       "nuevas": 23,
-      "duplicadas": 3,
+      "duplicadas": 2,
       "unidas": 0,
-      "descargas": 14,
-      "bytes": 21725533
+      "descargas": 9,
+      "bytes": 13115157
     }
   },
   "enlaces": {
     "comprobados": 962,
-    "rotos": 2,
+    "rotos": 3,
     "sustituidos": 0,
-    "quitados": 2
+    "quitados": 3
   }
 }
