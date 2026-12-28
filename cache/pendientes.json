@@ -22,6 +22,17 @@
   "caracteresRevision": 1778
  },
  {
+  "id": "bdns-952049",
+  "h": "a6d5dbda3061f729",
+  "titulo": "Subvención a la federación de centros regionales",
+  "organismoSugerido": "ayto-barakaldo",
+  "organismoFuente": "Ayuntamiento de barakaldo",
+  "archivo": "cache/fuentes/bdns-952049-8cd0586b.txt",
+  "caracteres": 2143,
+  "archivoRevision": "cache/fuentes/bdns-952049-8cd0586b.txt",
+  "caracteresRevision": 2143
+ },
+ {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -107,6 +118,19 @@
   "caracteresRevision": 202923
  },
  {
+  "id": "bdns-947930",
+  "h": "0200fd9e40f12a14",
+  "titulo": "Programa de ayudas dirigido a las empresas locales para promover la generación de empleo en el término municipal",
+  "organismoSugerido": "ayto-getxo",
+  "organismoFuente": "Ayuntamiento de getxo",
+  "archivo": "cache/fuentes/bdns-947930-e2612145.txt",
+  "caracteres": 102782,
+  "archivoRevision": "cache/revision/bdns-947930-e2612145.txt",
+  "caracteresRevision": 703,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -129,6 +153,28 @@
   "caracteresRevision": 6320
  },
  {
+  "id": "bdns-952270",
+  "h": "9cc0fe060c0019ca",
+  "titulo": "Convocatoria pública y bases reguladoras de subvenciones para programas de entidades dedicadas a la atención de personas con discapacidad",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-952270-7e278d35.txt",
+  "caracteres": 115927,
+  "archivoRevision": "cache/fuentes/bdns-952270-7e278d35.txt",
+  "caracteresRevision": 115927
+ },
+ {
+  "id": "bdns-952242",
+  "h": "ddd60b0086b053e9",
+  "titulo": "D. F. 122/ de la D. F. B. , de 17 de diciembre,",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-952242-e69033cb.txt",
+  "caracteres": 147873,
+  "archivoRevision": "cache/fuentes/bdns-952242-e69033cb.txt",
+  "caracteresRevision": 147873
+ },
+ {
   "id": "ara-01362004",
   "h": "b3609d1bacb574c2",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -138,6 +184,17 @@
   "caracteres": 44000,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 44000
+ },
+ {
+  "id": "bdns-952057",
+  "h": "b2ba88fd1a341e52",
+  "titulo": "Pública de subvenciones para proyectos de las entidades locales",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-952057-b0f351e5.txt",
+  "caracteres": 93905,
+  "archivoRevision": "cache/fuentes/bdns-952057-b0f351e5.txt",
+  "caracteresRevision": 93905
  },
  {
   "id": "bdns-911829",
@@ -324,6 +381,83 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "bdns-952287",
+  "h": "df6380b5c0da823c",
+  "titulo": "Subvención para la actividad Espacios Zainsare a Home Care Lab, S. Coop",
+  "organismoSugerido": "ayto-amurrio",
+  "organismoFuente": "Ayuntamiento de amurrio",
+  "archivo": "cache/fuentes/bdns-952287-762c6b9a.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-952287-762c6b9a.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "bdns-952274",
+  "h": "5df866ef22581ab8",
+  "titulo": "Subvención de actividad deportiva Orbea Gravel Aiaraldea de a Orbea S Coop",
+  "organismoSugerido": "ayto-amurrio",
+  "organismoFuente": "Ayuntamiento de amurrio",
+  "archivo": "cache/fuentes/bdns-952274-9c7dd203.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-952274-9c7dd203.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "bdns-952034",
+  "h": "92311fedc447e3be",
+  "titulo": "Proyecto uda on. agintzari",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-952034-44da70d0.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/bdns-952034-44da70d0.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "bdns-952020",
+  "h": "60d4baf994a5f23d",
+  "titulo": "Subvención para la concesión de una ayuda a las personas jurídicas",
+  "organismoSugerido": "ayto-irun",
+  "organismoFuente": "Ayuntamiento de irun",
+  "archivo": "cache/fuentes/bdns-952020-0447ad8c.txt",
+  "caracteres": 175393,
+  "archivoRevision": "cache/fuentes/bdns-952020-0447ad8c.txt",
+  "caracteresRevision": 175393
+ },
+ {
+  "id": "bdns-951981",
+  "h": "007c47223830b50b",
+  "titulo": "Txikitero eguna",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-951981-eb091da9.txt",
+  "caracteres": 366,
+  "archivoRevision": "cache/fuentes/bdns-951981-eb091da9.txt",
+  "caracteresRevision": 366
+ },
+ {
+  "id": "bdns-951957",
+  "h": "007c47223830b50b",
+  "titulo": "Xare euskarazko kultura digitala",
+  "organismoSugerido": "ayto-bilbao",
+  "organismoFuente": "Ayuntamiento de bilbao",
+  "archivo": "cache/fuentes/bdns-951957-37881627.txt",
+  "caracteres": 366,
+  "archivoRevision": "cache/fuentes/bdns-951957-37881627.txt",
+  "caracteresRevision": 366
+ },
+ {
+  "id": "bdns-951893",
+  "h": "e3e2aba76d076cd9",
+  "titulo": "Acuerdo para la concesión de una ayuda directa a IDOM para la construcción de de la una infraestructura de ensayo y experimentación en el marco",
+  "organismoSugerido": "dfb",
+  "organismoFuente": "Diputación foral de Bizkaia",
+  "archivo": "cache/fuentes/bdns-951893-60485aac.txt",
+  "caracteres": 185634,
+  "archivoRevision": "cache/fuentes/bdns-951893-60485aac.txt",
+  "caracteresRevision": 185634
+ },
+ {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -480,6 +614,17 @@
   "caracteresRevision": 19179
  },
  {
+  "id": "bdns-952269",
+  "h": "92ad83c8e9c95d74",
+  "titulo": "Promoción de la Acción Integral Contra Minas Antipersonal (aicma) para la construcción de la Paz Territorial",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
+  "archivo": "cache/fuentes/bdns-952269-3e753d71.txt",
+  "caracteres": 62845,
+  "archivoRevision": "cache/fuentes/bdns-952269-3e753d71.txt",
+  "caracteresRevision": 62845
+ },
+ {
   "id": "bdns-915710",
   "h": "d4c4fad6fea4ae23",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
@@ -511,6 +656,19 @@
   "caracteres": 67489,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteresRevision": 67489
+ },
+ {
+  "id": "bdns-951987",
+  "h": "c816cca7f23209f7",
+  "titulo": "Ayudas en colaboración en proyectos de apoyo a las víctimas del terrorismo",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Fundación víctimas del terrorismo",
+  "archivo": "cache/fuentes/bdns-951987-1ad2c0b6.txt",
+  "caracteres": 90877,
+  "archivoRevision": "cache/revision/bdns-951987-1ad2c0b6.txt",
+  "caracteresRevision": 57350,
+  "docsCambiados": 3,
+  "docsSinCambios": 0
  },
  {
   "id": "bdns-950690",
