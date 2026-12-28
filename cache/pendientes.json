@@ -107,19 +107,6 @@
   "caracteresRevision": 202923
  },
  {
-  "id": "bdns-945358",
-  "h": "595c60b60ef23deb",
-  "titulo": "Subvenciones para actividades culturales previstas",
-  "organismoSugerido": "ayto-oiartzun",
-  "organismoFuente": "Ayuntamiento de oiartzun",
-  "archivo": "cache/fuentes/bdns-945358-ac016497.txt",
-  "caracteres": 100705,
-  "archivoRevision": "cache/revision/bdns-945358-ac016497.txt",
-  "caracteresRevision": 14465,
-  "docsCambiados": 1,
-  "docsSinCambios": 12
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -151,19 +138,6 @@
   "caracteres": 44000,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 44000
- },
- {
-  "id": "bdns-945330",
-  "h": "fb8436dac599883a",
-  "titulo": "Subvenciones para el aprendizaje del euskara",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-945330-6654f0ed.txt",
-  "caracteres": 207123,
-  "archivoRevision": "cache/revision/bdns-945330-6654f0ed.txt",
-  "caracteresRevision": 96157,
-  "docsCambiados": 2,
-  "docsSinCambios": 4
  },
  {
   "id": "bdns-911829",
@@ -201,19 +175,6 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
- },
- {
-  "id": "extra-eic-accelerator-2027",
-  "h": "9c2432441da09321",
-  "titulo": "EIC Accelerator",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
-  "caracteres": 17938,
-  "archivoRevision": "cache/revision/extra-eic-accelerator-2027-21815301.txt",
-  "caracteresRevision": 6943,
-  "docsCambiados": 1,
-  "docsSinCambios": 1
  },
  {
   "id": "bdns-942548",
@@ -363,19 +324,6 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "bdns-946122",
-  "h": "54d96e9c4013173f",
-  "titulo": "Subvenciones para la igualdad",
-  "organismoSugerido": "ayto-oiartzun",
-  "organismoFuente": "Ayuntamiento de oiartzun",
-  "archivo": "cache/fuentes/bdns-946122-b793e9dc.txt",
-  "caracteres": 79196,
-  "archivoRevision": "cache/revision/bdns-946122-b793e9dc.txt",
-  "caracteresRevision": 14584,
-  "docsCambiados": 1,
-  "docsSinCambios": 13
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -407,17 +355,6 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
- },
- {
-  "id": "botha-2026-150-03668-c-pdf",
-  "h": "7be3d162828fc74a",
-  "titulo": "Decreto Foral 48/, de 9 de diciembre, del Consejo de Gobierno Foral",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/botha-2026-150-03668-c-pdf-54501a0f.txt",
-  "caracteres": 24329,
-  "archivoRevision": "cache/fuentes/botha-2026-150-03668-c-pdf-54501a0f.txt",
-  "caracteresRevision": 24329
  },
  {
   "id": "prest-bizkaia-pecef",
@@ -541,28 +478,6 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
- },
- {
-  "id": "bdns-950939",
-  "h": "2b4fa6324f4a9787",
-  "titulo": "Subvenciones de la Acción Estratégica en Salud",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Instituto de salud carlos iii (isciii)",
-  "archivo": "cache/fuentes/bdns-950939-defbe36e.txt",
-  "caracteres": 296895,
-  "archivoRevision": "cache/fuentes/bdns-950939-defbe36e.txt",
-  "caracteresRevision": 296895
- },
- {
-  "id": "bdns-950160",
-  "h": "271c2c14e3c13a1e",
-  "titulo": "Ayuda alimentaria y gestión humanitaria para mejorar las condiciones de vida en los campamentos de población refugiada saharaui",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal agencia española de cooperación internacional para el desarrollo",
-  "archivo": "cache/fuentes/bdns-950160-44c9277d.txt",
-  "caracteres": 624,
-  "archivoRevision": "cache/fuentes/bdns-950160-44c9277d.txt",
-  "caracteresRevision": 624
  },
  {
   "id": "bdns-915710",

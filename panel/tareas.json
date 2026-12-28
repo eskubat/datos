@@ -3490,5 +3490,17 @@
   "quien": "Claude",
   "prioridad": 170,
   "estado": "pendiente"
+ },
+ {
+  "id": "bizkaia-captcha-fuentes",
+  "titulo": "No guardar la pantalla antibots de bizkaia.eus como documentación de las prestaciones",
+  "detalle": "Las fichas oficiales de bizkaia.eus de prest-bizkaia-pecef, prest-bizkaia-pvs, prest-bizkaia-peap, prest-bizkaia-lismi-movilidad y extra-dfb-pvs-descanso se han descargado como la pantalla de verificación antibots («Please enable JavaScript to view the page content… What code is in the image?», unos 385 caracteres). El recolector la guarda en cache/fuentes como si fuera la ficha, la huella cambia y las cinco vuelven a cache/pendientes.json sin ningún texto con el que rehacer la ficha (la WebFetch de la tarea recibe la misma pantalla). Propuesta: en el lector de prestaciones (y en el de enlaces), si el texto descargado es esa pantalla (p. ej. contiene «Your support ID is» o «testing whether you are a human visitor»), tratarlo como descarga fallida y conservar el texto anterior, sin cambiar la huella. Mientras tanto la tarea de fichas deja las cinco en la cola con su ficha anterior publicada.",
+  "fuente": "Revisión de fichas",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 30,
+  "estado": "pendiente",
+  "fecha": "2026-12-28",
+  "nota": "Detectado por la tarea de fichas el 28/12/2026 a las 18:00."
  }
 ]
