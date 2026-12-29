@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-29T16:03:38.012Z",
+  "generado": "2026-12-29T17:06:27.264Z",
   "total": 593,
   "porAmbito": {
     "estado": 140,
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 34,
+      "segundos": 38,
       "erroresFicha": 0,
       "leidos": 127,
       "nuevas": 63,
@@ -33,40 +33,40 @@
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 22,
-      "segundos": 20,
+      "segundos": 21,
       "erroresFicha": 0,
       "leidos": 22,
       "nuevas": 5,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 53,
-      "bytes": 10477346
+      "bytes": 10477293
     },
     "araba": {
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 143,
-      "segundos": 25,
+      "segundos": 20,
       "erroresFicha": 0,
       "leidos": 143,
       "nuevas": 43,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 17,
-      "bytes": 432929
+      "bytes": 431433
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1368,
-      "segundos": 213,
+      "segundos": 231,
       "erroresFicha": 0,
       "leidos": 1368,
       "nuevas": 358,
       "duplicadas": 3,
       "unidas": 3,
-      "descargas": 1513,
-      "bytes": 16839436
+      "descargas": 1510,
+      "bytes": 16833454
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
@@ -79,7 +79,7 @@
       "duplicadas": 111,
       "unidas": 106,
       "descargas": 5,
-      "bytes": 780504
+      "bytes": 781054
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
@@ -92,7 +92,7 @@
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 34,
-      "bytes": 8466601
+      "bytes": 8466379
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
@@ -118,13 +118,13 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197879
+      "bytes": 197871
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -150,14 +150,14 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 96,
+      "segundos": 101,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 36,
-      "bytes": 7581014
+      "bytes": 7582504
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
@@ -189,14 +189,14 @@
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 3,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1200440
+      "bytes": 1200422
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
@@ -215,7 +215,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 11,
+      "segundos": 21,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -228,7 +228,7 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 26,
-      "segundos": 11,
+      "segundos": 12,
       "erroresFicha": 0,
       "leidos": 29,
       "nuevas": 24,
