@@ -33,6 +33,19 @@
   "caracteresRevision": 2143
  },
  {
+  "id": "bdns-930710",
+  "h": "113e38f566057105",
+  "titulo": "Segunda convocatoria para la concesión de subvenciones del Área de Euskara correspondientes",
+  "organismoSugerido": "ayto-lezo",
+  "organismoFuente": "Ayuntamiento de lezo",
+  "archivo": "cache/fuentes/bdns-930710-27ebd946.txt",
+  "caracteres": 63326,
+  "archivoRevision": "cache/revision/bdns-930710-27ebd946.txt",
+  "caracteresRevision": 511,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -57,17 +70,82 @@
   "docsSinCambios": 3
  },
  {
+  "id": "bdns-890242",
+  "h": "5dc9e56cbd52999a",
+  "titulo": "Subvenciones del Área de Euskara correspondientes",
+  "organismoSugerido": "ayto-lezo",
+  "organismoFuente": "Ayuntamiento de lezo",
+  "archivo": "cache/fuentes/bdns-890242-15cd9a48.txt",
+  "caracteres": 125578,
+  "archivoRevision": "cache/revision/bdns-890242-15cd9a48.txt",
+  "caracteresRevision": 511,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
   "id": "bdns-890221",
-  "h": "32e2ea085010fca6",
+  "h": "77bf42e3ecc4d88e",
   "titulo": "Subvenciones del Área de Euskara correspondientes",
   "organismoSugerido": "ayto-lezo",
   "organismoFuente": "Ayuntamiento de lezo",
   "archivo": "cache/fuentes/bdns-890221-233e035a.txt",
-  "caracteres": 145152,
+  "caracteres": 125206,
   "archivoRevision": "cache/revision/bdns-890221-233e035a.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
+  "caracteresRevision": 511,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-890177",
+  "h": "2a354056bf112e7b",
+  "titulo": "Subvenciones del Área de Euskara correspondientes",
+  "organismoSugerido": "ayto-lezo",
+  "organismoFuente": "Ayuntamiento de lezo",
+  "archivo": "cache/fuentes/bdns-890177-bb40c20e.txt",
+  "caracteres": 125211,
+  "archivoRevision": "cache/revision/bdns-890177-bb40c20e.txt",
+  "caracteresRevision": 511,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-889972",
+  "h": "25665dab041ecfd6",
+  "titulo": "Subvenciones del Área de Euskara correspondientes",
+  "organismoSugerido": "ayto-lezo",
+  "organismoFuente": "Ayuntamiento de lezo",
+  "archivo": "cache/fuentes/bdns-889972-8800b0a2.txt",
+  "caracteres": 125397,
+  "archivoRevision": "cache/revision/bdns-889972-8800b0a2.txt",
+  "caracteresRevision": 511,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-889920",
+  "h": "0659fb9a8fac1263",
+  "titulo": "Subvenciones del Área de Euskara correspondientes",
+  "organismoSugerido": "ayto-lezo",
+  "organismoFuente": "Ayuntamiento de lezo",
+  "archivo": "cache/fuentes/bdns-889920-bd903def.txt",
+  "caracteres": 125661,
+  "archivoRevision": "cache/revision/bdns-889920-bd903def.txt",
+  "caracteresRevision": 511,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-889856",
+  "h": "8013c7036027cecc",
+  "titulo": "Subvenciones del Área de Euskara correspondientes",
+  "organismoSugerido": "ayto-lezo",
+  "organismoFuente": "Ayuntamiento de lezo",
+  "archivo": "cache/fuentes/bdns-889856-9f045ab4.txt",
+  "caracteres": 125323,
+  "archivoRevision": "cache/revision/bdns-889856-9f045ab4.txt",
+  "caracteresRevision": 511,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
  },
  {
   "id": "bdns-881317",
@@ -81,6 +159,19 @@
   "caracteresRevision": 76846,
   "docsCambiados": 3,
   "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-879086",
+  "h": "55e575650ee4c213",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "caracteres": 128191,
+  "archivoRevision": "cache/revision/bdns-879086-6d9c89e9.txt",
+  "caracteresRevision": 9731,
+  "docsCambiados": 1,
+  "docsSinCambios": 6
  },
  {
   "id": "oarso-1223",
@@ -559,6 +650,19 @@
   "docsSinCambios": 0
  },
  {
+  "id": "bdns-928329",
+  "h": "1306af5e30967592",
+  "titulo": "II Edición del premio internacional “Mediterráneo de la Paz” de la Cátedra unesco-UV al mejor TFG o TFM y tesis doctoral relacionada",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Universitat de valència (estudi general)",
+  "archivo": "cache/fuentes/bdns-928329-7af18078.txt",
+  "caracteres": 275348,
+  "archivoRevision": "cache/revision/bdns-928329-7af18078.txt",
+  "caracteresRevision": 23640,
+  "docsCambiados": 2,
+  "docsSinCambios": 9
+ },
+ {
   "id": "bdns-890304",
   "h": "f46650f9e5b90146",
   "titulo": "Reafianzamiento programa de avales para PYMES MRR Reglamento (UE) 651/ SA.112149",
@@ -732,5 +836,18 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "prest-ss-cuidado-menores-cancer",
+  "h": "7d0565e611bc7f04",
+  "titulo": "Prestación por cuidado de menores con cáncer u otra enfermedad grave (CUME)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-ss-cuidado-menores-cancer-91d03970.txt",
+  "caracteres": 92073,
+  "archivoRevision": "cache/revision/prest-ss-cuidado-menores-cancer-91d03970.txt",
+  "caracteresRevision": 69300,
+  "docsCambiados": 10,
+  "docsSinCambios": 2
  }
 ]
