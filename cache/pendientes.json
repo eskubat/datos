@@ -131,30 +131,6 @@
   "caracteresRevision": 202923
  },
  {
-  "id": "bdns-947930",
-  "h": "0200fd9e40f12a14",
-  "titulo": "Programa de ayudas dirigido a las empresas locales para promover la generación de empleo en el término municipal",
-  "organismoSugerido": "ayto-getxo",
-  "organismoFuente": "Ayuntamiento de getxo",
-  "archivo": "cache/fuentes/bdns-947930-e2612145.txt",
-  "caracteres": 102782,
-  "archivoRevision": "cache/revision/bdns-947930-e2612145.txt",
-  "caracteresRevision": 703,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
- },
- {
-  "id": "bdns-952716",
-  "h": "b05e0a296bebcbe6",
-  "titulo": "Convocatoria bases de ayudas municipales para financiar proyectos de cooperación al desarrollo",
-  "organismoSugerido": "ayto-san-millan-donemiliaga",
-  "organismoFuente": "Ayuntamiento de san millán/donemiliaga",
-  "archivo": "cache/fuentes/bdns-952716-d7ea4a08.txt",
-  "caracteres": 4659,
-  "archivoRevision": "cache/fuentes/bdns-952716-d7ea4a08.txt",
-  "caracteresRevision": 4659
- },
- {
   "id": "ue-crea-media-2027-tvonline-2",
   "h": "2bb80164abe11ee5",
   "titulo": "TV and online content Documentary projects",
@@ -177,87 +153,6 @@
   "caracteresRevision": 6320
  },
  {
-  "id": "ue-cs-greenbeat-nexus-first-open-call-for-projects",
-  "h": "04cfd54601f849f1",
-  "titulo": "GreenBeat Nexus - First Open Call for Projects",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-cs-greenbeat-nexus-first-open-call-for-projects-34bce64b.txt",
-  "caracteres": 12279,
-  "archivoRevision": "cache/fuentes/ue-cs-greenbeat-nexus-first-open-call-for-projects-34bce64b.txt",
-  "caracteresRevision": 12279
- },
- {
-  "id": "bdns-952270",
-  "h": "9cc0fe060c0019ca",
-  "titulo": "Convocatoria pública y bases reguladoras de subvenciones para programas de entidades dedicadas a la atención de personas con discapacidad",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-952270-7e278d35.txt",
-  "caracteres": 115927,
-  "archivoRevision": "cache/fuentes/bdns-952270-7e278d35.txt",
-  "caracteresRevision": 115927
- },
- {
-  "id": "bdns-952699",
-  "h": "c3cc7eb4f6da0aab",
-  "titulo": "Subvención a grupos juveniles para actividades de tiempo libre educativo",
-  "organismoSugerido": "ayto-pasaia",
-  "organismoFuente": "Ayuntamiento de pasaia",
-  "archivo": "cache/fuentes/bdns-952699-254b3c1e.txt",
-  "caracteres": 38634,
-  "archivoRevision": "cache/fuentes/bdns-952699-254b3c1e.txt",
-  "caracteresRevision": 38634
- },
- {
-  "id": "bdns-952549",
-  "h": "51aaca5d8f55b487",
-  "titulo": "Subvenciones para asociaciones que fomente la igualdad entrE mujeres y hombres 2026WDIR0005",
-  "organismoSugerido": "ayto-pasaia",
-  "organismoFuente": "Ayuntamiento de pasaia",
-  "archivo": "cache/fuentes/bdns-952549-828c4a5d.txt",
-  "caracteres": 31179,
-  "archivoRevision": "cache/fuentes/bdns-952549-828c4a5d.txt",
-  "caracteresRevision": 31179
- },
- {
-  "id": "bdns-952242",
-  "h": "ddd60b0086b053e9",
-  "titulo": "D. F. 122/ de la D. F. B. , de 17 de diciembre,",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-952242-e69033cb.txt",
-  "caracteres": 147873,
-  "archivoRevision": "cache/fuentes/bdns-952242-e69033cb.txt",
-  "caracteresRevision": 147873
- },
- {
-  "id": "bdns-949993",
-  "h": "a761836971fa39ef",
-  "titulo": "Festival fant",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-949993-1cd62f91.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-949993-1cd62f91.txt",
-  "caracteresRevision": 40273,
-  "docsCambiados": 2,
-  "docsSinCambios": 7
- },
- {
-  "id": "bdns-949998",
-  "h": "09f0fa0a0f3bebdf",
-  "titulo": "Xliv edición concurso de cuentos gabriel aresti",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-949998-1351c0e3.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-949998-1351c0e3.txt",
-  "caracteresRevision": 75612,
-  "docsCambiados": 2,
-  "docsSinCambios": 7
- },
- {
   "id": "ara-01362004",
   "h": "b3609d1bacb574c2",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -267,43 +162,6 @@
   "caracteres": 44000,
   "archivoRevision": "cache/fuentes/ara-01362004-80cfa256.txt",
   "caracteresRevision": 44000
- },
- {
-  "id": "bdns-950009",
-  "h": "7ba0c281efedccdd",
-  "titulo": "Artistas en residencia bilbaoeszena",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-950009-de4215c9.txt",
-  "caracteres": 299999,
-  "archivoRevision": "cache/revision/bdns-950009-de4215c9.txt",
-  "caracteresRevision": 53624,
-  "docsCambiados": 2,
-  "docsSinCambios": 6
- },
- {
-  "id": "bdns-952057",
-  "h": "b2ba88fd1a341e52",
-  "titulo": "Pública de subvenciones para proyectos de las entidades locales",
-  "organismoSugerido": "dfb",
-  "organismoFuente": "Diputación foral de Bizkaia",
-  "archivo": "cache/fuentes/bdns-952057-b0f351e5.txt",
-  "caracteres": 93905,
-  "archivoRevision": "cache/fuentes/bdns-952057-b0f351e5.txt",
-  "caracteresRevision": 93905
- },
- {
-  "id": "bdns-949999",
-  "h": "2fd9f77b10352d84",
-  "titulo": "Premio de poesia blas de otero-angela figuera",
-  "organismoSugerido": "ayto-bilbao",
-  "organismoFuente": "Ayuntamiento de bilbao",
-  "archivo": "cache/fuentes/bdns-949999-b8cecee4.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-949999-b8cecee4.txt",
-  "caracteresRevision": 81576,
-  "docsCambiados": 2,
-  "docsSinCambios": 7
  },
  {
   "id": "bdns-911829",
@@ -490,61 +348,6 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "bdns-952725",
-  "h": "d941e953c04bba67",
-  "titulo": "Subvenciones para deportistas individuales de élite",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-952725-2049f4b5.txt",
-  "caracteres": 239496,
-  "archivoRevision": "cache/fuentes/bdns-952725-2049f4b5.txt",
-  "caracteresRevision": 239496
- },
- {
-  "id": "bdns-952707",
-  "h": "c7c3461c320f4145",
-  "titulo": "Subvenciones para el deporte escolar",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-952707-5853aafa.txt",
-  "caracteres": 216802,
-  "archivoRevision": "cache/fuentes/bdns-952707-5853aafa.txt",
-  "caracteresRevision": 216802
- },
- {
-  "id": "bdns-952686",
-  "h": "eefc2d4239b90e15",
-  "titulo": "Subvenciones para organizar actividades deportivas singulares",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-952686-44ee41bc.txt",
-  "caracteres": 224326,
-  "archivoRevision": "cache/fuentes/bdns-952686-44ee41bc.txt",
-  "caracteresRevision": 224326
- },
- {
-  "id": "bdns-952569",
-  "h": "8c098b25baf222dc",
-  "titulo": "Subvenciones a clubs deportivos para el desarrollo de su actividad y funcionamiento ordinarios",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-952569-97941f09.txt",
-  "caracteres": 132444,
-  "archivoRevision": "cache/fuentes/bdns-952569-97941f09.txt",
-  "caracteresRevision": 132444
- },
- {
-  "id": "bdns-952538",
-  "h": "8cedea9b1ba076fc",
-  "titulo": "Subvención para la revitalizacion cultural",
-  "organismoSugerido": "ayto-tolosa",
-  "organismoFuente": "Ayuntamiento de tolosa",
-  "archivo": "cache/fuentes/bdns-952538-ff9c3dcb.txt",
-  "caracteres": 219433,
-  "archivoRevision": "cache/fuentes/bdns-952538-ff9c3dcb.txt",
-  "caracteresRevision": 219433
- },
- {
   "id": "bdns-952287",
   "h": "df6380b5c0da823c",
   "titulo": "Subvención para la actividad Espacios Zainsare a Home Care Lab, S. Coop",
@@ -576,17 +379,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-952034-44da70d0.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "bdns-952020",
-  "h": "60d4baf994a5f23d",
-  "titulo": "Subvención para la concesión de una ayuda a las personas jurídicas",
-  "organismoSugerido": "ayto-irun",
-  "organismoFuente": "Ayuntamiento de irun",
-  "archivo": "cache/fuentes/bdns-952020-0447ad8c.txt",
-  "caracteres": 175393,
-  "archivoRevision": "cache/fuentes/bdns-952020-0447ad8c.txt",
-  "caracteresRevision": 175393
  },
  {
   "id": "bdns-951981",
@@ -710,19 +502,6 @@
   "caracteresRevision": 341
  },
  {
-  "id": "bdns-952709",
-  "h": "a73bb0942bf001ec",
-  "titulo": "Bonificaciones al transporte marítimo regular de pasajeros miembros de familias numerosas",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de la marina mercante",
-  "archivo": "cache/fuentes/bdns-952709-79f315f9.txt",
-  "caracteres": 59134,
-  "archivoRevision": "cache/revision/bdns-952709-79f315f9.txt",
-  "caracteresRevision": 27600,
-  "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-950673",
   "h": "8b474c201d501124",
   "titulo": "Reducción del 85% del Impuesto especial sobre la Electricidad destinada al uso en actividades industriales cuyas compras o consumo",
@@ -734,19 +513,6 @@
   "caracteresRevision": 204377,
   "docsCambiados": 2,
   "docsSinCambios": 0
- },
- {
-  "id": "bdns-928329",
-  "h": "1306af5e30967592",
-  "titulo": "II Edición del premio internacional “Mediterráneo de la Paz” de la Cátedra unesco-UV al mejor TFG o TFM y tesis doctoral relacionada",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Universitat de valència (estudi general)",
-  "archivo": "cache/fuentes/bdns-928329-7af18078.txt",
-  "caracteres": 275348,
-  "archivoRevision": "cache/revision/bdns-928329-7af18078.txt",
-  "caracteresRevision": 23640,
-  "docsCambiados": 2,
-  "docsSinCambios": 9
  },
  {
   "id": "bdns-890304",
@@ -791,45 +557,6 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "bdns-951987",
-  "h": "aa2af1c0f5edbcf6",
-  "titulo": "Ayudas en colaboración en proyectos de apoyo a las víctimas del terrorismo",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Fundación víctimas del terrorismo",
-  "archivo": "cache/fuentes/bdns-951987-1ad2c0b6.txt",
-  "caracteres": 95288,
-  "archivoRevision": "cache/revision/bdns-951987-1ad2c0b6.txt",
-  "caracteresRevision": 61761,
-  "docsCambiados": 4,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-950926",
-  "h": "039c74a06e35dfdb",
-  "titulo": "Premios de la Casa de la Arquitectura correspondientes",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Secretaría general de agenda urbana, vivienda y arquitectura",
-  "archivo": "cache/fuentes/bdns-950926-922a43a2.txt",
-  "caracteres": 96041,
-  "archivoRevision": "cache/revision/bdns-950926-922a43a2.txt",
-  "caracteresRevision": 7524,
-  "docsCambiados": 1,
-  "docsSinCambios": 6
- },
- {
-  "id": "bdns-951267",
-  "h": "28efeae271157048",
-  "titulo": "Ayudas públicas correspondientes al, para la innovación en el sector portuario (\"Puertos 4.0\")",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Puertos del estado",
-  "archivo": "cache/fuentes/bdns-951267-5352648b.txt",
-  "caracteres": 146723,
-  "archivoRevision": "cache/revision/bdns-951267-5352648b.txt",
-  "caracteresRevision": 7432,
-  "docsCambiados": 1,
-  "docsSinCambios": 2
  },
  {
   "id": "bdns-884152",
@@ -885,17 +612,6 @@
   "caracteres": 67489,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
   "caracteresRevision": 67489
- },
- {
-  "id": "bdns-952481",
-  "h": "f965c5b6e940ebec",
-  "titulo": "Ayudas a Centros navarros en otras Comunidades Autónomas",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Departamento de memoria y convivencia, acción exterior y euskera",
-  "archivo": "cache/fuentes/bdns-952481-7093f71c.txt",
-  "caracteres": 33872,
-  "archivoRevision": "cache/fuentes/bdns-952481-7093f71c.txt",
-  "caracteresRevision": 33872
  },
  {
   "id": "bdns-950690",
@@ -959,18 +675,5 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteresRevision": 300000
- },
- {
-  "id": "prest-ss-cuidado-menores-cancer",
-  "h": "7d0565e611bc7f04",
-  "titulo": "Prestación por cuidado de menores con cáncer u otra enfermedad grave (CUME)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-ss-cuidado-menores-cancer-91d03970.txt",
-  "caracteres": 92073,
-  "archivoRevision": "cache/revision/prest-ss-cuidado-menores-cancer-91d03970.txt",
-  "caracteresRevision": 69300,
-  "docsCambiados": 10,
-  "docsSinCambios": 2
  }
 ]
