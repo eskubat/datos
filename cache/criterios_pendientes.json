@@ -1,1 +1,114 @@
-[]
+[
+ {
+  "id": "bdns-930710",
+  "h": "c405822a8eb6e47e",
+  "titulo": "Ayudas para pagar la matrícula de euskera en el euskaltegi",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-930710-27ebd946.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890242",
+  "h": "15ccaa60d1be6dd3",
+  "titulo": "Subvenciones para entidades supramunicipales que promueven el euskera",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-890242-15cd9a48.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890221",
+  "h": "06f6dc4bbdfda17c",
+  "titulo": "Subvenciones del Área de Euskara correspondientes",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-890221-233e035a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-890177",
+  "h": "50499bb19d9526b0",
+  "titulo": "Subvenciones para contratar un dominio.eus para la página web",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-890177-bb40c20e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-889972",
+  "h": "562540dd2b16a962",
+  "titulo": "Ayudas para poner rótulos en euskera en comercios y locales",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "emprendimiento",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-889972-8800b0a2.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-889920",
+  "h": "c9d254223624586b",
+  "titulo": "Ayudas para cursos de monitor y director de tiempo libre en euskera",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-889920-bd903def.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-889856",
+  "h": "961888de2698c6df",
+  "titulo": "Ayudas para cursos de verano universitarios en euskera",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-889856-9f045ab4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "78ec499c30604009",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ }
+]
