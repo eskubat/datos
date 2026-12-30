@@ -129,17 +129,6 @@
   "caracteresRevision": 6320
  },
  {
-  "id": "ara-ignacio-aldeoca-beka-2027",
-  "h": "3446ddd2d595314c",
-  "titulo": "Beca de creación de cuentos en euskera “Ignacio Aldecoa Beka”. Convocatoria",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ignacio-aldeoca-beka-2027-207b9b9a.txt",
-  "caracteres": 73389,
-  "archivoRevision": "cache/fuentes/ara-ignacio-aldeoca-beka-2027-207b9b9a.txt",
-  "caracteresRevision": 73389
- },
- {
   "id": "ara-01362004",
   "h": "b3609d1bacb574c2",
   "titulo": "Ayuda para el fomento y puesta en valor del terroir rioja alavesa. fomento del terroir A traves de la viticultura. . medidas 1,3 y 4",
@@ -412,19 +401,6 @@
   "caracteresRevision": 386
  },
  {
-  "id": "prest-euskadi-ortoprotesica",
-  "h": "acdfd85bb55b31d5",
-  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
-  "organismoSugerido": "gv",
-  "organismoFuente": "Gobierno Vasco",
-  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/prest-euskadi-ortoprotesica-9466b9a8.txt",
-  "caracteresRevision": 58882,
-  "docsCambiados": 6,
-  "docsSinCambios": 5
- },
- {
   "id": "extra-dfb-pvs-descanso",
   "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
@@ -587,17 +563,6 @@
   "docsSinCambios": 0
  },
  {
-  "id": "bdns-950093",
-  "h": "3724ed9c3c8feb1a",
-  "titulo": "Subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Dirección general de políticas contra la despoblación",
-  "archivo": "cache/fuentes/bdns-950093-f6c9bc94.txt",
-  "caracteres": 95891,
-  "archivoRevision": "cache/fuentes/bdns-950093-f6c9bc94.txt",
-  "caracteresRevision": 95891
- },
- {
   "id": "bdns-881660",
   "h": "8e1cce914930221c",
   "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
@@ -619,17 +584,6 @@
   "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-881647-ed0d6730.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "prest-estado-fundae-formacion-bonificada",
-  "h": "6844c7497874c8b3",
-  "titulo": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Gobierno de España",
-  "archivo": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
   "caracteresRevision": 300000
  }
 ]
