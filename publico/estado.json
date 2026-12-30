@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T20:02:51.047Z",
+  "generado": "2026-12-30T21:03:55.233Z",
   "total": 594,
   "porAmbito": {
     "municipio": 233,
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 127,
-      "segundos": 35,
+      "segundos": 46,
       "erroresFicha": 0,
       "leidos": 127,
       "nuevas": 63,
@@ -33,7 +33,7 @@
       "nombre": "Diputación Foral de Gipuzkoa (sede electrónica)",
       "ok": true,
       "registros": 22,
-      "segundos": 19,
+      "segundos": 16,
       "erroresFicha": 0,
       "leidos": 22,
       "nuevas": 5,
@@ -46,7 +46,7 @@
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 144,
-      "segundos": 21,
+      "segundos": 19,
       "erroresFicha": 0,
       "leidos": 144,
       "nuevas": 44,
@@ -59,13 +59,13 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1360,
-      "segundos": 203,
+      "segundos": 207,
       "erroresFicha": 0,
       "leidos": 1360,
       "nuevas": 359,
       "duplicadas": 3,
       "unidas": 3,
-      "descargas": 1517,
+      "descargas": 1523,
       "bytes": 16822983
     },
     "boletines": {
@@ -79,7 +79,7 @@
       "duplicadas": 109,
       "unidas": 104,
       "descargas": 5,
-      "bytes": 844085
+      "bytes": 845015
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
@@ -92,7 +92,7 @@
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 34,
-      "bytes": 8472582
+      "bytes": 8463937
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
@@ -118,13 +118,13 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197179
+      "bytes": 198187
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -137,7 +137,7 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 22,
+      "segundos": 20,
       "erroresFicha": 0,
       "leidos": 4,
       "nuevas": 1,
@@ -150,14 +150,14 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 104,
+      "segundos": 93,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 36,
-      "bytes": 7567520
+      "bytes": 7569418
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
@@ -189,14 +189,14 @@
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1200453
+      "bytes": 1200440
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
@@ -215,7 +215,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 19,
+      "segundos": 15,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -228,14 +228,14 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 26,
-      "segundos": 11,
+      "segundos": 10,
       "erroresFicha": 0,
       "leidos": 29,
       "nuevas": 24,
       "duplicadas": 3,
       "unidas": 0,
       "descargas": 14,
-      "bytes": 21730275
+      "bytes": 21730274
     }
   },
   "enlaces": {
