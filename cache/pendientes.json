@@ -72,19 +72,6 @@
   "docsSinCambios": 3
  },
  {
-  "id": "bdns-879086",
-  "h": "55e575650ee4c213",
-  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
-  "caracteres": 128191,
-  "archivoRevision": "cache/revision/bdns-879086-6d9c89e9.txt",
-  "caracteresRevision": 9731,
-  "docsCambiados": 1,
-  "docsSinCambios": 6
- },
- {
   "id": "oarso-1223",
   "h": "637f06e7ae0261fa",
   "titulo": "Subvenciones para poner páginas web en euskera",
@@ -337,6 +324,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "ara-ignacio-aldeoca-beka-2027",
+  "h": "3446ddd2d595314c",
+  "titulo": "Beca de creación de cuentos en euskera “Ignacio Aldecoa Beka”. Convocatoria",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ignacio-aldeoca-beka-2027-207b9b9a.txt",
+  "caracteres": 73389,
+  "archivoRevision": "cache/fuentes/ara-ignacio-aldeoca-beka-2027-207b9b9a.txt",
+  "caracteresRevision": 73389
+ },
+ {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -414,6 +412,19 @@
   "caracteresRevision": 386
  },
  {
+  "id": "prest-euskadi-ortoprotesica",
+  "h": "acdfd85bb55b31d5",
+  "titulo": "Prestación ortoprotésica de Osakidetza (sillas de ruedas, prótesis externas y ortesis)",
+  "organismoSugerido": "gv",
+  "organismoFuente": "Gobierno Vasco",
+  "archivo": "cache/fuentes/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/prest-euskadi-ortoprotesica-9466b9a8.txt",
+  "caracteresRevision": 58882,
+  "docsCambiados": 6,
+  "docsSinCambios": 5
+ },
+ {
   "id": "extra-dfb-pvs-descanso",
   "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
@@ -480,6 +491,17 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "bdns-937353",
+  "h": "b630abd98c040fee",
+  "titulo": "Convocatoria y bases reguladoras de ayudas para el desarrollo empresarial y especialización logística en andújar",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de andújar",
+  "archivo": "cache/fuentes/bdns-937353-4a4b2d70.txt",
+  "caracteres": 109334,
+  "archivoRevision": "cache/fuentes/bdns-937353-4a4b2d70.txt",
+  "caracteresRevision": 109334
  },
  {
   "id": "bdns-884152",
@@ -565,6 +587,17 @@
   "docsSinCambios": 0
  },
  {
+  "id": "bdns-950093",
+  "h": "3724ed9c3c8feb1a",
+  "titulo": "Subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de políticas contra la despoblación",
+  "archivo": "cache/fuentes/bdns-950093-f6c9bc94.txt",
+  "caracteres": 95891,
+  "archivoRevision": "cache/fuentes/bdns-950093-f6c9bc94.txt",
+  "caracteresRevision": 95891
+ },
+ {
   "id": "bdns-881660",
   "h": "8e1cce914930221c",
   "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
@@ -586,6 +619,17 @@
   "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-881647-ed0d6730.txt",
+  "caracteresRevision": 300000
+ },
+ {
+  "id": "prest-estado-fundae-formacion-bonificada",
+  "h": "6844c7497874c8b3",
+  "titulo": "Formación bonificada de Fundae para la plantilla (crédito de formación descontado de las cotizaciones)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Gobierno de España",
+  "archivo": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/fuentes/prest-estado-fundae-formacion-bonificada-32602478.txt",
   "caracteresRevision": 300000
  }
 ]
