@@ -3514,5 +3514,15 @@
   "estado": "pendiente",
   "fecha": "2026-12-31",
   "nota": "Detectado por la tarea de fichas el 31/12/2026 a las 18:08."
+ },
+ {
+  "id": "fuente-fundacion-arquia",
+  "titulo": "Fuente nueva: Fundación Arquia (becas y premios para estudiantes y jóvenes arquitectos)",
+  "detalle": "La Fundación Arquia (Caja de Arquitectos) convoca cada año varias líneas para estudiantes de arquitectura y arquitectos recién titulados de escuelas de España o Portugal (incluye a quien estudia en la Escuela de Arquitectura de la UPV/EHU en Donostia): arquia/becas (52 becas de prácticas remuneradas en estudios de España, Europa y EE. UU., de 7.700 € a 15.400 € más ayuda de viaje; la edición 2026 abrió el 17/12/2025 y cerró el 24/02 y el 26/03/2026 según sus bases oficiales https://fundacion.arquia.com/media/8563/arquia-becas-2026_bases_es_dic-17.pdf), arquia/becas formación, Beca de Investigación en Nueva York, arquia/impulsa y el Concurso Bienal de Tesis. Catálogo oficial: https://fundacion.arquia.com/es/convocatorias/ (solo páginas y PDF de bases, sin datos abiertos). El 31/12/2026 su página de becas aún mostraba la edición 2026 y no he encontrado bases de la 2027. Unas 4-5 convocatorias al año. Qué hacer: comprobar en enero de 2027 si han abierto arquia/becas 2027 y arquia/becas formación 2027 y, con bases y plazo abiertos, añadirlas a cache/ayudas_extra.json; repetir con impulsa e investigación cuando salgan. Encontrada por búsqueda web (Explorador, 31/12/2026).",
+  "fuente": "Fundación Arquia",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 70,
+  "estado": "pendiente"
  }
 ]
