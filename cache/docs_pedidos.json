@@ -1532,13 +1532,26 @@
  "bdns-952915": {
   "titulo": "Ordenanza general de subvenciones del Ayuntamiento de Pasaia, anexo VII (deporte escolar), BOG n.º 195, 9 de octubre de 2024",
   "botha": [],
-  "urls": []
+  "urls": [],
+  "estado": "ok",
+  "url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2024/10/09/c2407086.htm",
+  "fecha": "2026-12-31",
+  "probadas": []
  },
  "bdns-953132": {
   "titulo": "Programa de subvenciones Internacionalización 2027 (Decreto Foral DFB 143/2026, de 30 de diciembre): bases 28 a 33 y anexos I y II",
   "botha": [],
   "urls": [
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586788"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-31",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586788",
+    "motivo": "es de otra convocatoria"
+   }
   ]
  },
  "bdns-953126": {
@@ -1546,6 +1559,15 @@
   "botha": [],
   "urls": [
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586781"
+  ],
+  "estado": "fallo",
+  "fecha": "2026-12-31",
+  "intentos": 1,
+  "probadas": [
+   {
+    "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586781",
+    "motivo": "es de otra convocatoria"
+   }
   ]
  }
 }
