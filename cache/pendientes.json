@@ -190,6 +190,17 @@
   "caracteresRevision": 28838
  },
  {
+  "id": "bdns-953366",
+  "h": "fbea1a682c239c3b",
+  "titulo": "Subvención para el pago del tratamiento psicopedagogico de menores",
+  "organismoSugerido": "ayto-leioa",
+  "organismoFuente": "Ayuntamiento de leioa",
+  "archivo": "cache/fuentes/bdns-953366-d4e105c9.txt",
+  "caracteres": 38920,
+  "archivoRevision": "cache/fuentes/bdns-953366-d4e105c9.txt",
+  "caracteresRevision": 38920
+ },
+ {
   "id": "bdns-949100",
   "h": "830c65cd2c0be19b",
   "titulo": "Subvención para el uso del servicio de taxi lagun",
@@ -324,6 +335,17 @@
   "caracteres": 42502,
   "archivoRevision": "cache/fuentes/ara-ayudas-extraordinarias-y-temporales-para-el-transporte-p-444e21a1.txt",
   "caracteresRevision": 42502
+ },
+ {
+  "id": "ara-01045003",
+  "h": "69b893a49fd51e8d",
+  "titulo": "Subvenciones destinadas a la consolidación, desarrollo y normalización de proyectos comunicativos locales o comarcales en euskera",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01045003-1647183a.txt",
+  "caracteres": 61074,
+  "archivoRevision": "cache/fuentes/ara-01045003-1647183a.txt",
+  "caracteresRevision": 61074
  },
  {
   "id": "bdns-940546",
@@ -469,6 +491,19 @@
   "caracteres": 300000,
   "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
   "caracteresRevision": 300000
+ },
+ {
+  "id": "bdns-950093",
+  "h": "6c1bdccfc53ceb0a",
+  "titulo": "Subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Dirección general de políticas contra la despoblación",
+  "archivo": "cache/fuentes/bdns-950093-f6c9bc94.txt",
+  "caracteres": 99971,
+  "archivoRevision": "cache/revision/bdns-950093-f6c9bc94.txt",
+  "caracteresRevision": 4332,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-884152",

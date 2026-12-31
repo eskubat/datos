@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "id": "bdns-949426",
+  "h": "e519b9541e5fbc7a",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo: gasto corriente, varios años",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949426-9ff00f35.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "78ec499c30604009",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950093",
+  "h": "22a6b7cb85cbddc3",
+  "titulo": "Subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-950093-f6c9bc94.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953366",
+  "h": "fab2147c9aff3be1",
+  "titulo": "Subvención para el pago del tratamiento psicopedagogico de menores",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-953366-d4e105c9.txt",
+  "revisar": false
+ }
+]
