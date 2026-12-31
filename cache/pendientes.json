@@ -11,17 +11,6 @@
   "caracteresRevision": 299999
  },
  {
-  "id": "ara-ays-monte-plafor",
-  "h": "164f4f5331fe6c4b",
-  "titulo": "Ayudas forestales",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-ays-monte-plafor-615f0fe0.txt",
-  "caracteres": 1778,
-  "archivoRevision": "cache/fuentes/ara-ays-monte-plafor-615f0fe0.txt",
-  "caracteresRevision": 1778
- },
- {
   "id": "bdns-897355",
   "h": "a764866bceaab05b",
   "titulo": "Programa de ayudas digitalización cadena alim. y madera",
@@ -70,6 +59,19 @@
   "caracteresRevision": 76846,
   "docsCambiados": 3,
   "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-879086",
+  "h": "55e575650ee4c213",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "organismoSugerido": "ayto-donostia-san-sebastian",
+  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "caracteres": 128191,
+  "archivoRevision": "cache/revision/bdns-879086-6d9c89e9.txt",
+  "caracteresRevision": 9731,
+  "docsCambiados": 1,
+  "docsSinCambios": 6
  },
  {
   "id": "oarso-1223",
@@ -196,14 +198,14 @@
  },
  {
   "id": "bdns-952887",
-  "h": "0f7646aaf682fb0c",
+  "h": "9c14a8c768f4c7f0",
   "titulo": "Subvenciones para la realización de actividades extraescolares pedagógicas y/o culturales en los centros educativos",
   "organismoSugerido": "ayto-pasaia",
   "organismoFuente": "Ayuntamiento de pasaia",
   "archivo": "cache/fuentes/bdns-952887-6e138f9b.txt",
-  "caracteres": 19115,
+  "caracteres": 26022,
   "archivoRevision": "cache/fuentes/bdns-952887-6e138f9b.txt",
-  "caracteresRevision": 19115
+  "caracteresRevision": 26022
  },
  {
   "id": "bdns-952875",
@@ -484,6 +486,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "ara-01045003",
+  "h": "69b893a49fd51e8d",
+  "titulo": "Subvenciones destinadas a la consolidación, desarrollo y normalización de proyectos comunicativos locales o comarcales en euskera",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01045003-1647183a.txt",
+  "caracteres": 61074,
+  "archivoRevision": "cache/fuentes/ara-01045003-1647183a.txt",
+  "caracteresRevision": 61074
+ },
+ {
   "id": "bdns-953127",
   "h": "e1812f013912650b",
   "titulo": "Bases reguladoras y convocatoria de la concesion de subvenciones por la participación en carrozas y comparsas en los carnavales",
@@ -581,6 +594,19 @@
   "caracteres": 386,
   "archivoRevision": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
   "caracteresRevision": 386
+ },
+ {
+  "id": "prest-ue-erasmus-jovenes-emprendedores",
+  "h": "6497abdf83cac1b2",
+  "titulo": "Erasmus para Jóvenes Emprendedores: estancia de 1 a 6 meses con un empresario de otro país",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
+  "caracteres": 101842,
+  "archivoRevision": "cache/revision/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
+  "caracteresRevision": 9785,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
  },
  {
   "id": "extra-dfb-pvs-descanso",

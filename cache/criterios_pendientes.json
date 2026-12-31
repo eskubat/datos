@@ -1,1 +1,95 @@
-[]
+[
+ {
+  "id": "bdns-882139",
+  "h": "fd1e3f3cd37cec6a",
+  "titulo": "Subvenciones para tratamientos psicopedagógicos de menores",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-882139-81424771.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-879086",
+  "h": "47af4f85a7db74f1",
+  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949409",
+  "h": "6a82a124646889ab",
+  "titulo": "Subvenciones para monitores de natación escolar en centros públicos",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949409-6801b5cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "872e82dce44a4abe",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-952887",
+  "h": "240fa16e0666e564",
+  "titulo": "Subvenciones para la realización de actividades extraescolares pedagógicas y/o culturales en los centros educativos",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-952887-6e138f9b.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-01045003",
+  "h": "46ef91716328485e",
+  "titulo": "Subvenciones destinadas a la consolidación, desarrollo y normalización de proyectos comunicativos locales o comarcales en euskera",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/ara-01045003-1647183a.txt",
+  "revisar": false
+ },
+ {
+  "id": "prest-ue-erasmus-jovenes-emprendedores",
+  "h": "8dcd7d148bdefe5d",
+  "titulo": "Erasmus para Jóvenes Emprendedores: estancia de 1 a 6 meses con un empresario de otro país",
+  "para": [
+   "particular",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-ue-erasmus-jovenes-emprendedores-3db4a774.txt",
+  "revisar": true
+ }
+]
