@@ -1528,5 +1528,24 @@
     "motivo": "HTTP 403 en https://elobservatoriosocial.fundacionlacaixa.org/documents/d/observatorisocial/bases-convo-reflexio-def_cast"
    }
   ]
+ },
+ "bdns-952915": {
+  "titulo": "Ordenanza general de subvenciones del Ayuntamiento de Pasaia, anexo VII (deporte escolar), BOG n.º 195, 9 de octubre de 2024",
+  "botha": [],
+  "urls": []
+ },
+ "bdns-953132": {
+  "titulo": "Programa de subvenciones Internacionalización 2027 (Decreto Foral DFB 143/2026, de 30 de diciembre): bases 28 a 33 y anexos I y II",
+  "botha": [],
+  "urls": [
+   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586788"
+  ]
+ },
+ "bdns-953126": {
+  "titulo": "Programa de subvenciones 2i 2027 (Decreto Foral DFB 142/2026, de 30 de diciembre): bases 28 a 33 y anexo CNAE",
+  "botha": [],
+  "urls": [
+   "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586781"
+  ]
  }
 }

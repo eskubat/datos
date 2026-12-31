@@ -3502,5 +3502,17 @@
   "estado": "pendiente",
   "fecha": "2026-12-28",
   "nota": "Detectado por la tarea de fichas el 28/12/2026 a las 18:00."
+ },
+ {
+  "id": "bdns-documentos-cortados-200k",
+  "titulo": "No cortar a unos 200.000 caracteres los documentos largos de la BDNS",
+  "detalle": "Los decretos forales de la Diputación de Bizkaia de los programas 2i (bdns-953126, DF 142/2026) e Internacionalización (bdns-953132, DF 143/2026) se guardan en cache/fuentes con 200.132 caracteres los dos y terminan a mitad de la base 28: faltan las bases 28 a 33 (justificación, pago, acumulación, compatibilidad, obligaciones) y los anexos (CNAE y topes de gasto por viaje según el país). Los documentos de la BOB son bilingües y ocupan el doble, así que el límite corta justo la parte final. Las fichas se han hecho con lo que consta y los dos PDF están en cache/docs_pedidos.json. Propuesta: subir el límite del texto guardado por documento de la BDNS (o recortar solo las leyes consolidadas, como en cache/revision) para que las bases largas lleguen enteras.",
+  "fuente": "Revisión de fichas",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 30,
+  "estado": "pendiente",
+  "fecha": "2026-12-31",
+  "nota": "Detectado por la tarea de fichas el 31/12/2026 a las 18:08."
  }
 ]
