@@ -264,11 +264,6 @@
   "motivo": "Descartada: repetida de ue-cs-resist-ii-product-innovation-open-call",
   "fecha": "2026-11-28"
  },
- "bdns-942548": {
-  "parecidaA": "bdns-923213",
-  "motivo": "Convocatoria 2027: no se publica hasta el 1/1/2027; hasta entonces vale bdns-923213 (2026). Decisión del responsable, 28/11/2026.",
-  "fecha": "2026-11-28"
- },
  "bdns-940546": {
   "parecidaA": "bdns-940549",
   "motivo": "Descartada: repetida de bdns-940549",
@@ -402,11 +397,6 @@
  "bdns-944124": {
   "parecidaA": "eus-ayuda-subvencion-2026-programa-onekin",
   "motivo": "Descartada: repetida de eus-ayuda-subvencion-2026-programa-onekin",
-  "fecha": "2026-11-28"
- },
- "bdns-944630": {
-  "parecidaA": "bdns-875709",
-  "motivo": "Convocatoria 2027: no se publica hasta el 1/1/2027; hasta entonces vale bdns-875709 (2026). Decisión del responsable, 28/11/2026.",
   "fecha": "2026-11-28"
  },
  "extra-euskadi-adherencia-copago-2026": {
@@ -588,5 +578,15 @@
   "parecidaA": "bdns-950673",
   "motivo": "Reducción del 100 % del Impuesto Especial sobre la Electricidad del art. 98.3 de la Ley 38/1992, para el transporte por ferrocarril (BDNS 950690); misma documentación que 950673, 950681 y 950687.",
   "fecha": "2026-12-27"
+ },
+ "bdns-923213": {
+  "parecidaA": "bdns-942548",
+  "motivo": "Descartada",
+  "fecha": "2027-01-01"
+ },
+ "bdns-875709": {
+  "parecidaA": "bdns-944630",
+  "motivo": "Descartada",
+  "fecha": "2027-01-01"
  }
 }

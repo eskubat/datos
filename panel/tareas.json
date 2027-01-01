@@ -1169,10 +1169,9 @@
   "seccion": "revision",
   "quien": "Claude",
   "prioridad": 6,
-  "estado": "pendiente",
-  "fecha": "2026-11-28",
-  "nota": "Añadida al plan de mejoras. No hacer antes del 1/1/2027.",
-  "noAntes": "2027-01-01"
+  "estado": "hecha",
+  "fecha": "2027-01-01",
+  "nota": "Las convocatorias 2027 de Auzotaxi de Amorebieta-Etxano (bdns-942548) y Mungia (bdns-944630) tienen las mismas condiciones que las de 2026 (tramos, bonos, horarios y requisitos), así que sus fichas se han redactado reutilizando las de 2026 y se han incorporado (en la de Mungia se ha corregido «¿Cuánto puede recibir?», que en 2026 salía en una sola línea). En cache/excluidas.json salen las de 2027 y quedan como descartadas las de 2026 (bdns-923213 y bdns-875709). Se publican 2 ayudas y se retiran 2."
  },
  {
   "id": "explorar-mayores-salud",
