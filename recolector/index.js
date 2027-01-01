@@ -141,7 +141,18 @@ function conservarAnteriores(previo, clave, filtro = () => true) {
 // leyó bien, de cache/historial_fuentes.json, con al menos 3 días) se trata como fallida. Medido: el 19 y el 24/12
 // euskadi leyó 0 registros con 0 bytes y la app perdió sus fichas durante horas; el 25/12 Gipuzkoa (5 de 22) y el
 // 25 y 26/12 la UE (4 de 28) igual. Con el historial de diciembre no salta ningún otro día.
-function caidaBrusca(clave, leidos) {
+// Si todas las fichas que la fuente tenía en la publicación anterior ya han cerrado (p. ej. el 1/1, cuando cierran
+// las convocatorias anuales hasta el 31/12), traer pocos registros es lo esperado y no se cuenta como caída por
+// número de registros (comprobación del 1/1/2027: Oarsoaldea publicaba 6 fichas, todas hasta el 31/12/2026, y desde
+// ese día salía «caída brusca» cada pasada). El aviso por 0 bytes se mantiene.
+function abiertasPrevias(previo, clave) {
+  if (!previo || !Array.isArray(previo.ayudas)) return null;
+  const hoy = hoyMadrid();
+  const suyas = previo.ayudas.filter((a) => a.origen === clave);
+  return { total: suyas.length, abiertas: suyas.filter((a) => !a.fin || a.fin >= hoy).length };
+}
+
+function caidaBrusca(clave, leidos, previo) {
   let hist = [];
   try { hist = JSON.parse(fs.readFileSync(path.join('cache', 'historial_fuentes.json'), 'utf8')); } catch { return ''; }
   if (!Array.isArray(hist)) return '';
@@ -152,6 +163,8 @@ function caidaBrusca(clave, leidos) {
   const media = previas.reduce((s, l) => s + l.leidos, 0) / previas.length;
   const t = trafico[clave] || { descargas: 0, bytes: 0 };
   if (media >= 1 && t.descargas > 0 && t.bytes === 0) return `${leidos} registros con 0 bytes descargados en ${t.descargas} descargas (media de ${Math.round(media)} registros en los últimos 7 días)`;
+  const prev = abiertasPrevias(previo, clave);
+  if (prev && prev.abiertas === 0) return '';
   if (media >= 4 && leidos < media / 2) return `${leidos} registros, menos de la mitad de la media de ${Math.round(media)} de los últimos 7 días`;
   return '';
 }
@@ -446,7 +459,7 @@ async function main() {
     fuenteActual = f.clave;
     try {
       const items = await f.mod.recoger(log);
-      const caida = caidaBrusca(f.clave, items.length);
+      const caida = caidaBrusca(f.clave, items.length, previo);
       if (caida) throw Object.assign(new Error(`caída brusca: ${caida}`), { caida: true });
       resultados[f.clave] = items;
       estadoFuentes[f.clave] = { nombre: f.nombre, ok: true, registros: items.length, segundos: Math.round((Date.now() - t0) / 1000), erroresFicha: items.filter((x) => x.errorFicha).length };
@@ -608,7 +621,7 @@ async function main() {
     leidosUe = directas.length;
     // Caída brusca (tarea fuente-caida-brusca): el 25 y 26/12 la UE leyó 4 de 29 con 0 bytes y pasó de 23 fichas a 1;
     // en ese caso se conservan las fichas de la UE de la publicación anterior, como cuando una fuente falla.
-    const caidaUe = previo ? caidaBrusca('europa', directas.length) : '';
+    const caidaUe = previo ? caidaBrusca('europa', directas.length, previo) : '';
     const nuevas = caidaUe
       ? conservarAnteriores(previo, 'europa', (a) => !urls.includes(a.url))
       : directas.filter((u) => { const top = u._texto.match(/Identificador: (\S+)/)[1].toLowerCase(); return !urls.some((x) => x === u.url || x.toLowerCase().includes('/' + top)); });

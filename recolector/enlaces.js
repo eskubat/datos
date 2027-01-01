@@ -12,6 +12,13 @@ import { enParalelo, texto, entidades, decodificar, UA_BOT, UA_NAVEGADOR } from 
 const DIR = path.join('cache', 'docs');
 const INDICE = path.join(DIR, 'indice.json');
 const MAX_POR_DOC = 200000; // antes 60000: cortaba las bases de cuantía de las órdenes largas del BOPV
+// Documentos de la convocatoria de la API de la BDNS (tarea bdns-documentos-cortados-200k, 1/1/2027): los decretos
+// forales de Bizkaia salen bilingües y ocupan el doble, y con 200.000 caracteres los de 2i e Internacionalización
+// (bdns-953126 y bdns-953132) se cortaban en la base 28 (sin justificación, pago, compatibilidad ni anexos). Para
+// ellos el límite es mayor, y el texto de la ayuda que los lleva puede crecer lo mismo; el resto (leyes, guías…) sigue igual.
+const MAX_DOC_BDNS = 500000;
+const DOC_BDNS = /\/bdnstrans\/api\/convocatorias\/documentos\?/;
+const limiteDe = (u) => (DOC_BDNS.test(u) ? MAX_DOC_BDNS : MAX_POR_DOC);
 const V = 2; // versión del procesado: si cambia, se vuelven a bajar los documentos
 const MAX_ENLACES = 12; // antes 8: se quedaban fuera anexos y bases de las convocatorias con muchos enlaces
 const DIAS = 30;
@@ -199,13 +206,13 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
       if (!e.ok) estados[u] = estados[url] = e.estado;
       // Documentos guardados cortados con un límite menor que el actual: se vuelven a bajar
       const lim = (c && c.max) || 60000;
-      if (!(c && c.texto.length >= lim && lim < MAX_POR_DOC)) return c;
+      if (!(c && c.texto.length >= lim && lim < limiteDe(url))) return c;
       previa = c;
     }
     const r = await bajar(url);
     if (r.texto && partes && partes.length) r.texto = recortaPartes(r.texto, partes);
     if (r.texto && r.texto.length > 80) {
-      const guardado = { tipo: r.tipo, max: MAX_POR_DOC, texto: r.texto.slice(0, MAX_POR_DOC), enlaces: r.html ? enlacesDe(r.html, url).slice(0, 25) : [] };
+      const guardado = { tipo: r.tipo, max: limiteDe(url), texto: r.texto.slice(0, limiteDe(url)), enlaces: r.html ? enlacesDe(r.html, url).slice(0, 25) : [] };
       fs.writeFileSync(path.join(DIR, sha(u) + '.json'), JSON.stringify(guardado));
       indice[u] = { fecha: hoy(), ok: true, v: V };
       nuevos++;
@@ -219,7 +226,6 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
   };
   const res = {};
   const BORRADO = new Set([404, 410]);
-  const DOC_BDNS = /\/bdnstrans\/api\/convocatorias\/documentos\?/;
   await enParalelo(ayudas, 4, async (a) => {
     // Secciones «### Título: url» del texto anterior de la ayuda
     const anteriores = new Map();
@@ -265,7 +271,8 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
         }
       }
     }
-    const texto = partes.join('\n\n').slice(0, max);
+    const tope = partes.some((p) => DOC_BDNS.test(p.slice(0, p.indexOf('\n')))) ? max + MAX_DOC_BDNS - MAX_POR_DOC : max;
+    const texto = partes.join('\n\n').slice(0, tope);
     const fin = [];
     for (const u of alFinal(a)) {
       if (vistos.has(u)) continue;

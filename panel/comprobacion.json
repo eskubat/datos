@@ -1,4 +1,4 @@
 {
- "fecha": "2026-12-31",
- "nota": "Sin tareas de Claude cerradas desde la comprobación del 30/12; el recolector de las 05:41 aún no ha publicado hoy (último estado: 30/12 21:03 UTC), donde todas las fuentes van ok y solo ehu, mondragon y mapfre traen 0 registros sin errores de ficha, como en días anteriores; nada nuestro que deshacer."
+ "fecha": "2027-01-01",
+ "nota": "Revisadas las 4 tareas cerradas hoy: todas las fuentes van bien salvo Gipuzkoa (aborto puntual, fichas conservadas) y Oarsoaldea, que salía como «caída brusca» sin motivo porque sus 6 fichas cerraron el 31/12; corregido en recolector/index.js para no contar como caída una fuente cuyas fichas anteriores ya han cerrado todas (euskadi y la UE siguen protegidas)."
 }

@@ -3553,9 +3553,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 7,
-  "estado": "pendiente",
-  "fecha": "2026-12-31",
-  "nota": "Detectado por la tarea de fichas el 31/12/2026 a las 18:08."
+  "estado": "hecha",
+  "fecha": "2027-01-01",
+  "nota": "Había 20 fichas de la BDNS cuyo «Documento de la convocatoria» llegaba cortado en 200.000 caracteres (los decretos forales bilingües de Bizkaia, entre ellos 2i e Internacionalización, sin las bases 28 a 33 ni los anexos); el resto de documentos en el límite son leyes generales (Ley 39/2015, decretos de RGI) y guías que no hace falta ampliar. En recolector/enlaces.js los documentos de la API de la BDNS se guardan ahora hasta 500.000 caracteres y el texto de la ayuda que los lleva puede crecer lo mismo (hasta 600.000); los guardados cortados se vuelven a bajar una vez en el recolector de las 05:41. No añade ayudas: esas ~20 fichas volverán a la cola con las bases completas."
  },
  {
   "id": "fuente-fundacion-arquia",
