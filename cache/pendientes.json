@@ -11,6 +11,17 @@
   "caracteresRevision": 202923
  },
  {
+  "id": "ue-erc-2027-cog",
+  "h": "045fcc4d9f88b8bd",
+  "titulo": "ERC Consolidator Grant",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-erc-2027-cog-ec4a4bd6.txt",
+  "caracteres": 211,
+  "archivoRevision": "cache/fuentes/ue-erc-2027-cog-ec4a4bd6.txt",
+  "caracteresRevision": 211
+ },
+ {
   "id": "bdns-951412",
   "h": "fd4657892c249073",
   "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
@@ -59,26 +70,50 @@
   "caracteresRevision": 117191
  },
  {
+  "id": "ue-crea-media-2027-devvgim",
+  "h": "d26f613a204381c1",
+  "titulo": "European video games and immersive content",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-devvgim-64f443cb.txt",
+  "caracteres": 241,
+  "archivoRevision": "cache/fuentes/ue-crea-media-2027-devvgim-64f443cb.txt",
+  "caracteresRevision": 241
+ },
+ {
   "id": "ue-crea-media-2027-tvonline-2",
-  "h": "2bb80164abe11ee5",
+  "h": "21925a9b6401c68f",
   "titulo": "TV and online content Documentary projects",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteres": 6324,
+  "caracteres": 223,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-2-31e2b380.txt",
-  "caracteresRevision": 6324
+  "caracteresRevision": 223
  },
  {
   "id": "ue-crea-media-2027-tvonline-3",
-  "h": "edb329094bf69b46",
+  "h": "d38d4e87cab7f76c",
   "titulo": "TV and online content Fiction projects",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
   "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
-  "caracteres": 6320,
+  "caracteres": 219,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
-  "caracteresRevision": 6320
+  "caracteresRevision": 219
+ },
+ {
+  "id": "ue-crea-media-2027-tvonline-1",
+  "h": "77dd7c97a567858b",
+  "titulo": "TV and online content Animation projects",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteres": 72017,
+  "archivoRevision": "cache/revision/ue-crea-media-2027-tvonline-1-2d60b9b8.txt",
+  "caracteresRevision": 509,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
  },
  {
   "id": "bdns-944222",
@@ -260,6 +295,17 @@
   "caracteresRevision": 230715
  },
  {
+  "id": "ue-erc-2027-poc",
+  "h": "baece989892539e5",
+  "titulo": "Proof of Concept Grant",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-erc-2027-poc-2a851c0f.txt",
+  "caracteres": 226,
+  "archivoRevision": "cache/fuentes/ue-erc-2027-poc-2a851c0f.txt",
+  "caracteresRevision": 226
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-elkartek-2027",
   "h": "f130bd2c1ddd55f7",
   "titulo": "Programa Elkartek",
@@ -387,6 +433,19 @@
   "caracteresRevision": 236150
  },
  {
+  "id": "ue-crea-media-2027-filmdist",
+  "h": "f3f75ea12e14b9ea",
+  "titulo": "European Film Distribution",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/ue-crea-media-2027-filmdist-9cdefc48.txt",
+  "caracteres": 72049,
+  "archivoRevision": "cache/revision/ue-crea-media-2027-filmdist-9cdefc48.txt",
+  "caracteresRevision": 497,
+  "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
   "id": "bdns-950009",
   "h": "b0c5e674eb8412bc",
   "titulo": "Artistas en residencia bilbaoeszena",
@@ -502,15 +561,15 @@
   "docsSinCambios": 1
  },
  {
-  "id": "ue-cs-resist-ii-process-innovation-open-call",
-  "h": "b40050bc3e34dc61",
-  "titulo": "Resist II process innovation OPEN CALL",
+  "id": "ue-horizon-widera-2027-03-widening-01",
+  "h": "e5f7a866d9515a9d",
+  "titulo": "ERA Fellowships",
   "organismoSugerido": "ue",
   "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
-  "caracteres": 4954,
-  "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
-  "caracteresRevision": 4954
+  "archivo": "cache/fuentes/ue-horizon-widera-2027-03-widening-01-a38cdad2.txt",
+  "caracteres": 242,
+  "archivoRevision": "cache/fuentes/ue-horizon-widera-2027-03-widening-01-a38cdad2.txt",
+  "caracteresRevision": 242
  },
  {
   "id": "bdns-945436",
@@ -536,6 +595,19 @@
   "archivoRevision": "cache/revision/bdns-946675-9538a0ff.txt",
   "caracteresRevision": 5203,
   "docsCambiados": 1,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "extra-eic-accelerator-2027",
+  "h": "ad0a9b409b4e391c",
+  "titulo": "EIC Accelerator",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/extra-eic-accelerator-2027-21815301.txt",
+  "caracteres": 11219,
+  "archivoRevision": "cache/revision/extra-eic-accelerator-2027-21815301.txt",
+  "caracteresRevision": 224,
+  "docsCambiados": 0,
   "docsSinCambios": 1
  },
  {
@@ -1028,9 +1100,9 @@
  {
   "id": "oarso-1127",
   "h": "91e00fdfbc8b69ef",
-  "titulo": "Programa Abiatu de apoyo a personas emprendedoras",
+  "titulo": "Abiatu - Apoyo a Personas Emprendedoras",
   "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
   "archivo": "cache/fuentes/oarso-1127-c0044a8b.txt",
   "caracteres": 1083,
   "archivoRevision": "cache/fuentes/oarso-1127-c0044a8b.txt",
@@ -1039,13 +1111,35 @@
  {
   "id": "oarso-1121",
   "h": "aede85d5c99607ed",
-  "titulo": "Programa Berrabiatu para el relevo y la transmisión de negocios",
+  "titulo": "Berrabiatu - Transmisión de Negocios",
   "organismoSugerido": "dfg",
-  "organismoFuente": "Diputación Foral de Gipuzkoa",
+  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
   "archivo": "cache/fuentes/oarso-1121-62b17cda.txt",
   "caracteres": 1445,
   "archivoRevision": "cache/fuentes/oarso-1121-62b17cda.txt",
   "caracteresRevision": 1445
+ },
+ {
+  "id": "oarso-1130",
+  "h": "9ccf7bf7868f92f6",
+  "titulo": "Pyme digital (Aceleración de Procesos de Transformación Digital)",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
+  "archivo": "cache/fuentes/oarso-1130-9095da10.txt",
+  "caracteres": 1273,
+  "archivoRevision": "cache/fuentes/oarso-1130-9095da10.txt",
+  "caracteresRevision": 1273
+ },
+ {
+  "id": "oarso-1357",
+  "h": "8eada055355268a7",
+  "titulo": "InGUru+ Oarsoaldea (evaluación y mejora de la sostenibilidad empresarial)",
+  "organismoSugerido": "dfg",
+  "organismoFuente": "Oarsoaldea, Agencia de Desarrollo Comarcal",
+  "archivo": "cache/fuentes/oarso-1357-3453b5f9.txt",
+  "caracteres": 2269,
+  "archivoRevision": "cache/fuentes/oarso-1357-3453b5f9.txt",
+  "caracteresRevision": 2269
  },
  {
   "id": "eus-servicios-0048214",
