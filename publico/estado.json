@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2027-01-01T09:04:39.272Z",
+  "generado": "2027-01-01T09:47:30.843Z",
   "total": 495,
   "porAmbito": {
     "territorio": 104,
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 86,
-      "segundos": 46,
+      "segundos": 48,
       "erroresFicha": 1,
       "leidos": 86,
       "nuevas": 69,
@@ -53,19 +53,19 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 14,
-      "bytes": 393723
+      "bytes": 392227
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1194,
-      "segundos": 194,
+      "segundos": 189,
       "erroresFicha": 0,
       "leidos": 1194,
       "nuevas": 275,
       "duplicadas": 1,
       "unidas": 1,
-      "descargas": 1556,
+      "descargas": 1557,
       "bytes": 16789908
     },
     "boletines": {
@@ -79,7 +79,7 @@
       "duplicadas": 101,
       "unidas": 95,
       "descargas": 8,
-      "bytes": 846508
+      "bytes": 847684
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
@@ -92,13 +92,13 @@
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 37,
-      "bytes": 7887937
+      "bytes": 7901003
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 0,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -118,7 +118,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197872
+      "bytes": 197183
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
@@ -150,14 +150,14 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 68,
+      "segundos": 64,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 26,
-      "bytes": 5933146
+      "bytes": 5934636
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
@@ -189,33 +189,34 @@
       "nombre": "Fundación MAPFRE: ayudas a la investigación y premios (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1200436
+      "bytes": 1200440
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
-      "ok": true,
+      "ok": false,
+      "error": "caída brusca: 2 registros, menos de la mitad de la media de 8 de los últimos 7 días",
       "registros": 2,
-      "segundos": 3,
-      "erroresFicha": 0,
+      "conservados": true,
+      "caidaBrusca": true,
       "leidos": 2,
       "nuevas": 2,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 3,
-      "bytes": 42901
+      "bytes": 55134
     },
     "aecc": {
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 4,
+      "segundos": 13,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -240,8 +241,8 @@
   },
   "enlaces": {
     "comprobados": 765,
-    "rotos": 4,
+    "rotos": 6,
     "sustituidos": 1,
-    "quitados": 3
+    "quitados": 5
   }
 }
