@@ -1316,7 +1316,8 @@
   "prioridad": 47,
   "estado": "pendiente",
   "fecha": "2026-12-07",
-  "nota": "Revisada el 7/12/2026: el lector de la UPV/EHU funciona (en el recolector de hoy leyó las 2 páginas de cache/ehu.json, ok y 0 registros, lo esperado porque las becas de emprendimiento juvenil 2026-27 y las ayudas reintegrables 2025-26 están cerradas) y la búsqueda no trae aún convocatorias 2027. 0 ayudas nuevas y sin cambios de código; ehu.eus no se deja leer desde la sesión. Volver a mirar desde el 1/05/2027 (reintegrables en mayo, emprendimiento juvenil en verano)."
+  "nota": "Revisada el 7/12/2026: el lector de la UPV/EHU funciona (en el recolector de hoy leyó las 2 páginas de cache/ehu.json, ok y 0 registros, lo esperado porque las becas de emprendimiento juvenil 2026-27 y las ayudas reintegrables 2025-26 están cerradas) y la búsqueda no trae aún convocatorias 2027. 0 ayudas nuevas y sin cambios de código; ehu.eus no se deja leer desde la sesión. Volver a mirar desde el 1/05/2027 (reintegrables en mayo, emprendimiento juvenil en verano).",
+  "noAntes": "2027-05-01"
  },
  {
   "id": "fuente-deusto",
@@ -1377,7 +1378,8 @@
   "prioridad": 38,
   "estado": "pendiente",
   "fecha": "2026-12-07",
-  "nota": "Revisada el 7/12/2026 (09:40): la búsqueda no encuentra ningún programa 2027 de las cámaras de Bilbao, Gipuzkoa ni Álava; lo último de Bilbao es Pyme Cibersegura (cerrada) y la ficha TR0000006163 de Gipuzkoa no se lee desde la sesión. 0 ayudas nuevas y sin cambios de código; no volver a mirar antes del 1/03/2027. Revisada el 5/12/2026 (noche): la ficha de la sede de Bilbao TR0000006435 (Convocatoria Pyme Cibersegura 2026, https://sede.camara.es/sede/bilbao/tramites/TR0000006435) se ha podido leer y dice plazo del 12/03/2026 09:00 al 07/09/2026 14:00, «El plazo de presentación de solicitudes ha finalizado». Las fichas TR0000006433 (Pyme Digital 2026, previsiblemente con el mismo calendario) y TR0000006141 siguen sin abrirse desde la sesión; ningún programa 2027 anunciado. 0 ayudas nuevas y sin cambios de código; volver a mirar cuando las cámaras publiquen los programas 2027 (hacia marzo de 2027). Revisada el 5/12/2026 (tarde): las fichas TR0000006433/6435 de Pyme Cibersegura 2026 y Pyme Digital 2026 de Bilbao siguen sin poder leerse desde la sesión (el permiso de WebFetch para sede.camara.es no se aprueba de forma desatendida) y la búsqueda no encuentra plazos de sus ediciones 2026: solo las de 2025 (Pyme Cibersegura del 15/04 al 19/09/2025, cerrada) y el Diagnóstico de Innovación Comercial 2026 de Bilbao, cerrado el 16/11/2026. Ningún programa 2027 anunciado. 0 ayudas nuevas; para leer esas fichas hace falta un sondeo desde GitHub Actions o volver a mirar cuando abran los programas 2027. Revisada el 5/12/2026 con un sondeo desde GitHub Actions (run 47549341338, como EskubatBot): el listado de sede.camara.es sí se lee desde Actions (Bilbao, Gipuzkoa y Álava responden 200), pero el aviso de la sede dice que sus condiciones de uso prohíben cualquier técnica de automatización, así que no se debe hacer un lector y solo cabe añadir fichas a mano en cache/ayudas_extra.json. Bilbao muestra Pyme Cibersegura 2026, Pyme Digital 2026 y Diagnóstico de Innovación Comercial 2026 (este cerró el 16/11/2026), Álava el DIC 2026 y Gipuzkoa nada de 2026-2027; no he podido confirmar plazos abiertos de Pyme Cibersegura ni Pyme Digital 2026 de Bilbao (sus fichas TR0000006433/6435/6141 no se leen desde la sesión) y no hay ningún programa 2027. 0 ayudas nuevas; en la próxima pasada leer a mano esas tres fichas de Bilbao y, si siguen en plazo, añadirlas a cache/ayudas_extra.json. Reabierta (30/11/2026, cuestión manual-fuente-camaras-comercio): el responsable confirma permitir sede.camara.es y retomar la tarea cuando abran los programas de 2027 (InnoCámaras, Xpande, TICCámaras, MOB). En cada pasada, comprobar primero si el listado de la sede abre y si hay algún programa 2027 abierto; si aún no hay ninguno, dejarla pendiente sin cambios y pasar a otra tarea. Nota anterior: El listado de trámites de la sede electrónica de las cámaras (sede.camara.es/sede/bilbao) no se puede leer desde la sesión (la petición de acceso al dominio no se aprueba); solo se leen fichas sueltas como la de MOB 2026, que cerró el 16/11/2026. Ninguna ayuda de las cámaras está hoy en publico/ayudas.json y no he encontrado ninguna abierta, así que no se esperan ayudas nuevas por ahora. Hace falta que el responsable permita sede.camara.es (cuestión manual-fuente-camaras-comercio) o retomarla cuando las cámaras abran los programas de 2027."
+  "nota": "Revisada el 7/12/2026 (09:40): la búsqueda no encuentra ningún programa 2027 de las cámaras de Bilbao, Gipuzkoa ni Álava; lo último de Bilbao es Pyme Cibersegura (cerrada) y la ficha TR0000006163 de Gipuzkoa no se lee desde la sesión. 0 ayudas nuevas y sin cambios de código; no volver a mirar antes del 1/03/2027. Revisada el 5/12/2026 (noche): la ficha de la sede de Bilbao TR0000006435 (Convocatoria Pyme Cibersegura 2026, https://sede.camara.es/sede/bilbao/tramites/TR0000006435) se ha podido leer y dice plazo del 12/03/2026 09:00 al 07/09/2026 14:00, «El plazo de presentación de solicitudes ha finalizado». Las fichas TR0000006433 (Pyme Digital 2026, previsiblemente con el mismo calendario) y TR0000006141 siguen sin abrirse desde la sesión; ningún programa 2027 anunciado. 0 ayudas nuevas y sin cambios de código; volver a mirar cuando las cámaras publiquen los programas 2027 (hacia marzo de 2027). Revisada el 5/12/2026 (tarde): las fichas TR0000006433/6435 de Pyme Cibersegura 2026 y Pyme Digital 2026 de Bilbao siguen sin poder leerse desde la sesión (el permiso de WebFetch para sede.camara.es no se aprueba de forma desatendida) y la búsqueda no encuentra plazos de sus ediciones 2026: solo las de 2025 (Pyme Cibersegura del 15/04 al 19/09/2025, cerrada) y el Diagnóstico de Innovación Comercial 2026 de Bilbao, cerrado el 16/11/2026. Ningún programa 2027 anunciado. 0 ayudas nuevas; para leer esas fichas hace falta un sondeo desde GitHub Actions o volver a mirar cuando abran los programas 2027. Revisada el 5/12/2026 con un sondeo desde GitHub Actions (run 47549341338, como EskubatBot): el listado de sede.camara.es sí se lee desde Actions (Bilbao, Gipuzkoa y Álava responden 200), pero el aviso de la sede dice que sus condiciones de uso prohíben cualquier técnica de automatización, así que no se debe hacer un lector y solo cabe añadir fichas a mano en cache/ayudas_extra.json. Bilbao muestra Pyme Cibersegura 2026, Pyme Digital 2026 y Diagnóstico de Innovación Comercial 2026 (este cerró el 16/11/2026), Álava el DIC 2026 y Gipuzkoa nada de 2026-2027; no he podido confirmar plazos abiertos de Pyme Cibersegura ni Pyme Digital 2026 de Bilbao (sus fichas TR0000006433/6435/6141 no se leen desde la sesión) y no hay ningún programa 2027. 0 ayudas nuevas; en la próxima pasada leer a mano esas tres fichas de Bilbao y, si siguen en plazo, añadirlas a cache/ayudas_extra.json. Reabierta (30/11/2026, cuestión manual-fuente-camaras-comercio): el responsable confirma permitir sede.camara.es y retomar la tarea cuando abran los programas de 2027 (InnoCámaras, Xpande, TICCámaras, MOB). En cada pasada, comprobar primero si el listado de la sede abre y si hay algún programa 2027 abierto; si aún no hay ninguno, dejarla pendiente sin cambios y pasar a otra tarea. Nota anterior: El listado de trámites de la sede electrónica de las cámaras (sede.camara.es/sede/bilbao) no se puede leer desde la sesión (la petición de acceso al dominio no se aprueba); solo se leen fichas sueltas como la de MOB 2026, que cerró el 16/11/2026. Ninguna ayuda de las cámaras está hoy en publico/ayudas.json y no he encontrado ninguna abierta, así que no se esperan ayudas nuevas por ahora. Hace falta que el responsable permita sede.camara.es (cuestión manual-fuente-camaras-comercio) o retomarla cuando las cámaras abran los programas de 2027.",
+  "noAntes": "2027-03-01"
  },
  {
   "id": "fuente-fundacion-mutua",
@@ -1788,7 +1790,8 @@
   "prioridad": 49,
   "estado": "pendiente",
   "fecha": "2026-12-03",
-  "nota": "Revisada el 3/12/2026: no hay nada abierto. Basque Internships del Guggenheim (otoño de 2026) cerró el 13/04/2026 y ya tiene seleccionados, el Basque Artist Program cerró el 26/06/2026 y la búsqueda no encuentra la edición 2026-2027 de las Ayudas a la investigación artística BBK-Museo del Bellas Artes (la página de empleo y becas no se deja leer desde la sesión). 0 ayudas nuevas; volver a mirar desde marzo de 2027, cuando abren Basque Internships y las becas Gondra Barandiarán."
+  "nota": "Revisada el 3/12/2026: no hay nada abierto. Basque Internships del Guggenheim (otoño de 2026) cerró el 13/04/2026 y ya tiene seleccionados, el Basque Artist Program cerró el 26/06/2026 y la búsqueda no encuentra la edición 2026-2027 de las Ayudas a la investigación artística BBK-Museo del Bellas Artes (la página de empleo y becas no se deja leer desde la sesión). 0 ayudas nuevas; volver a mirar desde marzo de 2027, cuando abren Basque Internships y las becas Gondra Barandiarán.",
+  "noAntes": "2027-03-01"
  },
  {
   "id": "fuente-bizkaialde",
@@ -2150,7 +2153,8 @@
   "prioridad": 33,
   "estado": "pendiente",
   "fecha": "2026-12-05",
-  "nota": "Revisada el 5/12/2026: sigue sin haber ninguna convocatoria de la Fundación Mutualidad abierta ni anunciada para 2027; la búsqueda solo trae la Red de Ayudas y Becas 2026 (cerrada el 21/10/2026) y los Premios 2026 (cerrados el 06/05/2026), y la web oficial sigue sin poder leerse desde la sesión (el permiso de acceso no se responde). 0 ayudas nuevas; volver a mirar desde el 15/03/2027 por los premios (abril) y desde septiembre de 2027 por las ayudas y becas."
+  "nota": "Revisada el 5/12/2026: sigue sin haber ninguna convocatoria de la Fundación Mutualidad abierta ni anunciada para 2027; la búsqueda solo trae la Red de Ayudas y Becas 2026 (cerrada el 21/10/2026) y los Premios 2026 (cerrados el 06/05/2026), y la web oficial sigue sin poder leerse desde la sesión (el permiso de acceso no se responde). 0 ayudas nuevas; volver a mirar desde el 15/03/2027 por los premios (abril) y desde septiembre de 2027 por las ayudas y becas.",
+  "noAntes": "2027-03-15"
  },
  {
   "id": "fuente-fundacion-ama",
@@ -2540,7 +2544,8 @@
   "prioridad": 35,
   "estado": "pendiente",
   "fecha": "2026-12-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026)."
+  "nota": "Añadida en la revisión mensual de mejora continua (1/12/2026).",
+  "noAntes": "2027-02-01"
  },
  {
   "id": "bdns-fuera-locales-directas",
@@ -3449,7 +3454,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 51,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2027-01-01",
+  "nota": "El Fondo Social 2026-27 de la UNED tiene abiertas dos convocatorias (las bases de CAD y Grados van en un solo PDF, así que las tres de la página son dos): CAD/Grados (exención total o parcial de matrícula) y Másteres habilitantes (hasta el 50 % del crédito), ambas con plazo general del 8/10/2026 al 8/01/2027 y tres meses desde la denegación para quien la recibió después; no teníamos ninguna. Como son solo 2-3 al año y las bases son PDF sin datos abiertos, las he añadido a mano en cache/ayudas_extra.json (2 ayudas nuevas esperadas en el recolector de las 05:41) en lugar de escribir un lector, y dejo la tarea uned-fondo-social-2027-28 para el curso siguiente; las becas Santander de prácticas (2.ª edición) cerraron el 02/10/2026."
  },
  {
   "id": "fuente-fagor-herrigintza",
@@ -3904,5 +3911,18 @@
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar fuente-practicas-instituciones-ue (1/1/2027).",
   "noAntes": "2027-02-10"
+ },
+ {
+  "id": "uned-fondo-social-2027-28",
+  "titulo": "Publicar el Fondo Social 2027-28 de la UNED cuando salgan las bases (octubre de 2027)",
+  "detalle": "El Fondo Social de la UNED se convoca cada curso con plazo general de octubre a enero (2026-27: del 8/10/2026 al 8/01/2027, más tres meses desde la denegación de la beca general para quien la recibió después). A finales de septiembre de 2027, buscar con WebSearch las bases 2027-28 (Convocatoria-Fondo-Social-CAD-y-Grados-27-28.pdf y la de Másteres habilitantes) en https://www.uned.es/universidad/inicio/estudiantes/becas-y-ayudas/fondo-social.html y añadirlas a cache/ayudas_extra.json como las de 2026-27 (extra-uned-fondo-social-…), con organismo «UNED (Universidad Nacional de Educación a Distancia)» y ámbito estado. Mirar también si hay nueva edición de las becas Santander de complemento a prácticas. No hacer antes del 20/09/2027.",
+  "fuente": "UNED",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 171,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar fuente-uned-fondo-social. No hacer antes del 20/09/2027.",
+  "noAntes": "2027-09-20"
  }
 ]

@@ -871,5 +871,39 @@
     "para": [
       "particular"
     ]
+  },
+  {
+    "id": "extra-uned-fondo-social-cad-grados-2026-27",
+    "titulo": "Convocatoria de becas del Fondo Social para el curso académico 2026/2027 (Curso de Acceso para mayores de 25 años y Grados)",
+    "url": "https://www.uned.es/universidad/dam/inicio/estudiantes/becas/fondo-social/Convocatoria-Fondo-Social-CAD-y-Grados-26-27.pdf",
+    "fuente": "uned.es",
+    "organismo": "UNED (Universidad Nacional de Educación a Distancia)",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-10-08",
+    "fin": "2027-01-08",
+    "resumen": "Exención total o parcial de los precios públicos de matrícula de la UNED (sin tasas de secretaría ni seguro escolar) para estudiantes del Curso de Acceso para mayores de 25 años y de grado a quienes se denegó la beca general del Ministerio, de Cataluña o del Gobierno Vasco, sobre todo por circunstancias socioeconómicas sobrevenidas. Plazo general del 8/10/2026 al 8/01/2027 para quien recibió la propuesta de denegación de la beca antes del 8/10/2026; si la recibió después, tiene tres meses desde esa propuesta. Se pide por registro electrónico de la UNED, registros de cualquier administración u oficinas de Correos (código Fondo Social U02800201).",
+    "dirigido": "Estudiantes de la UNED con residencia en España, matriculados en el Curso de Acceso para mayores de 25 años o en un grado, a quienes se denegó la beca general (Ministerio, Cataluña o Gobierno Vasco), sin otra beca para estudios superiores y con al menos el 50 % de los créditos aprobados el curso anterior (mínimo 24), salvo excepciones justificadas.",
+    "para": [
+      "particular"
+    ]
+  },
+  {
+    "id": "extra-uned-fondo-social-masteres-2026-27",
+    "titulo": "Convocatoria de becas del Fondo Social para el curso académico 2026/2027 (Másteres Universitarios habilitantes)",
+    "url": "https://www.uned.es/universidad/inicio/dam/jcr:ac40538e-a0bc-4d8a-ad47-ac4117981bbe/13.05_F%20-%20convocatoria%20de%20becas%20del%20Fondo%20Social%20para%20el%20curso%20acad%C3%A9mico%20.pdf",
+    "fuente": "uned.es",
+    "organismo": "UNED (Universidad Nacional de Educación a Distancia)",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-10-08",
+    "fin": "2027-01-08",
+    "resumen": "Reducción de hasta el 50 % del precio de cada crédito de matrícula (sin tasas de secretaría ni seguro escolar) para estudiantes de másteres universitarios habilitantes de la UNED a quienes se denegó la beca general del Ministerio, de Cataluña o del Gobierno Vasco. Plazo general del 8/10/2026 al 8/01/2027 para quien recibió la propuesta de denegación de la beca antes del 8/10/2026; si la recibió después, tiene tres meses desde esa propuesta. Se pide por registro electrónico de la UNED, registros de cualquier administración u oficinas de Correos (código Fondo Social U02800201).",
+    "dirigido": "Estudiantes de la UNED con residencia en España, matriculados en un máster universitario habilitante para una profesión regulada, a quienes se denegó la beca general (Ministerio, Cataluña o Gobierno Vasco), sin otra beca para estudios superiores y con al menos el 50 % de los créditos aprobados el curso anterior (mínimo 24), salvo excepciones justificadas.",
+    "para": [
+      "particular"
+    ]
   }
 ]
