@@ -3545,9 +3545,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 3,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "Álava: el cierre sacado del anuncio del BOTHA solo se calculaba con el texto de la pasada anterior, así que una ayuda publicada salía cerrada, se borraba su texto y en la pasada siguiente volvía abierta con el plazo genérico de la sede (garantías de alquiler para arrendadores cerró el 15/10/2026 y el transporte a piscinas el 06/07/2026); ahora se repite con el texto recién bajado y ambas quedan retiradas de forma estable. SGAE: cuando fundacionsgae.org no responde (fetch failed en todas las páginas) el lector devolvía 0 registros «ok» y se perdían la Composición 2027 y la de autores audiovisuales; ahora falla y se conservan las fichas anteriores. No se esperan ayudas nuevas: dos fichas de Álava cerradas dejan de aparecer a ratos y las de SGAE dejan de desaparecer; la primera prueba real será el recolector de las 05:41."
  },
  {
   "id": "plan-vigilancias-formato",
@@ -3692,5 +3692,17 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+ },
+ {
+  "id": "lectores-pequenos-web-caida",
+  "titulo": "Que los lectores de MAPFRE, AECC, UPV/EHU y Mondragon fallen (y conserven sus fichas) cuando no leen ninguna página",
+  "detalle": "Qué: aplicar a recolector/mapfre.js, aecc.js, ehu.js y mondragon.js la misma regla que a sgae.js (tarea fichas-intermitentes): si no se ha podido leer ninguna página de la fuente, lanzar un error para que el recolector conserve las fichas de la publicación anterior. Por qué: son fuentes con pocos registros (media por debajo de 4), así que la regla general de caída brusca no las cubre y una caída de su web quita sus fichas de la app hasta la pasada siguiente, como pasaba con la Fundación SGAE.",
+  "fuente": "Fundación MAPFRE · AECC · UPV/EHU · Mondragon Unibertsitatea",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 159,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar fichas-intermitentes (1/1/2027)."
  }
 ]

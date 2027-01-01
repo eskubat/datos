@@ -169,5 +169,10 @@ export async function recoger(log = console.log) {
     });
   });
   log(`Fundación SGAE: ${lista.length} páginas (${descubiertas} desde el catálogo, ${delMapa} desde el mapa del sitio), ${leidas} leídas, ${items.length} con plazo abierto`);
+  // Web caída (tarea fichas-intermitentes, 1/1/2027): si no se ha podido leer ninguna página, la fuente falla y el
+  // recolector conserva las fichas de la publicación anterior. Antes devolvía 0 registros «ok» y las ayudas vigentes
+  // (p. ej. Ayudas a la Composición 2027) desaparecían hasta la pasada siguiente (43 vaivenes en diciembre); con una
+  // media de unos 3 registros, la regla general de caída brusca (media de 4 o más) no lo detecta.
+  if (lista.length && !leidas) throw new Error(`no se pudo leer ninguna de las ${lista.length} páginas de fundacionsgae.org`);
   return items;
 }

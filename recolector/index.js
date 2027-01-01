@@ -374,10 +374,12 @@ export function finBothaAraba(a, textoFuente) {
   }
   return null;
 }
-function finAraba(a) {
+// Sin texto, lee el de la pasada anterior (cache/fuentes/<id>.txt); después de bajar la documentación se vuelve a
+// llamar con el texto de esta pasada (ver «Cierre leído de la documentación nueva»).
+function finAraba(a, textoNuevo) {
   if (!String(a.id).startsWith('ara-') || a.permanente) return;
-  let texto = '';
-  try { texto = fs.readFileSync(path.join('cache', 'fuentes', nombreFuente(a.id)), 'utf8'); } catch { return; }
+  let texto = textoNuevo || '';
+  if (!texto) { try { texto = fs.readFileSync(path.join('cache', 'fuentes', nombreFuente(a.id)), 'utf8'); } catch { return; } }
   const c = finBothaAraba(a, texto);
   if (!c) return;
   const generico = /^\s*abierto\s*\(/i.test(a.estadoFuente || '');
@@ -876,6 +878,7 @@ async function main() {
       if (aj.ocultar) { ocultadas++; return false; }
       if (aj.ocultarHastaFicha) { a._hastaFicha = { huellaFicha: aj.huellaFicha || '' }; hastaFicha++; return true; }
       for (const [k, v] of Object.entries(aj)) if (k !== 'unidaA' && k !== 'motivo') a[k] = v;
+      a._ajustada = true;
       cambiadas++;
       return true;
     });
@@ -1059,7 +1062,22 @@ async function main() {
   {
     const cerradas = [];
     let conFin = 0;
+    // Álava (tarea fichas-intermitentes, 1/1/2027): finAraba calculaba el cierre del anuncio del BOTHA solo con el
+    // texto de la pasada anterior. Si la ayuda estaba publicada, salía cerrada y se borraba su texto; en la pasada
+    // siguiente, sin texto, volvía a salir abierta con el plazo genérico de la sede («ABIERTO (… - 31/12/2048)»), y
+    // así cada vez (p. ej. garantías de alquiler para arrendadores, 229 vaivenes en diciembre). Se repite con el
+    // texto de esta pasada para que el resultado no dependa de si la ayuda estaba publicada antes.
+    let cerradasAraba = 0;
     ayudas = ayudas.filter((a) => {
+      const ajustada = a._ajustada; delete a._ajustada;
+      if (String(a.id).startsWith('ara-') && !ajustada && fuentes[a.id]) {
+        const finAntes = a.fin;
+        finAraba(a, fuentes[a.id]);
+        if (a.fin !== finAntes) {
+          a.estado = estado(a);
+          if (a.estado === 'cerrada') { cerradas.push(a.id); cerradasAraba++; delete fuentes[a.id]; return false; }
+        }
+      }
       if (a.fin || a.permanente || !fuentes[a.id]) return true;
       finDelTexto(a);
       if (!a.fin) return true;
@@ -1069,7 +1087,7 @@ async function main() {
       cerradas.push(a.id); delete fuentes[a.id];
       return false;
     });
-    log(`Cierre leído de la documentación nueva: ${conFin} con fecha de fin, ${cerradas.length} cerradas y retiradas${cerradas.length ? ' · ' + cerradas.slice(0, 40).join(', ') : ''}`);
+    log(`Cierre leído de la documentación nueva: ${conFin} con fecha de fin, ${cerradas.length} cerradas y retiradas (${cerradasAraba} de Álava por el anuncio del BOTHA)${cerradas.length ? ' · ' + cerradas.slice(0, 40).join(', ') : ''}`);
   }
   // Fuera los textos de ayudas que ya no existen
   const vivos = new Set(Object.keys(fuentes).map(nombreF));
