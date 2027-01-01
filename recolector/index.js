@@ -18,16 +18,16 @@ import * as mapfre from './mapfre.js';
 import * as aecc from './aecc.js';
 import * as oarsoaldea from './oarsoaldea.js';
 import { claveLinea, clavesParecidas, mesCerca, esLineaOD, lineaODDeAyuda } from './historico.js';
-import { aplicar, huella, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
+import { aplicar, huella, huellaEstable, huellaOrden, huellaContenido, fichaVigente } from './resumen.js';
 import { vistaRevision, huellasDocs, leerRevisados, guardarRevisados, DIR_REVISION } from './revision.js';
-import { documentacion, quitaRepetidas } from './enlaces.js';
+import { documentacion, quitaRepetidas, esPantallaAntibot } from './enlaces.js';
 import { docsCopiados } from './textos.js';
 import { resolver, estatal, fundacion, POR_ID, CATALOGO } from './organismos.js';
 import { aplicarTitulos } from './titulos.js';
 import { convocatoriasUE, ayudasDirectasUE, textoTopicsExtra, topicDeUrl } from './europa.js';
 import { esPosibleNoticia, cotejar, extras, separar } from './noticias.js';
 import { prepararProximas, aplicarProximas } from './proximas.js';
-import { aplicarCriterios, pendientesCriterios } from './criterios.js';
+import { aplicarCriterios, pendientesCriterios, huellaC } from './criterios.js';
 import { detectarParecidas } from './parecidas.js';
 import { resolverPedidos } from './docspedidos.js';
 
@@ -1053,6 +1053,8 @@ async function main() {
   const DIR_F = path.join('cache', 'fuentes');
   fs.mkdirSync(DIR_F, { recursive: true });
   const nombreF = (id) => String(id).replace(/[^\w.-]/g, '_').slice(0, 60) + '-' + huella(id).slice(0, 8) + '.txt';
+  // Textos anteriores con la pantalla antibots de bizkaia.eus (tarea bizkaia-captcha-fuentes, 1/1/2027): ver más abajo
+  const conAntibot = {};
   for (const a of ayudas) {
     // Convocatorias europeas (ue-…): el extracto del Funding & Tenders Portal (líneas, importes, duración) se
     // conserva siempre y los documentos propios (docs_extra, página del proyecto) van detrás. En las demás
@@ -1064,7 +1066,10 @@ async function main() {
     // Convocatorias europeas añadidas a mano: texto del topic del Funding & Tenders Portal (tarea msca-extra-texto-topic)
     if (a._topicUE) partes.push(`### Ficha del topic (Funding & Tenders Portal): ${a._topicUE.url}\n${a._topicUE.texto}`);
     const t = sinSecretos(quitaRepetidas(partes.filter(Boolean).join('\n\n').trim()));
-    if (t) { fuentes[a.id] = t; fs.writeFileSync(path.join(DIR_F, nombreF(a.id)), t); }
+    if (t) {
+      try { const antes = fs.readFileSync(path.join(DIR_F, nombreF(a.id)), 'utf8'); if (/Your support ID is|testing whether you are a human visitor/i.test(antes)) conAntibot[a.id] = antes; } catch {}
+      fuentes[a.id] = t; fs.writeFileSync(path.join(DIR_F, nombreF(a.id)), t);
+    }
     delete a._texto; delete a._docs; delete a._ficha; delete a._urls; delete a._extractos; delete a._secciones; delete a._topicUE; delete a._partes;
   }
   // Cierre leído de la documentación recién descargada (tarea bdns-plazo-segun-bases, 22/11): finDelTexto solo veía
@@ -1108,6 +1113,28 @@ async function main() {
   for (const viejo of ['fuentes.json', 'pdfs.json']) fs.rmSync(path.join('cache', viejo), { force: true });
   let cacheRes = {};
   try { cacheRes = JSON.parse(fs.readFileSync(path.join('cache', 'resumenes.json'), 'utf8')); } catch {}
+  // Fichas hechas con un texto que llevaba la pantalla antibots de bizkaia.eus en alguna sección: ahora esas secciones
+  // ya no se guardan (enlaces.js). Si lo único que ha cambiado es que han desaparecido, la ficha sigue valiendo (la
+  // pantalla no aportaba nada) y se le ponen las huellas del texto nuevo, para que no vuelva a la cola sin motivo.
+  // Si en su lugar ha entrado el documento de verdad, la ficha vuelve a la cola para rehacerla con él.
+  {
+    let migradas = 0, critMigrados = 0;
+    let critAntibot = {};
+    if (Object.keys(conAntibot).length) { try { critAntibot = JSON.parse(fs.readFileSync(path.join('cache', 'criterios.json'), 'utf8')); } catch {} }
+    for (const [id, antes] of Object.entries(conAntibot)) {
+      const c = cacheRes[id]; const t = fuentes[id];
+      if (!c || !t || fichaVigente(c, id, t) || !fichaVigente(c, id, antes)) continue;
+      const limpio = antes.split(/\n\n(?=### )/).filter((p) => !esPantallaAntibot(p.slice(p.indexOf('\n') + 1))).join('\n\n');
+      if (limpio !== t) continue;
+      Object.assign(c, { h: huella(t), he: huellaEstable(id, t), ho: huellaOrden(id, t), hc: huellaContenido(id, t) });
+      // Lo mismo para los criterios de filtro hechos con el texto anterior
+      if (critAntibot[id] && critAntibot[id].h === huellaC(antes)) { critAntibot[id].h = huellaC(t); critMigrados++; }
+      migradas++;
+    }
+    if (migradas) fs.writeFileSync(path.join('cache', 'resumenes.json'), JSON.stringify(cacheRes));
+    if (critMigrados) fs.writeFileSync(path.join('cache', 'criterios.json'), JSON.stringify(critAntibot));
+    log(`Fichas con la pantalla antibots quitada de su texto (siguen valiendo): ${migradas} de ${Object.keys(conAntibot).length} textos que la llevaban`);
+  }
   log(`Resúmenes aplicados: ${aplicar(ayudas, fuentes, cacheRes)}`);
   // Criterios de filtro (docs/CRITERIOS.md): hijos, familia, vivienda, sector, ingresos
   try {

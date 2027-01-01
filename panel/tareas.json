@@ -3541,9 +3541,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 8,
-  "estado": "pendiente",
-  "fecha": "2026-12-28",
-  "nota": "Detectado por la tarea de fichas el 28/12/2026 a las 18:00."
+  "estado": "hecha",
+  "fecha": "2027-01-01",
+  "nota": "La pantalla antibots de bizkaia.eus estaba en 96 textos de cache/fuentes (97 secciones: fichas de prestaciones y, sobre todo, bases y anuncios del BOB enlazados desde la BDNS). Ahora enlaces.js la trata como descarga fallida (no se guarda, se descarta también de la caché de documentos y del texto anterior, y si la ficha principal sale del texto anterior se recorren sus demás secciones), e index.js mantiene válidas (con huellas nuevas, también en criterios) las fichas cuyo texto solo pierde esa pantalla, para no devolver unas 60 a la cola. Además he recuperado del historial de git el texto bueno de 33 secciones (las 5 prestaciones de la tarea, pnc-incapacidad, pnc-jubilación y 26 de la BDNS/BOB): esas fichas vuelven una vez a la cola para rehacerse con el documento real; no se esperan ayudas nuevas. La primera prueba real será el recolector de las 05:41."
  },
  {
   "id": "bdns-documentos-cortados-200k",
@@ -3746,5 +3746,17 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar fichas-intermitentes (1/1/2027)."
+ },
+ {
+  "id": "bizkaia-antibot-bob-diciembre",
+  "titulo": "Conseguir el texto de los anuncios del BOB que bizkaia.eus tapa con la pantalla antibots",
+  "detalle": "Tras bizkaia-captcha-fuentes quedan 64 secciones sin texto bueno en el historial: casi todas son la portada del BOB (no importa), pero unas 15 son PDF del BOB de diciembre de 2026 (p. ej. Bao_bob/2026/12/29/II-6918_cas.pdf, 2026/12/22/I-1447_cas.pdf, 2026/12/18/I-1436_cas.pdf) y el decreto de 2016 (20160720a138.pdf) que usan 24 convocatorias de la BDNS. Mirar si el lector de boletines (sumarios del BOB) o el flujo «Documentos pedidos» llegan a esos PDF por otra URL y, si no, si la BDNS trae el mismo texto como documento. Revisar también que docspedidos.js y boletines.js no guarden la pantalla (cache/pedidos/bob-bob-2026a200-i-1174-.txt la tiene).",
+  "fuente": "Revisión de fichas",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 160,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Detectado al cerrar bizkaia-captcha-fuentes."
  }
 ]

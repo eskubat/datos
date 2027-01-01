@@ -24,6 +24,15 @@ const MAX_ENLACES = 12; // antes 8: se quedaban fuera anexos y bases de las conv
 const DIAS = 30;
 const sha = (u) => crypto.createHash('sha1').update(u).digest('hex').slice(0, 16);
 const hoy = () => new Date().toISOString().slice(0, 10);
+// Pantalla de verificación antibots de bizkaia.eus (tarea bizkaia-captcha-fuentes, 1/1/2027): «Please enable
+// JavaScript to view the page content. Your support ID is: …  What code is in the image?», unos 385 caracteres con
+// estado 200. Desde mediados de diciembre llegaba en lugar de fichas de prestaciones y bases de la BDNS, se guardaba
+// como documento bueno, la huella cambiaba y las fichas volvían a la cola sin texto. Se trata como descarga fallida
+// (se conserva la copia o el texto anterior) y nunca se usa como texto de una sección.
+export const esPantallaAntibot = (t) => {
+  const x = String(t || '');
+  return x.length < 3000 && (/Your support ID is/i.test(x) || /testing whether you are a human visitor/i.test(x) || (/Please enable JavaScript to view the page content/i.test(x) && /code is in the image/i.test(x)));
+};
 
 function pdfATexto(buf) {
   const f = path.join(os.tmpdir(), 'eskubat-' + Math.random().toString(36).slice(2) + '.pdf');
@@ -164,7 +173,9 @@ async function bajar(url) {
     // Word (.docx): ZIP con word/document.xml (las URL de egoitza.araba.eus acaban en «-docx», sin extensión)
     if (buf.slice(0, 2).toString() === 'PK') { const t = docxATexto(buf); return t ? { tipo: 'docx', texto: limpiaPdf(t) } : { estado: 415 }; }
     const html = decodificar(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
-    return { tipo: 'html', html, texto: sinRepetidos(cuerpoHtml(html)) };
+    const txt = sinRepetidos(cuerpoHtml(html));
+    if (esPantallaAntibot(txt)) return { estado: 403, antibot: true };
+    return { tipo: 'html', html, texto: txt };
   } catch (e) { return { estado: 0 }; } finally { clearTimeout(t); }
 }
 
@@ -182,20 +193,22 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
   let indice = {};
   try { indice = JSON.parse(fs.readFileSync(INDICE, 'utf8')); } catch {}
   const limite = new Date(Date.now() - DIAS * 864e5).toISOString().slice(0, 10);
-  const leer = (u) => { const e = indice[u]; if (!e || !e.ok) return null; try { return JSON.parse(fs.readFileSync(path.join(DIR, sha(u) + '.json'), 'utf8')); } catch { return null; } };
+  const leer = (u) => { const e = indice[u]; if (!e || !e.ok) return null; try { const c = JSON.parse(fs.readFileSync(path.join(DIR, sha(u) + '.json'), 'utf8')); return c && !esPantallaAntibot(c.texto) ? c : null; } catch { return null; } };
   // cache/docs_refrescar.json ({url: "AAAA-MM-DD"}): documentos que se vuelven a bajar aunque estén en caché,
   // mientras su descarga guardada sea anterior a esa fecha (p. ej. tras cambiar cómo se limpia un PDF): se baja una
   // sola vez, no en cada pasada del día
   let refrescar = {};
   try { refrescar = JSON.parse(fs.readFileSync(path.join('cache', 'docs_refrescar.json'), 'utf8')); } catch {}
   const refrescados = new Set();
-  let nuevos = 0, fallos = 0, respaldos = 0;
+  let nuevos = 0, fallos = 0, respaldos = 0, antibots = 0;
   const estados = {}; // url → estado HTTP del último fallo (0: sin respuesta)
   // `partes`: solo esas partes del documento (ver recortaPartes); se guarda con otra clave, porque el mismo
   // documento entero puede servir a otra ayuda
   const obtener = async (url, partes) => {
     const u = partes && partes.length ? `${url}#partes=${sha(partes.join('|'))}` : url;
     let e = indice[u];
+    // Copia guardada que en realidad es la pantalla antibots (de antes de detectarla): no vale, se vuelve a bajar
+    if (e && e.ok && !leer(u)) e = undefined;
     // Copia buena guardada antes de volver a bajarla: si la nueva descarga falla (la web no responde en esa pasada),
     // se sigue usando, para que el texto de la ayuda no se quede solo con el extracto y su ficha no vuelva a la cola
     let previa = null;
@@ -210,6 +223,7 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
       previa = c;
     }
     const r = await bajar(url);
+    if (r.antibot) antibots++;
     if (r.texto && partes && partes.length) r.texto = recortaPartes(r.texto, partes);
     if (r.texto && r.texto.length > 80) {
       const guardado = { tipo: r.tipo, max: limiteDe(url), texto: r.texto.slice(0, limiteDe(url)), enlaces: r.html ? enlacesDe(r.html, url).slice(0, 25) : [] };
@@ -229,9 +243,10 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
   await enParalelo(ayudas, 4, async (a) => {
     // Secciones «### Título: url» del texto anterior de la ayuda
     const anteriores = new Map();
+    const titulos = new Map();
     for (const p of String(previo(a) || '').split(/\n\n(?=### )/)) {
-      const m = p.match(/^### .*: (\S+)\n([\s\S]+)$/);
-      if (m && m[2].trim().length > 80 && !anteriores.has(m[1])) anteriores.set(m[1], m[2]);
+      const m = p.match(/^### (.*): (\S+)\n([\s\S]+)$/);
+      if (m && m[3].trim().length > 80 && !esPantallaAntibot(m[3]) && !anteriores.has(m[2])) { anteriores.set(m[2], m[3]); titulos.set(m[2], m[1]); }
     }
     const obtenerOPrevio = async (u, partes) => {
       const d = await obtener(u, partes);
@@ -247,7 +262,14 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
     // Ficha ya leída por el lector de la fuente (p. ej. la sede de Álava, que sin cookies solo da la plantilla)
     const principal = a._ficha ? { texto: a._ficha, enlaces: [] } : a.url ? await obtenerOPrevio(a.url, a._partes) : null;
     if (principal) add('Ficha oficial', a.url, principal.texto);
+    // Ficha tomada del texto anterior (hoy no se pudo bajar, p. ej. por la pantalla antibots): no trae sus enlaces,
+    // así que se recorren primero las demás secciones de ese texto, en su orden y con su título, para que el texto
+    // y la huella queden como estaban
+    const deAntes = principal && principal.tipo === 'previo'
+      ? [...anteriores.keys()].filter((u) => u !== a.url && !alFinal(a).includes(u)).map((u) => ({ url: u, texto: titulos.get(u), hijo: true }))
+      : [];
     const cola = [
+      ...deAntes,
       // Ayuda conservada de una fuente que hoy falló: primero las secciones de su texto anterior, en su orden y con
       // su título (marcadas como hijo: sus enlaces ya estaban en la lista), para que el texto y la huella no cambien
       ...(a._secciones || []).filter((s) => !alFinal(a).includes(s.url)).map((s) => ({ ...s, hijo: true })),
@@ -282,7 +304,7 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
     if (texto || fin.length) res[a.id] = [texto, ...fin].filter(Boolean).join('\n\n');
   });
   fs.writeFileSync(INDICE, JSON.stringify(indice));
-  log(`Documentación: ${Object.keys(res).length} ayudas con texto, ${nuevos} documentos nuevos, ${fallos} sin acceso, ${respaldos} tomados del texto anterior por fallo de descarga (caché: ${Object.keys(indice).length})`);
+  log(`Documentación: ${Object.keys(res).length} ayudas con texto, ${nuevos} documentos nuevos, ${fallos} sin acceso, ${respaldos} tomados del texto anterior por fallo de descarga, ${antibots} pantallas antibots descartadas (caché: ${Object.keys(indice).length})`);
   return res;
 }
 
