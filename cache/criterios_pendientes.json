@@ -1,5 +1,16 @@
 [
  {
+  "id": "eus-fempa-ayudas-a-la-promocion-del-capital-humano-y-del-trabajo-en-red-2027",
+  "h": "9c51ac05c45e4382",
+  "titulo": "Ayudas a la promoción del capital humano y del trabajo en red",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-promocion-del-capital-humano-y-del-tra-28110cc2.txt",
+  "revisar": false
+ },
+ {
   "id": "eus-fempa-ayudas-a-la-mejora-de-la-comercializacion-mediante-campanas-de-promocion-de-los-productos-pesqueros-y-acuicolas-2027",
   "h": "865ba6a57aedd920",
   "titulo": "Ayudas a la mejora de la comercialización mediante campañas de promoción de los productos pesqueros y acuícolas",
@@ -370,6 +381,19 @@
    "social"
   ],
   "archivo": "cache/fuentes/eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-31808972.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
+  "h": "e583f621fa7e4be9",
+  "titulo": "Ayudas mensuales para familias con hijas o hijos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
   "revisar": true
  },
  {

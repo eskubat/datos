@@ -591,6 +591,19 @@
   "docsSinCambios": 5
  },
  {
+  "id": "eus-fempa-ayudas-a-la-promocion-del-capital-humano-y-del-trabajo-en-red-2027",
+  "h": "f884e96179e0d687",
+  "titulo": "Ayudas a la promoción del capital humano y del trabajo en red",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-promocion-del-capital-humano-y-del-tra-28110cc2.txt",
+  "caracteres": 297503,
+  "archivoRevision": "cache/revision/eus-fempa-ayudas-a-la-promocion-del-capital-humano-y-del-tra-28110cc2.txt",
+  "caracteresRevision": 101670,
+  "docsCambiados": 12,
+  "docsSinCambios": 0
+ },
+ {
   "id": "eus-fempa-ayuda-inicial-a-jovenes-pescadores-y-pescadoras-2027",
   "h": "a1b6ee1e9f12dae8",
   "titulo": "Ayuda inicial a jóvenes pescadores y pescadoras",
@@ -1072,19 +1085,6 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
-  "h": "7b409a73630db0bf",
-  "titulo": "Ayudas mensuales a familias con hijas o hijos",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
-  "caracteres": 239075,
-  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
-  "caracteresRevision": 66501,
-  "docsCambiados": 4,
-  "docsSinCambios": 5
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
