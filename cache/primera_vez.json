@@ -438,6 +438,8 @@
  "extra-sepie-erasmus-2027-fp-movilidad": {"primera":"2027-01-01","origen":"extra","fuentes":{"sepie.es":"2027-01-01"},"antes":true,"ultima":"2027-01-01"},
  "extra-spri-basque-global-industry": {"primera":"2027-01-01","origen":"extra","fuentes":{"SPRI":"2027-01-01"},"antes":true,"ultima":"2027-01-01"},
  "extra-spri-beint": {"primera":"2027-01-01","origen":"extra","fuentes":{"SPRI":"2027-01-01"},"antes":true,"ultima":"2027-01-01"},
+ "extra-tecnun-movilidad-grado-2027-28": {"primera":"2027-01-01","origen":"extra","fuentes":{"unav.edu":"2027-01-01"},"ultima":"2027-01-01"},
+ "extra-tecnun-talento-gipuzkoano-2027-28": {"primera":"2027-01-01","origen":"extra","fuentes":{"unav.edu":"2027-01-01"},"ultima":"2027-01-01"},
  "oarso-1121": {"primera":"2027-01-01","origen":"oarsoaldea","fuentes":{"dirulaguntzak.oarsoaldea.eus":"2027-01-01"},"antes":true,"ultima":"2027-01-01"},
  "oarso-1127": {"primera":"2027-01-01","origen":"oarsoaldea","fuentes":{"dirulaguntzak.oarsoaldea.eus":"2027-01-01"},"antes":true,"ultima":"2027-01-01"},
  "oarso-1130": {"primera":"2027-01-01","origen":"oarsoaldea","fuentes":{"dirulaguntzak.oarsoaldea.eus":"2027-01-01"},"ultima":"2027-01-01"},
