@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pedir, norm, iso, enParalelo, frase } from './comun.js';
-import { clasifica, RUIDO, limpiaTitulo } from './bdns.js';
+import { clasifica, RUIDO, limpiaTitulo, tituloDeEntidad } from './bdns.js';
 
 const API = 'https://www.infosubvenciones.es/bdnstrans/api';
 const OD = 'https://opendata.euskadi.eus/contenidos/ds_ayudas_subvenciones';
@@ -156,6 +156,9 @@ async function bdnsHistorico() {
         if ((iso(it.fechaRecepcion) || '') >= desdeAbiertas) {
           BDNS_AÑO.push({ numeroConvocatoria: it.numeroConvocatoria, descripcion: it.descripcion, descripcionLeng: it.descripcionLeng || '', nivel1: it.nivel1, nivel2: it.nivel2, nivel3: it.nivel3, fechaRecepcion: it.fechaRecepcion });
         }
+        // Subvenciones a una entidad concreta («Fundación museo de la minería…», «Cuota anual adhesión…»): no se
+        // publican, así que tampoco cuentan como línea que se espera cada año (tarea historico-diciembre-sin-salir)
+        if (tituloDeEntidad(it.descripcion || '')) continue;
         out.push({ titulo: limpiaTitulo(it.descripcion), organismo: frase(it.nivel3 || it.nivel2 || ''), ambito: amb, fecha: iso(it.fechaRecepcion), bdns: String(it.numeroConvocatoria) });
       }
       if (!c.length || r.last === true || c.length < 200) break;

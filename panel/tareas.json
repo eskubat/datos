@@ -3623,9 +3623,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 10,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "De las 20 líneas, 4 ya han salido con otro título y se publican (Oiartzun actividades culturales 2027 bdns-945358, Leioa atención diurna 2027 bdns-947468, Bilbao prevención de la violencia machista bdns-949386, Donostia Sustapena contratación indefinida bdns-941572); 7 son subvenciones a una entidad concreta que nunca se publican (Gernika BHI, Goiztiri —la de 2026 salió el 11/12—, Fundación museo de la minería, voluntariado hospitalario, final del Bizkaiko Bertsolari Txapelketa y las dos de Barakaldo Kirolak, que en 2026 se dieron club por club); las otras 9 aún no han salido a 23/12 (último día del histórico de la BDNS) y quedan como próximas: Leioa apoyo en el hogar, Vitoria asociaciones vecinales, los dos peajes de la DFB, las dos de Juventud Vasca Cooperante (el 7/12 salió en el BOPV el Decreto 188/2026 que regula de nuevo el programa, la convocatoria 2027 aún no), transporte escolar, escuelas infantiles municipales y Errenteria deporte escolar 5.3. Ninguna fuente rota: no se esperan ayudas nuevas. Cambios: historico.js deja de contar como línea las subvenciones a una entidad (tituloDeEntidad, como al publicar) e index.js compara las fichas con las líneas cuyo organismo es la versión larga del suyo (Lanbide, Emakunde, Donostia Sustapena; hoy no enlaza ninguna más)."
  },
  {
   "id": "municipios-medianos-sin-historial",
@@ -3771,5 +3771,17 @@
   "noAntes": "2027-01-04",
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar peticiones-condicionales (1/1/2027). No hacer antes del 2027-01-04."
+ },
+ {
+  "id": "historico-nominativas-lineas",
+  "titulo": "Histórico: no contar como línea esperada las subvenciones a una entidad que el título nombra",
+  "detalle": "Qué: en recolector/historico.js descartar también los títulos del tipo «Subvención (2025) a la asociación …», «Subvención a Gernika BHI para …», «Subvencion asoc. …», las finales de certámenes patrocinadas (Bizkaiko bertsolari txapelketaren finala) y las «convocatorias» de Barakaldo Kirolak que luego se conceden club por club, sin tocar líneas abiertas como «Subvención a familias…». Por qué (medido): 7 de las 20 líneas de diciembre sin edición 2026 eran de este tipo (tarea historico-diciembre-sin-salir) y la revisión mensual las cuenta como «esperadas y no salidas».",
+  "fuente": "Histórico",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 162,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar historico-diciembre-sin-salir (1/1/2027)."
  }
 ]

@@ -917,13 +917,22 @@ async function main() {
     // mismo organismo (la convocatoria de este año ha cambiado de nombre: tarea historico-enlazar-renombradas)
     const porOrganismo = new Map();
     for (const l of hist.lineas) { const o = l.clave.split('|')[0]; if (!porOrganismo.has(o)) porOrganismo.set(o, []); porOrganismo.get(o).push(l); }
+    // La ficha lleva el organismo corto y la línea el de la BDNS u Open Data, más largo («Fomento de San Sebastián» y
+    // «Fomento de San Sebastián S.A.- Donostia Sustapena», «Lanbide» y «Lanbide-Servicio Vasco de Empleo», «Emakunde» y
+    // «Emakunde-Instituto Vasco de la Mujer»): se comparan también con las líneas cuyo organismo empieza por el de la
+    // ficha, poniendo a la línea el organismo de la ficha (tarea historico-diciembre-sin-salir, 1/1/2027)
+    const orgsLinea = [...porOrganismo.keys()];
+    const lineasDeOrganismo = (o) => [
+      ...(porOrganismo.get(o) || []).map((x) => [x, x.clave]),
+      ...orgsLinea.filter((ol) => ol.startsWith(o + '-')).flatMap((ol) => porOrganismo.get(ol).map((x) => [x, o + '|' + x.clave.split('|')[1]])),
+    ];
     const lineasOD = hist.lineas.filter(esLineaOD);
     for (const a of ayudas) {
       const ks = [...new Set([a.tituloOficial, a.titulo].filter(Boolean).map((t) => claveLinea(t, a.organismo)))];
       ks.forEach((k) => actuales.add(k));
       let l = ks.map((k) => porClave.get(k)).find(Boolean);
       const mesA = +String(a.inicio || a.registrada || '').slice(5, 7);
-      if (!l) l = ks.map((k) => (porOrganismo.get(k.split('|')[0]) || []).find((x) => clavesParecidas(k, x.clave) && (!mesA || mesCerca(mesA, x.mes)))).find(Boolean);
+      if (!l) l = ks.map((k) => (lineasDeOrganismo(k.split('|')[0]).find(([x, kx]) => (kx === k || clavesParecidas(k, kx)) && (!mesA || mesCerca(mesA, x.mes))) || [])[0]).find(Boolean);
       if (!l) l = lineaODDeAyuda(a.organismo, ks, mesA, lineasOD);
       if (l) { actuales.add(l.clave); a.recurrente = { años: l.años, mes: l.mes }; }
     }
