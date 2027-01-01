@@ -549,6 +549,17 @@
   "caracteresRevision": 386
  },
  {
+  "id": "prest-ue-cuerpo-europeo-solidaridad",
+  "h": "a7ac88554f958f6f",
+  "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
+  "caracteres": 7405,
+  "archivoRevision": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
+  "caracteresRevision": 7405
+ },
+ {
   "id": "extra-dfb-pvs-descanso",
   "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
@@ -608,6 +619,17 @@
   "caracteres": 19179,
   "archivoRevision": "cache/fuentes/bdns-884152-109c5cbf.txt",
   "caracteresRevision": 19179
+ },
+ {
+  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
+  "h": "1bf089828d9763dc",
+  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteres": 6546,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteresRevision": 6546
  },
  {
   "id": "bdns-915710",
