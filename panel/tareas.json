@@ -3683,9 +3683,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 15,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "El lector volvía a bajar cada día el catálogo, el sitemap y todas las fichas de ayudas (26-36 páginas, 6-7 MB) aunque casi todas siguen fuera de plazo. Ahora guarda en cache/donostia.json el plazo y el día de lectura de cada ficha y convocatoria: solo relee las nuevas, las que están o deberían estar en plazo y, por turnos, hasta 8 viejas (más de 7 días) por pasada; el sitemap, una vez por semana. Se esperan las mismas ayudas (0-1) con unas 6-14 descargas; la primera pasada (05:41 del 2/1) aún lo lee todo para llenar la caché y la red de la sesión no llegaba a donostia.eus, así que se probó con respuestas simuladas."
  },
  {
   "id": "europa-descarga-ligera",
@@ -3831,5 +3831,17 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar fuente-innobasque-control (1/1/2027)."
+ },
+ {
+  "id": "donostia-catalogo-una-pagina",
+  "titulo": "Donostia: leer el catálogo de trámites en una sola página",
+  "detalle": "Qué: comprobar si /es/catalogo-tramites acepta delta=300 (o el máximo que permita) para bajar los ~270 trámites en una petición en vez de 5-6, y cambiar LISTADO/MAX_PAGINAS en recolector/donostia.js si lo acepta. Por qué: tras la caché de fichas (donostia-lector-ligero) el catálogo es lo que más se descarga cada pasada.",
+  "fuente": "Ayuntamiento de Donostia",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 167,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al aligerar el lector de Donostia (1/1/2027)."
  }
 ]
