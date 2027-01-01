@@ -3436,7 +3436,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 50,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2027-01-01",
+  "nota": "Revisada el 1/01/2027: de las becas propias de Tecnun, las dos de grado 2027-2028 ya están abiertas (solicitud hasta el 13/03/2027): Becas al Talento Gipuzkoano (VIII ed.) y Becas a la Movilidad (VII ed.), ambas de hasta el 40 % de la matrícula, y no las teníamos; las añado a cache/ayudas_extra.json con su PDF oficial (2 ayudas nuevas en la próxima pasada). Las de máster (HAAS, Bio Talento, Movilidad máster, ULMA) no dan plazo en la página y siguen siendo de 2025-26/2026-27, y el catálogo de unav.edu no se ha podido leer entero desde la sesión; con unas 2-6 convocatorias al año no hace falta lector propio."
  },
  {
   "id": "fuente-uned-fondo-social",

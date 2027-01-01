@@ -836,5 +836,40 @@
       "particular",
       "asociacion"
     ]
+  },
+  {
+    "id": "extra-tecnun-talento-gipuzkoano-2027-28",
+    "titulo": "Programa de Becas al Talento Gipuzkoano (Tecnun) 2027-2028, VIII edición",
+    "url": "https://www.unav.edu/documents/10162/36127911/beca-al-talento-gipuzkoano-tecnun.pdf",
+    "fuente": "unav.edu",
+    "organismo": "Universidad de Navarra",
+    "ambito": {
+      "nivel": "territorio",
+      "nombre": "Gipuzkoa"
+    },
+    "inicio": "",
+    "fin": "2027-03-13",
+    "resumen": "Reducción del precio de la matrícula de grado en Tecnun (Escuela de Ingeniería de la Universidad de Navarra, Donostia), calculada según la situación económica familiar, de hasta el 40 %. Solicitud de acceso hasta el 13/03/2027 (resolución el 15/04/2027); renovaciones del 1 al 15/06/2027.",
+    "dirigido": "Alumnado con domicilio fiscal en Gipuzkoa que quiera estudiar un grado en Tecnun, con nota media de bachillerato superior a 8,5 y renta familiar per cápita de 2024 y 2025 no superior a 20.000 €.",
+    "para": [
+      "particular"
+    ]
+  },
+  {
+    "id": "extra-tecnun-movilidad-grado-2027-28",
+    "titulo": "Programa de Becas a la Movilidad (Tecnun) 2027-2028, VII edición",
+    "url": "https://www.isem.es/documents/10162/36127911/beca-movilidad-tecnun.pdf",
+    "fuente": "unav.edu",
+    "organismo": "Universidad de Navarra",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "",
+    "fin": "2027-03-13",
+    "resumen": "Reducción del precio de la matrícula de grado en Tecnun (Escuela de Ingeniería de la Universidad de Navarra, Donostia) para quien tiene que vivir fuera del domicilio familiar durante el curso, calculada individualmente y de hasta el 40 %. Solicitud hasta el 13/03/2027 (resolución el 15/04/2027); renovaciones del 1 al 15/06/2027.",
+    "dirigido": "Alumnado de grado de Tecnun que debe vivir fuera del domicilio familiar, con nota media de bachillerato de al menos 8,5 y renta familiar per cápita de 2024 y 2025 no superior a 20.000 €.",
+    "para": [
+      "particular"
+    ]
   }
 ]
