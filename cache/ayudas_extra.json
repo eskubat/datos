@@ -798,5 +798,25 @@
       "particular",
       "autonomo"
     ]
+  },
+  {
+    "id": "extra-culture-moves-europe-residencias-2026-27",
+    "titulo": "Culture Moves Europe: Call for Residency Hosts 2026-2027",
+    "url": "https://culture.ec.europa.eu/sites/default/files/2026-10/culture-moves-europe-call-residency-hosts-2026-2027-call-document.pdf",
+    "fuente": "culture.ec.europa.eu (Culture Moves Europe)",
+    "organismo": "Unión Europea",
+    "ambito": {
+      "nivel": "ue"
+    },
+    "inicio": "2026-10-15",
+    "fin": "2027-01-18",
+    "resumen": "Ayuda del programa Europa Creativa de la Unión Europea, gestionada por el Goethe-Institut, para que entidades culturales organicen una residencia artística y acojan de 1 a 5 artistas o profesionales de la cultura residentes en otros países del programa, de 21 a 90 días entre el 12/04/2027 y el 31/03/2028. La entidad anfitriona recibe 50 € por día y residente; cada residente recibe 30 € al día y 400 € de viaje (800 € desde 5.000 km), con complementos de movilidad verde (400 €), visado (120 €), hijos (200 € por hijo) y regiones ultraperiféricas (175 €). Se pide en inglés en el Goethe-Application Portal (https://portal.gap.goethe.de/en-US/) hasta el 18/01/2027 a las 23:59:59 (CET); la entidad debe ofrecer espacio de trabajo, alojamiento seguro y al menos una persona mentora, sin cobrar a los residentes.",
+    "dirigido": "Entidades registradas en un país de Europa Creativa (España incluida): asociaciones y ONG, organismos públicos, fundaciones, empresas y personas autónomas, activas en arquitectura, patrimonio cultural, diseño y diseño de moda, literatura, música, artes escénicas o artes visuales, con capacidad para acoger la residencia.",
+    "para": [
+      "autonomo",
+      "empresa",
+      "asociacion",
+      "ayuntamiento"
+    ]
   }
 ]

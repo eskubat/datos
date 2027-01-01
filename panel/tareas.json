@@ -3501,7 +3501,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 25,
-  "estado": "pendiente"
+  "estado": "hecha",
+  "fecha": "2027-01-01",
+  "nota": "Encontrado el documento oficial de la convocatoria de anfitriones de residencias 2026-2027 en culture.ec.europa.eu (del 15/10/2026 al 18/01/2027 a las 23:59:59 CET; residencias de 21 a 90 días entre el 12/04/2027 y el 31/03/2028; 50 € por día y residente para la entidad y 30 €/día más 400-800 € de viaje para cada residente). Añadida a cache/ayudas_extra.json (extra-culture-moves-europe-residencias-2026-27), para entidades, autónomos, empresas y entidades públicas; la de movilidad individual ya estaba. 1 ayuda nueva esperada tras el recolector de las 05:41; las convocatorias de otoño de 2027 quedan en la tarea culture-moves-europe-2027-vigilar."
  },
  {
   "id": "fuente-banco-de-espana",
@@ -3855,5 +3857,18 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Detectado por la tarea de fichas (resúmenes de ayudas)."
+ },
+ {
+  "id": "culture-moves-europe-2027-vigilar",
+  "titulo": "Publicar las convocatorias 2027-2028 de Culture Moves Europe (movilidad individual y anfitriones de residencias) cuando abran en otoño de 2027",
+  "detalle": "Las convocatorias 2026-2027 abrieron en octubre de 2026: movilidad individual del 1/10/2026 al 30/04/2027 (https://www.goethe.de/ins/be/en/kul/kuf/imo.html) y anfitriones de residencias del 15/10/2026 al 18/01/2027 (documento oficial en culture.ec.europa.eu/sites/default/files/2026-10/…call-document.pdf). Desde mediados de septiembre de 2027, buscar con WebSearch los documentos de las convocatorias 2027-2028 en culture.ec.europa.eu y goethe.de y, si están abiertas, añadirlas a cache/ayudas_extra.json siguiendo docs/RESUMIR.md (organismo Unión Europea, ámbito ue). El programa tiene presupuesto hasta 2028. No hacer antes del 15/09/2027.",
+  "fuente": "Culture Moves Europe (Goethe-Institut)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 169,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar fuente-culture-moves-europe. No hacer antes del 15/09/2027.",
+  "noAntes": "2027-09-15"
  }
 ]
