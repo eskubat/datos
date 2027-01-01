@@ -3533,9 +3533,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 1,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "En recolector/index.js, una fuente que vuelve «ok» con 0 bytes descargados, o con menos de la mitad de registros que su media de los últimos 7 días buenos de cache/historial_fuentes.json (mínimo 3 días), se trata como fallida: se conservan sus fichas de la publicación anterior (ahora también con su «Extracto de la fuente», para que no vuelvan a la cola) y estado.json lo anota con error «caída brusca: …» y caidaBrusca: true; la UE, que se lee aparte, hace lo mismo. Probado con una respuesta vacía simulada y contra el historial de diciembre: solo habría saltado en las caídas reales (euskadi 19 y 24/12, Gipuzkoa 25/12, UE 25 y 26/12). No añade ayudas: evita perder unas 60 fichas de euskadi o 20 de la UE cuando una fuente responde vacía."
  },
  {
   "id": "fichas-intermitentes",

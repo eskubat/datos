@@ -113,6 +113,49 @@ function seccionesPrevias(a) {
   return out;
 }
 
+// Extracto de la fuente que abría el texto anterior de una ayuda (cache/fuentes/<id>.txt), para volver a montarlo igual
+// cuando se conservan sus fichas de la publicación anterior (la publicación no guarda _texto).
+function extractoPrevio(a) {
+  let t = '';
+  try { t = fs.readFileSync(path.join('cache', 'fuentes', nombreFuente(a.id)), 'utf8'); } catch { return ''; }
+  const cab = '### Extracto de la fuente\n';
+  if (!t.startsWith(cab)) return '';
+  const resto = t.slice(cab.length);
+  const m = resto.match(/\n+^### .+?: \S+$/m);
+  return (m ? resto.slice(0, m.index) : resto).trim();
+}
+
+// Fichas de una fuente conservadas de la publicación anterior, con sus documentos y su extracto
+function conservarAnteriores(previo, clave, filtro = () => true) {
+  const anteriores = previo ? previo.ayudas.filter((a) => a.origen === clave && filtro(a)) : [];
+  for (const a of anteriores) {
+    a._secciones = seccionesPrevias(a);
+    const ex = extractoPrevio(a);
+    if (ex && !a._texto) a._texto = ex;
+  }
+  return anteriores;
+}
+
+// Caída brusca (tarea fuente-caida-brusca, 1/1/2027): una fuente que responde «ok» pero se ha descargado 0 bytes
+// (con alguna descarga) o trae menos de la mitad de registros que su media de los últimos 7 días (solo días en que
+// leyó bien, de cache/historial_fuentes.json, con al menos 3 días) se trata como fallida. Medido: el 19 y el 24/12
+// euskadi leyó 0 registros con 0 bytes y la app perdió sus fichas durante horas; el 25/12 Gipuzkoa (5 de 22) y el
+// 25 y 26/12 la UE (4 de 28) igual. Con el historial de diciembre no salta ningún otro día.
+function caidaBrusca(clave, leidos) {
+  let hist = [];
+  try { hist = JSON.parse(fs.readFileSync(path.join('cache', 'historial_fuentes.json'), 'utf8')); } catch { return ''; }
+  if (!Array.isArray(hist)) return '';
+  const hoy = hoyMadrid();
+  const desde = new Date(Date.now() - 7 * 864e5).toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' });
+  const previas = hist.filter((l) => l.fuente === clave && l.ok && typeof l.leidos === 'number' && l.fecha >= desde && l.fecha < hoy);
+  if (previas.length < 3) return '';
+  const media = previas.reduce((s, l) => s + l.leidos, 0) / previas.length;
+  const t = trafico[clave] || { descargas: 0, bytes: 0 };
+  if (media >= 1 && t.descargas > 0 && t.bytes === 0) return `${leidos} registros con 0 bytes descargados en ${t.descargas} descargas (media de ${Math.round(media)} registros en los últimos 7 días)`;
+  if (media >= 4 && leidos < media / 2) return `${leidos} registros, menos de la mitad de la media de ${Math.round(media)} de los últimos 7 días`;
+  return '';
+}
+
 function leerPrevio() {
   try { return JSON.parse(fs.readFileSync(path.join(SALIDA, 'ayudas.json'), 'utf8')); } catch { return null; }
 }
@@ -401,19 +444,20 @@ async function main() {
     fuenteActual = f.clave;
     try {
       const items = await f.mod.recoger(log);
+      const caida = caidaBrusca(f.clave, items.length);
+      if (caida) throw Object.assign(new Error(`caída brusca: ${caida}`), { caida: true });
       resultados[f.clave] = items;
       estadoFuentes[f.clave] = { nombre: f.nombre, ok: true, registros: items.length, segundos: Math.round((Date.now() - t0) / 1000), erroresFicha: items.filter((x) => x.errorFicha).length };
       log(`${f.nombre}: ${items.length} registros`);
     } catch (e) {
       // Si una fuente falla, conservamos lo que había de ella en la publicación anterior
-      const anteriores = previo ? previo.ayudas.filter((a) => a.origen === f.clave) : [];
       // La publicación anterior no guarda los documentos que traía la fuente (p. ej. los «Documento de la
       // convocatoria» de la API de la BDNS van en _docs, que no se publica): sin ellos, el 22/11 la BDNS no respondió
       // y 138 fichas hechas perdieron esas secciones y volvieron a la cola (tarea bdns-documentos-perdidos-22nov).
       // Se toman del texto anterior (cache/fuentes/<id>.txt), en su orden y con su título, para volver a montarlo igual.
-      for (const a of anteriores) a._secciones = seccionesPrevias(a);
+      const anteriores = conservarAnteriores(previo, f.clave);
       resultados[f.clave] = anteriores;
-      estadoFuentes[f.clave] = { nombre: f.nombre, ok: false, error: String(e.message || e), registros: anteriores.length, conservados: true };
+      estadoFuentes[f.clave] = { nombre: f.nombre, ok: false, error: String(e.message || e), registros: anteriores.length, conservados: true, ...(e.caida ? { caidaBrusca: true } : {}) };
       log(`ERROR en ${f.nombre}: ${e.message || e}`);
     }
   }
@@ -560,11 +604,18 @@ async function main() {
     const urls = ayudas.map((a) => a.url || '');
     const directas = ayudasDirectasUE(europa, log);
     leidosUe = directas.length;
-    const nuevas = directas.filter((u) => { const top = u._texto.match(/Identificador: (\S+)/)[1].toLowerCase(); return !urls.some((x) => x === u.url || x.toLowerCase().includes('/' + top)); });
+    // Caída brusca (tarea fuente-caida-brusca): el 25 y 26/12 la UE leyó 4 de 29 con 0 bytes y pasó de 23 fichas a 1;
+    // en ese caso se conservan las fichas de la UE de la publicación anterior, como cuando una fuente falla.
+    const caidaUe = previo ? caidaBrusca('europa', directas.length) : '';
+    const nuevas = caidaUe
+      ? conservarAnteriores(previo, 'europa', (a) => !urls.includes(a.url))
+      : directas.filter((u) => { const top = u._texto.match(/Identificador: (\S+)/)[1].toLowerCase(); return !urls.some((x) => x === u.url || x.toLowerCase().includes('/' + top)); });
     for (const u of nuevas) if (esPosibleNoticia(u)) u.posibleNoticia = true;
     ayudas.push(...nuevas);
-    log(`UE: ${nuevas.length} convocatorias directas nuevas en la lista`);
-    estadoFuentes.europa = { nombre: 'Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio', ok: europa.length > 0, registros: nuevas.length, segundos: segundosUe, erroresFicha: 0 };
+    log(caidaUe ? `ERROR en UE (caída brusca: ${caidaUe}): se conservan ${nuevas.length} fichas de la publicación anterior` : `UE: ${nuevas.length} convocatorias directas nuevas en la lista`);
+    estadoFuentes.europa = caidaUe
+      ? { nombre: 'Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio', ok: false, error: `caída brusca: ${caidaUe}`, caidaBrusca: true, registros: nuevas.length, conservados: true, segundos: segundosUe, erroresFicha: 0 }
+      : { nombre: 'Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio', ok: europa.length > 0, registros: nuevas.length, segundos: segundosUe, erroresFicha: 0 };
   } catch (e) { log(`UE directas: ${e.message}`); estadoFuentes.europa = { nombre: 'Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio', ok: false, error: String(e.message || e), registros: 0 }; }
   unidasPor.bdns = unidasUnir;
   leidosPor.europa = leidosUe;
