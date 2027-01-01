@@ -3647,9 +3647,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 12,
-  "estado": "en_curso",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "Sondeado desde GitHub Actions (scripts/probe.sh; la red de la sesión no llega al dominio): udal.egoitza.gipuzkoa.eus aloja dos sedes distintas. PortalV (CGSSL/Munigex, Default.aspx?entidad=NN; la entidad 53 es Lezo) solo la usan 10 entidades y su catálogo de trámites no trae convocatorias con plazo (Lezo: solo «Solicitudes genéricas»); la sede USC (home.do?ayto=<código INE>, p. ej. ayto=71 Tolosa) es la de los ayuntamientos medianos, y los enlaces ?De=NNN10 de nuestras fichas son solo el verificador de documentos (CSV) de Tolosa, Errenteria, Oiartzun, Pasaia, Beasain y Andoain, que ya llegan por la BDNS. No compensa un lector único: sin código nuevo ni ayudas nuevas; queda por ver si el catálogo de la sede USC lista ayudas con plazo (nueva tarea udal-egoitza-usc-catalogo)."
  },
  {
   "id": "registro-primera-vez",
@@ -3795,5 +3795,17 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar municipios-medianos-sin-historial (1/1/2027)."
+ },
+ {
+  "id": "udal-egoitza-usc-catalogo",
+  "titulo": "Sede USC de udal.egoitza.gipuzkoa.eus: ver si el catálogo de trámites de cada ayuntamiento (home.do?ayto=NN) lista ayudas con plazo",
+  "detalle": "Qué: con scripts/probe.sh (workflow «Sondeo de fuentes», que sí llega al dominio), sacar de home.do?ayto=71 (Tolosa, 280 KB) la lista de trámites y sus fichas (home.do?De=CA<ayto><id>), ver si marcan las subvenciones y su plazo, y qué códigos ayto usan la sede. Por qué: es la sede de los ayuntamientos medianos de Gipuzkoa; si el catálogo trae las convocatorias con plazo, un solo lector cubriría las que no van a la BDNS. Lo medido el 1/1/2027 está en la nota de fuente-udal-egoitza-gipuzkoa.",
+  "fuente": "Ayuntamientos de Gipuzkoa",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 164,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar fuente-udal-egoitza-gipuzkoa (1/1/2027)."
  }
 ]
