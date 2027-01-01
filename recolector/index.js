@@ -429,25 +429,66 @@ function tituloSinEdicion(t) {
 }
 
 const cuentaPorOrigen = (lista) => lista.reduce((m, a) => { m[a.origen] = (m[a.origen] || 0) + 1; return m; }, {});
+// Primera vez que se ve cada ficha (tarea registro-primera-vez, 1/1/2027). cache/primera_vez.json guarda por id
+// {primera, ultima, origen, fuentes: {<nombre de fuentes[]>: fecha en que esa fuente la trajo por primera vez}}; las
+// fichas que ya estaban publicadas cuando empezó el registro llevan antes: true y no cuentan como nuevas. Con esto,
+// por fuente y día: fichasNuevas (ids que no estaban, de esa fuente como origen; se recalcula igual en cada pasada del
+// día) y fichasCambiadas (mismo id con otras fechas, enlaces o fuentes que en la publicación anterior; se suman las
+// pasadas del día). Así se ve qué fuente trae cada convocatoria antes (p. ej. boletines frente a BDNS) sin tener que
+// reconstruirlo comparando instantáneas de publico/ayudas.json en git. Las entradas sin ver en 400 días se borran.
+const nombreFuenteReg = (n) => String(n || '').replace(/^Página de la convocatoria \(proyecto .*\)$/, 'Página de la convocatoria').trim() || 'sin nombre';
+const huellaReg = (a) => JSON.stringify([a.inicio || '', a.fin || '', a.estadoFuente || '', a.url || '', a.bases || '', a.boletin || '', (a.fuentes || []).map((f) => f.url || f.nombre).sort()]);
+function registroPrimeraVez(ayudas, previo) {
+  const fecha = hoyMadrid();
+  const archivo = path.join('cache', 'primera_vez.json');
+  let pv = {};
+  try { pv = JSON.parse(fs.readFileSync(archivo, 'utf8')); } catch {}
+  if (!pv || typeof pv !== 'object' || Array.isArray(pv)) pv = {};
+  const antes = new Map(((previo && previo.ayudas) || []).map((a) => [a.id, a]));
+  const nuevasPor = {}, cambiadasPor = {};
+  let multi = 0;
+  for (const a of ayudas) {
+    let r = pv[a.id];
+    if (!r) r = pv[a.id] = { primera: fecha, origen: a.origen, fuentes: {}, ...(antes.has(a.id) ? { antes: true } : {}) };
+    r.ultima = fecha;
+    for (const f of a.fuentes || []) { const n = nombreFuenteReg(f.nombre); if (!r.fuentes[n]) r.fuentes[n] = fecha; }
+    if (Object.keys(r.fuentes).length > 1) multi++;
+    if (r.primera === fecha && !r.antes) nuevasPor[a.origen] = (nuevasPor[a.origen] || 0) + 1;
+    const b = antes.get(a.id);
+    if (b && huellaReg(b) !== huellaReg(a)) cambiadasPor[a.origen] = (cambiadasPor[a.origen] || 0) + 1;
+  }
+  const limite = new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10);
+  for (const id of Object.keys(pv)) if (!pv[id] || (pv[id].ultima || '') < limite) delete pv[id];
+  const ids = Object.keys(pv).sort();
+  fs.writeFileSync(archivo, '{\n' + ids.map((id) => ' ' + JSON.stringify(id) + ': ' + JSON.stringify(pv[id])).join(',\n') + '\n}\n');
+  log(`Primera vez: ${Object.values(nuevasPor).reduce((x, y) => x + y, 0)} fichas nuevas hoy ${JSON.stringify(nuevasPor)} · cambiadas en esta pasada ${JSON.stringify(cambiadasPor)} · ${multi} con más de una fuente`);
+  return { nuevasPor, cambiadasPor };
+}
+
 // Lo que aporta cada fuente en esta pasada (tarea registro-por-fuente): leidos (registros que trae), nuevas (fichas
 // publicadas con esa fuente como origen), duplicadas (registros que no entran porque ya estaban por otra fuente),
 // unidas (registros que se suman como fuente a una ficha de otra), descargas, bytes y segundos. Se guarda en
 // estado.json y en cache/historial_fuentes.json (una línea por fuente y día: la última pasada del día manda).
-function registroPorFuente(estadoFuentes, { leidosPor, entraronPor, unidasPor, publicadasPor }) {
+function registroPorFuente(estadoFuentes, { leidosPor, entraronPor, unidasPor, publicadasPor, nuevasPor = {}, cambiadasPor = {} }) {
   const fecha = hoyMadrid();
   const lineas = [];
+  const archivo = path.join('cache', 'historial_fuentes.json');
+  let hist = [];
+  try { hist = JSON.parse(fs.readFileSync(archivo, 'utf8')); } catch {}
+  if (!Array.isArray(hist)) hist = [];
+  const delDia = new Map(hist.filter((l) => l.fecha === fecha).map((l) => [l.fuente, l]));
   for (const [k, e] of Object.entries(estadoFuentes)) {
     const leidos = leidosPor[k] != null ? leidosPor[k] : e.registros || 0;
     const t = trafico[k] || { descargas: 0, bytes: 0 };
     Object.assign(e, { leidos, nuevas: publicadasPor[k] || 0, duplicadas: Math.max(0, leidos - (entraronPor[k] || 0)), unidas: unidasPor[k] || 0, descargas: t.descargas, bytes: t.bytes });
     if (t.sinCambios) e.sinCambios = t.sinCambios; else delete e.sinCambios;
-    lineas.push({ fecha, fuente: k, ok: !!e.ok, leidos: e.leidos, nuevas: e.nuevas, duplicadas: e.duplicadas, unidas: e.unidas, descargas: e.descargas, bytes: e.bytes, segundos: e.segundos || 0, ...(t.sinCambios ? { sinCambios: t.sinCambios } : {}), ...(t.conValidador ? { conValidador: t.conValidador } : {}) });
+    const d = delDia.get(k) || {};
+    e.fichasNuevas = nuevasPor[k] || 0;
+    e.fichasCambiadas = cambiadasPor[k] || 0;
+    const fichasCambiadasDia = (d.fichasCambiadas || 0) + e.fichasCambiadas, pasadas = (d.pasadas || 0) + 1;
+    lineas.push({ fecha, fuente: k, ok: !!e.ok, leidos: e.leidos, nuevas: e.nuevas, fichasNuevas: e.fichasNuevas, fichasCambiadas: fichasCambiadasDia, pasadas, duplicadas: e.duplicadas, unidas: e.unidas, descargas: e.descargas, bytes: e.bytes, segundos: e.segundos || 0, ...(t.sinCambios ? { sinCambios: t.sinCambios } : {}), ...(t.conValidador ? { conValidador: t.conValidador } : {}) });
   }
   for (const k of ['_fichas', '_otras']) if (trafico[k]) lineas.push({ fecha, fuente: k, descargas: trafico[k].descargas, bytes: trafico[k].bytes, ...(trafico[k].sinCambios ? { sinCambios: trafico[k].sinCambios } : {}), ...(trafico[k].conValidador ? { conValidador: trafico[k].conValidador } : {}) });
-  const archivo = path.join('cache', 'historial_fuentes.json');
-  let hist = [];
-  try { hist = JSON.parse(fs.readFileSync(archivo, 'utf8')); } catch {}
-  if (!Array.isArray(hist)) hist = [];
   const limite = new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10);
   const nuevasClaves = new Set(lineas.map((l) => l.fecha + '|' + l.fuente));
   hist = hist.filter((l) => l.fecha >= limite && !nuevasClaves.has(l.fecha + '|' + l.fuente)).concat(lineas);
@@ -1287,7 +1328,9 @@ async function main() {
   try { detectarParecidas(ayudas, log); } catch (e) { log(`Parecidas: ${e.message}`); }
   const porAmbito = ayudas.reduce((m, a) => { m[a.ambito.nivel] = (m[a.ambito.nivel] || 0) + 1; return m; }, {});
   const porEstado = ayudas.reduce((m, a) => { m[a.estado] = (m[a.estado] || 0) + 1; return m; }, {});
-  try { registroPorFuente(estadoFuentes, { leidosPor, entraronPor, unidasPor, publicadasPor: cuentaPorOrigen(ayudas) }); } catch (e) { log(`Registro por fuente: ${e.message}`); }
+  let primeraVez = {};
+  try { primeraVez = registroPrimeraVez(ayudas, previo); } catch (e) { log(`Primera vez: ${e.message}`); }
+  try { registroPorFuente(estadoFuentes, { leidosPor, entraronPor, unidasPor, publicadasPor: cuentaPorOrigen(ayudas), ...primeraVez }); } catch (e) { log(`Registro por fuente: ${e.message}`); }
   const meta = { version: 1, generado: new Date().toISOString(), total: ayudas.length, porAmbito, porEstado, previstas: previstas.length, fuentes: estadoFuentes, enlaces: enlacesInfo };
 
   fs.mkdirSync(SALIDA, { recursive: true });

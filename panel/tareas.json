@@ -3659,9 +3659,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 13,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "Hecho en recolector/index.js: cache/primera_vez.json guarda por ficha el día en que la vio por primera vez y el día en que la trajo cada fuente de fuentes[] (las 495 ya publicadas quedan con antes: true en la primera pasada), y cada línea de cache/historial_fuentes.json suma fichasNuevas (ids nuevos del día por fuente de origen), fichasCambiadas (fechas, enlaces o fuentes distintos de la publicación anterior, sumando las pasadas del día) y pasadas; estado.json también las trae. Probado con la publicación actual; la primera pasada real será el recolector de las 05:41. No trae ayudas nuevas: sirve para medir qué fuente llega antes."
  },
  {
   "id": "fuente-innobasque-control",

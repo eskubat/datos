@@ -23,7 +23,7 @@ Los servidores de euskadi.eus y Open Data Euskadi devuelven "no encontrado" a lo
 
 ## Registro por fuente
 
-En cada pasada, `publico/estado.json` guarda por fuente `leidos`, `nuevas` (fichas publicadas con esa fuente como origen), `duplicadas` (ya estaban por otra fuente), `unidas` (se suman como fuente a otra ficha), `descargas`, `bytes` y `segundos`. Las mismas cifras se acumulan en `cache/historial_fuentes.json` (una línea por fuente y día, 400 días) para la revisión mensual.
+En cada pasada, `publico/estado.json` guarda por fuente `leidos`, `nuevas` (fichas publicadas con esa fuente como origen), `duplicadas` (ya estaban por otra fuente), `unidas` (se suman como fuente a otra ficha), `descargas`, `bytes` y `segundos`. Las mismas cifras se acumulan en `cache/historial_fuentes.json` (una línea por fuente y día, 400 días) para la revisión mensual. Cada línea lleva además `fichasNuevas` (ids publicados por primera vez ese día con esa fuente como origen), `fichasCambiadas` (mismo id con otras fechas, enlaces o fuentes que en la publicación anterior, sumando las pasadas del día) y `pasadas`. `cache/primera_vez.json` guarda por ficha el día en que se vio por primera vez (`primera`; `antes: true` si ya estaba publicada cuando empezó el registro, el 1/1/2027), la última (`ultima`), su `origen` y, en `fuentes`, el día en que la trajo cada fuente de `fuentes[]`: así se ve qué fuente llega antes.
 
 ## Plan de mejoras (`panel/tareas.json`)
 
