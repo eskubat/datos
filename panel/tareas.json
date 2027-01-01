@@ -3635,9 +3635,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 11,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "Medido con cache/bdns_anio.json (3.813 convocatorias de Euskadi de todo 2026, 279 entidades locales): 11 de los 15 (Arrigorriaga, Abadiño, Legazpi, Lekeitio, Urnieta, Usurbil, Lazkao, Markina-Xemein, Berango, Zestoa y Soraluze) no registraron ninguna convocatoria en la BDNS en 2026, y Deba ninguna con su nombre; Santurtzi (7), Ondarroa (30, casi todas de años anteriores registradas en agosto) y Villabona (1) sí, pero ya cerradas. Sus convocatorias van solo al BOB/BOG y a su web: el lector de boletines (45 días) sí las ve (Legazpi material escolar 9/11, Deba servicios sociales 19/10, Santurtzi emancipación 13/11), pero el histórico solo se construye con la BDNS y Open Data, así que nunca aparecen en él, y cache/bob_sumarios.json solo guarda anuncios con código BDNS (y no se actualiza desde el número del 18/11). Sin ayudas nuevas ni cambios de código; propuesto el lector que falta en la tarea historico-boletines-sin-bdns (las de Gipuzkoa enlazan con fuente-udal-egoitza-gipuzkoa)."
  },
  {
   "id": "fuente-udal-egoitza-gipuzkoa",
@@ -3783,5 +3783,17 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar historico-diciembre-sin-salir (1/1/2027)."
+ },
+ {
+  "id": "historico-boletines-sin-bdns",
+  "titulo": "Histórico: guardar también las convocatorias municipales del BOB y del BOG que no llevan código BDNS",
+  "detalle": "Qué: que sumariosBob (recolector/boletines.js) guarde en cache/bob_sumarios.json, además de los anuncios con código BDNS, los de subvenciones de ayuntamientos sin código (entidad, título, fecha y url), hacer lo mismo con los sumarios del BOG del año, y que recolector/historico.js los sume como líneas esperadas con su municipio; mirar también por qué cache/bob_sumarios.json no tiene números posteriores al 2026-222 (18/11). Por qué (medido 1/1/2027): 11 de 15 municipios medianos sin histórico (Arrigorriaga, Abadiño, Legazpi, Lekeitio, Urnieta, Usurbil, Lazkao, Markina-Xemein, Berango, Zestoa, Soraluze) no registraron nada en la BDNS en todo 2026; publican solo en BOB/BOG y su web, y el histórico se construye solo con la BDNS y Open Data.",
+  "fuente": "Boletines oficiales",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 163,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar municipios-medianos-sin-historial (1/1/2027)."
  }
 ]
