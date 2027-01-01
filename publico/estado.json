@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2027-01-01T08:46:38.217Z",
-  "total": 493,
+  "generado": "2027-01-01T09:04:39.272Z",
+  "total": 495,
   "porAmbito": {
-    "territorio": 102,
+    "territorio": 104,
     "ue": 34,
     "euskadi": 75,
     "municipio": 158,
     "estado": 124
   },
   "porEstado": {
-    "abierta": 348,
+    "abierta": 350,
     "proxima": 78,
     "sinfecha": 67
   },
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 86,
-      "segundos": 49,
+      "segundos": 46,
       "erroresFicha": 1,
       "leidos": 86,
       "nuevas": 69,
@@ -46,53 +46,53 @@
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 116,
-      "segundos": 15,
+      "segundos": 14,
       "erroresFicha": 0,
       "leidos": 116,
       "nuevas": 39,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 14,
-      "bytes": 393711
+      "bytes": 393723
     },
     "bdns": {
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1194,
-      "segundos": 193,
+      "segundos": 194,
       "erroresFicha": 0,
       "leidos": 1194,
       "nuevas": 275,
       "duplicadas": 1,
       "unidas": 1,
-      "descargas": 1539,
+      "descargas": 1556,
       "bytes": 16789908
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 148,
-      "segundos": 6,
+      "segundos": 5,
       "erroresFicha": 0,
       "leidos": 148,
       "nuevas": 25,
       "duplicadas": 101,
       "unidas": 95,
       "descargas": 8,
-      "bytes": 844091
+      "bytes": 846508
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 34,
-      "segundos": 133,
+      "segundos": 132,
       "erroresFicha": 0,
       "leidos": 34,
       "nuevas": 28,
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 37,
-      "bytes": 7881498
+      "bytes": 7887937
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
@@ -118,13 +118,13 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197494
+      "bytes": 197872
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 4,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -150,20 +150,20 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 70,
+      "segundos": 68,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 26,
-      "bytes": 5931656
+      "bytes": 5933146
     },
     "boefundaciones": {
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 2,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -176,7 +176,7 @@
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 2,
-      "segundos": 4,
+      "segundos": 3,
       "erroresFicha": 0,
       "leidos": 2,
       "nuevas": 1,
@@ -196,26 +196,26 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1200433
+      "bytes": 1200436
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
       "ok": true,
-      "registros": 0,
-      "segundos": 1,
+      "registros": 2,
+      "segundos": 3,
       "erroresFicha": 0,
-      "leidos": 0,
-      "nuevas": 0,
+      "leidos": 2,
+      "nuevas": 2,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 1,
-      "bytes": 17372
+      "descargas": 3,
+      "bytes": 42901
     },
     "aecc": {
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 11,
+      "segundos": 4,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -228,7 +228,7 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 26,
-      "segundos": 10,
+      "segundos": 9,
       "erroresFicha": 0,
       "leidos": 29,
       "nuevas": 24,
@@ -239,9 +239,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 763,
-    "rotos": 6,
-    "sustituidos": 2,
-    "quitados": 4
+    "comprobados": 765,
+    "rotos": 4,
+    "sustituidos": 1,
+    "quitados": 3
   }
 }
