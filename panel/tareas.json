@@ -2123,8 +2123,9 @@
   "quien": "Claude",
   "prioridad": 32,
   "estado": "pendiente",
-  "fecha": "2026-12-05",
-  "nota": "Revisada el 5/12/2026: sigue sin haber convocatoria abierta. La búsqueda no encuentra ningún anuncio de la 2.ª edición de las Becas Fundación Telefónica de máster; la nota oficial (11/03/2026) solo dice que el programa dará 50 becas al año hasta 2028, sin fechas (la 1.ª edición abrió en marzo de 2026). La página fundaciontelefonica.com/becas no se ha podido leer desde la sesión. 0 ayudas nuevas; volver a mirar desde el 1/03/2027."
+  "fecha": "2027-01-01",
+  "nota": "Revisada el 5/12/2026: sigue sin haber convocatoria abierta. La búsqueda no encuentra ningún anuncio de la 2.ª edición de las Becas Fundación Telefónica de máster; la nota oficial (11/03/2026) solo dice que el programa dará 50 becas al año hasta 2028, sin fechas (la 1.ª edición abrió en marzo de 2026). La página fundaciontelefonica.com/becas no se ha podido leer desde la sesión. 0 ayudas nuevas; volver a mirar desde el 1/03/2027. · Revisada el 1/01/2027 (21:30): la búsqueda sigue sin encontrar la 2.ª edición de las Becas Fundación Telefónica de máster; solo salen la 1.ª edición de 2026 (cerrada, 50 becas adjudicadas en noviembre) y la nota de marzo de 2026. 0 ayudas nuevas y sin cambios de código. No hacer antes del 1/03/2027. No hacer antes del 1/03/2027.",
+  "noAntes": "2027-03-01"
  },
  {
   "id": "fulbright-2028-publicar",
