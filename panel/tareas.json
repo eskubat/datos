@@ -1558,8 +1558,9 @@
   "quien": "Claude",
   "prioridad": 53,
   "estado": "pendiente",
-  "fecha": "2026-12-04",
-  "nota": "Revisada el 4/12/2026: los Premios Endesa Educa XI (2026-2027; equipos de ESO, Bachillerato y FP y centros educativos de toda España, 10.000 € en cuatro premios) solo admitían inscripción del 1/10 al 30/10/2026, así que están cerrados y no se añaden; la Emprendimiento Verde 2026 sigue publicada desde cache/ayudas_extra.json hasta el 18/12/2026. 0 ayudas nuevas y sin cambios de código. Volver a mirar desde el 1/09/2027 (Biodiversidad en septiembre, Endesa Educa XII en octubre y Emprendimiento Verde en noviembre)."
+  "fecha": "2027-01-01",
+  "nota": "Revisada el 4/12/2026: los Premios Endesa Educa XI (2026-2027; equipos de ESO, Bachillerato y FP y centros educativos de toda España, 10.000 € en cuatro premios) solo admitían inscripción del 1/10 al 30/10/2026, así que están cerrados y no se añaden; la Emprendimiento Verde 2026 sigue publicada desde cache/ayudas_extra.json hasta el 18/12/2026. 0 ayudas nuevas y sin cambios de código. Volver a mirar desde el 1/09/2027 (Biodiversidad en septiembre, Endesa Educa XII en octubre y Emprendimiento Verde en noviembre). · Revisada el 1/1/2027: la búsqueda web solo trae las convocatorias 2026 ya cerradas (Biodiversidad II, Endesa Educa XI y Emprendimiento Verde II, cerrada el 18/12/2026) y ninguna de 2027. 0 ayudas nuevas y sin cambios de código; la nota anterior pedía volver en septiembre pero no tenía fecha de espera, así que se elegía cada hora. No hacer antes del 1/09/2027.",
+  "noAntes": "2027-09-01"
  },
  {
   "id": "fuente-fundacion-banco-sabadell",
