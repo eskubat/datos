@@ -24,6 +24,44 @@
   "revisar": true
  },
  {
+  "id": "bdns-949426",
+  "h": "2fbe23e7d682f4b9",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo: gasto corriente, varios años",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949426-9ff00f35.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949376",
+  "h": "872e82dce44a4abe",
+  "titulo": "Subvenciones para actividades de infancia, adolescencia y juventud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949376-ca01659f.txt",
+  "revisar": true
+ },
+ {
+  "id": "ara-01024003",
+  "h": "57cc0654d5c891f2",
+  "titulo": "Emprender",
+  "para": [],
+  "temas": [
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/ara-01024003-f6d0e612.txt",
+  "revisar": true
+ },
+ {
   "id": "ara-01021005",
   "h": "934245e6030c4e9f",
   "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
@@ -54,7 +92,7 @@
  },
  {
   "id": "ara-ayudas-imprevistos-y-obras-de-emergencia-2027",
-  "h": "a80d24b34d41a05d",
+  "h": "fadd012cbcca7082",
   "titulo": "Convocatoria de ayudas para hacer frente a imprevistos y obras de emergencia de entidades locales",
   "para": [
    "ayuntamiento"
