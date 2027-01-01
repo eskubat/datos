@@ -69,18 +69,18 @@
  },
  {
   "id": "ara-01021005",
-  "h": "c0090222fc2cc2ae",
+  "h": "c86f23c01c9b6f9c",
   "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-01021005-6ec776a8.txt",
-  "caracteres": 184939,
+  "caracteres": 227824,
   "archivoRevision": "cache/fuentes/ara-01021005-6ec776a8.txt",
-  "caracteresRevision": 184939
+  "caracteresRevision": 227824
  },
  {
   "id": "ara-01021006",
-  "h": "dca15dfc82f1aea5",
+  "h": "09d15c27c4d4c291",
   "titulo": "Álava Innova - Descarboniza_ Asociaciones",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
@@ -149,17 +149,6 @@
   "caracteres": 4954,
   "archivoRevision": "cache/fuentes/ue-cs-resist-ii-process-innovation-open-call-3fffea60.txt",
   "caracteresRevision": 4954
- },
- {
-  "id": "ara-01621001",
-  "h": "ecd2b6119e735346",
-  "titulo": "Subvenciones para la ejecución de proyectos de cooperación al desarrollo",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01621001-6842068e.txt",
-  "caracteres": 145985,
-  "archivoRevision": "cache/fuentes/ara-01621001-6842068e.txt",
-  "caracteresRevision": 145985
  },
  {
   "id": "ara-01617001",
@@ -233,14 +222,14 @@
  },
  {
   "id": "ara-ayudas-imprevistos-y-obras-de-emergencia-2027",
-  "h": "8cb6b1a801763ecd",
+  "h": "d3139eabe79dbd6d",
   "titulo": "Convocatoria de ayudas para hacer frente a imprevistos y obras de emergencia de entidades locales",
   "organismoSugerido": "dfa",
   "organismoFuente": "Diputación Foral de Álava",
   "archivo": "cache/fuentes/ara-ayudas-imprevistos-y-obras-de-emergencia-2027-e2be667e.txt",
-  "caracteres": 2908,
+  "caracteres": 20538,
   "archivoRevision": "cache/fuentes/ara-ayudas-imprevistos-y-obras-de-emergencia-2027-e2be667e.txt",
-  "caracteresRevision": 2908
+  "caracteresRevision": 20538
  },
  {
   "id": "bdns-953366",
@@ -494,17 +483,6 @@
   "caracteresRevision": 42502
  },
  {
-  "id": "ara-01045003",
-  "h": "69b893a49fd51e8d",
-  "titulo": "Subvenciones destinadas a la consolidación, desarrollo y normalización de proyectos comunicativos locales o comarcales en euskera",
-  "organismoSugerido": "dfa",
-  "organismoFuente": "Diputación Foral de Álava",
-  "archivo": "cache/fuentes/ara-01045003-1647183a.txt",
-  "caracteres": 61074,
-  "archivoRevision": "cache/fuentes/ara-01045003-1647183a.txt",
-  "caracteresRevision": 61074
- },
- {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -593,17 +571,6 @@
   "caracteresRevision": 386
  },
  {
-  "id": "prest-ue-cuerpo-europeo-solidaridad",
-  "h": "56912988ce25463d",
-  "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
-  "organismoSugerido": "ue",
-  "organismoFuente": "Unión Europea",
-  "archivo": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
-  "caracteres": 679,
-  "archivoRevision": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
-  "caracteresRevision": 679
- },
- {
   "id": "extra-dfb-pvs-descanso",
   "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
@@ -615,17 +582,17 @@
   "caracteresRevision": 341
  },
  {
-  "id": "bdns-938125",
-  "h": "846fa1b149919551",
-  "titulo": "Premio \" juan valera \" novela",
+  "id": "bdns-946532",
+  "h": "2e7f6aa0c83f31af",
+  "titulo": "Bases premios prueba xxxviii edición medio maratón _villa de puente genil_2026",
   "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cabra",
-  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
-  "caracteres": 8093,
-  "archivoRevision": "cache/revision/bdns-938125-645b1be3.txt",
-  "caracteresRevision": 251,
-  "docsCambiados": 0,
-  "docsSinCambios": 1
+  "organismoFuente": "Ayuntamiento de puente genil",
+  "archivo": "cache/fuentes/bdns-946532-94c14fad.txt",
+  "caracteres": 29739,
+  "archivoRevision": "cache/revision/bdns-946532-94c14fad.txt",
+  "caracteresRevision": 860,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
  },
  {
   "id": "aecc-biologia-medicina-prevencion-aecc-2027",
@@ -774,28 +741,6 @@
   "caracteresRevision": 671,
   "docsCambiados": 0,
   "docsSinCambios": 5
- },
- {
-  "id": "bdns-894725",
-  "h": "c56901f3c3ca3d4e",
-  "titulo": "Premio nacional de pintura \"ciutat de manises\"",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de manises",
-  "archivo": "cache/fuentes/bdns-894725-886092d0.txt",
-  "caracteres": 18193,
-  "archivoRevision": "cache/fuentes/bdns-894725-886092d0.txt",
-  "caracteresRevision": 18193
- },
- {
-  "id": "bdns-893380",
-  "h": "afd356b1382c5202",
-  "titulo": "Xxxx premios solstici de literatura joven en valenciano",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de manises",
-  "archivo": "cache/fuentes/bdns-893380-82168519.txt",
-  "caracteres": 21531,
-  "archivoRevision": "cache/fuentes/bdns-893380-82168519.txt",
-  "caracteresRevision": 21531
  },
  {
   "id": "bdns-881660",
