@@ -3611,9 +3611,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 9,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "Los documentos de las fichas (_fichas, recolector/enlaces.js) guardan ahora ETag/Last-Modified en cache/docs/indice.json y, cuando su copia de 30 días caduca, se piden con If-None-Match/If-Modified-Since: un 304 reutiliza el texto guardado (probado con una respuesta simulada). El recolector cuenta por fuente las respuestas 304 (sinCambios) y las que traen validadores (conValidador) en estado.json y cache/historial_fuentes.json; la BDNS no se ha tocado porque desde la sesión no se puede comprobar si su API manda ETag: lo dirá conValidador tras el recolector de las 05:41. No cambia el número de ayudas."
  },
  {
   "id": "historico-diciembre-sin-salir",
@@ -3758,5 +3758,18 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Detectado al cerrar bizkaia-captcha-fuentes."
+ },
+ {
+  "id": "condicionales-bdns-fuentes",
+  "titulo": "Peticiones condicionales en la BDNS y las fuentes que manden ETag/Last-Modified",
+  "detalle": "Qué: mirar en cache/historial_fuentes.json los campos conValidador y sinCambios de unos días (añadidos el 1/1/2027). Si la API de la BDNS (fichas /convocatorias?numConv=, 1.471 descargas por pasada) o euskadi, prestaciones y Gipuzkoa traen ETag o Last-Modified, guardar los validadores y el cuerpo (o lo ya extraído) de cada URL y pedir con If-None-Match/If-Modified-Since, como ya hace recolector/enlaces.js con los documentos. Si ninguna los trae, cerrar la tarea con esa medida y valorar en su lugar cachés por tiempo. Por qué: 2.859 descargas y 93 MB por pasada.",
+  "fuente": "Recolector (BDNS y fuentes grandes)",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 161,
+  "estado": "pendiente",
+  "noAntes": "2027-01-04",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar peticiones-condicionales (1/1/2027). No hacer antes del 2027-01-04."
  }
 ]

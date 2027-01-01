@@ -89,6 +89,10 @@ let fuenteActual = '_otras';
     const t = (trafico[fuenteActual] = trafico[fuenteActual] || { descargas: 0, bytes: 0 });
     t.descargas++;
     const r = await fetchOriginal(...args);
+    // Respuestas 304 de las peticiones condicionales (tarea peticiones-condicionales): cuántas por fuente y pasada
+    // y cuántas respuestas traen ETag o Last-Modified (para saber en qué fuentes merece la pena pedir con validadores)
+    if (r.status === 304) t.sinCambios = (t.sinCambios || 0) + 1;
+    else if (r.headers && (r.headers.get('etag') || r.headers.get('last-modified'))) t.conValidador = (t.conValidador || 0) + 1;
     try {
       const text = r.text.bind(r), buf = r.arrayBuffer.bind(r);
       r.text = async () => { const v = await text(); t.bytes += Buffer.byteLength(v); return v; };
@@ -436,9 +440,10 @@ function registroPorFuente(estadoFuentes, { leidosPor, entraronPor, unidasPor, p
     const leidos = leidosPor[k] != null ? leidosPor[k] : e.registros || 0;
     const t = trafico[k] || { descargas: 0, bytes: 0 };
     Object.assign(e, { leidos, nuevas: publicadasPor[k] || 0, duplicadas: Math.max(0, leidos - (entraronPor[k] || 0)), unidas: unidasPor[k] || 0, descargas: t.descargas, bytes: t.bytes });
-    lineas.push({ fecha, fuente: k, ok: !!e.ok, leidos: e.leidos, nuevas: e.nuevas, duplicadas: e.duplicadas, unidas: e.unidas, descargas: e.descargas, bytes: e.bytes, segundos: e.segundos || 0 });
+    if (t.sinCambios) e.sinCambios = t.sinCambios; else delete e.sinCambios;
+    lineas.push({ fecha, fuente: k, ok: !!e.ok, leidos: e.leidos, nuevas: e.nuevas, duplicadas: e.duplicadas, unidas: e.unidas, descargas: e.descargas, bytes: e.bytes, segundos: e.segundos || 0, ...(t.sinCambios ? { sinCambios: t.sinCambios } : {}), ...(t.conValidador ? { conValidador: t.conValidador } : {}) });
   }
-  for (const k of ['_fichas', '_otras']) if (trafico[k]) lineas.push({ fecha, fuente: k, descargas: trafico[k].descargas, bytes: trafico[k].bytes });
+  for (const k of ['_fichas', '_otras']) if (trafico[k]) lineas.push({ fecha, fuente: k, descargas: trafico[k].descargas, bytes: trafico[k].bytes, ...(trafico[k].sinCambios ? { sinCambios: trafico[k].sinCambios } : {}), ...(trafico[k].conValidador ? { conValidador: trafico[k].conValidador } : {}) });
   const archivo = path.join('cache', 'historial_fuentes.json');
   let hist = [];
   try { hist = JSON.parse(fs.readFileSync(archivo, 'utf8')); } catch {}

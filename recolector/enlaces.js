@@ -162,20 +162,32 @@ export function enlacesDe(html, base) {
     .sort((a, b) => (/\.pdf/i.test(b.url) + TEXTO_UTIL.test(b.texto)) - (/\.pdf/i.test(a.url) + TEXTO_UTIL.test(a.texto)));
 }
 
-async function bajar(url) {
+// Peticiones condicionales (tarea peticiones-condicionales, 1/1/2027): se guardan en el índice el ETag y el
+// Last-Modified de cada documento y, cuando su copia caduca (DIAS), se mandan en If-None-Match/If-Modified-Since.
+// Un 304 («no ha cambiado») reutiliza la copia guardada sin bajar el documento otra vez.
+async function bajar(url, validadores = null) {
   const navegador = /euskadi\.eus|euskadi\.net/.test(url);
   const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 45000);
   try {
-    const r = await fetch(url, { signal: ctrl.signal, redirect: 'follow', headers: { 'User-Agent': navegador ? UA_NAVEGADOR : UA_BOT, Accept: 'text/html,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,*/*' } });
+    const cab = { 'User-Agent': navegador ? UA_NAVEGADOR : UA_BOT, Accept: 'text/html,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,*/*' };
+    if (validadores && validadores.etag) cab['If-None-Match'] = validadores.etag;
+    if (validadores && validadores.lm) cab['If-Modified-Since'] = validadores.lm;
+    const r = await fetch(url, { signal: ctrl.signal, redirect: 'follow', headers: cab });
+    if (r.status === 304 && validadores) { try { await r.arrayBuffer(); } catch {} return { noModificado: true }; }
     const buf = Buffer.from(await r.arrayBuffer());
     if (!r.ok) return { estado: r.status };
-    if (buf.slice(0, 4).toString() === '%PDF') return { tipo: 'pdf', texto: limpiaPdf(pdfATexto(buf)) };
+    const val = {};
+    const etag = r.headers.get('etag'), lm = r.headers.get('last-modified');
+    if (etag && etag.length < 200) val.etag = etag;
+    if (lm && lm.length < 100 && !isNaN(Date.parse(lm))) val.lm = lm;
+    const conVal = (o) => Object.assign(o, Object.keys(val).length ? { validadores: val } : {});
+    if (buf.slice(0, 4).toString() === '%PDF') return conVal({ tipo: 'pdf', texto: limpiaPdf(pdfATexto(buf)) });
     // Word (.docx): ZIP con word/document.xml (las URL de egoitza.araba.eus acaban en «-docx», sin extensión)
-    if (buf.slice(0, 2).toString() === 'PK') { const t = docxATexto(buf); return t ? { tipo: 'docx', texto: limpiaPdf(t) } : { estado: 415 }; }
+    if (buf.slice(0, 2).toString() === 'PK') { const t = docxATexto(buf); return t ? conVal({ tipo: 'docx', texto: limpiaPdf(t) }) : { estado: 415 }; }
     const html = decodificar(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
     const txt = sinRepetidos(cuerpoHtml(html));
     if (esPantallaAntibot(txt)) return { estado: 403, antibot: true };
-    return { tipo: 'html', html, texto: txt };
+    return conVal({ tipo: 'html', html, texto: txt });
   } catch (e) { return { estado: 0 }; } finally { clearTimeout(t); }
 }
 
@@ -200,7 +212,7 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
   let refrescar = {};
   try { refrescar = JSON.parse(fs.readFileSync(path.join('cache', 'docs_refrescar.json'), 'utf8')); } catch {}
   const refrescados = new Set();
-  let nuevos = 0, fallos = 0, respaldos = 0, antibots = 0;
+  let nuevos = 0, fallos = 0, respaldos = 0, antibots = 0, noModificados = 0;
   const estados = {}; // url → estado HTTP del último fallo (0: sin respuesta)
   // `partes`: solo esas partes del documento (ver recortaPartes); se guarda con otra clave, porque el mismo
   // documento entero puede servir a otra ayuda
@@ -222,13 +234,20 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
       if (!(c && c.texto.length >= lim && lim < limiteDe(url))) return c;
       previa = c;
     }
-    const r = await bajar(url);
+    // Copia caducada (misma versión, no cortada ni pedida de nuevo) con ETag o Last-Modified: petición condicional
+    const caducada = !previa && e && e.ok && e.v === V && e.fecha < limite && e.val ? leer(u) : null;
+    const r = await bajar(url, caducada ? e.val : null);
+    if (r.noModificado && caducada) {
+      indice[u] = { ...e, fecha: hoy() };
+      noModificados++;
+      return caducada;
+    }
     if (r.antibot) antibots++;
     if (r.texto && partes && partes.length) r.texto = recortaPartes(r.texto, partes);
     if (r.texto && r.texto.length > 80) {
       const guardado = { tipo: r.tipo, max: limiteDe(url), texto: r.texto.slice(0, limiteDe(url)), enlaces: r.html ? enlacesDe(r.html, url).slice(0, 25) : [] };
       fs.writeFileSync(path.join(DIR, sha(u) + '.json'), JSON.stringify(guardado));
-      indice[u] = { fecha: hoy(), ok: true, v: V };
+      indice[u] = { fecha: hoy(), ok: true, v: V, ...(r.validadores ? { val: r.validadores } : {}) };
       nuevos++;
       return guardado;
     }
@@ -304,7 +323,7 @@ export async function documentacion(ayudas, { log = console.log, max = 300000, e
     if (texto || fin.length) res[a.id] = [texto, ...fin].filter(Boolean).join('\n\n');
   });
   fs.writeFileSync(INDICE, JSON.stringify(indice));
-  log(`Documentación: ${Object.keys(res).length} ayudas con texto, ${nuevos} documentos nuevos, ${fallos} sin acceso, ${respaldos} tomados del texto anterior por fallo de descarga, ${antibots} pantallas antibots descartadas (caché: ${Object.keys(indice).length})`);
+  log(`Documentación: ${Object.keys(res).length} ayudas con texto, ${nuevos} documentos nuevos, ${fallos} sin acceso, ${respaldos} tomados del texto anterior por fallo de descarga, ${antibots} pantallas antibots descartadas, ${noModificados} sin cambios (304) reutilizados (caché: ${Object.keys(indice).length})`);
   return res;
 }
 
