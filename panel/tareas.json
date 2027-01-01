@@ -3536,6 +3536,16 @@
   "estado": "pendiente"
  },
  {
+  "id": "fuente-fundacion-pelayo",
+  "titulo": "Fuente nueva: Fundación Pelayo (Concurso de proyectos sociales para ONG)",
+  "detalle": "La Fundación Pelayo (Grupo Pelayo, aseguradora) convoca cada año un «Concurso ONG» abierto a ONG y asociaciones de toda España para proyectos humanitarios o solidarios en España o fuera, con hasta 20.000 € por proyecto; el número de proyectos depende de los fondos (Plan de actuación 2025 de la fundación, documento oficial: https://pelayo.com/documents/d/grupopelayo/plan_actuacion_2025_fundacion_pelayo). Las últimas ediciones se han centrado en madres en situación de exclusión e infancia y juventud (educación y salud); la de 2025 estuvo abierta hasta el 31 de marzo según la prensa sectorial (https://www.inese.es/fundacion-pelayo-lanza-su-concurso-de-proyectos-sociales-con-el-foco-en-madres-en-situacion-de-exclusion-e-infancia-y-juventud/). No he podido confirmar la edición 2026 ni la página oficial de bases (la nota de prensa de pelayo.com no se deja leer). Solo páginas y PDF, sin datos abiertos. 1 convocatoria al año, útil para entidades sociales vascas. Qué hacer: en febrero-marzo de 2027 buscar en pelayo.com / fundacionpelayo.com las bases del concurso 2027 y, con bases y plazo abiertos, añadirlo a cache/ayudas_extra.json. Encontrada por búsqueda web (Explorador, 01/01/2027).",
+  "fuente": "Fundación Pelayo",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 100,
+  "estado": "pendiente"
+ },
+ {
   "id": "bizkaia-captcha-fuentes",
   "titulo": "No guardar la pantalla antibots de bizkaia.eus como documentación de las prestaciones",
   "detalle": "Las fichas oficiales de bizkaia.eus de prest-bizkaia-pecef, prest-bizkaia-pvs, prest-bizkaia-peap, prest-bizkaia-lismi-movilidad y extra-dfb-pvs-descanso se han descargado como la pantalla de verificación antibots («Please enable JavaScript to view the page content… What code is in the image?», unos 385 caracteres). El recolector la guarda en cache/fuentes como si fuera la ficha, la huella cambia y las cinco vuelven a cache/pendientes.json sin ningún texto con el que rehacer la ficha (la WebFetch de la tarea recibe la misma pantalla). Propuesta: en el lector de prestaciones (y en el de enlaces), si el texto descargado es esa pantalla (p. ej. contiene «Your support ID is» o «testing whether you are a human visitor»), tratarlo como descarga fallida y conservar el texto anterior, sin cambiar la huella. Mientras tanto la tarea de fichas deja las cinco en la cola con su ficha anterior publicada.",
