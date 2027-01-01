@@ -1,15 +1,788 @@
 [
  {
-  "id": "prest-ue-cuerpo-europeo-solidaridad",
-  "h": "951aa22c7015e4cd",
-  "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
+  "id": "bdns-951412",
+  "h": "7d1b39588867c5f6",
+  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951412-9c94a4f5.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947883",
+  "h": "c40719496debdb4c",
+  "titulo": "Selección de operaciones destinadas a entidades locales en el marco del programa «Tardes con Plan»",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-947883-0480429c.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953008",
+  "h": "6c55e5269f1df52d",
+  "titulo": "Subvenciones a la realización de proyectos en materia de igualdad de mujeres y hombres",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-953008-19e07496.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951405",
+  "h": "4496f51b46e430bb",
+  "titulo": "Subvenciones para la cooperación al desarrollo y la educación para la transformación social, . Cap",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951405-d89f9958.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948808",
+  "h": "4be746be189243b8",
+  "titulo": "DF 115/, de 10/12/, por el que se aprueban las bases reguladoras y la convocatoria del programa de subvenciones Creación de Empresas",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-948808-e4150113.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948807",
+  "h": "f897474038b88cdf",
+  "titulo": "DF 115/, de 10 de diciembre, por el que se aprueban las bases reguladoras y la convocatoria del programa de subvenciones Creación de Empresas",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-948807-50966196.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948806",
+  "h": "f720a51fbf1fa9f4",
+  "titulo": "DF 00115/, de 10 de diciembre, por el que se aprueban las bases reguladoras y la convocatoria del programa de subvenciones Creación de Empresas",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-948806-2d265110.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948805",
+  "h": "4216235362c8f583",
+  "titulo": "DF 00115/, de 10 de diciembre, por el que se aprueban las bases reguladoras y la convocatoria del programa de subvenciones Creación de Empresas",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-948805-de2227df.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947800",
+  "h": "063f8aef9a4a864a",
+  "titulo": "Decreto foral 106/ de 10 de diciembre: bases reguladoras y convocatoria de subvenciones para la consolidación",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-947800-32be69cd.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948002",
+  "h": "d6f4a50e102d1ff1",
+  "titulo": "Ayudas para actividades de impulso de la construcción industrializada de la vivienda correspondientes",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "vivienda",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-948002-34753ab0.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951284",
+  "h": "790eed7dc3846895",
+  "titulo": "Subvenciones para el programa acción comunitaria y prevención de la soledad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951284-7c1709cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951516",
+  "h": "1a89a0cf49f5b8da",
+  "titulo": "Programa de subvenciones 3i",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-951516-28d57912.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949954",
+  "h": "c73b16dac96fa63d",
+  "titulo": "Programa de subvenciones Agentes Intermedios",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949954-045db50c.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945434",
+  "h": "282cebeea99d7783",
+  "titulo": "DF, por el que se aprueban las bases reguladoras de ayudas al establecimiento de personas jóvenes agricultoras en explotaciones agrarias. Convocatoria",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "social",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-945434-13c1cc26.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951236",
+  "h": "22cf6c9a83ab3adf",
+  "titulo": "Para la concesión de subvenciones a ayuntamientos y mancomunidades para actuaciones en materia de cambio cl",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951236-0549c317.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949996",
+  "h": "1de4dc7e3f6216f6",
+  "titulo": "Xxx certamen de teatro escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949996-64ae7733.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944671",
+  "h": "ddfae3dc1d8518ae",
+  "titulo": "Ayudas selectivas para la producción de largometrajes sobre proyecto",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-944671-10554ba6.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953132",
+  "h": "77cc9b201d88f3d1",
+  "titulo": "Programa de subvenciones Internacionalización",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-953132-838b80ac.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953126",
+  "h": "47d49199f5b6d076",
+  "titulo": "Programa de subvenciones 2i",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-953126-1a9f1fcc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949993",
+  "h": "8abf5816f9f1a0e2",
+  "titulo": "Festival fant",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949993-1cd62f91.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949998",
+  "h": "b2d0dcfa1a402522",
+  "titulo": "Xliv edición concurso de cuentos gabriel aresti",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949998-1351c0e3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951433",
+  "h": "f0e81a5a512d8892",
+  "titulo": "Y se aprueban las convocatorias de s ubvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951433-2d80753e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951425",
+  "h": "52560bc9cc671a17",
+  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951425-5d49405f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950009",
+  "h": "f8848cb9e9ffb153",
+  "titulo": "Artistas en residencia bilbaoeszena",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-950009-de4215c9.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951295",
+  "h": "6b07baaaf0f1bf0c",
+  "titulo": "Subvenciones para la cooperación al desarrollo y la educación para la transformación social, . cap",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951295-d08e4957.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-941955",
+  "h": "5a3e49953fd35fa3",
+  "titulo": "Ayudas a la producción de cortometrajes realizados",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941955-a66b2e9c.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948370",
+  "h": "1c5afa521a47a5e9",
+  "titulo": "DF 111/, de 10 de diciembre, por el que se aprueban las bases y convocatoria reguladoras de la concesión de subvenciones para la realización",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-948370-bdc290c0.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949990",
+  "h": "e0840b420db233d9",
+  "titulo": "Premio de ensayo miguel de unamuno edición xxviii",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949990-bfc27014.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949999",
+  "h": "77a59771f71f6998",
+  "titulo": "Premio de poesia blas de otero-angela figuera",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949999-b8cecee4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949987",
+  "h": "aeb054d70a0bd0e7",
+  "titulo": "Xxxix edición del concurso de bilbainadas",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949987-db44f624.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945330",
+  "h": "e897d91d172320cf",
+  "titulo": "Subvenciones para el aprendizaje del euskara",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/bdns-945330-6654f0ed.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950939",
+  "h": "7b6726423e2cc8cb",
+  "titulo": "Subvenciones de la Acción Estratégica en Salud",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-950939-defbe36e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947087",
+  "h": "2d4a4ef51ef63a7f",
+  "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-947087-c0de5aec.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-878679",
+  "h": "37cfd963612e6495",
+  "titulo": "D. F. 141/ de la D. F. B. , de 29 de diciembre,",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-878679-c1cb31c2.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953127",
+  "h": "129738328e996491",
+  "titulo": "Bases reguladoras y convocatoria de la concesion de subvenciones por la participación en carrozas y comparsas en los carnavales",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-953127-440de7db.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-952725",
+  "h": "d534fb0acfa61fc7",
+  "titulo": "Subvenciones para deportistas individuales de élite",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-952725-2049f4b5.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-952707",
+  "h": "a8c41cb7f28694ef",
+  "titulo": "Subvenciones para el deporte escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-952707-5853aafa.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-952686",
+  "h": "257a697211a6b6ff",
+  "titulo": "Subvenciones para organizar actividades deportivas singulares",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-952686-44ee41bc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-952569",
+  "h": "53bfd0c355ab3026",
+  "titulo": "Subvenciones a clubs deportivos para el desarrollo de su actividad y funcionamiento ordinarios",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-952569-97941f09.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-952538",
+  "h": "fead8bbc348e7c34",
+  "titulo": "Subvención para la revitalizacion cultural",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-952538-ff9c3dcb.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950891",
+  "h": "405a4038efb9537d",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones a asociaciones para la ejecución de proyectos y acciones humanitarias",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-950891-e9802549.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950809",
+  "h": "6f129f188a08d18f",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones para asociaciones",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-950809-8bca1062.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950776",
+  "h": "619d7308b87db541",
+  "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones a personas voluntarias en cooperación internacional",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-950776-151957f9.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950690",
+  "h": "071ee3c67cb0aa0b",
+  "titulo": "Reducción del 100% del Impuesto Especial sobre la Electricidad prevista en el artículo 98.3 de la Ley 38/",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "energia"
+  ],
+  "archivo": "cache/fuentes/bdns-950690-132f66f2.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950687",
+  "h": "33f49fd8296ba376",
+  "titulo": "Ayuda derivada de la reducción del artículo 98.2 sobre la cantidad de energía eléctrica suministrada a las embarcaciones atracadas en puerto que",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "energia"
+  ],
+  "archivo": "cache/fuentes/bdns-950687-f812fdb9.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950681",
+  "h": "d5767b82a7937eb0",
+  "titulo": "Impuesto especial sobre la electricidad",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-950681-ab182c04.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950181",
+  "h": "d612775b1f5e0376",
+  "titulo": "Deducción por inversiones en producciones cinematográficas españolas y extranjeras arts. 36.1. , 36.2",
+  "para": [
+   "empresa",
+   "asociacion",
+   "autonomo"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-950181-9020844d.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949863",
+  "h": "addd8c8303b41ce5",
+  "titulo": "Subvenciones para el fomento de iniciativas de jóvenes asociados/as o no asociados/as sin animo de lucro o jóvenes",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-949863-062d0172.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948635",
+  "h": "d89410c0a79633ae",
+  "titulo": "Subvenciones para rehabilitación, consolidación o mejora de eficiencia energética y accesibilidad de edificios residenciales, y adecuación",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/bdns-948635-db3beb48.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-940546",
+  "h": "f83cf333baa54108",
+  "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-940546-b5f83570.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-923970",
+  "h": "f88d13d5542d6b90",
+  "titulo": "Ayudas a la conciliación de la vida familiar y laboral",
+  "para": [
+   "asociacion",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-913719",
+  "h": "98d9cd08ef32cb2a",
+  "titulo": "Ayudas de emergencia social",
   "para": [
    "particular"
   ],
   "temas": [
    "social"
   ],
-  "archivo": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
+  "archivo": "cache/fuentes/bdns-913719-8ee4c7fa.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-893084",
+  "h": "2e61f67d627a3b12",
+  "titulo": "Línea de ayuda a infraestructuras de ensayo y experimentación (liee)",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-893084-b41e63f7.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-881660",
+  "h": "995d58800c84048a",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-881660-34539933.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-881649",
+  "h": "5a915ccfef957649",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-881649-8f38e8ed.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-881647",
+  "h": "2cd34b599743ef74",
+  "titulo": "Ayudas del centro para el desarrollo tecnológico y la innovación",
+  "para": [
+   "empresa",
+   "autonomo"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
   "revisar": true
  }
 ]
