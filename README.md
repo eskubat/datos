@@ -24,3 +24,10 @@ Los servidores de euskadi.eus y Open Data Euskadi devuelven "no encontrado" a lo
 ## Registro por fuente
 
 En cada pasada, `publico/estado.json` guarda por fuente `leidos`, `nuevas` (fichas publicadas con esa fuente como origen), `duplicadas` (ya estaban por otra fuente), `unidas` (se suman como fuente a otra ficha), `descargas`, `bytes` y `segundos`. Las mismas cifras se acumulan en `cache/historial_fuentes.json` (una línea por fuente y día, 400 días) para la revisión mensual.
+
+## Plan de mejoras (`panel/tareas.json`)
+
+- El archivo va siempre con sangría de 1 espacio y salto final: `node scripts/panel.js` lo reescribe así en cada ejecución (con `scripts/tareas.js`), de modo que ninguna sesión tiene que corregir la sangría a mano.
+- Cada tarea puede llevar `noAntes` (AAAA-MM-DD): hasta ese día no se elige. Se rellena solo con el último «No hacer antes del …» de la nota.
+- `node scripts/tareas.js siguiente [ids en revisión…]` dice qué tarea toca (la `en_curso` de Claude o la `pendiente` de prioridad más baja que no esté esperando).
+- Vigilancias («…-vigilar», «publicar … cuando abra») revisadas sin novedad: `node scripts/tareas.js posponer <id> <AAAA-MM-DD|días> "<nota>"` las deja en `pendiente` con la próxima mirada como pronto mañana, en vez de revisarlas otra vez a la hora siguiente.

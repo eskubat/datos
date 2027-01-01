@@ -524,9 +524,10 @@ function proximaNoche(){ const d=new Date(); const n=new Date(d); n.setMinutes(3
 function proximaCorr(){ const d=new Date(); const n=new Date(d); n.setMinutes(0,0,0); if(n<=d) n.setHours(n.getHours()+1); return n; }
 function cuandoT(d){ const h=d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}); const dd=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(new Date().toDateString()))/864e5); return (dd===0?"hoy":dd===1?"mañana":d.toLocaleDateString("es-ES",{weekday:"short",day:"numeric"}))+", "+h; }
 function planClaude(sec){
-  const T=(D.tareas||[]).filter(t=>t.quien!=="Tú"&&(!sec||(t.seccion||"fuentes")===sec)); const pend=(D.tareas||[]).filter(t=>t.quien!=="Tú"&&t.estado==="pendiente").sort((a,b)=>a.prioridad-b.prioridad);
+  const T=(D.tareas||[]).filter(t=>t.quien!=="Tú"&&(!sec||(t.seccion||"fuentes")===sec)); const hoyNA=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Madrid"}), esperando=t=>!!(t.noAntes&&t.noAntes>hoyNA);
+  const pend=(D.tareas||[]).filter(t=>t.quien!=="Tú"&&t.estado==="pendiente"&&!esperando(t)).sort((a,b)=>a.prioridad-b.prioridad);
   const n0=proximaNoche();
-  return T.map(t=>{ const i=pend.indexOf(t); return {...t, previsto: i>=0?new Date(n0.getTime()+i*3600e3):null}; })
+  return T.map(t=>{ const i=pend.indexOf(t); return {...t, esperando:esperando(t), previsto: i>=0?new Date(n0.getTime()+i*3600e3):(t.estado==="pendiente"&&esperando(t)?new Date(t.noAntes+"T05:30:00"):null)}; })
     .sort((a,b)=>({en_curso:0,pendiente:1,bloqueada:2,hecha:3}[a.estado]-{en_curso:0,pendiente:1,bloqueada:2,hecha:3}[b.estado])||a.prioridad-b.prioridad);
 }
 const EST_T={pendiente:"Planificada",en_curso:"En curso",hecha:"Hecha",bloqueada:"Bloqueada"};
@@ -1177,7 +1178,7 @@ function renderMBanner(){
     cen=pct(C.aplicada,C.aplicada+C.lista+C.abierta); sub="aplicadas"; extra=`Se aplican a en punto. Próxima pasada: ${cuandoT(proximaCorr())}.`; }
   else { partes=[{l:"Hechas",v:P.hecha,c:OK},{l:"Planificadas",v:P.pendiente,c:PL},{l:"En revisión (para ti)",v:P.revision,c:TI},{l:"Bloqueadas",v:P.bloqueada,c:GR}];
     cen=pct(P.hecha,P.hecha+P.pendiente+P.revision+P.bloqueada); sub="hechas"; extra=`Una cada hora, a y 30. Revisión mensual: ${M.ultima?`última el ${fmtFecha(M.ultima)} · `:""}próxima el ${proxMes().toLocaleDateString("es-ES",{day:"numeric",month:"long"})}.`; }
-  const pend=plan.filter(t=>t.estado==="pendiente"&&!rev.has(t.id)).sort((a,b)=>a.prioridad-b.prioridad), prox=pend[0];
+  const pend=plan.filter(t=>t.estado==="pendiente"&&!rev.has(t.id)&&!t.esperando).sort((a,b)=>a.prioridad-b.prioridad), prox=pend[0];
   const horas=pend.length, fin=horas?new Date(proximaNoche().getTime()+(horas-1)*3600e3):null;
   const tabs={total:"Total",corr:"Correcciones",mej:"Mejoras"};
   const tiN=C.abierta+tu+P.revision, plN=C.lista+P.pendiente, heN=C.aplicada+P.hecha;

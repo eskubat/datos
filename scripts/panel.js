@@ -3,6 +3,10 @@
 // a cache/historial_cola.json. La tarea programada lo ejecuta en cada pasada y publica panel/index.html.
 import fs from 'node:fs';
 import { execSync } from 'node:child_process';
+import { formato as formatoTareas } from './tareas.js';
+
+// panel/tareas.json siempre con sangría de 1 espacio y salto final, y "noAntes" sacado de las notas
+try { if (formatoTareas()) console.log('panel/tareas.json: formato corregido'); } catch (e) { console.error('panel/tareas.json:', e.message); }
 
 const leer = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const texto = (f) => { try { return fs.readFileSync(f, 'utf8'); } catch { return ''; } };
