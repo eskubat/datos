@@ -588,5 +588,20 @@
   "parecidaA": "bdns-944630",
   "motivo": "Descartada",
   "fecha": "2027-01-01"
+ },
+ "ara-01021005": {
+  "parecidaA": "ara-01021006",
+  "motivo": "Dos trámites de la misma convocatoria Álava Innova - Descarboniza 2027 (Acuerdo 843/2026): uno para empresas y autónomos y otro para centros tecnológicos, universidades, fundaciones y asociaciones; en 2026 el responsable unió las dos líneas en una ficha. Además sustituye a la edición 2026 (ara-alava-innova-digitaliza-empresas-2026, publicada como próxima).",
+  "fecha": "2027-01-01"
+ },
+ "ara-01021006": {
+  "parecidaA": "ara-01021005",
+  "motivo": "Línea de centros tecnológicos, universidades, fundaciones y asociaciones de la convocatoria Álava Innova - Descarboniza 2027, cuya línea de empresas y autónomos es ara-01021005.",
+  "fecha": "2027-01-01"
+ },
+ "ara-alava-innova-digitaliza-empresas-2026": {
+  "parecidaA": "ara-01021005",
+  "motivo": "Edición 2026 de Álava Innova - Descarboniza, publicada como próxima; la convocatoria 2027 ya está abierta (ara-01021005 y ara-01021006).",
+  "fecha": "2027-01-01"
  }
 }

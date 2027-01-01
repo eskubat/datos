@@ -3843,5 +3843,17 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Añadida al aligerar el lector de Donostia (1/1/2027)."
+ },
+ {
+  "id": "cola-fichas-ruido-documentos",
+  "titulo": "Que no vuelvan a la cola de fichas las ayudas cuyo único cambio es ruido en la documentación",
+  "detalle": "Qué: en la pasada de fichas del 1/1/2027, 34 de 38 fichas de la cola volvían con la documentación igual en lo que importa. Tres causas: (1) la portada del BOB (bizkaia.eus/es/bob, «Último boletín…») sustituye a la pantalla antibots en las «Bases reguladoras» de muchas bdns-9… de la Diputación de Bizkaia y Getxo, y cada día cambia la fecha del último boletín; (2) se añaden a la documentación las versiones en catalán y gallego del BOE de la Ley 38/2003 (boe_catalan/…/A04404-04431.pdf, boe_gallego/…/A02431-02457.pdf) y partes del Reglamento, p. ej. en bdns-949996, bdns-949993, bdns-945330; (3) desde el cambio europa-descarga-ligera, las convocatorias del Funding & Tenders que no son en cascada (ue-erc-2027-cog, ue-erc-2027-poc, ue-crea-media-2027-devvgim, -tvonline-1, -filmdist) han perdido la descripción y las condiciones del topic y su fuente queda en el extracto de 200 caracteres (la tarea ha copiado el texto anterior en cache/textos_claude/). Por qué: cada una obliga a revisar de nuevo una ficha que no ha cambiado y retrasa las nuevas. Propuesta: excluir de la huella la portada del BOB y las traducciones catalana/gallega del BOE, y volver a bajar el texto del topic para las convocatorias europeas directas que se publican.",
+  "fuente": "Revisión de fichas",
+  "seccion": "base",
+  "quien": "Claude",
+  "prioridad": 168,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Detectado por la tarea de fichas (resúmenes de ayudas)."
  }
 ]
