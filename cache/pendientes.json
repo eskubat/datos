@@ -1,103 +1,5 @@
 [
  {
-  "id": "eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es",
-  "h": "69da7318f0870437",
-  "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
-  "organismoSugerido": "lanbide",
-  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
-  "caracteres": 299999,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-hezibi-empresa-weblan01-content-es-f2f808ae.txt",
-  "caracteresRevision": 299999
- },
- {
-  "id": "bdns-897355",
-  "h": "a764866bceaab05b",
-  "titulo": "Programa de ayudas digitalización cadena alim. y madera",
-  "organismoSugerido": "gv-alimentacion",
-  "organismoFuente": "Departamento de alimentación, desarrollo rural, agricultura y pesca",
-  "archivo": "cache/fuentes/bdns-897355-04ebc981.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-897355-04ebc981.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890370",
-  "h": "d1729832876c8cca",
-  "titulo": "Subvenciones para realizar actividades que tengan como objetivo la normalización del euskera",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-890370-59226476.txt",
-  "caracteres": 69318,
-  "archivoRevision": "cache/revision/bdns-890370-59226476.txt",
-  "caracteresRevision": 5117,
-  "docsCambiados": 1,
-  "docsSinCambios": 3
- },
- {
-  "id": "bdns-890221",
-  "h": "32e2ea085010fca6",
-  "titulo": "Subvenciones del Área de Euskara correspondientes",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de lezo",
-  "archivo": "cache/fuentes/bdns-890221-233e035a.txt",
-  "caracteres": 145152,
-  "archivoRevision": "cache/revision/bdns-890221-233e035a.txt",
-  "caracteresRevision": 9647,
-  "docsCambiados": 1,
-  "docsSinCambios": 4
- },
- {
-  "id": "bdns-881317",
-  "h": "6923c133f4876e30",
-  "titulo": "Convocatoria y bases reguladoras de becas mensuales de formación a participantes en el servicio de intervención socioeducativa y psicosocial",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-881317-071824c2.txt",
-  "caracteres": 286259,
-  "archivoRevision": "cache/revision/bdns-881317-071824c2.txt",
-  "caracteresRevision": 76846,
-  "docsCambiados": 3,
-  "docsSinCambios": 3
- },
- {
-  "id": "bdns-879086",
-  "h": "55e575650ee4c213",
-  "titulo": "Convocatoria y bases reguladoras de ayudas económicas para el acceso de personas sin hogar a centros hosteleros y selección de dichos centros",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de donostia/san sebastián",
-  "archivo": "cache/fuentes/bdns-879086-6d9c89e9.txt",
-  "caracteres": 128191,
-  "archivoRevision": "cache/revision/bdns-879086-6d9c89e9.txt",
-  "caracteresRevision": 9731,
-  "docsCambiados": 1,
-  "docsSinCambios": 6
- },
- {
-  "id": "oarso-1223",
-  "h": "637f06e7ae0261fa",
-  "titulo": "Subvenciones para poner páginas web en euskera",
-  "organismoSugerido": "ayto-lezo",
-  "organismoFuente": "Ayuntamiento de Lezo",
-  "archivo": "cache/fuentes/oarso-1223-7bb9dc7b.txt",
-  "caracteres": 1723,
-  "archivoRevision": "cache/fuentes/oarso-1223-7bb9dc7b.txt",
-  "caracteresRevision": 1723
- },
- {
-  "id": "dss-vencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud",
-  "h": "9937e759892211e6",
-  "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
-  "organismoSugerido": "ayto-donostia-san-sebastian",
-  "organismoFuente": "Ayuntamiento de Donostia / San Sebastián",
-  "archivo": "cache/fuentes/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/dss-vencion-actividades-dirigidas-a-la-normalizacion-del-eus-dedb6413.txt",
-  "caracteresRevision": 202845,
-  "docsCambiados": 7,
-  "docsSinCambios": 0
- },
- {
   "id": "bdns-947086",
   "h": "2b08a645072da227",
   "titulo": "Subvenciones para aprender euskera",
@@ -107,6 +9,30 @@
   "caracteres": 202923,
   "archivoRevision": "cache/fuentes/bdns-947086-797fff4b.txt",
   "caracteresRevision": 202923
+ },
+ {
+  "id": "extra-amaltea-2nd-open-call",
+  "h": "8c3d5bf4cca6d223",
+  "titulo": "Amaltea 2nd Open Call - Call for SMEs & Start-ups: Innovative Solutions for Sustainable Construction",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/extra-amaltea-2nd-open-call-d469d47d.txt",
+  "caracteres": 97020,
+  "archivoRevision": "cache/revision/extra-amaltea-2nd-open-call-d469d47d.txt",
+  "caracteresRevision": 94595,
+  "docsCambiados": 2,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-tercer-sector-2027",
+  "h": "6a335eb2219ce1cb",
+  "titulo": "Ayudas para el Tercer Sector",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-tercer-sector-2027-e03848c2.txt",
+  "caracteres": 117191,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-tercer-sector-2027-e03848c2.txt",
+  "caracteresRevision": 117191
  },
  {
   "id": "ue-crea-media-2027-tvonline-2",
@@ -129,6 +55,39 @@
   "caracteres": 6320,
   "archivoRevision": "cache/fuentes/ue-crea-media-2027-tvonline-3-69225138.txt",
   "caracteresRevision": 6320
+ },
+ {
+  "id": "ara-01024003",
+  "h": "93d82dc603572205",
+  "titulo": "Emprender",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01024003-f6d0e612.txt",
+  "caracteres": 178536,
+  "archivoRevision": "cache/fuentes/ara-01024003-f6d0e612.txt",
+  "caracteresRevision": 178536
+ },
+ {
+  "id": "ara-01021005",
+  "h": "c0090222fc2cc2ae",
+  "titulo": "Álava Innova - Descarboniza _Empresas y Autónomos",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01021005-6ec776a8.txt",
+  "caracteres": 184939,
+  "archivoRevision": "cache/fuentes/ara-01021005-6ec776a8.txt",
+  "caracteresRevision": 184939
+ },
+ {
+  "id": "ara-01021006",
+  "h": "dca15dfc82f1aea5",
+  "titulo": "Álava Innova - Descarboniza_ Asociaciones",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01021006-95833fee.txt",
+  "caracteres": 225239,
+  "archivoRevision": "cache/fuentes/ara-01021006-95833fee.txt",
+  "caracteresRevision": 225239
  },
  {
   "id": "ara-01362004",
@@ -168,6 +127,19 @@
   "docsSinCambios": 0
  },
  {
+  "id": "eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetica-en-la-industria",
+  "h": "dbf9ff4f2a7f5281",
+  "titulo": "EVE - Programa de ayudas a actuaciones en eficiencia energética en la industria",
+  "organismoSugerido": "eve",
+  "organismoFuente": "EVE - Ente Vasco de la Energía",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "caracteresRevision": 38340,
+  "docsCambiados": 4,
+  "docsSinCambios": 5
+ },
+ {
   "id": "ue-cs-resist-ii-process-innovation-open-call",
   "h": "b40050bc3e34dc61",
   "titulo": "Resist II process innovation OPEN CALL",
@@ -179,6 +151,28 @@
   "caracteresRevision": 4954
  },
  {
+  "id": "ara-01621001",
+  "h": "ecd2b6119e735346",
+  "titulo": "Subvenciones para la ejecución de proyectos de cooperación al desarrollo",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01621001-6842068e.txt",
+  "caracteres": 145985,
+  "archivoRevision": "cache/fuentes/ara-01621001-6842068e.txt",
+  "caracteresRevision": 145985
+ },
+ {
+  "id": "ara-01617001",
+  "h": "1da20b99c05b02b3",
+  "titulo": "Entidades Locales: convocatoria: Ayudas destinadas a la implantación",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01617001-87b519f4.txt",
+  "caracteres": 34484,
+  "archivoRevision": "cache/fuentes/ara-01617001-87b519f4.txt",
+  "caracteresRevision": 34484
+ },
+ {
   "id": "bdns-942548",
   "h": "e51216f33f2a2c8c",
   "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
@@ -188,6 +182,65 @@
   "caracteres": 28838,
   "archivoRevision": "cache/fuentes/bdns-942548-835312a3.txt",
   "caracteresRevision": 28838
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
+  "h": "b65d68a7e4d1e825",
+  "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
+  "organismoSugerido": "gv-alimentacion",
+  "organismoFuente": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteres": 209745,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-produc-1d4d333e.txt",
+  "caracteresRevision": 56876,
+  "docsCambiados": 4,
+  "docsSinCambios": 5
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual",
+  "h": "e44dfb2b1750c324",
+  "titulo": "Ayuda económica a las mujeres víctimas de violencia sexual",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual-c9d16668.txt",
+  "caracteres": 66779,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual-c9d16668.txt",
+  "caracteresRevision": 66779
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero",
+  "h": "93b8099906a38871",
+  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero-efe1191c.txt",
+  "caracteres": 272896,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero-efe1191c.txt",
+  "caracteresRevision": 272896
+ },
+ {
+  "id": "ara-01630001",
+  "h": "e4387579cb5048ff",
+  "titulo": "Ayudas directas al transporte",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01630001-c3540eb7.txt",
+  "caracteres": 6398,
+  "archivoRevision": "cache/revision/ara-01630001-c3540eb7.txt",
+  "caracteresRevision": 199,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "ara-ayudas-imprevistos-y-obras-de-emergencia-2027",
+  "h": "8cb6b1a801763ecd",
+  "titulo": "Convocatoria de ayudas para hacer frente a imprevistos y obras de emergencia de entidades locales",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-ayudas-imprevistos-y-obras-de-emergencia-2027-e2be667e.txt",
+  "caracteres": 2908,
+  "archivoRevision": "cache/fuentes/ara-ayudas-imprevistos-y-obras-de-emergencia-2027-e2be667e.txt",
+  "caracteresRevision": 2908
  },
  {
   "id": "bdns-953366",
@@ -256,19 +309,32 @@
   "caracteresRevision": 44026
  },
  {
+  "id": "eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjetivo-de-acceso-a-la-ocupacion-de-una-vivienda-o-alojamiento-dotacional",
+  "h": "2b333cf06c61fc3b",
+  "titulo": "Reconocimiento del derecho subjetivo de acceso a la ocupación de una vivienda o alojamiento dotacional",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjeti-b46023b8.txt",
+  "caracteres": 293550,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjeti-b46023b8.txt",
+  "caracteresRevision": 16525,
+  "docsCambiados": 5,
+  "docsSinCambios": 4
+ },
+ {
   "id": "eus-servicios-0048214",
-  "h": "66918a48afef2c58",
+  "h": "999e1dff2fac54ff",
   "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
   "organismoSugerido": "gv-vivienda",
-  "organismoFuente": "Delegación Territorial de Vivienda - Gipuzkoa",
+  "organismoFuente": "Vivienda y Agenda Urbana",
   "archivo": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteres": 262249,
+  "caracteres": 250384,
   "archivoRevision": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
-  "caracteresRevision": 262249
+  "caracteresRevision": 250384
  },
  {
   "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
-  "h": "6e8796504d55122e",
+  "h": "13859776fa190acf",
   "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
   "organismoSugerido": "gv-vivienda",
   "organismoFuente": "Vivienda y Agenda Urbana",
@@ -291,6 +357,19 @@
   "docsSinCambios": 0
  },
  {
+  "id": "eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es",
+  "h": "54688ed92abb19ac",
+  "titulo": "Ayudas al fomento del empleo de personas con discapacidad en el mercado ordinario de trabajo",
+  "organismoSugerido": "lanbide",
+  "organismoFuente": "Lanbide - Servicio Público Vasco de Empleo",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es-203300b1.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-discp-2026-weblan01-content-es-203300b1.txt",
+  "caracteresRevision": 184819,
+  "docsCambiados": 7,
+  "docsSinCambios": 2
+ },
+ {
   "id": "eus-ayuda-subvencion-2024-hezibi-empresa-weblan01-content-es",
   "h": "9841812462b09cea",
   "titulo": "HEZIBI-Empresas. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -302,6 +381,84 @@
   "caracteresRevision": 131765,
   "docsCambiados": 5,
   "docsSinCambios": 0
+ },
+ {
+  "id": "eus-rehabilitacion-comunidad",
+  "h": "98ef401b0a3179b5",
+  "titulo": "Ayudas y préstamos cualificados para obras comunitarias",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
+  "caracteres": 500093,
+  "archivoRevision": "cache/revision/eus-rehabilitacion-comunidad-f98f0c2a.txt",
+  "caracteresRevision": 22658,
+  "docsCambiados": 2,
+  "docsSinCambios": 7
+ },
+ {
+  "id": "eus-rehabilitacion-particular",
+  "h": "037f08aa440b9613",
+  "titulo": "Ayudas y préstamos cualificados para obras particulares",
+  "organismoSugerido": "gv-vivienda",
+  "organismoFuente": "Vivienda y Agenda Urbana",
+  "archivo": "cache/fuentes/eus-rehabilitacion-particular-e69100fe.txt",
+  "caracteres": 300000,
+  "archivoRevision": "cache/revision/eus-rehabilitacion-particular-e69100fe.txt",
+  "caracteresRevision": 66273,
+  "docsCambiados": 2,
+  "docsSinCambios": 2
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hijas-o-hijos",
+  "h": "7b409a73630db0bf",
+  "titulo": "Ayudas mensuales a familias con hijas o hijos",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
+  "caracteres": 239075,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-ayudas-mensuales-a-familias-con-hi-841c2da1.txt",
+  "caracteresRevision": 66501,
+  "docsCambiados": 4,
+  "docsSinCambios": 5
+ },
+ {
+  "id": "eus-ayuda-subvencion-conciliacion-familiar-laboral-contratacion-personas-trabajadoras-cuidado-hijos-2026",
+  "h": "1c693c32b105d2bf",
+  "titulo": "Ayudas a la contratación de personas para el cuidado de hijas e hijos menores de 14 años (línea Z)",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-conciliacion-familiar-laboral-contratac-990805b9.txt",
+  "caracteres": 179767,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-conciliacion-familiar-laboral-contratac-990805b9.txt",
+  "caracteresRevision": 13806,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-familiares-dependencia-gravedad-sanitaria-2026",
+  "h": "cb551e606ce75047",
+  "titulo": "Ayudas para personas trabajadoras en excedencia o reducción de jornada por cuidado de familiar con dependencia o en extrema gravedad sanitaria",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-f-f1ceee68.txt",
+  "caracteres": 181785,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-f-f1ceee68.txt",
+  "caracteresRevision": 17064,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-conciliacion-familiar",
+  "h": "b5f04ad15e4e0493",
+  "titulo": "Ayudas para personas trabajadoras en excedencia o reducción de jornada por cuidado de hija o hijo (línea N)",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-conciliacion-familiar-ae070acc.txt",
+  "caracteres": 181526,
+  "archivoRevision": "cache/revision/eus-ayuda-subvencion-2026-conciliacion-familiar-ae070acc.txt",
+  "caracteresRevision": 16553,
+  "docsCambiados": 1,
+  "docsSinCambios": 12
  },
  {
   "id": "ara-ayudas-turismo-actividad-ayuntamientos-2026",
@@ -337,6 +494,17 @@
   "caracteresRevision": 42502
  },
  {
+  "id": "ara-01045003",
+  "h": "69b893a49fd51e8d",
+  "titulo": "Subvenciones destinadas a la consolidación, desarrollo y normalización de proyectos comunicativos locales o comarcales en euskera",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/ara-01045003-1647183a.txt",
+  "caracteres": 61074,
+  "archivoRevision": "cache/fuentes/ara-01045003-1647183a.txt",
+  "caracteresRevision": 61074
+ },
+ {
   "id": "bdns-940546",
   "h": "16ed25c9ea6aed6e",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
@@ -368,6 +536,17 @@
   "caracteres": 29159,
   "archivoRevision": "cache/fuentes/botha-2026-131-03265-c-pdf-601695a9.txt",
   "caracteresRevision": 29159
+ },
+ {
+  "id": "botha-2026-150-03664-c-pdf",
+  "h": "701ff4810daf9492",
+  "titulo": "Orden Foral 595/. Ampliación de la convocatoria para la concesión de subvenciones a jóvenes estudiantes",
+  "organismoSugerido": "dfa",
+  "organismoFuente": "Diputación Foral de Álava",
+  "archivo": "cache/fuentes/botha-2026-150-03664-c-pdf-71f765e4.txt",
+  "caracteres": 4447,
+  "archivoRevision": "cache/fuentes/botha-2026-150-03664-c-pdf-71f765e4.txt",
+  "caracteresRevision": 4447
  },
  {
   "id": "prest-bizkaia-pecef",
@@ -414,6 +593,17 @@
   "caracteresRevision": 386
  },
  {
+  "id": "prest-ue-cuerpo-europeo-solidaridad",
+  "h": "56912988ce25463d",
+  "titulo": "Cuerpo Europeo de Solidaridad: voluntariado y proyectos solidarios para jóvenes",
+  "organismoSugerido": "ue",
+  "organismoFuente": "Unión Europea",
+  "archivo": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
+  "caracteres": 679,
+  "archivoRevision": "cache/fuentes/prest-ue-cuerpo-europeo-solidaridad-b718cc4d.txt",
+  "caracteresRevision": 679
+ },
+ {
   "id": "extra-dfb-pvs-descanso",
   "h": "2b94d9db55e82256",
   "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
@@ -425,61 +615,30 @@
   "caracteresRevision": 341
  },
  {
-  "id": "bdns-950673",
-  "h": "8b474c201d501124",
-  "titulo": "Reducción del 85% del Impuesto especial sobre la Electricidad destinada al uso en actividades industriales cuyas compras o consumo",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Agencia estatal de administración tributaria",
-  "archivo": "cache/fuentes/bdns-950673-240565a5.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/revision/bdns-950673-240565a5.txt",
-  "caracteresRevision": 204377,
+  "id": "bdns-938125",
+  "h": "846fa1b149919551",
+  "titulo": "Premio \" juan valera \" novela",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cabra",
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "caracteres": 8093,
+  "archivoRevision": "cache/revision/bdns-938125-645b1be3.txt",
+  "caracteresRevision": 251,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
+ },
+ {
+  "id": "aecc-biologia-medicina-prevencion-aecc-2027",
+  "h": "f88e4c4636531bdd",
+  "titulo": "Biología y Medicina de la Prevención AECC",
+  "organismoSugerido": "fund-aecc",
+  "organismoFuente": "Asociación Española Contra el Cáncer",
+  "archivo": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
+  "caracteres": 143975,
+  "archivoRevision": "cache/revision/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
+  "caracteresRevision": 6440,
   "docsCambiados": 2,
-  "docsSinCambios": 0
- },
- {
-  "id": "bdns-890304",
-  "h": "f46650f9e5b90146",
-  "titulo": "Reafianzamiento programa de avales para PYMES MRR Reglamento (UE) 651/ SA.112149",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890304-7ac220a8.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890304-7ac220a8.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890300",
-  "h": "00d5251ec31e6299",
-  "titulo": "Reafianzamiento programa de avales para PYMES Reglamento (UE) 651/ SA.112149",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890300-cc75049b.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890300-cc75049b.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890292",
-  "h": "a5b683491da0fd2b",
-  "titulo": "Reafianzamiento programa de avales para PYMES MRR REG (UE) /2831 de minimis, General",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890292-d711092d.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890292-d711092d.txt",
-  "caracteresRevision": 300000
- },
- {
-  "id": "bdns-890291",
-  "h": "8d9c20fcfa4ecdd4",
-  "titulo": "Reafianzamiento programa de avales para PYMES REG (UE) /2831 de minimis, General",
-  "organismoSugerido": "estado",
-  "organismoFuente": "Compañía española de reafianzamiento, s.m.e., s.a.",
-  "archivo": "cache/fuentes/bdns-890291-1e86ac5f.txt",
-  "caracteres": 300000,
-  "archivoRevision": "cache/fuentes/bdns-890291-1e86ac5f.txt",
-  "caracteresRevision": 300000
+  "docsSinCambios": 4
  },
  {
   "id": "bdns-950093",
@@ -506,37 +665,50 @@
   "caracteresRevision": 19179
  },
  {
+  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
+  "h": "1bf089828d9763dc",
+  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteres": 6546,
+  "archivoRevision": "cache/revision/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteresRevision": 2536,
+  "docsCambiados": 1,
+  "docsSinCambios": 2
+ },
+ {
   "id": "bdns-915710",
-  "h": "d4c4fad6fea4ae23",
+  "h": "f0efffa9c3d1a1fe",
   "titulo": "Programa de movilidad Erasmus+ para movilidades físicas de corta duración de estudiantes en Programas Intensivos Combinados (BIP) en destinos",
   "organismoSugerido": "fuera-euskadi",
   "organismoFuente": "Universitat politècnica de valència",
   "archivo": "cache/fuentes/bdns-915710-e2667027.txt",
-  "caracteres": 27977,
+  "caracteres": 33343,
   "archivoRevision": "cache/fuentes/bdns-915710-e2667027.txt",
-  "caracteresRevision": 27977
+  "caracteresRevision": 33343
  },
  {
   "id": "bdns-915163",
-  "h": "1b6ace2423f63450",
+  "h": "0070d035c9d5eefb",
   "titulo": "Subvenciones previstas en el real decreto 388/, de 1 de junio",
   "organismoSugerido": "estado",
   "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
   "archivo": "cache/fuentes/bdns-915163-1829be93.txt",
-  "caracteres": 61114,
+  "caracteres": 60953,
   "archivoRevision": "cache/fuentes/bdns-915163-1829be93.txt",
-  "caracteresRevision": 61114
+  "caracteresRevision": 60953
  },
  {
   "id": "bdns-915158",
-  "h": "da0ac8b856309ca5",
+  "h": "ad63f0d58d2f4b31",
   "titulo": "Subvenciones previstas en el real decreto 388/, de 1 de junio",
   "organismoSugerido": "estado",
   "organismoFuente": "Subsecretaría de agricultura, pesca y alimentación",
   "archivo": "cache/fuentes/bdns-915158-2828c633.txt",
-  "caracteres": 67489,
+  "caracteres": 67328,
   "archivoRevision": "cache/fuentes/bdns-915158-2828c633.txt",
-  "caracteresRevision": 67489
+  "caracteresRevision": 67328
  },
  {
   "id": "bdns-950690",
@@ -576,6 +748,54 @@
   "caracteresRevision": 204377,
   "docsCambiados": 2,
   "docsSinCambios": 0
+ },
+ {
+  "id": "bdns-947505",
+  "h": "0d9626a462a90fb4",
+  "titulo": "Convocatoria de expresiones de interés actuaciones relacionadas con las infraestructuras científicas y técnicas singulares (icts) financiadas",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de investigación",
+  "archivo": "cache/fuentes/bdns-947505-d4ed4dee.txt",
+  "caracteres": 60571,
+  "archivoRevision": "cache/revision/bdns-947505-d4ed4dee.txt",
+  "caracteresRevision": 441,
+  "docsCambiados": 0,
+  "docsSinCambios": 3
+ },
+ {
+  "id": "bdns-918921",
+  "h": "be66e1e9bc1b3121",
+  "titulo": "Convocatoria de expresiones de interés correspondiente al de ayudas para las Infraestructuras Científicas y Técnicas Singulares en el marco",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Secretaría general de investigación",
+  "archivo": "cache/fuentes/bdns-918921-d3698767.txt",
+  "caracteres": 167167,
+  "archivoRevision": "cache/revision/bdns-918921-d3698767.txt",
+  "caracteresRevision": 671,
+  "docsCambiados": 0,
+  "docsSinCambios": 5
+ },
+ {
+  "id": "bdns-894725",
+  "h": "c56901f3c3ca3d4e",
+  "titulo": "Premio nacional de pintura \"ciutat de manises\"",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de manises",
+  "archivo": "cache/fuentes/bdns-894725-886092d0.txt",
+  "caracteres": 18193,
+  "archivoRevision": "cache/fuentes/bdns-894725-886092d0.txt",
+  "caracteresRevision": 18193
+ },
+ {
+  "id": "bdns-893380",
+  "h": "afd356b1382c5202",
+  "titulo": "Xxxx premios solstici de literatura joven en valenciano",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de manises",
+  "archivo": "cache/fuentes/bdns-893380-82168519.txt",
+  "caracteres": 21531,
+  "archivoRevision": "cache/fuentes/bdns-893380-82168519.txt",
+  "caracteresRevision": 21531
  },
  {
   "id": "bdns-881660",

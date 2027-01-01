@@ -102,19 +102,6 @@
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-juventud-y-reto-demografico-actividad-1a0a2d51.txt"
  },
  {
-  "id": "prev-viceconsejeria-de-bienestar-ayudas-sector-tercer",
-  "h": "4bfdad687c50b34e",
-  "titulo": "Ayudas para el Tercer Sector",
-  "mes": 1,
-  "años": [
-   2023,
-   2025,
-   2026
-  ],
-  "organismo": "Gobierno Vasco",
-  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-bienestar-ayudas-sector-tercer-8727b56e.txt"
- },
- {
   "id": "prev-educacion-y-cultura-eac-investigacion-e-innovacion-rtd-empresa-e-industria-entr-",
   "h": "29cfc81ad7a516fd",
   "titulo": "MSCA. Acciones Marie Sklodowska Curie: ayuda para intercambios de personal",
@@ -214,6 +201,19 @@
   ],
   "organismo": "Gobierno Vasco",
   "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-cultura-consejero-a-de-cultura-y-poli-f0c1467d.txt"
+ },
+ {
+  "id": "prev-viceconsejeria-de-derechos-humanos-memoria-y-convivencia-ayuda-terrorismo-victim",
+  "h": "afaf2a56e31f0b6e",
+  "titulo": "Ayuda a víctimas del terrorismo",
+  "mes": 1,
+  "años": [
+   2023,
+   2024,
+   2026
+  ],
+  "organismo": "Gobierno Vasco",
+  "archivo": "cache/fuentes_prox/prev-viceconsejeria-de-derechos-humanos-memoria-y-convivenci-24a51d5e.txt"
  },
  {
   "id": "prev-viceconsejeria-de-bienestar-aes-ayudas-emergencia-social",
