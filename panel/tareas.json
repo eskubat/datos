@@ -3695,9 +3695,9 @@
   "seccion": "base",
   "quien": "Claude",
   "prioridad": 16,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "El listado de la UE bajaba el texto completo de las ~1.190 convocatorias aunque solo usa el de unas 140 (directas, añadidas a mano y en cascada). Ahora recolector/europa.js pide el listado solo con campos de cabecera (displayFields), pide el texto por identificador solo de las que lo usan y lo reutiliza de cache/europa.json durante 7 días si no cambia el cierre; si la API no acepta displayFields vuelve a la descarga completa. La red de esta sesión no llega a la API (probado con un simulador): la primera prueba real será el recolector de las 05:41, cuyo log dirá los MB bajados; se esperan las mismas 29 fichas."
  },
  {
   "id": "fuente-cecobi-control",

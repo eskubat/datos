@@ -5,21 +5,50 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pedir, texto as htmlATexto, sleep } from './comun.js';
 
-const API = 'https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***';
+const API = 'https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA';
 const ESTADOS = { 31094501: 'proxima', 31094502: 'abierta' };
 const uno = (v) => (Array.isArray(v) ? v[0] : v) || '';
 const dia = (v) => String(uno(v)).slice(0, 10) || null;
 
-async function pagina(tipo, estado, n) {
+// Descarga ligera (tarea europa-descarga-ligera): el listado de todas las convocatorias abiertas y próximas se pide
+// solo con los campos de cabecera (displayFields); el texto completo (descripción, condiciones, presupuesto, campos de
+// las convocatorias en cascada) se pide después solo para las que lo usan (directas, añadidas a mano y en cascada) y
+// que no lo tengan ya guardado en cache/europa.json de los últimos TEXTO_DIAS días con la misma fecha de cierre.
+// Si la API rechaza displayFields, se vuelve a la descarga completa de siempre (el texto sale ya del listado).
+const CAMPOS = ['type', 'identifier', 'reference', 'title', 'callTitle', 'typesOfAction', 'startDate', 'deadlineDate', 'status'];
+const TEXTO_DIAS = 7;
+let sinCampos = false;
+let bytes = 0;
+const consulta = (must) => ({ bool: { must } });
+async function pagina(query, n, ligera, texto = '***') {
   const fd = new FormData();
-  fd.append('query', new Blob([JSON.stringify({ bool: { must: [{ terms: { type: [String(tipo)] } }, { terms: { status: [String(estado)] } }] } })], { type: 'application/json' }));
+  fd.append('query', new Blob([JSON.stringify(query)], { type: 'application/json' }));
   fd.append('languages', new Blob(['["en"]'], { type: 'application/json' }));
+  const campos = ligera && !sinCampos;
+  if (campos) fd.append('displayFields', new Blob([JSON.stringify(CAMPOS)], { type: 'application/json' }));
   const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 60000);
   try {
-    const r = await fetch(`${API}&pageSize=100&pageNumber=${n}`, { method: 'POST', body: fd, signal: ctrl.signal });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return await r.json();
+    const r = await fetch(`${API}&text=${encodeURIComponent(texto)}&pageSize=100&pageNumber=${n}`, { method: 'POST', body: fd, signal: ctrl.signal });
+    if (!r.ok) {
+      if (campos && r.status >= 400 && r.status < 500) { sinCampos = true; clearTimeout(t); return pagina(query, n, ligera, texto); }
+      throw new Error('HTTP ' + r.status);
+    }
+    const cuerpo = await r.text();
+    bytes += cuerpo.length;
+    return JSON.parse(cuerpo);
   } finally { clearTimeout(t); }
+}
+// ¿Trae la respuesta el texto completo? (si la API no filtró los campos)
+const completa = (m) => Object.keys(m || {}).some((k) => !CAMPOS.includes(k) && !/^(es_|esST_|esDA_|DATASOURCE|DOCUMENT_|language|url)/i.test(k));
+
+// Rellena el texto de una convocatoria a partir de sus metadatos completos
+function rellenar(c, m, extra) {
+  if (c.cascada) { c.texto = textoCascada(m); c.enlace = enlaceCascada(m); }
+  else {
+    if (esDirecta(c)) c.texto = textoDe(m);
+    if (extra.has(String(c.id).toUpperCase())) c.textoTopic = textoTopic(m);
+  }
+  c.textoFecha = new Date().toISOString().slice(0, 10);
 }
 
 // extraIds: identificadores de topic (en mayúsculas) de las convocatorias europeas añadidas a mano en
@@ -28,32 +57,37 @@ async function pagina(tipo, estado, n) {
 export async function convocatoriasUE(log = console.log, extraIds = []) {
   const out = [];
   const extra = new Set(extraIds.map((x) => String(x).toUpperCase()));
-  let camposVistos = false;
+  bytes = 0;
+  let camposVistos = false, listadoCompleto = false;
+  const hoy = new Date().toISOString().slice(0, 10);
   // 1 = topics de programas de la UE (Horizon Europe, LIFE, Erasmus+, Europa Creativa, CEF, Digital…)
   // 8 = convocatorias en cascada (terceros que reparten fondos europeos a pymes, startups…)
   for (const tipo of [1, 8]) {
     for (const est of Object.keys(ESTADOS)) {
       for (let n = 1; n <= 15; n++) {
         let d;
-        try { d = await pagina(tipo, est, n); } catch (e) { log(`UE: tipo ${tipo} ${ESTADOS[est]} p${n}: ${e.message}`); break; }
+        try { d = await pagina(consulta([{ terms: { type: [String(tipo)] } }, { terms: { status: [String(est)] } }]), n, true); } catch (e) { log(`UE: tipo ${tipo} ${ESTADOS[est]} p${n}: ${e.message}`); break; }
         for (const r of d.results || []) {
           const m = r.metadata || {};
           const fines = (m.deadlineDate || []).map((x) => String(x).slice(0, 10)).sort();
+          const id = uno(m.identifier) || r.reference;
           out.push({
-            id: uno(m.identifier) || r.reference,
+            id,
             titulo: uno(m.title) || r.summary || '',
             convocatoria: uno(m.callTitle) || '',
             programa: uno(m.typesOfAction) || '',
-            url: r.url,
+            url: r.url || (tipo === 1 && id ? `https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/${id}` : ''),
             inicio: dia(m.startDate),
-            fin: fines.find((f) => f >= new Date().toISOString().slice(0, 10)) || fines[fines.length - 1] || null,
+            fin: fines.find((f) => f >= hoy) || fines[fines.length - 1] || null,
             estado: ESTADOS[est],
             cascada: tipo === 8,
           });
           const ult = out[out.length - 1];
-          if (tipo === 8) { if (!camposVistos) { camposVistos = true; log(`UE cascada: campos de la API: ${Object.keys(m).join(', ')}`); } ult.texto = textoCascada(m); ult.enlace = enlaceCascada(m); }
-          else if (esDirecta(ult)) ult.texto = textoDe(m);
-          if (tipo === 1 && extra.has(String(ult.id).toUpperCase())) ult.textoTopic = textoTopic(m);
+          if (completa(m)) {
+            listadoCompleto = true;
+            if (tipo === 8 && !camposVistos) { camposVistos = true; log(`UE cascada: campos de la API: ${Object.keys(m).join(', ')}`); }
+            if (tipo === 8 || esDirecta(ult) || extra.has(String(id).toUpperCase())) rellenar(ult, m, extra);
+          }
         }
         if (!d.results || d.results.length < 100) break;
       }
@@ -61,10 +95,64 @@ export async function convocatoriasUE(log = console.log, extraIds = []) {
   }
   const vistos = new Set();
   const lista = out.filter((x) => x.id && !vistos.has(x.id + x.convocatoria) && vistos.add(x.id + x.convocatoria));
+  const bytesListado = bytes;
+  try { await textosQueFaltan(lista, extra, log); } catch (e) { log(`UE: textos completos: ${e.message}`); }
   try { await paginasCascada(lista, log); } catch (e) { log(`UE cascada: páginas propias: ${e.message}`); }
   if (lista.length) fs.writeFileSync(path.join('cache', 'europa.json'), JSON.stringify(lista));
   log(`UE (Funding & Tenders): ${lista.length} convocatorias abiertas o próximas (${lista.filter((x) => x.cascada).length} en cascada, ${lista.filter((x) => x.enlace).length} con enlace propio)`);
+  log(`UE: ${(bytes / 1e6).toFixed(1)} MB bajados (${(bytesListado / 1e6).toFixed(1)} MB el listado${sinCampos ? ', completo: la API no aceptó displayFields' : listadoCompleto ? ', completo: la API no filtró los campos' : ', solo cabeceras'})`);
   return lista;
+}
+
+// Texto completo de las convocatorias que lo necesitan y no lo traen del listado: primero el guardado en
+// cache/europa.json (si tiene menos de TEXTO_DIAS días y la misma fecha de cierre), luego una consulta por
+// identificadores (en lotes), luego una búsqueda por identificador una a una (como mucho 25), y si todo falla, el
+// texto guardado aunque sea viejo.
+async function textosQueFaltan(lista, extra, log) {
+  const falta = (c) => !c.textoFecha && (c.cascada || esDirecta(c) || extra.has(String(c.id).toUpperCase()));
+  const clave = (id, conv) => `${id}|${conv || ''}`;
+  let previo = [];
+  try { previo = JSON.parse(fs.readFileSync(path.join('cache', 'europa.json'), 'utf8')); } catch {}
+  const prev = new Map(previo.map((c) => [clave(c.id, c.convocatoria), c]));
+  const caduca = new Date(Date.now() - TEXTO_DIAS * 864e5).toISOString().slice(0, 10);
+  const copiar = (c, p) => { for (const k of ['texto', 'enlace', 'textoTopic', 'textoFecha']) if (p[k]) c[k] = p[k]; };
+  let guardadas = 0, pedidas = 0, sueltas = 0, viejas = 0, sinTexto = 0;
+  for (const c of lista.filter(falta)) {
+    const p = prev.get(clave(c.id, c.convocatoria));
+    const necesitaTopic = !c.cascada && extra.has(String(c.id).toUpperCase());
+    if (p && p.textoFecha && p.textoFecha >= caduca && p.fin === c.fin && (p.texto || p.textoTopic) && (!necesitaTopic || p.textoTopic)) { copiar(c, p); guardadas++; }
+  }
+  for (const tipo of [1, 8]) {
+    const pend = lista.filter((c) => falta(c) && c.cascada === (tipo === 8));
+    const ids = [...new Set(pend.map((c) => c.id))];
+    for (let i = 0; i < ids.length; i += 50) {
+      const lote = ids.slice(i, i + 50);
+      for (let n = 1; n <= 5; n++) {
+        let d;
+        try { d = await pagina(consulta([{ terms: { type: [String(tipo)] } }, { terms: { identifier: lote } }]), n, false); } catch (e) { log(`UE: textos tipo ${tipo} lote ${i / 50 + 1} p${n}: ${e.message}`); break; }
+        for (const r of d.results || []) {
+          const m = r.metadata || {};
+          const id = uno(m.identifier) || r.reference;
+          const conv = uno(m.callTitle) || '';
+          for (const c of pend) if (!c.textoFecha && c.id === id && (tipo === 1 || c.convocatoria === conv)) { rellenar(c, m, extra); pedidas++; }
+        }
+        if (!d.results || d.results.length < 100) break;
+      }
+    }
+  }
+  for (const c of lista.filter(falta).slice(0, 25)) {
+    try {
+      const d = await pagina(consulta([{ terms: { type: [c.cascada ? '8' : '1'] } }]), 1, false, `"${c.id}"`);
+      const r = (d.results || []).find((x) => (uno((x.metadata || {}).identifier) || x.reference) === c.id && (!c.cascada || uno((x.metadata || {}).callTitle) === c.convocatoria));
+      if (r) { rellenar(c, r.metadata || {}, extra); sueltas++; }
+    } catch (e) { log(`UE: texto de ${c.id}: ${e.message}`); }
+    await sleep(300);
+  }
+  for (const c of lista.filter(falta)) {
+    const p = prev.get(clave(c.id, c.convocatoria));
+    if (p && (p.texto || p.textoTopic)) { copiar(c, p); c.textoFecha = c.textoFecha || caduca; viejas++; } else sinTexto++;
+  }
+  if (guardadas + pedidas + sueltas + viejas + sinTexto) log(`UE: texto completo de ${guardadas} guardadas, ${pedidas} pedidas por identificador, ${sueltas} una a una, ${viejas} guardadas antiguas; ${sinTexto} sin texto`);
 }
 
 // Convocatorias que puede pedir directamente una persona, una pyme, una asociación o un ayuntamiento vasco
