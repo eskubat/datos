@@ -897,6 +897,34 @@
    "hacer": "Mirar en enero de 2027 su catálogo y publicar las ediciones 2027 abiertas con bases.",
    "quien": "Claude",
    "tarea": "fuente-fundacion-arquia"
+  },
+  {
+   "nombre": "Sede electrónica municipal compartida de Gipuzkoa (udal.egoitza.gipuzkoa.eus)",
+   "por": "Catálogo de trámites de muchos ayuntamientos pequeños de Gipuzkoa; 9 fichas publicadas ya enlazan a ella y la mayoría de los municipios de Gipuzkoa sin ayudas no salen nunca en el histórico.",
+   "hacer": "Ver qué municipios la usan y si un solo lector puede sacar sus ayudas con plazo.",
+   "quien": "Claude",
+   "tarea": "fuente-udal-egoitza-gipuzkoa"
+  },
+  {
+   "nombre": "Innobasque: listas periódicas de ayudas (estatales y vascas, europeas, internacionales)",
+   "por": "PDF que recopilan las convocatorias abiertas para empresas e I+D; sirven para medir cuántas ayudas a empresas se nos escapan.",
+   "hacer": "Usarlas como control: comparar con lo publicado y apuntar las que falten.",
+   "quien": "Claude",
+   "tarea": "fuente-innobasque-control"
+  },
+  {
+   "nombre": "CECOBI (comercio de Bizkaia): circulares de ayudas",
+   "por": "Avisan de ayudas municipales a comercios y empresas de Bizkaia, p. ej. de Santurtzi, que no tenemos.",
+   "hacer": "Usarlas como control de las ayudas municipales de Bizkaia.",
+   "quien": "Claude",
+   "tarea": "fuente-cecobi-control"
+  },
+  {
+   "nombre": "Ayuntamientos medianos sin ayudas: Santurtzi, Arrigorriaga, Abadiño, Legazpi, Lekeitio, Ondarroa, Urnieta, Usurbil…",
+   "por": "Municipios de 5.000 a 46.000 habitantes con ninguna o una sola convocatoria en el histórico.",
+   "hacer": "Buscar dónde publican (BDNS, boletín, web o sede compartida) y proponer el lector.",
+   "quien": "Claude",
+   "tarea": "municipios-medianos-sin-historial"
   }
  ]
 }
