@@ -3671,9 +3671,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 14,
-  "estado": "pendiente",
+  "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "Añadida en la revisión mensual de mejora continua (1/1/2027)."
+  "nota": "Revisadas las listas de Innobasque del 21/10/2026 (las últimas publicadas; la shell no llega a innobasque.eus, leídas con WebFetch): 25 convocatorias estatales y vascas y 36 internacionales. De las 25, 18 ya las teníamos o las hemos tenido (CDTI I+D, LIC y LIEE, líneas FEMPA, INNOVAE, Ekintzaile, ciberseguridad industrial, eficiencia energética del EVE, IA…) o se ocultan a propósito por ser préstamos puros (ICO Empresas y Emprendedores, ENISA, Innovación x Clima, FAIIP); se escaparon Ikerbat (GV, BDNS 931855), Torres Quevedo y Doctorados Industriales (AEI, BDNS 918657/918684/931042, vistas solo después de cerrar), Cervera (centros tecnológicos) y Txekintek, Barnetekin y Gipuzkoa Taldean (DFG, que no aparecen en ninguna caché). Las 36 internacionales las ve el lector de Europa; las que siguen abiertas sin publicar son de consorcio (criterio del 15/11/2026). Ninguna falta sigue abierta hoy, así que no se añade nada a ayudas_extra; abro dos tareas para las causas (bdns-huecos-innobasque y dfg-promocion-economica-huecos)."
  },
  {
   "id": "donostia-lector-ligero",
@@ -3807,5 +3807,29 @@
   "estado": "pendiente",
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar fuente-udal-egoitza-gipuzkoa (1/1/2027)."
+ },
+ {
+  "id": "bdns-huecos-innobasque",
+  "titulo": "Ver por qué la BDNS no publicó Ikerbat, Torres Quevedo ni Doctorados Industriales mientras estaban abiertas",
+  "detalle": "Qué: seguir en recolector/bdns.js las convocatorias 931855 (Ikerbat 2026, GV Alimentación, AUTONOMICA, recibida el 28/9, cerró el 22/10), 918657 y 918684 (Torres Quevedo y Doctorados Industriales de la AEI, recibidas el 22/9, cerraron el 26-29/10) y 931042: están en cache/bdns_anio.json, pero ninguna llegó a publicarse ni a cache/titulos.json y las estatales solo se vieron en bdns_antiguas.json el 1/12, ya cerradas. Mirar si las descarta el filtro de regiones (estatalOk), el de autonómicas que se esperan por euskadi.eus o el cupo diario, y corregirlo. Por qué: son ayudas a empresas que Innobasque lista y se nos escaparon enteras (control del 1/1/2027, nota de fuente-innobasque-control).",
+  "fuente": "BDNS",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 165,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar fuente-innobasque-control (1/1/2027)."
+ },
+ {
+  "id": "dfg-promocion-economica-huecos",
+  "titulo": "Diputación de Gipuzkoa: por qué no entran Txekintek, Barnetekin y Gipuzkoa Taldean",
+  "detalle": "Qué: buscar en egoitza.gipuzkoa.eus (recolector/forales.js, función gipuzkoa) y en el BOG las convocatorias 2026 de Txekintek y Barnetekin (cerraron el 22/10/2026) y Gipuzkoa Taldean (hasta el 31/12/2026), de Promoción Económica; ver con qué título y materia salen y por qué no llegaron a ninguna caché (no están en titulos.json ni en bdns_anio.json: la DFG no aparece en la BDNS). Si la sede no las lista, proponer de dónde leerlas antes de que se convoquen en 2027. Por qué: Innobasque las lista y no las hemos tenido nunca.",
+  "fuente": "Diputación Foral de Gipuzkoa",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 166,
+  "estado": "pendiente",
+  "fecha": "2027-01-01",
+  "nota": "Añadida al cerrar fuente-innobasque-control (1/1/2027)."
  }
 ]
