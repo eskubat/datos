@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2027-01-01T03:45:02.977Z",
+  "generado": "2027-01-01T04:02:19.837Z",
   "total": 468,
   "porAmbito": {
     "territorio": 102,
@@ -20,13 +20,13 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 71,
-      "segundos": 33,
+      "segundos": 34,
       "erroresFicha": 0,
       "leidos": 71,
       "nuevas": 44,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 78,
+      "descargas": 77,
       "bytes": 10490404
     },
     "gipuzkoa": {
@@ -47,7 +47,7 @@
       "nombre": "Diputación Foral de Álava (ayudas en vigor)",
       "ok": true,
       "registros": 116,
-      "segundos": 15,
+      "segundos": 16,
       "erroresFicha": 0,
       "leidos": 116,
       "nuevas": 39,
@@ -60,40 +60,40 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1194,
-      "segundos": 191,
+      "segundos": 204,
       "erroresFicha": 0,
       "leidos": 1194,
       "nuevas": 275,
       "duplicadas": 1,
       "unidas": 1,
-      "descargas": 1559,
+      "descargas": 1510,
       "bytes": 16789908
     },
     "boletines": {
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 148,
-      "segundos": 5,
+      "segundos": 7,
       "erroresFicha": 0,
       "leidos": 148,
       "nuevas": 25,
       "duplicadas": 101,
       "unidas": 95,
       "descargas": 8,
-      "bytes": 843340
+      "bytes": 841634
     },
     "prestaciones": {
       "nombre": "Prestaciones permanentes (lista de páginas oficiales)",
       "ok": true,
       "registros": 34,
-      "segundos": 17,
+      "segundos": 23,
       "erroresFicha": 0,
       "leidos": 34,
       "nuevas": 28,
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 34,
-      "bytes": 8449070
+      "bytes": 8453219
     },
     "cdti": {
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
@@ -119,7 +119,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 198187
+      "bytes": 197183
     },
     "mondragon": {
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
@@ -138,7 +138,7 @@
       "nombre": "Ayuntamiento de Vitoria-Gasteiz (sede electrónica, solo con plazo abierto)",
       "ok": true,
       "registros": 4,
-      "segundos": 19,
+      "segundos": 23,
       "erroresFicha": 0,
       "leidos": 4,
       "nuevas": 1,
@@ -151,7 +151,7 @@
       "nombre": "Ayuntamiento de Donostia / San Sebastián (catálogo de trámites y convocatorias, solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 64,
+      "segundos": 79,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -164,7 +164,7 @@
       "nombre": "Fundaciones privadas en el BOE (sección V, solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 5,
+      "segundos": 6,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -177,7 +177,7 @@
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 2,
-      "segundos": 3,
+      "segundos": 5,
       "erroresFicha": 0,
       "leidos": 2,
       "nuevas": 1,
@@ -197,7 +197,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1200435
+      "bytes": 1200447
     },
     "oarsoaldea": {
       "nombre": "Oarsoaldea: ayudas de la agencia comarcal y de los ayuntamientos de Errenteria, Lezo, Oiartzun y Pasaia (solo con plazo abierto)",
@@ -217,7 +217,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 18,
+      "segundos": 6,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -230,7 +230,7 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 26,
-      "segundos": 9,
+      "segundos": 12,
       "erroresFicha": 0,
       "leidos": 29,
       "nuevas": 24,
@@ -241,7 +241,7 @@
     }
   },
   "enlaces": {
-    "comprobados": 737,
+    "comprobados": 738,
     "rotos": 6,
     "sustituidos": 1,
     "quitados": 6
