@@ -260,6 +260,17 @@
   "caracteresRevision": 230715
  },
  {
+  "id": "eus-ayuda-subvencion-2026-elkartek-2027",
+  "h": "f130bd2c1ddd55f7",
+  "titulo": "Programa Elkartek",
+  "organismoSugerido": "gv-industria",
+  "organismoFuente": "Industria, Transición Energética y Sostenibilidad",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-elkartek-2027-5044ab31.txt",
+  "caracteres": 204432,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2026-elkartek-2027-5044ab31.txt",
+  "caracteresRevision": 204432
+ },
+ {
   "id": "bdns-949996",
   "h": "48bd6f0480544d78",
   "titulo": "Xxx certamen de teatro escolar",
@@ -578,6 +589,17 @@
   "docsSinCambios": 1
  },
  {
+  "id": "eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual",
+  "h": "e44dfb2b1750c324",
+  "titulo": "Ayuda económica a las mujeres víctimas de violencia sexual",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual-c9d16668.txt",
+  "caracteres": 66779,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual-c9d16668.txt",
+  "caracteresRevision": 66779
+ },
+ {
   "id": "eus-ayuda-subvencion-2026-regimenes-de-calidad-de-los-productos-agricolas-y-alimenticios-2027",
   "h": "b65d68a7e4d1e825",
   "titulo": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario - Comunicación previa",
@@ -589,6 +611,17 @@
   "caracteresRevision": 56876,
   "docsCambiados": 4,
   "docsSinCambios": 5
+ },
+ {
+  "id": "eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero",
+  "h": "93b8099906a38871",
+  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
+  "organismoSugerido": "gv-bienestar",
+  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero-efe1191c.txt",
+  "caracteres": 272896,
+  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero-efe1191c.txt",
+  "caracteresRevision": 272896
  },
  {
   "id": "eus-fempa-ayudas-a-la-promocion-del-capital-humano-y-del-trabajo-en-red-2027",
@@ -912,28 +945,6 @@
   "caracteresRevision": 93484,
   "docsCambiados": 11,
   "docsSinCambios": 0
- },
- {
-  "id": "eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual",
-  "h": "e44dfb2b1750c324",
-  "titulo": "Ayuda económica a las mujeres víctimas de violencia sexual",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual-c9d16668.txt",
-  "caracteres": 66779,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-sexual-c9d16668.txt",
-  "caracteresRevision": 66779
- },
- {
-  "id": "eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero",
-  "h": "93b8099906a38871",
-  "titulo": "Ayudas económicas a las mujeres víctimas de la violencia de género",
-  "organismoSugerido": "gv-bienestar",
-  "organismoFuente": "Bienestar, Juventud y Reto Demográfico",
-  "archivo": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero-efe1191c.txt",
-  "caracteres": 272896,
-  "archivoRevision": "cache/fuentes/eus-ayuda-subvencion-2027-ayuda-victimas-violencia-genero-efe1191c.txt",
-  "caracteresRevision": 272896
  },
  {
   "id": "ara-01630001",
