@@ -3595,7 +3595,10 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 54,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "noAntes": "2027-01-12",
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 2/01/2027: fundacion.arquia.com/en/convocatorias/becas/ sigue mostrando solo arquia/becas 2026 (XXVII edición) y la búsqueda web solo trae bases de 2026 (becas, becas formación e investigación NY, ya cerradas) e impulsa y tesis de 2025; no hay bases de ninguna convocatoria 2027. 0 ayudas nuevas y sin cambios de código; la edición 2026 abrió el 17/12/2025, así que la 2027 va con retraso. No hacer antes del 12/01/2027."
  },
  {
   "id": "fuente-caida-brusca",
