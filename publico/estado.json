@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2027-01-01T21:07:23.067Z",
-  "total": 483,
+  "generado": "2027-01-01T21:56:21.174Z",
+  "total": 485,
   "porAmbito": {
     "territorio": 106,
     "euskadi": 76,
     "municipio": 156,
-    "estado": 125,
+    "estado": 127,
     "ue": 20
   },
   "porEstado": {
-    "abierta": 338,
+    "abierta": 340,
     "proxima": 78,
     "sinfecha": 67
   },
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 87,
-      "segundos": 53,
+      "segundos": 61,
       "erroresFicha": 1,
       "leidos": 87,
       "nuevas": 70,
@@ -57,7 +57,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 14,
-      "bytes": 392227,
+      "bytes": 393723,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -65,13 +65,13 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1191,
-      "segundos": 196,
+      "segundos": 186,
       "erroresFicha": 0,
       "leidos": 1191,
       "nuevas": 272,
       "duplicadas": 1,
       "unidas": 1,
-      "descargas": 1561,
+      "descargas": 1559,
       "bytes": 16789908,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
@@ -80,14 +80,14 @@
       "nombre": "Boletines oficiales (BOPV, BOB, BOG, BOTHA)",
       "ok": true,
       "registros": 148,
-      "segundos": 5,
+      "segundos": 4,
       "erroresFicha": 0,
       "leidos": 148,
       "nuevas": 25,
       "duplicadas": 101,
       "unidas": 95,
       "descargas": 8,
-      "bytes": 842008,
+      "bytes": 840430,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -102,7 +102,7 @@
       "duplicadas": 1,
       "unidas": 0,
       "descargas": 37,
-      "bytes": 7878892,
+      "bytes": 7879121,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -132,7 +132,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197183,
+      "bytes": 197179,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -140,13 +140,13 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 1,
+      "segundos": 14,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
       "duplicadas": 0,
       "unidas": 0,
-      "descargas": 3,
+      "descargas": 4,
       "bytes": 195999,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
@@ -222,7 +222,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1200433,
+      "bytes": 1200444,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -245,7 +245,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 20,
+      "segundos": 19,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -273,9 +273,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 755,
+    "comprobados": 757,
     "rotos": 4,
-    "sustituidos": 2,
-    "quitados": 2
+    "sustituidos": 1,
+    "quitados": 3
   }
 }

@@ -1256,6 +1256,28 @@
   "docsSinCambios": 1
  },
  {
+  "id": "extra-uned-fondo-social-cad-grados-2026-27",
+  "h": "f311436e915e3bd2",
+  "titulo": "Becas del Fondo Social para el curso académico (Curso de Acceso para mayores de 25 años y Grados)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "UNED (Universidad Nacional de Educación a Distancia)",
+  "archivo": "cache/fuentes/extra-uned-fondo-social-cad-grados-2026-27-d2df91af.txt",
+  "caracteres": 13658,
+  "archivoRevision": "cache/fuentes/extra-uned-fondo-social-cad-grados-2026-27-d2df91af.txt",
+  "caracteresRevision": 13658
+ },
+ {
+  "id": "extra-uned-fondo-social-masteres-2026-27",
+  "h": "0300eb00bf70ab85",
+  "titulo": "Becas del Fondo Social para el curso académico (Másteres Universitarios habilitantes)",
+  "organismoSugerido": "estado",
+  "organismoFuente": "UNED (Universidad Nacional de Educación a Distancia)",
+  "archivo": "cache/fuentes/extra-uned-fondo-social-masteres-2026-27-e233721e.txt",
+  "caracteres": 14219,
+  "archivoRevision": "cache/fuentes/extra-uned-fondo-social-masteres-2026-27-e233721e.txt",
+  "caracteresRevision": 14219
+ },
+ {
   "id": "bdns-946532",
   "h": "2e7f6aa0c83f31af",
   "titulo": "Bases premios prueba xxxviii edición medio maratón _villa de puente genil_2026",
