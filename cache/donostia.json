@@ -1,0 +1,161 @@
+{
+ "fichas": {
+  "ayuda-subvencion-rehabilitacion-de-viviendas-y-edificios-residenciales": {
+   "titulo": "Laguntza ekonomikoak: Etxebizitzak eta bizitegi eraikinak birgaitzea",
+   "enPlazo": false,
+   "todoElAnio": false,
+   "inicio": "2022-04-26",
+   "fin": "2022-12-30",
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-apoyo-al-plan-de-trabajo-compartido": {
+   "titulo": "Laguntza ekonomikoak: Lan Partekatuaren Plana sustatzea",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-ayudas-de-emergencia-social-aes": {
+   "titulo": "Laguntza ekonomikoak: Gizarte-larrialdietarako laguntzak (GLL)",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-eliminacion-de-barreras-y-concesion-de-productos-de-apoyo-a-personas-con-discapacidad-yo-dependencia": {
+   "titulo": "Laguntza ekonomikoak: Oztopoak kentzeko eta desgaitasuna edo mendekotasuna duten pertsonei laguntzeko produktuak",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-favorecer-la-vida-independiente": {
+   "titulo": "Laguntza ekonomikoak: Bizimodu independentea erraztea",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-mujeres-victimas-de-violencia-machista": {
+   "titulo": "Laguntza ekonomikoak: Indarkeria matxistaren biktimentzako",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-subvencion-a-taxis-adaptados-para-personas-con-movilidad-reducida": {
+   "titulo": "Laguntza ekonomikoak: Mugikortasun murriztua duten pertsonentzako egokitutako taxientzako dirulaguntza",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "seleccion-de-centros-hosteleros-para-ayudas-de-alimentacion": {
+   "titulo": "Elikadura laguntzetarako ostalaritza zentroak hautatzea",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "servicio-municipal-de-ayuda-a-domicilio-sad": {
+   "titulo": "Etxez etxeko laguntza udal zerbitzua (ELZ)",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "subvencion-a-la-creacion-de-comunidades-de-energias-renovables-o-de-ayuda-en-inversiones-de-instalaciones-fotovolaticas-a-las-comunidades-ya-constituidas-y-a-las-comunidades-de-propietarios-solicitud": {
+   "titulo": "Energia berriztagarrien erkidegoak sortzeko edo dagoeneko eratuta dauden komunitateei edo jabeen erkidegoei instalazio fotovoltaikoen inbertsioetan laguntzeko dirulaguntzak",
+   "enPlazo": false,
+   "todoElAnio": false,
+   "inicio": "2025-11-28",
+   "fin": "2026-05-27",
+   "leida": "2027-01-01"
+  },
+  "subvenciones-a-asociaciones-de-personas-mayores": {
+   "titulo": "Adineko pertsonen elkarteentzako dirulaguntzak",
+   "enPlazo": false,
+   "todoElAnio": false,
+   "inicio": "2026-01-13",
+   "fin": "2026-03-07",
+   "leida": "2027-01-01"
+  },
+  "subvencion-a-entidades-sin-animo-de-lucro-1-solicitud": {
+   "titulo": "Irabazi asmorik gabeko entitateentzako dirulaguntzak",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-subvencion-para-colocar-rotulos-en-euskera": {
+   "titulo": "Errotuluak euskaraz jartzeko establezimenduentzako dirulaguntzak",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "subvencion-para-centros-educativos-y-asociaciones-vinculadas-a-la-ensenanza-solicitud": {
+   "titulo": "Ikastetxeentzako eta irakaskuntzarekin zerikusia duten elkarteentzako dirulaguntzak",
+   "enPlazo": false,
+   "todoElAnio": false,
+   "inicio": "2025-05-14",
+   "fin": "2025-06-14",
+   "leida": "2027-01-01"
+  },
+  "ayudas-economicas-subvencion-para-estudiar-euskera": {
+   "titulo": "Euskara ikasteko dirulaguntzak",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "subvencion-a-euskaltegis-solicitud": {
+   "titulo": "Euskaltegientzako dirulaguntzak",
+   "enPlazo": true,
+   "todoElAnio": true,
+   "inicio": null,
+   "fin": null,
+   "leida": "2027-01-01"
+  },
+  "subvencion-actividades-dirigidas-a-la-normalizacion-del-euskera-solicitud": {
+   "titulo": "Euskararen normalizazio helburu duten jarduerak egiteko dirulaguntzak",
+   "enPlazo": false,
+   "todoElAnio": false,
+   "inicio": "2026-03-23",
+   "fin": "2027-01-01",
+   "leida": "2027-01-01"
+  },
+  "subvencion-para-organizacion-de-festivales-solicitud": {
+   "titulo": "Jaialdiak antolatzeko dirulaguntzak",
+   "enPlazo": false,
+   "todoElAnio": false,
+   "inicio": "2026-03-06",
+   "fin": "2026-04-08",
+   "leida": "2027-01-01"
+  },
+  "subvencion-para-realizar-fiestas-solicitud": {
+   "titulo": "Jaiak bide publikoan antolatzeko dirulaguntzak",
+   "enPlazo": false,
+   "todoElAnio": false,
+   "inicio": "2026-10-01",
+   "fin": "2026-11-01",
+   "leida": "2027-01-01"
+  }
+ },
+ "convocatorias": {},
+ "sitemap": {
+  "leido": "2027-01-01",
+  "urls": []
+ }
+}
