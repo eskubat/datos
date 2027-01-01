@@ -1,5 +1,960 @@
 [
  {
+  "id": "bdns-951412",
+  "h": "fbd2d33001c9950b",
+  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951412-9c94a4f5.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-924812",
+  "h": "b330fe35437dab4f",
+  "titulo": "Subvenciones para la realización de obras e instalaciones destinadas a favorecer las condiciones de accesibilidad en los elementos comunes",
+  "para": [
+   "particular",
+   "asociacion"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-924812-90651188.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953008",
+  "h": "60c5ef7a14198ee6",
+  "titulo": "Subvenciones para proyectos de igualdad de mujeres y hombres",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-953008-19e07496.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951405",
+  "h": "71de29f6af30f7bb",
+  "titulo": "Subvenciones para procesos estratégicos de cooperación al desarrollo de varios años",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951405-d89f9958.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944222",
+  "h": "617671ccd0822b62",
+  "titulo": "Subvenciones forales destinadas a proyectos de participación ciudadana y social promovidos por entidades locales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-944222-ca6946f1.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948445",
+  "h": "66e344dcbea5d9ff",
+  "titulo": "Concurso de grupos del 50º festival internacional de jazz",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-948445-85cd45e1.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947800",
+  "h": "5e628af8823805a5",
+  "titulo": "Subvenciones Hedabideak para medios de comunicación locales en euskera",
+  "para": [
+   "autonomo",
+   "empresa",
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-947800-32be69cd.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-939915",
+  "h": "0afb5566853ba28f",
+  "titulo": "Convocatoria pública de subvenciones a la rehabilitación de edificios",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/bdns-939915-7eb3154d.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951284",
+  "h": "c07c16430b990cac",
+  "titulo": "Subvenciones para el programa acción comunitaria y prevención de la soledad",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951284-7c1709cf.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945119",
+  "h": "bc95763a54704db3",
+  "titulo": "Decreto foral 97/ de 26 de noviembre, regulador de becas destinadas al personal técnico de deporte",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-945119-7dd5e8ea.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951516",
+  "h": "3380b39e94861250",
+  "titulo": "Programa de subvenciones 3i",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-951516-28d57912.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949954",
+  "h": "07fd9a9a9164956c",
+  "titulo": "Programa de subvenciones Agentes Intermedios",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-949954-045db50c.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-936041",
+  "h": "d242ec4372e3e852",
+  "titulo": "10ª edición del Concurso Infantil de Relatos ‘Txiki Baskardo’",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-936041-28515870.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-936011",
+  "h": "5b0f9d68d7499c5d",
+  "titulo": "Convocatoria de la 10ª edición del Concurso de Novela Corta Ramiro Pinilla",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-936011-f75e9b72.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945434",
+  "h": "bab82f510af93ac8",
+  "titulo": "Ayudas para la primera instalación de jóvenes agricultores",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "social",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-945434-13c1cc26.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-940351",
+  "h": "8ffa400f0da81f32",
+  "titulo": "Subvenciones forales destinadas a la organización de competiciones deportivas federadas en el THB",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-940351-70cfadcb.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951236",
+  "h": "cefc32ee5add1ef0",
+  "titulo": "Subvenciones a ayuntamientos para renovables, ahorro energético y planes de clima",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951236-0549c317.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949996",
+  "h": "d6afe120d57ddb0b",
+  "titulo": "Xxx certamen de teatro escolar",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949996-64ae7733.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953132",
+  "h": "57b5177998c1333a",
+  "titulo": "Programa de subvenciones Internacionalización",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-953132-838b80ac.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-953126",
+  "h": "b2cf00234f2d9843",
+  "titulo": "Programa de subvenciones 2i",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/bdns-953126-1a9f1fcc.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949993",
+  "h": "40e70bbb8f58e04a",
+  "titulo": "Festival fant",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949993-1cd62f91.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949998",
+  "h": "605438d3aa38bc1c",
+  "titulo": "Xliv edición concurso de cuentos gabriel aresti",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949998-1351c0e3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951433",
+  "h": "9bc82d8aa506310d",
+  "titulo": "Y se aprueban las convocatorias de s ubvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951433-2d80753e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951425",
+  "h": "b193999e57b45980",
+  "titulo": "Y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-951425-5d49405f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-950009",
+  "h": "4ff564113bee4d87",
+  "titulo": "Artistas en residencia bilbaoeszena",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-950009-de4215c9.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-951295",
+  "h": "601070f027857358",
+  "titulo": "Subvenciones para proyectos de cooperación al desarrollo, sensibilización y emergencias",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-951295-d08e4957.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-948370",
+  "h": "27f261bb322e5823",
+  "titulo": "DF 111/, de 10 de diciembre, por el que se aprueban las bases y convocatoria reguladoras de la concesión de subvenciones para la realización",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-948370-bdc290c0.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949990",
+  "h": "17b8ef5ce2c8715a",
+  "titulo": "Premio de ensayo miguel de unamuno edición xxviii",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949990-bfc27014.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949999",
+  "h": "2e3c1ed28c2b5685",
+  "titulo": "Premio de poesia blas de otero-angela figuera",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949999-b8cecee4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-949987",
+  "h": "fd4f260f8c3b5164",
+  "titulo": "Xxxix edición del concurso de bilbainadas",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-949987-db44f624.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetica-en-la-industria",
+  "h": "ef5e545789cc7ac5",
+  "titulo": "Ayudas para mejorar la eficiencia energética en la industria",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-eve-programa-de-ayudas-a-actuacion-8ad30ccb.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946994",
+  "h": "67675b1bd865c3f6",
+  "titulo": "Subvenciones para actividades arqueológicas y paleontológicas",
+  "para": [
+   "particular",
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-946994-0a6e5db4.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945436",
+  "h": "d4bb2669b66cddfc",
+  "titulo": "DF, por el que se establecen las bases reguladoras de la concesión de subvenciones para sustituciones de personas en explotaciones",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/bdns-945436-602d537b.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-946675",
+  "h": "9bcb2232fea88881",
+  "titulo": "BBRR y la convocatoria de sub venciones para aytos y agrupaciones",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-946675-9538a0ff.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-944251",
+  "h": "2a2ab54d9472f9a9",
+  "titulo": "Bases reguladoras de la convocatoria de subvenciones Auzotaxi",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-944251-7669a78e.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-926671",
+  "h": "c992abfa125e72b9",
+  "titulo": "Subvenciones para deportistas que, entre el 24.11. y el 22.11",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bdns-926671-38001ae9.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942548",
+  "h": "d5dce349936144e9",
+  "titulo": "Convocatoria para la concesión de subvenciones para el uso del servicio auzotaxi",
+  "para": [
+   "particular"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/bdns-942548-835312a3.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-fempa-ayuda-inicial-a-jovenes-pescadores-y-pescadoras-2027",
+  "h": "6540f2a691050d29",
+  "titulo": "Ayuda inicial a jóvenes pescadores y pescadoras",
+  "para": [
+   "particular",
+   "autonomo"
+  ],
+  "temas": [
+   "social",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayuda-inicial-a-jovenes-pescadores-y-pescadoras-20-2f99c38c.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-al-aumento-del-potencial-de-las-zonas-de-produccion-acuicola-2027",
+  "h": "c85a6198cd7ac7b9",
+  "titulo": "Ayudas al aumento del potencial de las zonas de producción acuícola",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-al-aumento-del-potencial-de-las-zonas-de-pr-77b6182c.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-eficiencia-energetica-y-mitigacion-del-cambio-climatico-sin-incremento-de-capacidad-2027",
+  "h": "43112e5fee6f44cf",
+  "titulo": "Ayudas a la eficiencia energética y mitigación del cambio climático sin incremento de capacidad",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "energia",
+   "comercio"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-eficiencia-energetica-y-mitigacion-del-bda7fa99.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-mejora-de-la-comercializacion-mediante-campanas-de-promocion-de-los-productos-pesqueros-y-acuicolas-2027",
+  "h": "865ba6a57aedd920",
+  "titulo": "Ayudas a la mejora de la comercialización mediante campañas de promoción de los productos pesqueros y acuícolas",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-mejora-de-la-comercializacion-mediante-aab8711e.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-ayudas-al-amparo-de-la-estrategia-de-desarrollo-local-participativo-2027",
+  "h": "8a1f20c3eca3e7a9",
+  "titulo": "Ayudas a proyectos al amparo de la estrategia de desarrollo local participativo (EDLP)",
+  "para": [
+   "empresa",
+   "autonomo",
+   "asociacion"
+  ],
+  "temas": [
+   "educacion",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-ayudas-al-amparo-de-la-estrategia--5ae98d72.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-mejora-de-las-condiciones-laborales-y-de-seguridad-a-bordo-sin-incremento-de-la-capacidad-pesquera-2027",
+  "h": "fd793e81f1ed0c5c",
+  "titulo": "Ayudas a la mejora de las condiciones laborales y de seguridad a bordo sin incremento de la capacidad pesquera",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-mejora-de-las-condiciones-laborales-y--b18b4ad3.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-recogida-de-residuos-con-la-participacion-de-los-pescadores-en-el-mar-y-las-playas-2027",
+  "h": "9cdc7d97083d0bee",
+  "titulo": "Ayudas a la recogida de residuos con la participación de los pescadores en el mar y las playas",
+  "para": [
+   "autonomo",
+   "asociacion"
+  ],
+  "temas": [
+   "energia",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-recogida-de-residuos-con-la-participac-97888fd2.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-formacion-pesquera-y-acuicola-2027",
+  "h": "e43bbb7214ef650b",
+  "titulo": "Ayudas a la formación pesquera y acuícola",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "estudios",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-formacion-pesquera-y-acuicola-2027-c2988cc1.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-innovacion-en-el-sector-pesquero-2027",
+  "h": "d78a8bb1ad908fe8",
+  "titulo": "Ayudas a la innovación en el sector pesquero",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "digitalizacion",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-innovacion-en-el-sector-pesquero-2027-b4b1898e.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-al-impulso-a-la-investigacion-y-a-la-mejora-del-conocimiento-2027",
+  "h": "4a6973392f463e9a",
+  "titulo": "Ayudas al impulso a la investigación y a la mejora del conocimiento",
+  "para": [
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "estudios",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-al-impulso-a-la-investigacion-y-a-la-mejora-0a247c8b.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-eficiencia-energetica-y-mitigacion-del-cambio-climatico-con-incremento-de-capacidad-2027",
+  "h": "dc696407e4e977e2",
+  "titulo": "Ayudas a la eficiencia energética y mitigación del cambio climático con incremento de capacidad",
+  "para": [],
+  "temas": [
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-eficiencia-energetica-y-mitigacion-del-19055de9.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-al-servicio-de-asesoramiento-especifico-para-las-explotaciones-acuicolas-2027",
+  "h": "c3dc99ae0afe4ba9",
+  "titulo": "Ayudas al servicio de asesoramiento específico para las explotaciones acuícolas",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "digitalizacion",
+   "emprendimiento",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-al-servicio-de-asesoramiento-especifico-par-644bd350.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-al-control-inspeccion-y-observancia-en-el-sector-pesquero-2027",
+  "h": "1551fb88ade02b37",
+  "titulo": "Ayudas al control, inspección y observancia en el sector pesquero",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-al-control-inspeccion-y-observancia-en-el-s-789f07d0.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-gestion-sostenible-de-los-recursos-pesqueros-2027",
+  "h": "676ca8cd873a9b2d",
+  "titulo": "Ayudas a la gestión sostenible de los recursos pesqueros",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-gestion-sostenible-de-los-recursos-pes-acde3c32.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-los-puertos-pesqueros-lugares-de-desembarque-lonjas-y-fondeaderos-2027",
+  "h": "3c28969e76916685",
+  "titulo": "Ayudas a los puertos pesqueros, lugares de desembarque, lonjas y fondeaderos",
+  "para": [
+   "autonomo"
+  ],
+  "temas": [
+   "energia",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-los-puertos-pesqueros-lugares-de-desembar-3f40130e.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-mejora-de-las-condiciones-laborales-y-de-seguridad-a-bordo-con-aumento-de-capacidad-2027",
+  "h": "eb818b742fc8737e",
+  "titulo": "Ayudas a la mejora de las condiciones laborales y de seguridad a bordo con aumento de capacidad",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-mejora-de-las-condiciones-laborales-y--b1d91f34.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-contribucion-de-la-acuicultura-al-buen-estado-ambiental-y-prestacion-de-servicios-ambientales-2027",
+  "h": "610e964a62a6bec5",
+  "titulo": "Ayudas a la contribución de la acuicultura al buen estado ambiental y prestación de servicios ambientales",
+  "para": [],
+  "temas": [
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-contribucion-de-la-acuicultura-al-buen-9e38c40d.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-al-valor-anadido-economia-circular-y-seguridad-alimentaria-2027",
+  "h": "74296064c786b507",
+  "titulo": "Ayudas al valor añadido, economía circular y seguridad alimentaria",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-al-valor-anadido-economia-circular-y-seguri-07dd8c03.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-sustitucion-o-modernizacion-de-motores-2027",
+  "h": "00636cab786deb26",
+  "titulo": "Ayudas a la sustitución o modernización de motores",
+  "para": [],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-sustitucion-o-modernizacion-de-motores-ed17c9ec.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-la-innovacion-en-acuicultura-2027",
+  "h": "2a7d47aad9daf4bb",
+  "titulo": "Ayudas a la innovación en acuicultura",
+  "para": [
+   "ayuntamiento",
+   "asociacion"
+  ],
+  "temas": [
+   "digitalizacion",
+   "energia",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-la-innovacion-en-acuicultura-2027-7c9e355f.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-las-inversiones-productivas-y-creacion-de-empresas-en-la-acuicultura-2027",
+  "h": "942bf58630798648",
+  "titulo": "Ayudas a las inversiones productivas y creación de empresas en la acuicultura",
+  "para": [
+   "empresa"
+  ],
+  "temas": [
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-las-inversiones-productivas-y-creacion-de-60196ac0.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-las-inversiones-en-comercializacion-y-transformacion-de-los-productos-de-la-pesca-y-de-la-acuicultura-sostenibles-2027",
+  "h": "13565fcd2adbf853",
+  "titulo": "Ayudas a las inversiones en comercialización y transformación de los productos de la pesca y de la acuicultura sostenibles",
+  "para": [],
+  "temas": [
+   "energia",
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-las-inversiones-en-comercializacion-y-tra-6a09994f.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-las-inversiones-para-la-neutralidad-climatica-en-la-acuicultura-2027",
+  "h": "b85002dea480e44d",
+  "titulo": "Ayudas a las inversiones para la neutralidad climática en la acuicultura",
+  "para": [],
+  "temas": [
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-las-inversiones-para-la-neutralidad-clima-8606547c.txt",
+  "revisar": false
+ },
+ {
+  "id": "eus-fempa-ayudas-a-las-medidas-de-sanidad-y-bienestar-de-los-animales-2027",
+  "h": "fc3c1d812c2b0202",
+  "titulo": "Ayudas a las medidas de sanidad y bienestar de los animales",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/eus-fempa-ayudas-a-las-medidas-de-sanidad-y-bienestar-de-los-b7e50833.txt",
+  "revisar": false
+ },
+ {
+  "id": "bdns-878679",
+  "h": "dd5a32f8e8d3c7a4",
+  "titulo": "D. F. 141/ de la D. F. B. , de 29 de diciembre,",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-878679-c1cb31c2.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjetivo-de-acceso-a-la-ocupacion-de-una-vivienda-o-alojamiento-dotacional",
+  "h": "c39fbcf7cf2e97f9",
+  "titulo": "Ayudas para acceder a una vivienda protegida o pagar el alquiler",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "digitalizacion"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-reconocimiento-del-derecho-subjeti-b46023b8.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-servicios-0048214",
+  "h": "5f6788629b827439",
+  "titulo": "Ayudas a fondo perdido y préstamos cualificados con subsidiación de interés para particulares para el componente específico de accesibilidad",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-servicios-0048214-f796fc22.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras-comunitarias-de-rehabilitacion-integral-y-eficiente-linea-3-en-el-marco-del-programa-de-medidas-financieras-para-actuaciones-protegibles-en-materia-de-rehabilitacion-en-viviendas-y-edificios-accesibilidad-y-eficiencia-en",
+  "h": "a4f4df5b363c2e8f",
+  "titulo": "Ayudas a fondo perdido para obras comunitarias de rehabilitación integral y eficiente",
+  "para": [
+   "particular",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "vivienda",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2024-ayudas-a-fondo-perdido-para-obras--f7a18fcd.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-rehabilitacion-comunidad",
+  "h": "6300ef87b9284c8e",
+  "titulo": "Ayudas y préstamos para obras comunitarias de rehabilitación de edificios",
+  "para": [
+   "particular",
+   "asociacion",
+   "empresa",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "vivienda",
+   "energia",
+   "comercio",
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-rehabilitacion-comunidad-f98f0c2a.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-rehabilitacion-particular",
+  "h": "2e90ecd62b0c2b3c",
+  "titulo": "Ayudas y préstamos para obras de rehabilitación en la propia vivienda",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "vivienda",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/eus-rehabilitacion-particular-e69100fe.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-las-victimas-reconocidas-de-vulneraciones-de-derechos-humanos-decreto-107-2012-y-ley-12-2016",
+  "h": "1e42bae35ea0a5f2",
+  "titulo": "Ayuda psicológica y sanitaria para víctimas de vulneraciones de derechos humanos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2020-ayuda-psicologica-y-sanitaria-para-31808972.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-conciliacion-familiar-laboral-contratacion-personas-trabajadoras-cuidado-hijos-2026",
+  "h": "550470b7739fef96",
+  "titulo": "Ayudas para contratar a personas que cuiden de hijos menores de 14 años",
+  "para": [
+   "particular",
+   "autonomo"
+  ],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-conciliacion-familiar-laboral-contratac-990805b9.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-familiares-dependencia-gravedad-sanitaria-2026",
+  "h": "afd02c521ddf450c",
+  "titulo": "Ayudas por excedencia o reducción de jornada para cuidar a un familiar",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-conciliacion-laboral-familiar-cuidado-f-f1ceee68.txt",
+  "revisar": true
+ },
+ {
+  "id": "eus-ayuda-subvencion-2026-conciliacion-familiar",
+  "h": "bea4e5e047835b04",
+  "titulo": "Ayudas por excedencia o reducción de jornada para cuidar a hijas o hijos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/eus-ayuda-subvencion-2026-conciliacion-familiar-ae070acc.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-950891",
   "h": "405a4038efb9537d",
   "titulo": "Bases reguladoras y convocatoria para la concesión de subvenciones a asociaciones para la ejecución de proyectos y acciones humanitarias",
@@ -125,8 +1080,117 @@
   "revisar": true
  },
  {
+  "id": "bdns-948335",
+  "h": "60d97f9c8eaa7bd5",
+  "titulo": "Ayudas para la contratación de personal en empresas de la comarca de busturialdea",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "empleo",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-948335-cd5ccfa3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-947051",
+  "h": "9667445f6e5d9f46",
+  "titulo": "Segunda convocatoria de subvenciones para proyectos de empleo protegido",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "empleo"
+  ],
+  "archivo": "cache/fuentes/bdns-947051-b993c1fe.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945775",
+  "h": "48057c8eeee20748",
+  "titulo": "Subvenciones dirigidas a la organización de festejos y eventos de interés cultural en el municipio",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-945775-6aac9a97.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-945007",
+  "h": "555b44864caf4967",
+  "titulo": "Ayudas al sector de venta ambulante durante las fiestas patronales",
+  "para": [
+   "autonomo",
+   "empresa"
+  ],
+  "temas": [
+   "comercio",
+   "emprendimiento"
+  ],
+  "archivo": "cache/fuentes/bdns-945007-443c9060.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942099",
+  "h": "3f19fcde2dcb1d45",
+  "titulo": "Convocatoria de subvenciones a entidades colaboradoras de los servicios sociales municipales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-942099-aa8a2bbd.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942070",
+  "h": "d4dfc88abc14f307",
+  "titulo": "Convocatoria de ayudas económicas a vecinas y vecinos que constituyan una familia numerosa",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-942070-e985e690.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-942048",
+  "h": "874ae5c5eda29b1a",
+  "titulo": "Convocatoria de ayudas económicas a vecinas y vecinos que cuenten con escasos recursos",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/bdns-942048-b393ac34.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-941759",
+  "h": "9305f682c2d6ea23",
+  "titulo": "Subvenciones para la celebración de aniversarios de asociaciones culturales",
+  "para": [
+   "asociacion"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-941759-12643488.txt",
+  "revisar": true
+ },
+ {
   "id": "bdns-940546",
-  "h": "f83cf333baa54108",
+  "h": "8faacd7c12e2143b",
   "titulo": "Y segunda convocatoria de subvenciones para financiar los gastos de preproducción",
   "para": [
    "autonomo",
@@ -136,6 +1200,20 @@
    "cultura"
   ],
   "archivo": "cache/fuentes/bdns-940546-b5f83570.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-933705",
+  "h": "c2c61cd957ecbd7f",
+  "titulo": "Ayudas para el aprendizaje y habilitacion del euskera dirigido a personas empadronadas",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/bdns-933705-4a205125.txt",
   "revisar": true
  },
  {
@@ -152,6 +1230,32 @@
    "familia"
   ],
   "archivo": "cache/fuentes/bdns-923970-fd872d4a.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-920446",
+  "h": "3036740a000a7f2b",
+  "titulo": "Concurso Sukalki",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-920446-e5ed091f.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-920445",
+  "h": "d89e813aaffbb82d",
+  "titulo": "Concurso de Pintura al aire libre",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-920445-3d853882.txt",
   "revisar": true
  },
  {
@@ -226,6 +1330,99 @@
    "digitalizacion"
   ],
   "archivo": "cache/fuentes/bdns-881647-ed0d6730.txt",
+  "revisar": true
+ },
+ {
+  "id": "bob-bob-2026a203-ii-5394-",
+  "h": "161ef77d5224f6b7",
+  "titulo": "Convocatoria para concesión de subvenciones para actividades e iniciativas de interés o carácter público y actividades culturales y deportivas",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "archivo": "cache/fuentes/bob-bob-2026a203-ii-5394--4b77daf0.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pnc-jubilacion",
+  "h": "342bd47f74589552",
+  "titulo": "Pensión no contributiva de jubilación (PNC jubilación)",
+  "para": [],
+  "temas": [
+   "vivienda"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-jubilacion-75b35bd2.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pnc-incapacidad",
+  "h": "57b88b6fa793ed6d",
+  "titulo": "Pensión no contributiva de incapacidad (PNC incapacidad)",
+  "para": [],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pnc-incapacidad-55586f81.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pecef",
+  "h": "15d0cc04b8956d98",
+  "titulo": "Prestación económica para cuidados en el entorno familiar (pecef)",
+  "para": [],
+  "temas": [
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pecef-4394fb7e.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-pvs",
+  "h": "0efe7826f3acfd6b",
+  "titulo": "Prestación económica vinculada al servicio residencial (PVS)",
+  "para": [],
+  "temas": [
+   "familia",
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-pvs-2750a8d0.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-peap",
+  "h": "503a32be36e66192",
+  "titulo": "Prestación económica de asistencia personal (PEAP)",
+  "para": [],
+  "temas": [
+   "empleo",
+   "familia"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-peap-a9c32ff2.txt",
+  "revisar": true
+ },
+ {
+  "id": "prest-bizkaia-lismi-movilidad",
+  "h": "d214ab2ba0b0586d",
+  "titulo": "Subsidio de movilidad y compensación por gastos de transporte (lismi)",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "social"
+  ],
+  "archivo": "cache/fuentes/prest-bizkaia-lismi-movilidad-e5897cf6.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-dfb-pvs-descanso",
+  "h": "ae3a5a737bf18018",
+  "titulo": "Prestación económica vinculada al descanso de las personas cuidadoras (PVS descanso)",
+  "para": [],
+  "temas": [],
+  "archivo": "cache/fuentes/extra-dfb-pvs-descanso-0b7fb49e.txt",
   "revisar": true
  }
 ]
