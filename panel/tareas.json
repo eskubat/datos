@@ -3353,8 +3353,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 87,
-  "estado": "pendiente",
-  "fecha": "2026-12-08"
+  "estado": "hecha",
+  "fecha": "2027-01-02",
+  "nota": "La convocatoria 2027 de Viña Ardanza Solidario abrió hoy (2/01 a 28/02/2027; bases https://www.riojalta.com/info/solidario/2027/2027.Convocatoria.Vina.Ardanza.Solidario.Bases.y.prioridades.pdf): hasta 70.000 € al año durante 3-4 años, máx. 80 % del coste, para ONG y fundaciones con domicilio fiscal en España. No llega por el BOE ni la BDNS, así que se ha añadido a cache/ayudas_extra.json (extra-rioja-alta-vina-ardanza-solidario-2027), ámbito estado, para asociaciones. 1 ayuda nueva esperada tras la próxima pasada del recolector; la edición 2028 queda vigilada en rioja-alta-vina-ardanza-2028-vigilar."
  },
  {
   "id": "fuente-calala-fondo-mujeres",
@@ -3949,5 +3950,18 @@
   "estado": "pendiente",
   "fecha": "2027-01-02",
   "nota": "Añadida al cerrar open-data-euskadi-2026-publicar."
+ },
+ {
+  "id": "rioja-alta-vina-ardanza-2028-vigilar",
+  "titulo": "Publicar la convocatoria 2028 de Viña Ardanza Solidario (La Rioja Alta) cuando abra (2 de enero de 2028)",
+  "detalle": "La convocatoria abre cada año el 2 de enero y cierra el 28 de febrero; las bases se suben a https://www.riojalta.com/info/solidario/<año>/ y se enlazan desde https://www.riojalta.com/grupo-la-rioja-alta/vina-ardanza-solidario/. A primeros de enero de 2028, buscar las bases 2028 y, si el plazo está abierto, añadirlas a cache/ayudas_extra.json como la de 2027 (extra-rioja-alta-vina-ardanza-solidario-2027). No hacer antes del 2/01/2028.",
+  "fuente": "La Rioja Alta (Viña Ardanza Solidario)",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 173,
+  "estado": "pendiente",
+  "fecha": "2027-01-02",
+  "nota": "Añadida al publicar la convocatoria 2027. No hacer antes del 2/01/2028.",
+  "noAntes": "2028-01-02"
  }
 ]
