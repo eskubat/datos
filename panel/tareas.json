@@ -3402,7 +3402,10 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 89,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "noAntes": "2027-01-15",
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 2/1/2027: la búsqueda solo trae el Decreto 193/2026 (BOPV 1/12/2026), los documentos de su tramitación y la noticia del INAP; aún no hay resolución de convocatoria en el BOPV. 0 ayudas nuevas y sin cambios de código; el detalle ya decía que se mire desde el 15/01/2027. No hacer antes del 15/01/2027."
  },
  {
   "id": "fuente-sepie-erasmus",
