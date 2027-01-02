@@ -39,7 +39,12 @@ async function pagina(query, n, ligera, texto = '***') {
   } finally { clearTimeout(t); }
 }
 // ¿Trae la respuesta el texto completo? (si la API no filtró los campos)
-const completa = (m) => Object.keys(m || {}).some((k) => !CAMPOS.includes(k) && !/^(es_|esST_|esDA_|DATASOURCE|DOCUMENT_|language|url)/i.test(k));
+// La API filtra los campos pero añade siempre algunos propios (REFERENCE en mayúsculas, esST_URL, es_SortDate…): esos no
+// cuentan como texto completo (comprobación del 2/1/2027: por REFERENCE se tomaba la cabecera como texto de las cascadas).
+const CAMPOS_MIN = new Set(CAMPOS.map((k) => k.toLowerCase()));
+const completa = (m) => Object.keys(m || {}).some((k) => !CAMPOS_MIN.has(k.toLowerCase()) && !/^(es_|esST_|esDA_|DATASOURCE|DOCUMENT_|language|url|summary)/i.test(k));
+// Versión del texto guardado: los guardados sin ella (o de otra) se vuelven a pedir.
+const TEXTO_V = 2;
 
 // Rellena el texto de una convocatoria a partir de sus metadatos completos
 function rellenar(c, m, extra) {
@@ -49,6 +54,7 @@ function rellenar(c, m, extra) {
     if (extra.has(String(c.id).toUpperCase())) c.textoTopic = textoTopic(m);
   }
   c.textoFecha = new Date().toISOString().slice(0, 10);
+  c.textoV = TEXTO_V;
 }
 
 // extraIds: identificadores de topic (en mayúsculas) de las convocatorias europeas añadidas a mano en
@@ -115,12 +121,12 @@ async function textosQueFaltan(lista, extra, log) {
   try { previo = JSON.parse(fs.readFileSync(path.join('cache', 'europa.json'), 'utf8')); } catch {}
   const prev = new Map(previo.map((c) => [clave(c.id, c.convocatoria), c]));
   const caduca = new Date(Date.now() - TEXTO_DIAS * 864e5).toISOString().slice(0, 10);
-  const copiar = (c, p) => { for (const k of ['texto', 'enlace', 'textoTopic', 'textoFecha']) if (p[k]) c[k] = p[k]; };
+  const copiar = (c, p) => { for (const k of ['texto', 'enlace', 'textoTopic', 'textoFecha', 'textoV']) if (p[k]) c[k] = p[k]; };
   let guardadas = 0, pedidas = 0, sueltas = 0, viejas = 0, sinTexto = 0;
   for (const c of lista.filter(falta)) {
     const p = prev.get(clave(c.id, c.convocatoria));
     const necesitaTopic = !c.cascada && extra.has(String(c.id).toUpperCase());
-    if (p && p.textoFecha && p.textoFecha >= caduca && p.fin === c.fin && (p.texto || p.textoTopic) && (!necesitaTopic || p.textoTopic)) { copiar(c, p); guardadas++; }
+    if (p && p.textoV === TEXTO_V && p.textoFecha && p.textoFecha >= caduca && p.fin === c.fin && (p.texto || p.textoTopic) && (!necesitaTopic || p.textoTopic)) { copiar(c, p); guardadas++; }
   }
   for (const tipo of [1, 8]) {
     const pend = lista.filter((c) => falta(c) && c.cascada === (tipo === 8));

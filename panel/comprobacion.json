@@ -1,4 +1,4 @@
 {
- "fecha": "2027-01-01",
- "nota": "Revisadas las 4 tareas cerradas hoy: todas las fuentes van bien salvo Gipuzkoa (aborto puntual, fichas conservadas) y Oarsoaldea, que salía como «caída brusca» sin motivo porque sus 6 fichas cerraron el 31/12; corregido en recolector/index.js para no contar como caída una fuente cuyas fichas anteriores ya han cerrado todas (euskadi y la UE siguen protegidas)."
+ "fecha": "2027-01-02",
+ "nota": "Con los datos de la pasada de las 03:07 (la de las 05:41 aún no ha corrido): todas las fuentes van bien salvo Gipuzkoa (aborto puntual, fichas conservadas) y la UE, que desde la descarga ligera del 1/1 publicaba solo 12 convocatorias directas en vez de 29 (ninguna en cascada) porque el campo REFERENCE que añade la API hacía creer que el listado traía el texto completo; corregido en recolector/europa.js (probado con la API simulada: vuelven a pedirse 149 textos) y sin revert."
 }

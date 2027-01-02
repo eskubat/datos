@@ -49,7 +49,9 @@ export function formato(f = ARCHIVO) {
   const tareas = leerTareas(f);
   for (const t of tareas) {
     if (t.estado === 'hecha' || t.estado === 'bloqueada') continue;
-    const d = fechaNoAntes(t.nota);
+    // También en el detalle (comprobado el 2/1/2027: fuente-prezero-sumate decía «No hacer antes de agosto de 2027» solo
+    // en el detalle y se elegía como siguiente); manda la más tardía de las dos.
+    const d = [fechaNoAntes(t.nota), fechaNoAntes(t.detalle)].filter(Boolean).sort().pop();
     if (d && (!t.noAntes || d > t.noAntes)) t.noAntes = d;
   }
   return guardarTareas(tareas, f);

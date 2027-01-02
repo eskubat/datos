@@ -3165,8 +3165,9 @@
   "quien": "Claude",
   "prioridad": 75,
   "estado": "pendiente",
-  "fecha": "2026-12-05",
-  "nota": "Revisada el 5/12/2026: en el BOPV no aparece todavía la orden 2026 de becas para la formación de profesionales sanitarios (las anteriores salieron en septiembre de 2023, 2024 y 2025), ni las de participación ciudadana en salud o medicina familiar y comunitaria; lo último del consejero de Salud son las ayudas THCS «Better care closer to home» (BOPV 13/11/2026), solo para proyectos ya seleccionados, que no se publican. Las rotaciones externas de residentes ya están en publico/historico.json (2024-2026, previstas en septiembre) desde la clave estable de Open Data, así que esa parte no necesita cambios. 0 ayudas nuevas; volver a mirar el BOPV desde el 5/01/2027."
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 5/12/2026: en el BOPV no aparece todavía la orden 2026 de becas para la formación de profesionales sanitarios (las anteriores salieron en septiembre de 2023, 2024 y 2025), ni las de participación ciudadana en salud o medicina familiar y comunitaria; lo último del consejero de Salud son las ayudas THCS «Better care closer to home» (BOPV 13/11/2026), solo para proyectos ya seleccionados, que no se publican. Las rotaciones externas de residentes ya están en publico/historico.json (2024-2026, previstas en septiembre) desde la clave estable de Open Data, así que esa parte no necesita cambios. 0 ayudas nuevas; volver a mirar el BOPV desde el 5/01/2027. · Sin revisar el 2/1/2027: la nota del 5/12 pedía volver a mirar desde el 5/01/2027 y no estaba en el formato que lee scripts/tareas.js. No hacer antes del 5/01/2027.",
+  "noAntes": "2027-01-05"
  },
  {
   "id": "ordenanzas-fiscales-cortadas",
@@ -3188,7 +3189,8 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 76,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "noAntes": "2027-08-01"
  },
  {
   "id": "bienestar-amigabilidad-inmigracion-2027-vigilar",
@@ -3226,7 +3228,8 @@
   "prioridad": 79,
   "estado": "pendiente",
   "fecha": "2026-12-04",
-  "nota": "Añadida desde pes-lehendakaritza-lineas-faltan."
+  "nota": "Añadida desde pes-lehendakaritza-lineas-faltan.",
+  "noAntes": "2027-09-01"
  },
  {
   "id": "osalan-2027-vigilar",
@@ -3250,8 +3253,9 @@
   "quien": "Claude",
   "prioridad": 81,
   "estado": "pendiente",
-  "fecha": "2026-12-12",
-  "nota": "Revisada el 12/12/2026: la orden del consejero con la primera convocatoria de Indartuz (100 millones) sigue sin aparecer en el BOPV ni en euskadi.eus; la búsqueda solo trae el Decreto 168/2026 y las noticias de octubre (SPRI, prensa), sin plazo ni enlace de solicitud en Elkargi, y no ha llegado por el recolector. 0 ayudas nuevas y sin cambios de código; volver a mirar desde el 19/12/2026."
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 12/12/2026: la orden del consejero con la primera convocatoria de Indartuz (100 millones) sigue sin aparecer en el BOPV ni en euskadi.eus; la búsqueda solo trae el Decreto 168/2026 y las noticias de octubre (SPRI, prensa), sin plazo ni enlace de solicitud en Elkargi, y no ha llegado por el recolector. 0 ayudas nuevas y sin cambios de código; volver a mirar desde el 19/12/2026. · Revisada el 2/1/2027: la orden con la primera convocatoria de Indartuz sigue sin salir; en el BOPV solo hay el Decreto 203/2026 (BOPV 15/12/2026), que autoriza al Instituto Vasco de Finanzas a ampliar capital en Indartuz Kapitala, S.A.U., sin plazo ni solicitud, y no ha llegado por el recolector. 0 ayudas nuevas. No hacer antes del 9/01/2027.",
+  "noAntes": "2027-01-09"
  },
  {
   "id": "open-data-euskadi-2026-publicar",
@@ -3734,7 +3738,7 @@
   "prioridad": 16,
   "estado": "hecha",
   "fecha": "2027-01-01",
-  "nota": "El listado de la UE bajaba el texto completo de las ~1.190 convocatorias aunque solo usa el de unas 140 (directas, añadidas a mano y en cascada). Ahora recolector/europa.js pide el listado solo con campos de cabecera (displayFields), pide el texto por identificador solo de las que lo usan y lo reutiliza de cache/europa.json durante 7 días si no cambia el cierre; si la API no acepta displayFields vuelve a la descarga completa. La red de esta sesión no llega a la API (probado con un simulador): la primera prueba real será el recolector de las 05:41, cuyo log dirá los MB bajados; se esperan las mismas 29 fichas."
+  "nota": "El listado de la UE bajaba el texto completo de las ~1.190 convocatorias aunque solo usa el de unas 140 (directas, añadidas a mano y en cascada). Ahora recolector/europa.js pide el listado solo con campos de cabecera (displayFields), pide el texto por identificador solo de las que lo usan y lo reutiliza de cache/europa.json durante 7 días si no cambia el cierre; si la API no acepta displayFields vuelve a la descarga completa. La red de esta sesión no llega a la API (probado con un simulador): la primera prueba real será el recolector de las 05:41, cuyo log dirá los MB bajados; se esperan las mismas 29 fichas. Comprobación del 2/1/2027: la API sí filtra los campos pero añade REFERENCE (en mayúsculas) y otros propios, así que el listado se tomaba por completo y las 127 convocatorias en cascada se quedaban con el texto de cabecera (las directas bajaron de 29 a 12, 0 en cascada); corregido en europa.js y se vuelven a pedir una vez todos los textos guardados."
  },
  {
   "id": "fuente-cecobi-control",
