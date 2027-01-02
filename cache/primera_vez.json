@@ -447,6 +447,7 @@
  "extra-tecnun-talento-gipuzkoano-2027-28": {"primera":"2027-01-01","origen":"extra","fuentes":{"unav.edu":"2027-01-01"},"ultima":"2027-01-02"},
  "extra-uned-fondo-social-cad-grados-2026-27": {"primera":"2027-01-01","origen":"extra","fuentes":{"uned.es":"2027-01-01"},"ultima":"2027-01-02"},
  "extra-uned-fondo-social-masteres-2026-27": {"primera":"2027-01-01","origen":"extra","fuentes":{"uned.es":"2027-01-01"},"ultima":"2027-01-02"},
+ "gip-ogas01": {"primera":"2027-01-02","origen":"gipuzkoa","fuentes":{"Sede electrónica de Gipuzkoa":"2027-01-02","Boletín Oficial de Gipuzkoa":"2027-01-02"},"ultima":"2027-01-02"},
  "oarso-1121": {"primera":"2027-01-01","origen":"oarsoaldea","fuentes":{"dirulaguntzak.oarsoaldea.eus":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
  "oarso-1127": {"primera":"2027-01-01","origen":"oarsoaldea","fuentes":{"dirulaguntzak.oarsoaldea.eus":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
  "oarso-1130": {"primera":"2027-01-01","origen":"oarsoaldea","fuentes":{"dirulaguntzak.oarsoaldea.eus":"2027-01-01"},"ultima":"2027-01-02"},

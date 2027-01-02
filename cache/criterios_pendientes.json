@@ -1,5 +1,31 @@
 [
  {
+  "id": "bdns-938125",
+  "h": "ab2a32cd1f7bf1b1",
+  "titulo": "Premio Juan Valera de novela en lengua española",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "revisar": true
+ },
+ {
+  "id": "bdns-907995",
+  "h": "c2662449b88d66c0",
+  "titulo": "Premio Castillo de Matrera de investigación histórica sobre la Sierra de Cádiz",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/bdns-907995-5b0acde4.txt",
+  "revisar": true
+ },
+ {
   "id": "extra-rioja-alta-vina-ardanza-solidario-2027",
   "h": "378fa271bcd442d1",
   "titulo": "Convocatoria Viña Ardanza Solidario",
@@ -15,31 +41,17 @@
   "revisar": false
  },
  {
-  "id": "extra-tecnun-talento-gipuzkoano-2027-28",
-  "h": "8bf2e69959aa4c16",
-  "titulo": "Programa de Becas al Talento Gipuzkoano (Tecnun), VIII edición",
+  "id": "gip-ogas01",
+  "h": "059864ed4a39de75",
+  "titulo": "Ideas innovadoras en fiscalidad de los colegios guipuzcoanos",
   "para": [
-   "particular"
+   "empresa"
   ],
   "temas": [
    "estudios",
    "educacion"
   ],
-  "archivo": "cache/fuentes/extra-tecnun-talento-gipuzkoano-2027-28-23c828b6.txt",
-  "revisar": true
- },
- {
-  "id": "extra-tecnun-movilidad-grado-2027-28",
-  "h": "d9733dc29c3cdc0c",
-  "titulo": "Programa de Becas a la Movilidad (Tecnun), VII edición",
-  "para": [
-   "particular"
-  ],
-  "temas": [
-   "estudios",
-   "educacion"
-  ],
-  "archivo": "cache/fuentes/extra-tecnun-movilidad-grado-2027-28-a351267e.txt",
-  "revisar": true
+  "archivo": "cache/fuentes/gip-ogas01-39bc46e4.txt",
+  "revisar": false
  }
 ]
