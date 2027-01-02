@@ -3453,7 +3453,10 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 92,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "noAntes": "2027-01-16",
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 2/1/2027: la 6ª edición (2027) de Hogares Dignos aún no está convocada; la búsqueda solo trae la 5ª (500.000 € a 30 entidades, cerrada el 28/02/2026) y la nota de resultados del 21/05/2026 en el nuevo sitio corporativo (corporativo.leroymerlin.es), que no anuncia fechas ni enlaza bases. 0 ayudas nuevas y sin cambios de código. Si a finales de febrero de 2027 sigue sin convocatoria, cerrarla. No hacer antes del 16/01/2027."
  },
  {
   "id": "fuente-universidad-navarra-tecnun",
