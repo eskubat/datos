@@ -420,6 +420,7 @@
  "extra-eit-food-poc-biotech-2027": {"primera":"2027-01-01","origen":"extra","fuentes":{"eitfood.eu":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
  "extra-eyf-ucrania-2027-c7a": {"primera":"2027-01-01","origen":"extra","fuentes":{"coe.int (European Youth Foundation)":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
  "extra-fund-ama-becas-2026-27": {"primera":"2027-01-01","origen":"extra","fuentes":{"amaseguros.com (Fundación A.M.A.)":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
+ "extra-fund-aquae-sjwp-2027": {"primera":"2027-01-02","origen":"extra","fuentes":{"Fundación Aquae":"2027-01-02"},"ultima":"2027-01-02"},
  "extra-fund-ibercaja-reporteros-red-2027": {"primera":"2027-01-01","origen":"extra","fuentes":{"fundacionibercaja.es (Fundación Ibercaja)":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
  "extra-fund-lacaixa-caixaimpulse-innovacion-salud-2027": {"primera":"2027-01-01","origen":"extra","fuentes":{"CaixaResearch (Fundación \"la Caixa\")":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
  "extra-fund-lacaixa-inphinit-incoming-2027": {"primera":"2027-01-01","origen":"extra","fuentes":{"lacaixafoundation.org":"2027-01-01"},"antes":true,"ultima":"2027-01-02"},
