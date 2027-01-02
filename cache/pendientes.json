@@ -137,14 +137,14 @@
  },
  {
   "id": "extra-tecnun-talento-gipuzkoano-2027-28",
-  "h": "8e7b2e2715e62325",
+  "h": "8044b95b41f08845",
   "titulo": "Programa de Becas al Talento Gipuzkoano (Tecnun), VIII edición",
   "organismoSugerido": "dfg",
   "organismoFuente": "Universidad de Navarra",
   "archivo": "cache/fuentes/extra-tecnun-talento-gipuzkoano-2027-28-23c828b6.txt",
-  "caracteres": 582,
+  "caracteres": 5814,
   "archivoRevision": "cache/fuentes/extra-tecnun-talento-gipuzkoano-2027-28-23c828b6.txt",
-  "caracteresRevision": 582
+  "caracteresRevision": 5814
  },
  {
   "id": "ara-01021005",
@@ -1348,6 +1348,19 @@
   "caracteresRevision": 264721
  },
  {
+  "id": "bdns-938125",
+  "h": "846fa1b149919551",
+  "titulo": "Premio \" juan valera \" novela",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de cabra",
+  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
+  "caracteres": 8093,
+  "archivoRevision": "cache/revision/bdns-938125-645b1be3.txt",
+  "caracteresRevision": 251,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
+ },
+ {
   "id": "extra-uned-fondo-social-cad-grados-2026-27",
   "h": "f311436e915e3bd2",
   "titulo": "Becas del Fondo Social para el curso académico (Curso de Acceso para mayores de 25 años y Grados)",
@@ -1383,9 +1396,22 @@
   "docsSinCambios": 2
  },
  {
+  "id": "bdns-907995",
+  "h": "6e80a774eb086812",
+  "titulo": "Premio histórico-literario castillo de matrera",
+  "organismoSugerido": "fuera-euskadi",
+  "organismoFuente": "Ayuntamiento de villamartín",
+  "archivo": "cache/fuentes/bdns-907995-5b0acde4.txt",
+  "caracteres": 3362,
+  "archivoRevision": "cache/revision/bdns-907995-5b0acde4.txt",
+  "caracteresRevision": 251,
+  "docsCambiados": 0,
+  "docsSinCambios": 1
+ },
+ {
   "id": "aecc-biologia-medicina-prevencion-aecc-2027",
   "h": "f88e4c4636531bdd",
-  "titulo": "Biología y Medicina de la Prevención AECC",
+  "titulo": "Ayudas a la investigación en biología y medicina de la prevención del cáncer",
   "organismoSugerido": "fund-aecc",
   "organismoFuente": "Asociación Española Contra el Cáncer",
   "archivo": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
@@ -1436,14 +1462,14 @@
  },
  {
   "id": "extra-tecnun-movilidad-grado-2027-28",
-  "h": "20c1a73cc72e0c69",
+  "h": "2519d59bd3d82f03",
   "titulo": "Programa de Becas a la Movilidad (Tecnun), VII edición",
   "organismoSugerido": "estado",
   "organismoFuente": "Universidad de Navarra",
   "archivo": "cache/fuentes/extra-tecnun-movilidad-grado-2027-28-a351267e.txt",
-  "caracteres": 608,
+  "caracteres": 5562,
   "archivoRevision": "cache/fuentes/extra-tecnun-movilidad-grado-2027-28-a351267e.txt",
-  "caracteresRevision": 608
+  "caracteresRevision": 5562
  },
  {
   "id": "bdns-944671",
