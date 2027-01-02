@@ -11,6 +11,19 @@
   "caracteresRevision": 202923
  },
  {
+  "id": "extra-eit-food-poc-biotech-2027",
+  "h": "64f2603c61fcd474",
+  "titulo": "Proof of Concept & Technology Validation Call (EIT Food, biotecnología agroalimentaria)",
+  "organismoSugerido": "eit",
+  "organismoFuente": "EIT Food (Instituto Europeo de Innovación y Tecnología)",
+  "archivo": "cache/fuentes/extra-eit-food-poc-biotech-2027-6ca3504f.txt",
+  "caracteres": 179417,
+  "archivoRevision": "cache/revision/extra-eit-food-poc-biotech-2027-6ca3504f.txt",
+  "caracteresRevision": 164781,
+  "docsCambiados": 3,
+  "docsSinCambios": 2
+ },
+ {
   "id": "extra-culture-moves-europe-residencias-2026-27",
   "h": "081936bf434068f4",
   "titulo": "Culture Moves Europe: Call for Residency Hosts",
@@ -1391,6 +1404,17 @@
   "caracteresRevision": 19179
  },
  {
+  "id": "extra-ace-pice-residencias-2027",
+  "h": "01629456790e1f28",
+  "titulo": "Programa para la Internacionalización de la Cultura Española (PICE): Residencias",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Acción Cultural Española (AC/E)",
+  "archivo": "cache/fuentes/extra-ace-pice-residencias-2027-6132d7e2.txt",
+  "caracteres": 114938,
+  "archivoRevision": "cache/fuentes/extra-ace-pice-residencias-2027-6132d7e2.txt",
+  "caracteresRevision": 114938
+ },
+ {
   "id": "bdns-950939",
   "h": "1763ccf1981d3401",
   "titulo": "Subvenciones de la Acción Estratégica en Salud",
@@ -1402,6 +1426,17 @@
   "caracteresRevision": 416713,
   "docsCambiados": 1,
   "docsSinCambios": 2
+ },
+ {
+  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
+  "h": "1bf089828d9763dc",
+  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
+  "organismoSugerido": "fund-sgae",
+  "organismoFuente": "Fundación SGAE",
+  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteres": 6546,
+  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
+  "caracteresRevision": 6546
  },
  {
   "id": "bdns-915710",

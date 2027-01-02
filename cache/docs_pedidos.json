@@ -1534,8 +1534,8 @@
   "botha": [],
   "urls": [],
   "estado": "fallo",
-  "fecha": "2027-01-01",
-  "intentos": 2,
+  "fecha": "2027-01-02",
+  "intentos": 3,
   "probadas": []
  },
  "bdns-953132": {
@@ -1545,8 +1545,8 @@
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586788"
   ],
   "estado": "fallo",
-  "fecha": "2027-01-01",
-  "intentos": 2,
+  "fecha": "2027-01-02",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586788",
@@ -1561,8 +1561,8 @@
    "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586781"
   ],
   "estado": "fallo",
-  "fecha": "2027-01-01",
-  "intentos": 2,
+  "fecha": "2027-01-02",
+  "intentos": 3,
   "probadas": [
    {
     "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?vpd=GE&idDocumento=1586781",
