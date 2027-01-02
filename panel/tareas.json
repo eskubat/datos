@@ -3152,9 +3152,9 @@
   "quien": "Claude",
   "prioridad": 74,
   "estado": "pendiente",
-  "fecha": "2026-12-04",
-  "nota": "Añadida al cerrar pes-vivienda-lineas-faltan. No hacer antes del 15/12/2026.",
-  "noAntes": "2026-12-15"
+  "fecha": "2027-01-02",
+  "nota": "Añadida al cerrar pes-vivienda-lineas-faltan. No hacer antes del 15/12/2026. · Revisada el 02/01/2027: ninguna de las dos órdenes (Agendas Urbanas Locales, 200.000 €, ni nuevas Opengela, 600.000 €) aparece aún en el BOPV ni en euskadi.eus; la caché del lector del BOPV llega al n.º 250 de diciembre de 2026 sin ninguna disposición de Agenda Urbana u Opengela, y la web de Opengela solo trae la ampliación de mayo de 2026 (Bilbao, Bergara, Hondarribia) sin convocatoria. 0 ayudas nuevas y sin cambios de código. No hacer antes del 16/01/2027.",
+  "noAntes": "2027-01-16"
  },
  {
   "id": "salud-formacion-profesionales-vigilar",
