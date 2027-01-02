@@ -962,5 +962,22 @@
       "empresa",
       "asociacion"
     ]
+  },
+  {
+    "id": "extra-mncars-becas-2027-2028",
+    "titulo": "Becas de investigación, coordinación-formación y formación en materias del Museo Nacional Centro de Arte Reina Sofía 2027-2028",
+    "url": "https://www.museoreinasofia.es/museo/empleo-becas-concursos/",
+    "fuente": "museoreinasofia.es",
+    "organismo": "Museo Nacional Centro de Arte Reina Sofía",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-12-14",
+    "fin": "2027-01-05",
+    "resumen": "El Museo Reina Sofía (Madrid) convoca 13 becas de doce meses para el periodo 2027-2028 (BDNS 947342, BOE del 11/12/2026): 2 de investigación de 24.000 € brutos al año, 8 de coordinación-formación de 21.000 € y 3 de formación de 18.000 €, en colecciones, exposiciones, comunicación, públicos, gestión económica, actividades editoriales, restauración y biblioteconomía, entre otras materias. Solicitud en la sede electrónica del museo del 14/12/2026 al 5/01/2027; bases: https://cms.museoreinasofia.es/sites/default/files/Recursos/report_Resolucion%20convocatoria%20de%20becas%20MNCARS%202027-2028.pdf",
+    "dirigido": "Personas tituladas con la titulación exigida en cada especialidad (anexo I), que no hayan disfrutado de tres o más becas del museo ni trabajado para él más de seis meses en los últimos tres años",
+    "para": [
+      "particular"
+    ]
   }
 ]
