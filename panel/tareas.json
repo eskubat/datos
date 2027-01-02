@@ -2666,7 +2666,10 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 57,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "noAntes": "2027-01-11",
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 2/01/2027: la página oficial de las Becas de Excelencia sigue anunciando la próxima convocatoria para el 11/01/2027 y solo enlaza las bases y fechas de la edición anterior (9/01 a 23/02/2026); la búsqueda web no trae bases 2027. 0 ayudas nuevas y sin cambios de código; no hacer antes del 11/01/2027."
  },
  {
   "id": "fuente-fundacion-antonio-gala",
