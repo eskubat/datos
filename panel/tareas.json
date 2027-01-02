@@ -2717,9 +2717,9 @@
   "quien": "Claude",
   "prioridad": 59,
   "estado": "pendiente",
-  "fecha": "2026-12-02",
-  "nota": "Añadida al cerrar fuente-ace-pice. No hacer antes del 1/01/2027.",
-  "noAntes": "2027-01-01"
+  "fecha": "2027-01-02",
+  "nota": "Añadida al cerrar fuente-ace-pice. No hacer antes del 1/01/2027. · Revisada el 02/01/2027: AC/E aún no ha anunciado sus residencias 2028 (la Rijksakademie abrió su convocatoria general 2028 del 1/01 al 1/02/2027, pero accioncultural.es no anuncia el apoyo a artistas españoles, que en 2027 se anunció el 24/11/2025; Cité des Arts y Angulema suelen abrir en abril). En cambio, la línea PICE Residencias 2027 (entidades españolas que organizan residencias para creadores españoles o residentes en España; hasta 5.000 € por residente y mes y 20.000 € por entidad; fases hasta el 05/09/2027), que fuente-ace-pice había descartado por confusión con las residencias propias de AC/E, está abierta y se añade a cache/ayudas_extra.json: 1 ayuda nueva esperada. Volver a mirar la Rijksakademie desde el 15/01/2027 y Cité des Arts y Angulema desde el 15/04/2027. No hacer antes del 15/01/2027.",
+  "noAntes": "2027-01-15"
  },
  {
   "id": "fundacion-randstad-2027-vigilar",

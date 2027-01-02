@@ -905,5 +905,24 @@
     "para": [
       "particular"
     ]
+  },
+  {
+    "id": "extra-ace-pice-residencias-2027",
+    "titulo": "Programa para la Internacionalización de la Cultura Española (PICE): Residencias 2027",
+    "url": "https://www.accioncultural.es/en/residencies-2027",
+    "fuente": "accioncultural.es",
+    "organismo": "Acción Cultural Española (AC/E)",
+    "ambito": {
+      "nivel": "estado"
+    },
+    "inicio": "2026-09-10",
+    "fin": "2027-09-05",
+    "resumen": "Ayudas de Acción Cultural Española a entidades culturales españolas que organizan programas de residencia para creadores, investigadores y profesionales españoles o residentes en España, en arquitectura y diseño, artes visuales, cine, cómic e ilustración, danza y circo, literatura, música, teatro, podcast y videojuego y animación: cubren viaje, alojamiento, manutención, producción, traducción y otros gastos de la residencia. Hasta 5.000 € por residente y mes y hasta 20.000 € por entidad y convocatoria anual, con al menos un 30 % de cofinanciación de la entidad; presupuesto total de 270.000 €. Solicitud en tres fases (10/09/2026-12/01/2027, 13/01-09/05/2027 y 10/05-05/09/2027; cine: hasta 10/01/2027, 25/04/2027 y 01/09/2027) para residencias entre el 01/03/2027 y el 29/02/2028; bases: https://www.accioncultural.es/media/2027/PICE/BasesResidencias2027.pdf",
+    "dirigido": "Entidades e instituciones españolas, públicas o privadas, constituidas en España y con capacidad de emitir facturas (no personas físicas)",
+    "para": [
+      "empresa",
+      "asociacion",
+      "ayuntamiento"
+    ]
   }
 ]
