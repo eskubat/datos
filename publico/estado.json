@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generado": "2027-01-02T08:03:16.676Z",
-  "total": 503,
+  "generado": "2027-01-02T08:45:03.097Z",
+  "total": 504,
   "porAmbito": {
     "territorio": 105,
     "ue": 36,
     "euskadi": 78,
     "municipio": 156,
-    "estado": 128
+    "estado": 129
   },
   "porEstado": {
-    "abierta": 357,
+    "abierta": 358,
     "proxima": 79,
     "sinfecha": 67
   },
@@ -20,7 +20,7 @@
       "nombre": "Gobierno Vasco (Open Data Euskadi y euskadi.eus)",
       "ok": true,
       "registros": 87,
-      "segundos": 44,
+      "segundos": 43,
       "erroresFicha": 1,
       "leidos": 87,
       "nuevas": 70,
@@ -57,7 +57,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 14,
-      "bytes": 391117,
+      "bytes": 392613,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -65,7 +65,7 @@
       "nombre": "Base de Datos Nacional de Subvenciones (incluye Diputación de Bizkaia y ayuntamientos)",
       "ok": true,
       "registros": 1192,
-      "segundos": 195,
+      "segundos": 176,
       "erroresFicha": 0,
       "leidos": 1192,
       "nuevas": 272,
@@ -87,7 +87,7 @@
       "duplicadas": 101,
       "unidas": 95,
       "descargas": 8,
-      "bytes": 841832,
+      "bytes": 842567,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -101,8 +101,8 @@
       "nuevas": 28,
       "duplicadas": 1,
       "unidas": 0,
-      "descargas": 37,
-      "bytes": 7881288,
+      "descargas": 38,
+      "bytes": 7882416,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -110,7 +110,7 @@
       "nombre": "CDTI: ayudas parcialmente reembolsables a la I+D (instrumentos abiertos todo el año)",
       "ok": true,
       "registros": 3,
-      "segundos": 1,
+      "segundos": 0,
       "erroresFicha": 0,
       "leidos": 3,
       "nuevas": 2,
@@ -132,7 +132,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 2,
-      "bytes": 197187,
+      "bytes": 197183,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -140,7 +140,7 @@
       "nombre": "Mondragon Unibertsitatea: becas y ayudas propias para su alumnado (solo con plazo abierto)",
       "ok": true,
       "registros": 0,
-      "segundos": 3,
+      "segundos": 1,
       "erroresFicha": 0,
       "leidos": 0,
       "nuevas": 0,
@@ -200,7 +200,7 @@
       "nombre": "Fundación SGAE: ayudas y premios para autores (solo con plazo abierto)",
       "ok": true,
       "registros": 2,
-      "segundos": 3,
+      "segundos": 4,
       "erroresFicha": 0,
       "leidos": 2,
       "nuevas": 1,
@@ -222,7 +222,7 @@
       "duplicadas": 0,
       "unidas": 0,
       "descargas": 7,
-      "bytes": 1200447,
+      "bytes": 1200433,
       "fichasNuevas": 0,
       "fichasCambiadas": 0
     },
@@ -245,7 +245,7 @@
       "nombre": "AECC: ayudas a la investigación en cáncer (solo con plazo abierto)",
       "ok": true,
       "registros": 1,
-      "segundos": 22,
+      "segundos": 13,
       "erroresFicha": 0,
       "leidos": 1,
       "nuevas": 1,
@@ -260,7 +260,7 @@
       "nombre": "Funding & Tenders Portal (Comisión Europea), convocatorias sin consorcio",
       "ok": true,
       "registros": 26,
-      "segundos": 3,
+      "segundos": 4,
       "erroresFicha": 0,
       "leidos": 29,
       "nuevas": 24,
@@ -273,9 +273,9 @@
     }
   },
   "enlaces": {
-    "comprobados": 772,
-    "rotos": 5,
+    "comprobados": 773,
+    "rotos": 6,
     "sustituidos": 1,
-    "quitados": 4
+    "quitados": 5
   }
 }

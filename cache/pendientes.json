@@ -137,14 +137,14 @@
  },
  {
   "id": "extra-tecnun-talento-gipuzkoano-2027-28",
-  "h": "8044b95b41f08845",
+  "h": "8e7b2e2715e62325",
   "titulo": "Programa de Becas al Talento Gipuzkoano (Tecnun), VIII edición",
   "organismoSugerido": "dfg",
   "organismoFuente": "Universidad de Navarra",
   "archivo": "cache/fuentes/extra-tecnun-talento-gipuzkoano-2027-28-23c828b6.txt",
-  "caracteres": 5814,
+  "caracteres": 582,
   "archivoRevision": "cache/fuentes/extra-tecnun-talento-gipuzkoano-2027-28-23c828b6.txt",
-  "caracteresRevision": 5814
+  "caracteresRevision": 582
  },
  {
   "id": "ara-01021005",
@@ -1337,6 +1337,17 @@
   "docsSinCambios": 1
  },
  {
+  "id": "extra-mncars-becas-2027-2028",
+  "h": "2404f2d783e6b631",
+  "titulo": "Becas de investigación, coordinación-formación y formación en materias del Museo Nacional Centro de Arte Reina Sofía",
+  "organismoSugerido": "estado",
+  "organismoFuente": "Museo Nacional Centro de Arte Reina Sofía",
+  "archivo": "cache/fuentes/extra-mncars-becas-2027-2028-4364e2fa.txt",
+  "caracteres": 264721,
+  "archivoRevision": "cache/fuentes/extra-mncars-becas-2027-2028-4364e2fa.txt",
+  "caracteresRevision": 264721
+ },
+ {
   "id": "extra-uned-fondo-social-cad-grados-2026-27",
   "h": "f311436e915e3bd2",
   "titulo": "Becas del Fondo Social para el curso académico (Curso de Acceso para mayores de 25 años y Grados)",
@@ -1425,14 +1436,14 @@
  },
  {
   "id": "extra-tecnun-movilidad-grado-2027-28",
-  "h": "2519d59bd3d82f03",
+  "h": "20c1a73cc72e0c69",
   "titulo": "Programa de Becas a la Movilidad (Tecnun), VII edición",
   "organismoSugerido": "estado",
   "organismoFuente": "Universidad de Navarra",
   "archivo": "cache/fuentes/extra-tecnun-movilidad-grado-2027-28-a351267e.txt",
-  "caracteres": 5562,
+  "caracteres": 608,
   "archivoRevision": "cache/fuentes/extra-tecnun-movilidad-grado-2027-28-a351267e.txt",
-  "caracteresRevision": 5562
+  "caracteresRevision": 608
  },
  {
   "id": "bdns-944671",

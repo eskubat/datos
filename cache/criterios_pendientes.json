@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "id": "extra-mncars-becas-2027-2028",
+  "h": "b6090b54970db85f",
+  "titulo": "Becas de investigación, coordinación-formación y formación en materias del Museo Nacional Centro de Arte Reina Sofía",
+  "para": [],
+  "temas": [
+   "cultura",
+   "estudios"
+  ],
+  "archivo": "cache/fuentes/extra-mncars-becas-2027-2028-4364e2fa.txt",
+  "revisar": false
+ },
+ {
+  "id": "extra-tecnun-talento-gipuzkoano-2027-28",
+  "h": "73b6f04d04d0918a",
+  "titulo": "Programa de Becas al Talento Gipuzkoano (Tecnun), VIII edición",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/extra-tecnun-talento-gipuzkoano-2027-28-23c828b6.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-tecnun-movilidad-grado-2027-28",
+  "h": "21a8bf83f4559509",
+  "titulo": "Programa de Becas a la Movilidad (Tecnun), VII edición",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/extra-tecnun-movilidad-grado-2027-28-a351267e.txt",
+  "revisar": true
+ }
+]
