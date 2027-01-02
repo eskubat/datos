@@ -3427,7 +3427,10 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 90,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "noAntes": "2027-01-25",
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 2/1/2027: está abierta la edición 2027 del certamen español del Stockholm Junior Water Prize (bases https://www.fundacionaquae.org/wp-content/uploads/2026/11/bases-certamen-sjwp-spain-2027.pdf, trabajos hasta el 8/03/2027 a las 14:00, alumnado de ESO, Bachillerato y FP de 15 a 20 años de toda España) y la he añadido a cache/ayudas_extra.json (extra-fund-aquae-sjwp-2027): 1 ayuda nueva esperada tras el recolector de las 05:41. PhotoAquae 2027 aún no tiene bases (las de 2026 salieron en enero) y los premios TFG, TFM y tesis de la Cátedra Aquae-UNED abren hacia junio. Sin cambios de código. No hacer antes del 25/01/2027."
  },
  {
   "id": "fuente-ferrovial-infraestructuras-sociales",
