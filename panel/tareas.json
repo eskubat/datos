@@ -3440,7 +3440,10 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 91,
-  "estado": "pendiente"
+  "estado": "pendiente",
+  "noAntes": "2027-04-01",
+  "fecha": "2027-01-02",
+  "nota": "Revisada el 2/1/2027: la búsqueda solo trae las bases de 2024 y 2026 (cerrada el 27/05/2026); no hay edición 2027 ni anuncio de fechas. 0 ayudas nuevas y sin cambios de código; al ser 1 convocatoria anual solo en PDF, basta con añadirla a cache/ayudas_extra.json cuando salga. No hacer antes del 1/04/2027."
  },
  {
   "id": "fuente-leroy-merlin-hogares-dignos",
