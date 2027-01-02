@@ -1,1 +1,45 @@
-[]
+[
+ {
+  "id": "extra-rioja-alta-vina-ardanza-solidario-2027",
+  "h": "378fa271bcd442d1",
+  "titulo": "Convocatoria Viña Ardanza Solidario",
+  "para": [
+   "empresa",
+   "asociacion",
+   "ayuntamiento"
+  ],
+  "temas": [
+   "rural"
+  ],
+  "archivo": "cache/fuentes/extra-rioja-alta-vina-ardanza-solidario-2027-9f76ae9f.txt",
+  "revisar": false
+ },
+ {
+  "id": "extra-tecnun-talento-gipuzkoano-2027-28",
+  "h": "8bf2e69959aa4c16",
+  "titulo": "Programa de Becas al Talento Gipuzkoano (Tecnun), VIII edición",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/extra-tecnun-talento-gipuzkoano-2027-28-23c828b6.txt",
+  "revisar": true
+ },
+ {
+  "id": "extra-tecnun-movilidad-grado-2027-28",
+  "h": "d9733dc29c3cdc0c",
+  "titulo": "Programa de Becas a la Movilidad (Tecnun), VII edición",
+  "para": [
+   "particular"
+  ],
+  "temas": [
+   "estudios",
+   "educacion"
+  ],
+  "archivo": "cache/fuentes/extra-tecnun-movilidad-grado-2027-28-a351267e.txt",
+  "revisar": true
+ }
+]

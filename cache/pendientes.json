@@ -1348,19 +1348,6 @@
   "caracteresRevision": 264721
  },
  {
-  "id": "bdns-938125",
-  "h": "846fa1b149919551",
-  "titulo": "Premio \" juan valera \" novela",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de cabra",
-  "archivo": "cache/fuentes/bdns-938125-645b1be3.txt",
-  "caracteres": 8093,
-  "archivoRevision": "cache/revision/bdns-938125-645b1be3.txt",
-  "caracteresRevision": 251,
-  "docsCambiados": 0,
-  "docsSinCambios": 1
- },
- {
   "id": "extra-uned-fondo-social-cad-grados-2026-27",
   "h": "f311436e915e3bd2",
   "titulo": "Becas del Fondo Social para el curso académico (Curso de Acceso para mayores de 25 años y Grados)",
@@ -1396,22 +1383,9 @@
   "docsSinCambios": 2
  },
  {
-  "id": "bdns-907995",
-  "h": "6e80a774eb086812",
-  "titulo": "Premio histórico-literario castillo de matrera",
-  "organismoSugerido": "fuera-euskadi",
-  "organismoFuente": "Ayuntamiento de villamartín",
-  "archivo": "cache/fuentes/bdns-907995-5b0acde4.txt",
-  "caracteres": 3362,
-  "archivoRevision": "cache/revision/bdns-907995-5b0acde4.txt",
-  "caracteresRevision": 251,
-  "docsCambiados": 0,
-  "docsSinCambios": 1
- },
- {
   "id": "aecc-biologia-medicina-prevencion-aecc-2027",
   "h": "f88e4c4636531bdd",
-  "titulo": "Ayudas a la investigación en biología y medicina de la prevención del cáncer",
+  "titulo": "Biología y Medicina de la Prevención AECC",
   "organismoSugerido": "fund-aecc",
   "organismoFuente": "Asociación Española Contra el Cáncer",
   "archivo": "cache/fuentes/aecc-biologia-medicina-prevencion-aecc-2027-a9a37adc.txt",
@@ -1446,6 +1420,17 @@
   "caracteresRevision": 210195,
   "docsCambiados": 1,
   "docsSinCambios": 2
+ },
+ {
+  "id": "extra-rioja-alta-vina-ardanza-solidario-2027",
+  "h": "c73e4de5096c879d",
+  "titulo": "Convocatoria Viña Ardanza Solidario",
+  "organismoSugerido": "estado",
+  "organismoFuente": "La Rioja Alta, S.A.",
+  "archivo": "cache/fuentes/extra-rioja-alta-vina-ardanza-solidario-2027-9f76ae9f.txt",
+  "caracteres": 6997,
+  "archivoRevision": "cache/fuentes/extra-rioja-alta-vina-ardanza-solidario-2027-9f76ae9f.txt",
+  "caracteresRevision": 6997
  },
  {
   "id": "bdns-950093",
@@ -1531,17 +1516,6 @@
   "caracteresRevision": 416713,
   "docsCambiados": 1,
   "docsSinCambios": 2
- },
- {
-  "id": "sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases-de-la-2027",
-  "h": "1bf089828d9763dc",
-  "titulo": "Ayudas a la composición de Fundación SGAE y Cases de la Música",
-  "organismoSugerido": "fund-sgae",
-  "organismoFuente": "Fundación SGAE",
-  "archivo": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
-  "caracteres": 6546,
-  "archivoRevision": "cache/fuentes/sgae-ayudas-a-la-composicion-2027-de-fundacion-sgae-y-cases--071bc52e.txt",
-  "caracteresRevision": 6546
  },
  {
   "id": "bdns-915710",
