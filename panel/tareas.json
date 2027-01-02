@@ -3265,9 +3265,9 @@
   "seccion": "fuentes",
   "quien": "Claude",
   "prioridad": 82,
-  "estado": "pendiente",
-  "fecha": "2026-12-12",
-  "nota": "Revisada el 12/12/2026: la orden de la 6.ª edición de los premios Open Data Euskadi sigue sin salir en el BOPV; la página del concurso de ideas de opendata.euskadi.eus solo lista hasta la edición de 2024 y la búsqueda solo trae la nota del Consejo de Gobierno del 1/12 y la prensa, sin plazo. Tampoco hay convocatoria 2026 de los Premios Elkarlan. 0 ayudas nuevas y sin cambios de código; volver a mirar desde el 19/12/2026. "
+  "estado": "hecha",
+  "fecha": "2027-01-02",
+  "nota": "Hecha el 2/01/2027: las dos órdenes de 2/12/2026 salieron en el BOPV n.º 239 (15/12/2026), con 30 días hábiles de plazo (del 16/12/2026 al 29/01/2027), pero no llegaron por el recolector (ni por el BOPV, aunque el sumario 239 consta como leído, ni por euskadi.eus ni la BDNS). Añadidas a cache/ayudas_extra.json dos fichas, una por modalidad (ideas: 13.500 €; reutilizaciones: 21.000 €), así que se esperan 2 ayudas nuevas. No hay convocatoria 2026 ni 2027 de los Premios Elkarlan (lo último es la de 2025)."
  },
  {
   "id": "historico-gv-enlazar-actuales",
@@ -3936,5 +3936,17 @@
   "fecha": "2027-01-01",
   "nota": "Añadida al cerrar fuente-uned-fondo-social. No hacer antes del 20/09/2027.",
   "noAntes": "2027-09-20"
+ },
+ {
+  "id": "bopv-sumario-239-perdidas",
+  "titulo": "Averiguar por qué el lector del BOPV no recogió los premios Open Data Euskadi del sumario 239",
+  "detalle": "Las órdenes 2605310 y 2605311 (BOPV n.º 239, 15/12/2026; «Premios a las mejores Reutilizaciones / Ideas de Reutilización de Datos Abiertos de Euskadi») pasan utilBopv con el título de la orden, y cache/boletines.json tiene bopv-2026-239 en vistos, pero ningún ítem suyo quedó en items ni en publico/ayudas.json. Bajar s26_0239.pdf (desde una sesión con acceso a euskadi.eus o en el recolector), pasarlo por parseSumarioBopv y ver si el título sale partido, con otra entidad o sin número; corregir el análisis si pierde disposiciones y mirar si en otros sumarios se perdieron más. La sesión del 2/01/2027 no llegaba a euskadi.eus desde la terminal.",
+  "fuente": "BOPV",
+  "seccion": "fuentes",
+  "quien": "Claude",
+  "prioridad": 172,
+  "estado": "pendiente",
+  "fecha": "2027-01-02",
+  "nota": "Añadida al cerrar open-data-euskadi-2026-publicar."
  }
 ]

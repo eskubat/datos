@@ -924,5 +924,43 @@
       "asociacion",
       "ayuntamiento"
     ]
+  },
+  {
+    "id": "extra-gv-open-data-ideas-2026",
+    "titulo": "Premios a las mejores ideas de reutilización de datos abiertos de Euskadi 2026 (6.ª edición)",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605311a.pdf",
+    "fuente": "BOPV",
+    "organismo": "Gobierno Vasco - Departamento de Gobernanza, Administración Digital y Autogobierno",
+    "ambito": {
+      "nivel": "euskadi"
+    },
+    "inicio": "2026-12-16",
+    "fin": "2027-01-29",
+    "resumen": "Orden de 2 de diciembre de 2026 (BOPV n.º 239, 15/12/2026) que convoca la sexta edición de los premios a las mejores ideas de reutilización de datos abiertos de Euskadi: ideas de proyectos que usen al menos un conjunto de datos de Open Data Euskadi u otro de los catálogos admitidos. Tres categorías (Sanitaria y Social; Medio ambiente y Sostenibilidad; General) con dos premios cada una: 3.000 € brutos el primero y 1.500 € brutos el segundo, más diploma (13.500 € en total, con retención del IRPF). Un proyecto por categoría y participante; se presenta un texto de hasta 1.000 palabras y hay que indicar las herramientas de IA usadas. Plazo de 30 días hábiles desde el día siguiente a la publicación; solicitud en la sede electrónica: https://www.euskadi.eus/servicios/1028506",
+    "dirigido": "Personas físicas o jurídicas, solas o agrupadas; no pueden participar las administraciones públicas ni su sector público.",
+    "para": [
+      "particular",
+      "empresa",
+      "asociacion"
+    ]
+  },
+  {
+    "id": "extra-gv-open-data-reutilizaciones-2026",
+    "titulo": "Premios a las mejores reutilizaciones de datos abiertos de Euskadi 2026 (6.ª edición)",
+    "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605310a.pdf",
+    "fuente": "BOPV",
+    "organismo": "Gobierno Vasco - Departamento de Gobernanza, Administración Digital y Autogobierno",
+    "ambito": {
+      "nivel": "euskadi"
+    },
+    "inicio": "2026-12-16",
+    "fin": "2027-01-29",
+    "resumen": "Orden de 2 de diciembre de 2026 (BOPV n.º 239, 15/12/2026) que convoca la sexta edición de los premios a las mejores reutilizaciones de datos abiertos de Euskadi: proyectos ya accesibles en la web que usen datos de Open Data Euskadi u otro de los catálogos admitidos. Categoría Servicios web (usa al menos una API, punto SPARQL u otro servicio web): un premio de 8.000 €; categoría General: 8.000 € el primero y 5.000 € el segundo, brutos y con diploma (21.000 € en total, con retención del IRPF). Un proyecto por categoría y participante; se presenta una memoria de hasta 1.000 palabras con la URL del proyecto y las herramientas de IA usadas (no se admiten proyectos hechos solo con IA). Plazo de 30 días hábiles desde el día siguiente a la publicación; solicitud en la sede electrónica: https://www.euskadi.eus/servicios/1028606",
+    "dirigido": "Personas físicas o jurídicas vinculadas a las nuevas tecnologías, solas o agrupadas; no pueden participar las administraciones públicas ni su sector público.",
+    "para": [
+      "particular",
+      "empresa",
+      "asociacion"
+    ]
   }
 ]
