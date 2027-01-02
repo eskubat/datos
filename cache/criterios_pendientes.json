@@ -1,5 +1,32 @@
 [
  {
+  "id": "extra-gv-open-data-ideas-2026",
+  "h": "ed4e3095c2234893",
+  "titulo": "Premios a las mejores ideas de reutilización de datos abiertos (6. ª edición)",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "cultura",
+   "energia"
+  ],
+  "archivo": "cache/fuentes/extra-gv-open-data-ideas-2026-90f3c1ca.txt",
+  "revisar": false
+ },
+ {
+  "id": "extra-gv-open-data-reutilizaciones-2026",
+  "h": "55922e0948a38265",
+  "titulo": "Premios a las mejores reutilizaciones de datos abiertos (6. ª edición)",
+  "para": [
+   "ayuntamiento"
+  ],
+  "temas": [
+   "cultura"
+  ],
+  "archivo": "cache/fuentes/extra-gv-open-data-reutilizaciones-2026-f965e4fb.txt",
+  "revisar": false
+ },
+ {
   "id": "prest-ue-cuerpo-europeo-solidaridad",
   "h": "28efbac2aa0fa0dc",
   "titulo": "Programa Cuerpo Europeo de Solidaridad para voluntariado de jóvenes",
